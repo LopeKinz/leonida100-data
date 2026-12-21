@@ -229,7 +229,7 @@ def main():
     listed = [f for f in manifest["files"] if not f.startswith("map/")] + ["map/index.json"] + sorted(files)
     if changed or listed != manifest["files"]:
         manifest["files"] = listed
-        manifest["updated"] = datetime.date.today().isoformat()
+        manifest["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         write(manifest_path, manifest)
     print(f"{len(layers)} layers, {total} points ({linked} linked to checklist items), {len(files)} files, changed={changed}")
 

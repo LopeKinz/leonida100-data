@@ -7,6 +7,9 @@ on:
     paths: ["data/**", "tools/check_data.py"]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -17,3 +20,19 @@ jobs:
           python-version: "3.12"
       - name: Check data
         run: python tools/check_data.py
+      # Apps only download when manifest.json "updated" changes, so stamp every content
+      # change on main (hand edits on GitHub included). Bot pushes don't retrigger workflows.
+      - name: Stamp manifest
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python - <<'PY'
+          import datetime, json, pathlib
+          p = pathlib.Path("data/manifest.json")
+          m = json.loads(p.read_text(encoding="utf-8"))
+          m["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          p.write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "data: stamp manifest"
+          git push
