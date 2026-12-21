@@ -99,6 +99,14 @@ if sum(t.get("gamerscore", 0) for t in trophies) != 1000: err("trophies.json: ga
 for t in trophies:
     unique(t.get("id"), "trophies.json")
     if t.get("grade") not in ("Platinum", "Gold", "Silver", "Bronze"): err(f"trophies.json:{t.get('id')}: bad grade")
+    ae, w = t.get("autoEarn"), f"trophies.json:{t.get('id')}"
+    if ae is not None:
+        if not any(k in ae for k in ("missions", "category", "rule")): err(f"{w}: autoEarn has no condition")
+        for mid in ae.get("missions", []):
+            if not mid.startswith("m") or mid not in ids: err(f"{w}: autoEarn unknown mission {mid}")
+        if "category" in ae and (ae["category"] not in cat_ids or not isinstance(ae.get("count"), int)):
+            err(f"{w}: autoEarn needs a known category and an int count")
+        if ae.get("rule") not in (None, "100%", "platinum"): err(f"{w}: unknown autoEarn rule {ae['rule']}")
 
 choices = load("choices.json") or {}
 for fc in choices.get("flowcharts", []):

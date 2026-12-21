@@ -11,7 +11,10 @@
    "chapterNote": "End",
    "missable": false,
    "tips": "Unlocks last.",
-   "comesWith100": true,
+   "comesWith100": false,
+   "autoEarn": {
+    "rule": "platinum"
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -31,6 +34,11 @@
    "chapter": 1,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m02-gone-fishing"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -50,6 +58,11 @@
    "chapter": 1,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m22-discharge-time"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -69,6 +82,11 @@
    "chapter": 2,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m33-checking-out"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -88,6 +106,11 @@
    "chapter": 3,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m59-the-cartel-heist"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -107,6 +130,11 @@
    "chapter": 4,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m84-starting-from-zero"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -126,6 +154,11 @@
    "chapter": 5,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m91-the-end-of-the-road"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -145,6 +178,11 @@
    "chapter": 2,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m30-breakfast-run"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -164,6 +202,11 @@
    "chapter": 3,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m59-the-cartel-heist"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -184,6 +227,11 @@
    "missable": false,
    "tips": "Notification appears in the apartment after the mission (AT).",
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m76-child-s-play"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -203,6 +251,11 @@
    "chapter": 4,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m77-headliners"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -223,6 +276,11 @@
    "missable": false,
    "tips": "Notification in the pool scene 'Two weeks later' (AT).",
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m82-vcia-takedown"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -242,6 +300,11 @@
    "chapter": 5,
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "missions": [
+     "m89-operation-savage-glory"
+    ]
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -262,6 +325,9 @@
    "missable": false,
    "tips": "Hardest trophy (PP 4/10, ~100 h). Only 70 of 80 challenges required.",
    "comesWith100": true,
+   "autoEarn": {
+    "rule": "100%"
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -319,6 +385,10 @@
    "missable": false,
    "tips": "Checklist requires all.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "shooting",
+    "count": 42
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -338,6 +408,10 @@
    "missable": false,
    "tips": "Checklist requires all.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "drones",
+    "count": 42
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -356,6 +430,10 @@
    "howToGet": "Win 20 different races (40 locations per PP)",
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "category": "races",
+    "count": 20
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -531,6 +609,10 @@
    "missableReason": "Disputed: Lucia's meditation on Jason's balcony (morning after 'Down to Earth', Ch. 1) ends with Ch. 1; KG/GL/GC/GF: potentially missable, PP: not required / 0 missable.",
    "tips": "To be safe, take the Ch. 1 meditation.",
    "comesWith100": false,
+   "autoEarn": {
+    "category": "meditation",
+    "count": 18
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -568,6 +650,10 @@
    "howToGet": "any 3 of the 18 card sets (checklist: 15 sets)",
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "category": "cards",
+    "count": 3
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -587,6 +673,10 @@
    "missable": false,
    "tips": "TN erroneously says 'spray graffiti'.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "waink-loc",
+    "count": 100
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -606,6 +696,10 @@
    "missable": false,
    "tips": "Checklist needs 70 of 80; comes early, before the checklist.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "challenges",
+    "count": 50
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -758,6 +852,10 @@
    "missable": false,
    "tips": "Vaults always trigger 4 stars (GL). Checklist requires all 8.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "vaults",
+    "count": 5
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -814,6 +912,10 @@
    "missable": false,
    "tips": "Checklist: all 39.",
    "comesWith100": true,
+   "autoEarn": {
+    "category": "gangops",
+    "count": 39
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
