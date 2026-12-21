@@ -7,6 +7,12 @@
    "character": "Jason",
    "deadline": "End of Chapter 1",
    "trigger": "After \"Down to Earth\", on the balcony of Jason's house (Key Lento)",
+   "location": {
+    "x": 0.550293,
+    "y": 0.766162,
+    "label": "Jason's house balcony",
+    "anchor": "native_meditations: Meditation (Jason's House)"
+   },
    "consequence": "Meditation is gone for good",
    "blocks100": false,
    "trophyRisk": "Positive Mental Attitude",
@@ -158,6 +164,12 @@
    "character": "Jason",
    "deadline": "Before the car is destroyed",
    "trigger": "Open the trunk",
+   "location": {
+    "x": 0.537215,
+    "y": 0.78756,
+    "label": "Donnie's trailer",
+    "anchor": "native_unique_weapons: Donnie's H&L .38"
+   },
    "consequence": "Unique weapon lost",
    "status": "confirmed",
    "sources": [
@@ -181,6 +193,12 @@
    "title": "Pete's KZ-59",
    "deadline": "Pilot Pete's first mission",
    "trigger": "Red room in the hangar",
+   "location": {
+    "x": 0.614785,
+    "y": 0.363561,
+    "label": "Pete's hangar",
+    "anchor": "native_unique_weapons: Pete's KZ-59"
+   },
    "consequence": "Possibly lost (permanent lock unconfirmed)",
    "status": "disputed",
    "sources": [
@@ -194,6 +212,12 @@
    "character": "Jason",
    "deadline": "End of Chapter 1",
    "trigger": "Jason's house",
+   "location": {
+    "x": 0.550293,
+    "y": 0.766162,
+    "label": "Jason's house",
+    "anchor": "native_meditations: Meditation (Jason's House)"
+   },
    "consequence": "Magazines possibly lost (count unconfirmed)",
    "blocks100": false,
    "status": "unverified",

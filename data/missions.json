@@ -82,6 +82,12 @@
    "giver": "Brian (title: Collect Brian's Rent)",
    "region": "Moonstone Boutique, Key Lento (RD); gift shop lab (GW)",
    "trigger": "self (Brian's rent)",
+   "location": {
+    "x": 0.548681,
+    "y": 0.780049,
+    "label": "Billie's Key Lento Gift Shop",
+    "anchor": "native_classified_souvenir_swimwear: Billie's Key Lento Gift Shop"
+   },
    "unlocks": [
     "Brian's lockup as fence (RD)"
    ],
@@ -136,6 +142,12 @@
    "giver": "Brian (title: Meet Brian)",
    "region": "Crastenburg pool bar, radar station, docks",
    "trigger": "Brian Heder",
+   "location": {
+    "x": 0.534324,
+    "y": 0.802543,
+    "label": "Crastenburg Hotel pool bar",
+    "anchor": "native_region_bars: Crastenburg Hotel Poolside Bar"
+   },
    "unlocks": [
     "Island Dreams (RD)"
    ],
@@ -157,6 +169,12 @@
    "giver": "Kenton",
    "region": "Wreck diving off Key Lento",
    "trigger": "Kenton Rees",
+   "location": {
+    "x": 0.564224,
+    "y": 0.773937,
+    "label": "Islanddreams Boatcharter",
+    "anchor": "native_shops: Islanddreams Boatcharter"
+   },
    "unlocks": [
     "Kenton dive/treasure activity (per KeenGamer)",
     "Kenton dives (RD, GG)"
@@ -176,6 +194,12 @@
    "giver": "Cal (title: Meet Cal)",
    "region": "Jason's house",
    "trigger": "Cal via text",
+   "location": {
+    "x": 0.550293,
+    "y": 0.766162,
+    "label": "Jason's house",
+    "anchor": "native_meditations: Meditation (Jason's House)"
+   },
    "unlocks": [
     "Andy clothes errand for Lucia becomes available",
     "Home console games, Catch a Bigger Fish, Lucia errands (RD)"
@@ -195,6 +219,12 @@
    "giver": "Lucia's release",
    "region": "Hamlet Correctional, Rusty Anchor",
    "trigger": "Lucia's release",
+   "location": {
+    "x": 0.525997,
+    "y": 0.649754,
+    "label": "Hamlet Correctional",
+    "anchor": "additional_illegal_operations: Prison Contraband"
+   },
    "unlocks": [
     "Lucia moves in (RD)"
    ],
@@ -216,6 +246,12 @@
    "character": "Jason",
    "region": "Fleeca Bank, Key Lento",
    "trigger": "Lucia",
+   "location": {
+    "x": 0.536406,
+    "y": 0.791899,
+    "label": "Fleeca Bank, Key Lento",
+    "anchor": "native_region_banks: Fleeca - Key Lento"
+   },
    "unlocks": [
     "BuckMe app + Family Savings (cap $5,000 in Ch.1)",
     "RydeMe app (per OfZen: after this mission)",
@@ -293,6 +329,12 @@
    "giver": "Mattia, Kat (Meet Mattia & Kat)",
    "region": "Rusty Anchor, Yacht, Vice City",
    "trigger": "Mattia",
+   "location": {
+    "x": 0.554423,
+    "y": 0.756258,
+    "label": "The Rusty Anchor",
+    "anchor": "native_region_clubs: The Rusty Anchor"
+   },
    "unlocks": [
     "Clock Out (RD)"
    ],
@@ -336,6 +378,12 @@
    "giver": "Donnie (Head to Donnie's Trailer)",
    "region": "Donnie's trailer, Key Lento",
    "trigger": "Brian",
+   "location": {
+    "x": 0.536969,
+    "y": 0.78796,
+    "label": "Donnie's trailer",
+    "anchor": "donnie_dropoff: Donnie's Trailer"
+   },
    "unlocks": [
     "H&L .38 in the trunk (RD)"
    ],
@@ -380,6 +428,12 @@
    "giver": "Mattia/Kat call; starts when Jason picks Lucia up from work",
    "region": "Grassrivers Visitor Center",
    "trigger": "Mattia",
+   "location": {
+    "x": 0.535685,
+    "y": 0.733865,
+    "label": "Grassrivers Visitor Center",
+    "anchor": "native_waink_sculptures: Grassrivers Visitor Center Statue"
+   },
    "unlocks": [
     "Loss of Jason's house (RD)"
    ],
@@ -402,6 +456,12 @@
    "character": "Lucia",
    "region": "Jason's house, Key Lento",
    "trigger": "directly after Tourist Trap",
+   "location": {
+    "x": 0.550293,
+    "y": 0.766162,
+    "label": "Jason's house",
+    "anchor": "native_meditations: Meditation (Jason's House)"
+   },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -433,6 +493,12 @@
    "character": "Lucia",
    "region": "Starlet Motel, Port Gellhorn",
    "trigger": "Region: Port Gellhorn / Starlet Motel (SpawningPoint)",
+   "location": {
+    "x": 0.428554,
+    "y": 0.398645,
+    "label": "Starlet Motel",
+    "anchor": "easter_eggs_misc: Vercetti Gnome"
+   },
    "unlocks": [
     "Lucia open world (RD)"
    ],
@@ -465,6 +531,12 @@
    "character": "Lucia",
    "region": "Gas station/Alpha Store near the motel",
    "trigger": "Story",
+   "location": {
+    "x": 0.430937,
+    "y": 0.395981,
+    "label": "Alpha Convenience Store, Port Gellhorn",
+    "anchor": "native_region_convenience_stores: Alpha Convenience Store - Gellhorn"
+   },
    "unlocks": [
     "Relationship boost (RD)"
    ],
@@ -501,6 +573,12 @@
    "giver": "Moses",
    "region": "Watkins Auto Parts",
    "trigger": "Moses",
+   "location": {
+    "x": 0.383657,
+    "y": 0.40802,
+    "label": "Moses' garage",
+    "anchor": "moses_dropoff: Moses"
+   },
    "unlocks": [
     "Scooter Bros app + Vice City Real Estate app (after Moses quest, per OfZen)",
     "Slim Jim, Scooter Bros, vehicle registration; WAiNK scan (RD)"
@@ -554,6 +632,12 @@
    "character": "both",
    "region": "Hank's Waffles, liquor store",
    "trigger": "Story",
+   "location": {
+    "x": 0.394122,
+    "y": 0.35782,
+    "label": "Hank's Waffles",
+    "anchor": "native_region_fast_food: Hank's Waffles"
+   },
    "unlocks": [
     "Trust trophy, private vehicles (RD)"
    ],
@@ -571,6 +655,12 @@
    "character": "Jason",
    "region": "Kelly County / Starlet kitchen",
    "trigger": "Story",
+   "location": {
+    "x": 0.428554,
+    "y": 0.398645,
+    "label": "Starlet Motel",
+    "anchor": "easter_eggs_misc: Vercetti Gnome"
+   },
    "unlocks": [
     "Bret's quest start (FinalBoss: after Coffee Break as Jason)",
     "Free switching, Wyman, Thrillbilly Mud Club (RD)"
@@ -589,6 +679,12 @@
    "character": "Jason+Lucia",
    "region": "Delights Cabaret",
    "trigger": "Vicki",
+   "location": {
+    "x": 0.386982,
+    "y": 0.395635,
+    "label": "Delights Cabaret",
+    "anchor": "native_region_clubs: Delights Cabaret"
+   },
    "unlocks": [
     "$10,000 (RD)"
    ],
@@ -606,6 +702,12 @@
    "character": "Jason+Lucia",
    "region": "Starlet Motel",
    "trigger": "Trigger per XboxPlay: bathroom door in motel room",
+   "location": {
+    "x": 0.428554,
+    "y": 0.398645,
+    "label": "Starlet Motel",
+    "anchor": "easter_eggs_misc: Vercetti Gnome"
+   },
    "unlocks": [
     "Moves story to Vice City",
     "Ch. 3 (RD)"
@@ -630,6 +732,12 @@
    "giver": "Dre'Quan (KeenGamer)",
    "region": "Jack of Hearts, Bayside Apartment 201",
    "trigger": "automatic",
+   "location": {
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "native_region_clubs: Jack of Hearts"
+   },
    "unlocks": [
     "Bayside apartment (RD)"
    ],
@@ -665,6 +773,12 @@
    "giver": "Brian, Lorrie",
    "region": "Effluvia rooftop restaurant",
    "trigger": "Brian/Lori",
+   "location": {
+    "x": 0.705521,
+    "y": 0.487189,
+    "label": "Effluvia",
+    "anchor": "native_region_bars: Effluvia"
+   },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -787,6 +901,12 @@
    "giver": "Dre'Quan (KeenGamer)",
    "region": "Jack of Hearts, Peewees, VCIA house",
    "trigger": "Dimez-Set",
+   "location": {
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "native_region_clubs: Jack of Hearts"
+   },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -919,6 +1039,12 @@
    "character": "both",
    "region": "Downtown bank",
    "trigger": "Cartel Heist prep",
+   "location": {
+    "x": 0.606727,
+    "y": 0.592158,
+    "label": "Sinfrontera National Bank",
+    "anchor": "native_region_banks: Sinfrontera National Bank"
+   },
    "unlocks": [
     "Security info (RD)"
    ],
@@ -954,6 +1080,12 @@
    "giver": "Dre'Quan",
    "region": "Eris-Store, Downtown",
    "trigger": "Dre'Quan",
+   "location": {
+    "x": 0.637554,
+    "y": 0.525492,
+    "label": "Eris store",
+    "anchor": "native_shops: Eris"
+   },
    "unlocks": [
     "Car for Cooties (RD)"
    ],
@@ -1076,6 +1208,12 @@
    "giver": "Raul",
    "region": "Downtown bank, roof, freeway",
    "trigger": "Raul",
+   "location": {
+    "x": 0.606727,
+    "y": 0.592158,
+    "label": "Sinfrontera National Bank",
+    "anchor": "native_region_banks: Sinfrontera National Bank"
+   },
    "unlocks": [
     "$120,000, Ch. 4 (RD)"
    ],
@@ -1098,6 +1236,12 @@
    "character": "both",
    "region": "Y Hotel",
    "trigger": "Y Hotel / Ocean Beach",
+   "location": {
+    "x": 0.726807,
+    "y": 0.477225,
+    "label": "Y Hotel",
+    "anchor": "native_region_bars: Y Hotel Indoor Bar"
+   },
    "unlocks": [
     "Room 701 (RD)"
    ],
@@ -1218,6 +1362,12 @@
    "giver": "Raul",
    "region": "Ajax Gym, Stockyard",
    "trigger": "VCIA Takedown prep",
+   "location": {
+    "x": 0.703139,
+    "y": 0.469862,
+    "label": "Ajax Gym",
+    "anchor": "native_region_gyms: Ajax Gym / Lawton Theater"
+   },
    "unlocks": [
     "Jason/Lucia not publicly together until VCIA (RD)"
    ],
@@ -1236,6 +1386,12 @@
    "giver": "Dre'Quan",
    "region": "VYB nightclub",
    "trigger": "Dre'Quan",
+   "location": {
+    "x": 0.727215,
+    "y": 0.494054,
+    "label": "VYB nightclub",
+    "anchor": "native_region_bars: VYB Bar"
+   },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
@@ -1301,6 +1457,12 @@
    "character": "Jason",
    "region": "VCIA",
    "trigger": "Scope Out the Airport",
+   "location": {
+    "x": 0.567913,
+    "y": 0.57899,
+    "label": "VCIA",
+    "anchor": "native_stunt_jumps: VCIA Concourse"
+   },
    "unlocks": [
     "Bugs for Karim (RD)"
    ],
@@ -1319,6 +1481,12 @@
    "giver": "Andres",
    "region": "The Vault nightclub",
    "trigger": "Security for Andrés",
+   "location": {
+    "x": 0.614276,
+    "y": 0.522491,
+    "label": "The Vault nightclub",
+    "anchor": "native_region_clubs: The Vault"
+   },
    "unlocks": [
     "Rafa kidnapped (RD)"
    ],
@@ -1355,6 +1523,12 @@
    "giver": "Kordell's crew",
    "region": "VCIA",
    "trigger": "VCIA Takedown prep",
+   "location": {
+    "x": 0.567913,
+    "y": 0.57899,
+    "label": "VCIA",
+    "anchor": "native_stunt_jumps: VCIA Concourse"
+   },
    "unlocks": [
     "ends Bad Driver! (RD)"
    ],
@@ -1394,6 +1568,12 @@
    "character": "both",
    "region": "VYB club",
    "trigger": "Help With The Launch Party",
+   "location": {
+    "x": 0.727215,
+    "y": 0.494054,
+    "label": "VYB club",
+    "anchor": "native_region_bars: VYB Bar"
+   },
    "unlocks": [
     "Story trophy (RD)"
    ],
@@ -1475,6 +1655,12 @@
    "character": "both",
    "region": "Vice City International Airport",
    "trigger": "Airport heist",
+   "location": {
+    "x": 0.567913,
+    "y": 0.57899,
+    "label": "Vice City International Airport",
+    "anchor": "native_stunt_jumps: VCIA Concourse"
+   },
    "unlocks": [
     "Hi-Jacked trophy, Yasmani vaults (RD)"
    ],
@@ -1495,6 +1681,12 @@
    "character": "both",
    "region": "Y Hotel, leaving the houseboat",
    "trigger": "Y Hotel front desk, read note (XboxPlay)",
+   "location": {
+    "x": 0.726807,
+    "y": 0.477225,
+    "label": "Y Hotel",
+    "anchor": "native_region_bars: Y Hotel Indoor Bar"
+   },
    "unlocks": [
     "Raul dies (RD)"
    ],

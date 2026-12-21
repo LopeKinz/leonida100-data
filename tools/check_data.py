@@ -67,6 +67,7 @@ for c in cats:
     urls_ok(c.get("sources"), w)
 scan_language(checklist, "checklist.json")
 
+unlocked_by, located = [], []
 for f in sorted(x for x in listed if x.startswith("items/")):
     d = load(f)
     if not d: continue
@@ -78,17 +79,25 @@ for f in sorted(x for x in listed if x.startswith("items/")):
         if not chapter_ok(it.get("chapter")): err(f"{w}: chapter must be null or 0-5")
         if it.get("status") not in (None, "confirmed", "disputed", "unverified"): err(f"{w}: bad status")
         urls_ok(it.get("sources"), w)
+        if "unlockedBy" in it: unlocked_by.append((w, it["unlockedBy"]))
     scan_language(d, f)
 
-for m in (load("missions.json") or {}).get("missions", []):
+missions = (load("missions.json") or {}).get("missions", [])
+mission_ids = {m.get("id") for m in missions}
+for w, mid in unlocked_by:
+    if mid not in mission_ids: err(f"{w}: unlockedBy unknown mission {mid}")
+for m in missions:
     w = f"missions.json:{m.get('number')}"
     unique(m.get("id"), "missions.json")
+    if "location" in m: located.append((w, m["location"]))
+    if "description" in m and not m["description"].strip(): err(f"{w}: empty description")
     if not chapter_ok(m.get("chapter")): err(f"{w}: chapter must be 0-5")
     urls_ok(m.get("sources"), w)
 
 for m in (load("missables.json") or {}).get("missables", []):
     w = f"missables.json:{m.get('id')}"
     unique(m.get("id"), "missables.json")
+    if "location" in m: located.append((w, m["location"]))
     if not chapter_ok(m.get("chapter")): err(f"{w}: chapter must be null or 0-5")
     if m.get("status") not in ("confirmed", "disputed", "unverified"): err(f"{w}: status must be confirmed/disputed/unverified")
     urls_ok(m.get("sources"), w)
@@ -125,15 +134,21 @@ if map_index:
         if l.get("category") is not None and l["category"] not in cat_ids:
             err(f"map/index.json: layer {l['key']} has unknown category {l['category']}")
         if l.get("file") not in listed: err(f"map/index.json: layer {l['key']} file {l.get('file')} not in manifest")
+    spots = set()
     for f in sorted(x for x in listed if x.startswith("map/") and x != "map/index.json"):
         for l in (load(f) or {}).get("layers", []):
             if l.get("key") not in layer_keys: err(f"{f}: layer {l.get('key')} missing from map/index.json")
             for p in l.get("points", []):
                 if not (0 <= p.get("x", -1) <= 1 and 0 <= p.get("y", -1) <= 1): err(f"{f}: point outside map {p}")
+                spots.add((p.get("x"), p.get("y")))
                 if "item" in p and p["item"] not in ids: err(f"{f}: point links to unknown item {p['item']}")
                 if "id" in p:
                     if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
                     unique(p["id"], f)
+
+    # Locations must be copied from a real map point, never invented.
+    for w, loc in located:
+        if (loc.get("x"), loc.get("y")) not in spots or not loc.get("label"): err(f"{w}: location is not an existing map point (or has no label)")
 
 for f in ("chapters.json", "missions.json", "missables.json", "trophies.json", "choices.json"):
     scan_language(load(f), f)
