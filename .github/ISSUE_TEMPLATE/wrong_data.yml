@@ -1,0 +1,31 @@
+name: Wrong data
+description: An entry in the app is incorrect or outdated
+title: "Wrong data: "
+labels: [bug]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: Name as shown in the app (and the category or mission).
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What is correct?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to a guide, video (with timestamp) or a screenshot.
+    validations:
+      required: true

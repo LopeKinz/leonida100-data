@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: App bug or feature idea
+    url: https://github.com/LopeKinz/leonida100/issues/new/choose
+    about: Problems with the app itself and feature requests go to the app repository.
+  - name: Missing map marker
+    url: https://jeanropke.github.io/GTAVIMap/
+    about: Map markers are synced daily from GTAVIMap.
