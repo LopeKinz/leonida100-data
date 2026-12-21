@@ -117,6 +117,9 @@ for fc in choices.get("flowcharts", []):
 
 map_index = load("map/index.json") if "map/index.json" in listed else None
 if map_index:
+    map_icons = {l.get("icon") for l in map_index.get("layers", [])}
+    for c in cats:
+        if c.get("icon") and c["icon"] not in map_icons: err(f"checklist.json:{c['id']}: icon {c['icon']} is not a map icon")
     layer_keys = {l["key"] for l in map_index.get("layers", [])}
     for l in map_index.get("layers", []):
         if l.get("category") is not None and l["category"] not in cat_ids:
