@@ -1,0 +1,667 @@
+{
+ "category": "weapons",
+ "found": 66,
+ "notes": "66 standard weapons (53 guns, 9 melee, 4 explosives). 129 variants: see research/gaps_round2_vehicles_weapons.json.",
+ "items": [
+  {
+   "id": "weapons-scorpio-nipper-38",
+   "title": "Scorpio Nipper .38",
+   "location": "Purchase from Ammu-Nation with Standard or Expanded inventory.",
+   "tip": "Pistol, price $550",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Scorpio+Nipper+.38+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-girardi-es9",
+   "title": "Girardi ES9",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Pistol, price $700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+ES9+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-klose-k17",
+   "title": "Klose K17",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Pistol, price $975",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Klose+K17+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-duke-1922",
+   "title": "Duke 1922",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Pistol, price $1,050",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+1922+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-girardi-es18",
+   "title": "Girardi ES18",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Pistol, price $1,550",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+ES18+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-klose-k17-mcd",
+   "title": "Klose K17 MCD",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Pistol, price $1,700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Klose+K17+MCD+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-schlamm-drx",
+   "title": "Schlamm DRX",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Pistol, price $2,100",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Schlamm+DRX+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fairview-kalinga-50",
+   "title": "Fairview Kalinga .50",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Pistol, price $3,100",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+Kalinga+.50+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-wortham-wcr1",
+   "title": "Wortham WCR1",
+   "location": "Purchase from Ammu-Nation after unlocking additional gun store inventory.",
+   "tip": "Revolver, price $600",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+WCR1+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hawk-little-38",
+   "title": "Hawk & Little .38",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Revolver, price $1,075",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hawk+%26+Little+.38+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-duke-mustang-357",
+   "title": "Duke Mustang .357",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Revolver, price $1,800",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+Mustang+.357+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-scorpio-akulus",
+   "title": "Scorpio Akulus",
+   "location": "Purchase from an Expanded or Hunting Ammu-Nation.",
+   "tip": "Revolver, price $3,000",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Scorpio+Akulus+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hawk-little-morgan",
+   "title": "Hawk & Little Morgan",
+   "location": "Personalized versions are available from Ammu-Nation for Ultimate Edition owners.",
+   "tip": "Revolver, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hawk+%26+Little+Morgan+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-wortham-w-10",
+   "title": "Wortham W-10",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $825",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-10+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-zhang-wu-type-9",
+   "title": "Zhang Wu Type 9",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $1,100",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zhang+Wu+Type+9+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-bzi-vatra",
+   "title": "BZI Vatra",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $1,200",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+BZI+Vatra+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-deever-tech-dsg",
+   "title": "Deever Tech DSG",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $1,350",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Deever+Tech+DSG+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-schlamm-dw-9",
+   "title": "Schlamm DW-9",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $1,750",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Schlamm+DW-9+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-vom-feuer-vf5",
+   "title": "Vom Feuer VF5",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "SMG, price $2,325",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF5+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-vom-feuer-vf5c",
+   "title": "Vom Feuer VF5C",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "SMG, price $2,600",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF5C+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-adb-pd-90",
+   "title": "ADB PD-90",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "SMG, price $3,350",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+PD-90+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fortune-son-moreland-850",
+   "title": "Fortune & Son Moreland 850",
+   "location": "Purchase from Ammu-Nation. Available at a discount during Gear Up in Chapter 1.",
+   "tip": "Shotgun, price $700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Moreland+850+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fortune-son-gorse-425",
+   "title": "Fortune & Son Gorse 425",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Shotgun, price $850",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Gorse+425+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-shrewsbury-drifter",
+   "title": "Shrewsbury Drifter",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Shotgun, price $1,150",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+Drifter+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-shrewsbury-hobo",
+   "title": "Shrewsbury Hobo",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Shotgun, price $1,325",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+Hobo+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-mason-keen-longshot",
+   "title": "Mason & Keen Longshot",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Shotgun, price $1,425",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mason+%26+Keen+Longshot+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-mason-keen-shortstraw",
+   "title": "Mason & Keen Shortstraw",
+   "location": "Purchase from Ammu-Nation after unlocking additional inventory.",
+   "tip": "Shotgun, price $1,625",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mason+%26+Keen+Shortstraw+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-girardi-az1200",
+   "title": "Girardi AZ1200",
+   "location": "Purchase from Ammu-Nation after unlocking additional inventory.",
+   "tip": "Shotgun, price $2,300",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+AZ1200+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-girardi-verro",
+   "title": "Girardi Verro",
+   "location": "Purchase from Ammu-Nation after unlocking additional inventory.",
+   "tip": "Shotgun, price $2,700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+Verro+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-girardi-super400",
+   "title": "Girardi Super400",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Shotgun, price $2,825",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+Super400+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-kozlov-kvga-12",
+   "title": "Kozlov KVGA-12",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Shotgun, price $3,650",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+KVGA-12+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-goodwin-comshot-12",
+   "title": "Goodwin Comshot 12",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Shotgun, price $3,825",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Goodwin+Comshot+12+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-kozlov-kz-59",
+   "title": "Kozlov KZ-59",
+   "location": "Purchase from Ammu-Nation after unlocking additional inventory.",
+   "tip": "Assault rifle, price $1,250",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+KZ-59+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-duke-556",
+   "title": "Duke 556",
+   "location": "Purchase from Ammu-Nation, including Chuck's Tackle & Shot.",
+   "tip": "Assault rifle, price $1,450",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+556+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-kozlov-hind",
+   "title": "Kozlov Hind",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Assault rifle, price $1,700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+Hind+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hillinger-heathen",
+   "title": "Hillinger Heathen",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Assault rifle, price $2,450",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+Heathen+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-adb-fra",
+   "title": "ADB FRA",
+   "location": "Purchase from Ammu-Nation after unlocking additional inventory.",
+   "tip": "Assault rifle, price $2,900",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+FRA+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-vom-feuer-vf-g1",
+   "title": "Vom Feuer VF-G1",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Assault rifle, price $3,700",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF-G1+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hawk-little-mediator",
+   "title": "Hawk & Little Mediator",
+   "location": "Purchase from Ammu-Nation. Available at a discount during Gear Up in Chapter 1.",
+   "tip": "Tactical rifle, price $900",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hawk+%26+Little+Mediator+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-wortham-w-14",
+   "title": "Wortham W-14",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Tactical rifle, price $1,400",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-14+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hillinger-m306",
+   "title": "Hillinger M306",
+   "location": "Purchase from an Expanded or Hunting Ammu-Nation after unlocking additional inventory.",
+   "tip": "Tactical rifle, price $2,375",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+M306+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hillinger-m306-tmr",
+   "title": "Hillinger M306 TMR",
+   "location": "Earn gold medals in the shooting range challenges to unlock it for purchase.",
+   "tip": "Tactical rifle, price $2,550",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+M306+TMR+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-wortham-w-22",
+   "title": "Wortham W-22",
+   "location": "Progress through Bret Vogel's hunting activities as Jason.",
+   "tip": "Small game rifle, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-22+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fortune-son-laird-350",
+   "title": "Fortune & Son Laird 350",
+   "location": "Purchase from Ammu-Nation, including hunting gun stores.",
+   "tip": "Sniper, price $950",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Laird+350+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-shrewsbury-sm-69",
+   "title": "Shrewsbury SM-69",
+   "location": "Purchase from an Expanded or Hunting Ammu-Nation after unlocking additional inventory.",
+   "tip": "Sniper, price $1,850",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+SM-69+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-shrewsbury-sms-01",
+   "title": "Shrewsbury SMS-01",
+   "location": "Complete Bret Vogel's ninth hunting quest to unlock it for purchase.",
+   "tip": "Sniper, price $2,150",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+SMS-01+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fairview-ff-sr",
+   "title": "Fairview FF-SR",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Sniper, price $2,950",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+FF-SR+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-fairview-ff-50",
+   "title": "Fairview FF-50",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Sniper, price $3,975",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+FF-50+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-adb-m350",
+   "title": "ADB M350",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Machine gun, price $10,000",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+M350+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-goodwin-lmg-6",
+   "title": "Goodwin LMG 6",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Machine gun, price $15,250",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Goodwin+LMG+6+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hillinger-boomer",
+   "title": "Hillinger Boomer",
+   "location": "Purchase from an Expanded Ammu-Nation.",
+   "tip": "Launcher, price $12,000",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+Boomer+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-deever-tech-glr40",
+   "title": "Deever Tech GLR40",
+   "location": "Purchase from an Expanded Ammu-Nation or collect it from the garage at Sunrise Motel in Tequesta.",
+   "tip": "Launcher, price $15,500",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Deever+Tech+GLR40+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hauners-h-at",
+   "title": "Hauners H-AT",
+   "location": "Purchase from an Expanded Ammu-Nation or find an unowned copy inside the underground armory near Griffin Shooting Range in Balsero.",
+   "tip": "Launcher, price $16,000",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hauners+H-AT+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-baseball-bat",
+   "title": "Baseball Bat",
+   "location": "Find one leaning against the railing of a wooden beachfront deck in Key Lento.",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Baseball+Bat+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-brass-knuckles",
+   "title": "Brass Knuckles",
+   "location": "Purchase from Ammu-Nation for $95.",
+   "tip": "Melee, price $95",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Brass+Knuckles+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-hammer",
+   "title": "Hammer",
+   "location": "Collect from world weapon pickups, including tool storage areas.",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hammer+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-golf-club",
+   "title": "Golf Club",
+   "location": "Find one underneath a porch with a golf practice area in Key Lento.",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Club+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-knife",
+   "title": "Knife",
+   "location": "Purchase available knife types from Ammu-Nation or collect them during exploration.",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-heavy-duty-blade",
+   "title": "Heavy-Duty Blade",
+   "location": "N/A",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Heavy-Duty+Blade+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-wrench",
+   "title": "Wrench",
+   "location": "Available as a world weapon pickup in Key Lento.",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wrench+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-pool-cue",
+   "title": "Pool Cue",
+   "location": "N/A",
+   "tip": "Melee, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pool+Cue+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-switchblade",
+   "title": "Switchblade",
+   "location": "Purchase from Ammu-Nation for $290.",
+   "tip": "Melee, price $290",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Switchblade+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-flash-grenade",
+   "title": "Flash Grenade",
+   "location": "Check Ammu-Nation's explosive inventory.",
+   "tip": "Explosive, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Flash+Grenade+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-frag-grenade",
+   "title": "Frag Grenade",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Explosive, price $140",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Frag+Grenade+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-molotov",
+   "title": "Molotov",
+   "location": "Check Ammu-Nation's explosive inventory.",
+   "tip": "Explosive, price N/A",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Molotov+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  },
+  {
+   "id": "weapons-sticky-bomb",
+   "title": "Sticky Bomb",
+   "location": "Purchase from Ammu-Nation.",
+   "tip": "Explosive, price $185",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Sticky+Bomb+location",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ]
+  }
+ ]
+}

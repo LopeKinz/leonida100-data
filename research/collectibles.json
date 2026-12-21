@@ -1,0 +1,4390 @@
+{
+ "kenton": {
+  "howItWorks": "Kenton Rees schickt dich zu Wrackstellen (violette Truhen-Icons). Mit Tauchgeraet tauchen, Metalldetektor aus dem Itemrad ausruesten, Schaetze finden und alle zu Kenton bringen (Questreihe 'Search the Dive Sites'). Erstes Story-Wrack zaehlt nicht. Hover ueber Truhen-Icon zeigt Fundanzahl.",
+  "unlock": "Kap. 1 'Island Dreams (Work for Kenton)'; Kenton (gruenes KR, Key Lento) nach Kap. 1 zeitweise weg, kommt zw. Kap. 2 und 3 zurueck; Sets in Batches (1-2, 3-5, 6-7 nach 'Maritime Dispute').",
+  "trigger": "Anruf Kenton nach Island Dreams; Check in With Kenton; Maritime Dispute",
+  "tools": "Tauchausruestung (Scuba), Metalldetektor; Boot (Boot mit Scuba in Watson Bay/Capri stehlen)",
+  "expected": 5,
+  "found": 7,
+  "tracking": "Progress > Characters > Kenton Rees (Shipwrecks Cleared) bzw. Progress > Collections > Kenton's Treasures",
+  "items": [
+   {
+    "title": "Nuestra Senora De La Etica Laxa (5)",
+    "region": "",
+    "location": "Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant",
+    "chapter": "Kapitel 1, Island Dreams",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Nuestra Senora De La Noche (7)",
+    "region": "",
+    "location": "Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon",
+    "chapter": "Kapitel 1, Island Dreams",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Urca De Cinco Torres (6)",
+    "region": "",
+    "location": "Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace",
+    "chapter": "Check in With Kenton (Sets 3-5 gemeinsam markiert)",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Nuestra Senora Lujuriosa (6)",
+    "region": "",
+    "location": "Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon",
+    "chapter": "Check in With Kenton",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Urca De Santa Sierra (6)",
+    "region": "",
+    "location": "Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon",
+    "chapter": "Check in With Kenton",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Bobcat Dive Site (6)",
+    "region": "westlich entlang der Kueste von Mariana County",
+    "location": "Captain's Whistle, Pirate's Buckle, Ivory Sundial, Astrolabe, Ceramic Pirate, Naval Hourglass",
+    "chapter": "Maritime Dispute (spaeter Kapitel 3)",
+    "tip": "Set 6/7: Boot mit Tauchausruestung in Watson Bay oder Capri stehlen ist schneller als von Kentons Shop zu fahren.",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   },
+   {
+    "title": "Belpoint Strait (5)",
+    "region": "",
+    "location": "Avian Plate, Ancient Ingot, Golden Fish, Lover's Grail, Ancient Bracelet",
+    "chapter": "Maritime Dispute (spaeter Kapitel 3)",
+    "tip": "Exakte Tauchstellen: nicht gefunden (nur Items je Set).",
+    "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ "cards": {
+  "howItWorks": "Karten liegen in Gebaeuden auf Flaechen/an Waenden, draussen in gelben Telefonzellen oder Werkzeugkisten. Nicht farmbar. Farbvarianten (Bronze/Silber/Gold etc.) zaehlen einzeln. Duplikate zaehlen nur einmal, koennen verkauft werden (Pfandhaus $20 bis >$1000); Verkauf entfernt sie nicht aus der Collections-Liste.",
+  "unlock": "Kein fester Kapitel-Unlock genannt; Tuer-Einbrueche erst nach Kap. 3 'Yasmani's Jewelry Jobs'. Einige Delights-Dancers-Karten verpassbar (Kap. 2).",
+  "trigger": "Einsammeln im Open World",
+  "tools": "Einbrechen (ab Kap. 3), Sticky Bombs/Safe-Codes, Hubschrauber/Boot teils, Snap Gun (Crystal)",
+  "expected": 15,
+  "found": 18,
+  "tracking": "Progress > Collections > Collectible Cards. 15 Sets = mind. 372 von 480 Karten. Trophy 'Don't Touch My Deck' (Silber): 3 Sets.",
+  "items": [
+   {
+    "title": "Vice City Flamingos (24 Karten)",
+    "region": "Kelly, Mariana, Vice-Dale, Leonard, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Einbruch noetig (Mobile Home Port Gellhorn, Tankstellen-Personalraum Buckskin Swamp); Klettern (Wasserturm Watson Bay, Geruest zu Balkon); Tequesta-Dach per Aufzug + Wendeltreppe.",
+    "source": "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/"
+   },
+   {
+    "title": "Vice City Narcos (24 Karten)",
+    "region": "Vice-Dale (meiste), Mariana, Leonard, Kelly",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Bronze Leroy Rook: Safe Royal Bay Marina (Code 0135 laut Quelle oder Sticky Bomb). Silver Dylan Mack Jr.: Haus mit Begasungszelt in Capri (giftige Luft, kurz bleiben). Gold Dylan Mack Jr.: hoechstes Dach Amphitrite-Gebaeude (langer Aufstieg).",
+    "source": "https://www.powerpyx.com/gta-6-vice-city-narcos-collectible-card-set-locations/"
+   },
+   {
+    "title": "Vice City Manatees (24 Karten)",
+    "region": "Vice-Dale, Mariana, Leonard, Lummox, Kelly, Vice City (Tequesta)",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Mehrere Einbrueche; zwei Safes (Code 1739 bzw. 02605; 02605-Garage: Paletten per Gabelstapler/Auto wegraeumen). Eine Karte evtl. mit Bubblegum Growler Girlypop Standout-Auto.",
+    "source": "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/"
+   },
+   {
+    "title": "Vice City Club De Futbol (30 Karten)",
+    "region": "Vice-Dale, Mariana, Kelly, Leonard, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Karte #8 (Anne Florence, Teal) nur als Lucia (Frauenumkleide). Karte #26 (Badge, Bronze) auf Fussballplatz hoch am Gebaeude The Place: Hubschrauber oder Fallschirm.",
+    "source": "https://www.powerpyx.com/gta-6-vice-city-club-de-futbol-collectible-card-set-locations/"
+   },
+   {
+    "title": "Liberty City Swingers (24 Karten)",
+    "region": "Mariana, Leonard, Vice Beach, Lummox, Kelly, Vice City, East Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Eine Garth-Buxton-Karte waehrend Andy-Mission 'Puff Puff Pass'. Belville-Garage: Blockaden mit Auto zerstoeren. Atlantis Hotel: schwarze Hintergassen-Tuer, 1. Etage.",
+    "source": "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/"
+   },
+   {
+    "title": "Liberty City Penetrators (24 Karten)",
+    "region": "Vice City, Mariana, Leonard, Vice-Dale, Vice Beach, Kelly",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Viele Einbrueche/Garagen/Dachspots. Crosstown-Karte direkt ueber dem Kitty-Litter-Labor, das Tyrone zerstoeren laesst.",
+    "source": "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/"
+   },
+   {
+    "title": "Liberty City Wrath (24 Karten)",
+    "region": "Vice City, Vice Beach, Leonard, Mariana, Lummox, Kelly",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Anthony Poke II (Rot): Ajax Gym Oldby Island (Dach nach Storyfortschritt oder Tuer hinter Laufbaendern). Robbie Stine Gold: Crosstown-Haus-Safe, Code wechselt pro Spiel (Haftnotiz nahe Kuechentuer) oder Sprengstoff. Robbie Stine Silver: Buero Mount Kalaga, Leiter am Schornsteingebaeude.",
+    "source": "https://www.powerpyx.com/gta-6-liberty-city-wrath-collectible-card-set-locations/"
+   },
+   {
+    "title": "Los Santos Corkers (24 Karten)",
+    "region": "Mariana, Vice-Dale (meiste), Leonard, Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "VCIA-Karte im Raum hinter Lost & Found (Polizei wird alarmiert). Tequesta-Karte im Safe einer Lagergarage.",
+    "source": "https://www.powerpyx.com/gta-6-los-santos-corkers-collectible-card-set-locations/"
+   },
+   {
+    "title": "Los Santos Panic (24 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Motelzimmer-Safe mit Kombination; Dachkante (hoechste Ecke); Safe in verlassenem Haus mit Sprengstoff.",
+    "source": "https://www.powerpyx.com/gta-6-los-santos-panic-collectible-card-set-locations/"
+   },
+   {
+    "title": "Los Santos Pounders (24 Karten)",
+    "region": "Mariana, Vice-Dale (Ocean Beach, Hamlet, Tequesta), Leonard (Waning Sands: 3), Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Cottonmouth-Lake-Karte im Safe (Code in Guide). Tequesta-Dachkarte nicht direkt erreichbar. Ocean-Beach-Dach: Leiter nahe lila Lichter. Manifest Canyon: ueber Traktor in die Scheune.",
+    "source": "https://www.powerpyx.com/gta-6-los-santos-pounders-collectible-card-set-locations/"
+   },
+   {
+    "title": "Backyard Wrestling (12 Karten)",
+    "region": "Mariana (Watson Bay, Seabell Ave; Alternative Grassrivers), Vice-Dale (Hamlet, Gloriana Key, Rockridge), Leonard (Ambrosia - sic), Kelly (Wild Hog Point, Manifest Canyon), Lummox (Grayson, Mount Kalaga NP)",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Leitern/Baumhaeuser/Daecher; Rockridge-Dach auch per Hubschrauber.",
+    "source": "https://www.powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations/"
+   },
+   {
+    "title": "America's Next Top Hooker (24 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Grasslands-Betonturm: neben fahren, Seitenleitern. Catalan-Island-Villa-Dach: neben Ueberdachung parken. Kalvyn-Karte Crosstown hat Alternativstandort Decor District.",
+    "source": "https://www.powerpyx.com/gta-6-americas-next-top-hooker-collectible-card-set-locations/"
+   },
+   {
+    "title": "Delights Dancers (18 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox, Salton, Vice Beach",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "MISSABLE: Vicki (Starlet Motel, Kelly) nach Kap. 2 verpassbar. Harley (Delights) vor Ende Kap. 2 nehmen (Delights spaeter wieder betretbar). Officer XXX (Delights): nach Kap.-2-Mission Afternoon Delight + Rueckkehr in Kap. 3. Crystal: eine Route braucht Snap Gun (nach Kap. 3 Yasmani's Jewelry Jobs). Amber: Alternativstandort Vice Beach.",
+    "source": "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/"
+   },
+   {
+    "title": "Jack of Hearts Dancers (36 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Inseln (Abismo Key, Permit Keys, Pelican Valley, Little Hardin Island) brauchen Boot/Wasserflugzeug. Dachkarten Peacock Bay, Salton, La Perle (Treppe/Aufzug/Hubschrauber). Port-Gellhorn-Haus mit Alarm.",
+    "source": "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/"
+   },
+   {
+    "title": "Nine1Nine Dancers (36 Karten)",
+    "region": "Mariana, Vice-Dale (meiste), Leonard, Kelly (viele), Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Gellhorn Raceway: Hubschrauber. Moreau-Zug: Holzbretter erschiessen oder Fasshaufen schieben. Millport Moonshine-Labor: durchs Dach. Vice City Pawn: Lagerraum mit Alarm.",
+    "source": "https://www.powerpyx.com/gta-6-nine1nine-dancers-collectible-card-set-locations/"
+   },
+   {
+    "title": "The Legends of Ratface (36 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Beachhaus mit Alarm, Garagen/Personalbereiche, Airboat fuer Buckskin-Swamp-Turm, Leitern/Hubschrauber fuer Daecher.",
+    "source": "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/"
+   },
+   {
+    "title": "Right Wing: America's Hero (36 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Lummox (kein Kelly lt. Quelle, aber Wassertuerme Ambrosia/Gellhorn erwaehnt - Widerspruch)",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Hohe Spots: Wassertuerme Ambrosia/Gellhorn, Daecher Tortoise Lake, Balsero, Stockyard; Personalbereiche, Toiletten, Haus mit Alarm in La Perle.",
+    "source": "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/"
+   },
+   {
+    "title": "Ed Comics Universe (36 Karten)",
+    "region": "Mariana, Vice-Dale, Leonard, Kelly, Lummox, Downtown, Port Gellhorn",
+    "location": "Einzelne Kartenstandorte siehe Quelle (nicht einzeln uebernommen)",
+    "chapter": "Einbrueche ab Kap. 3 (nach Yasmani's Jewelry Jobs) moeglich; sonst nicht gefunden",
+    "tip": "Shoeless-Keys-Dachnest: Hubschrauber (keine Leiter). La-Perle-Dachleiter in Gang-Operation-Zone. Spruenge ueber Luecken, versteckte Leitern.",
+    "source": "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ "waink-loc": {
+  "howItWorks": "WAiNK-App: Hoch auf D-Pad halten, dann R1/RB zum Scannen, zu Fuss (nicht im Fahrzeug). Naehe-Hinweis: Vibration, Sound, Popup unten rechts. Fuenf Kategorien (108 Eintraege). AHOL Street Art und 1010 Murals zaehlen NICHT mit.",
+  "unlock": "Kapitel nicht gefunden",
+  "trigger": "Scan nahe Standort",
+  "tools": "WAiNK-App (Handy)",
+  "expected": 100,
+  "found": 108,
+  "tracking": "Progress > Collections > WAiNK Locations. Trophy 'You WAiNKer!' (Silber): 100 Scans.",
+  "items": [
+   {
+    "title": "Old Goliath",
+    "region": "Kelly > Ambrosia",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Vice City Sign",
+    "region": "West Vice-Dale > Three Toe Lake",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Bonanza Giant",
+    "region": "Lummox > Bonanza",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Bobcat Key Experimental Home",
+    "region": "Mariana > Bobcat Key",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Lawton Co. Paper Mill",
+    "region": "Lummox > Moreau",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Farmer Scrumpy's Apple Orchard",
+    "region": "Kelly > Manifest Canyon",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "IAA's Friends of Freedom",
+    "region": "Vice City > Downtown",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Unidentified Building",
+    "region": "Leonard > Little Hardin Island",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Thicc Herbie",
+    "region": "Mariana > Abismo Key",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Riquezas Keys Radome",
+    "region": "Mariana > Riquezas Keys",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Gellhorn Fun Fair",
+    "region": "Kelly > Port Gellhorn",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Downtown Periscope",
+    "region": "Vice City > Downtown",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "St. Lucia Lighthouse",
+    "region": "Leonard > Little Hardin Island",
+    "location": "Leuchtturm",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Sky Ride",
+    "region": "South Kelly > Emerald Springs",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Pelican Valley Observation Tower",
+    "region": "Mariana > Grassrivers",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Outlaw's Cabin",
+    "region": "Lummox > Moreau",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Belpoint Lighthouse",
+    "region": "Mariana > Belpoint",
+    "location": "Leuchtturm",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Kalaga Lookout",
+    "region": "Lummox > Mount Kalaga NP",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Grayson Cairns",
+    "region": "Lummox > Mount Kalaga NP",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Hoffman Observatory",
+    "region": "Lummox > North Kelly",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Dock Ring",
+    "region": "Vice City > Downtown",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Grayson Assembly",
+    "region": "Lummox > Grayson",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Wild Hog Point Radar Base",
+    "region": "Port Gellhorn > Wild Hog Point",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Howe Dairy Farm's Big Udder",
+    "region": "Kelly > Emerald Springs",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Badger R&D Tower",
+    "region": "Mariana > Key Lento",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Aqua Stadium",
+    "region": "Vice-Dale > Gloriana Key",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Tucker's Citrus Farms Water Tower",
+    "region": "South Kelly > Emerald Springs",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Sahara Arena",
+    "region": "Vice City > Downtown",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Fleeca Field",
+    "region": "Vice City > Rock Rudge (sic)",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Tallaloko Amphitheater",
+    "region": "East Lummox > Lake Tallaloko",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Courtland Park Stadium",
+    "region": "Vice-Dale > Catalan Key",
+    "location": "nur Gebiet genannt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Landmarks",
+    "source": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
+   },
+   {
+    "title": "Hovercraft Crash",
+    "region": "Kelly",
+    "location": "Sandbars",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Wreck of the Meerwunder",
+    "region": "Lummox",
+    "location": "Featherstone Islands",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Anti Sugar Residence",
+    "region": "Kelly",
+    "location": "Ambrosia",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Derelict Spy Vessel",
+    "region": "Mariana",
+    "location": "Permit Keys",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Camp Moonflower",
+    "region": "South Kelly",
+    "location": "Emerald River",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Dead Sharks",
+    "region": "Mariana",
+    "location": "Wetman Bay",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Fossilized Prints",
+    "region": "Lummox",
+    "location": "Moreau",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Beach Party Site",
+    "region": "Mariana",
+    "location": "Permit Keys",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Fairy Lane",
+    "region": "Lummox",
+    "location": "South West Lummox",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Mermaid Display",
+    "region": "Vice-Dale",
+    "location": "Catalan Key",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Imperial Spanish Ruins",
+    "region": "Lummox",
+    "location": "Moreau",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Intriguing Substance",
+    "region": "East Lummox",
+    "location": "Lake Tallaloko",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Halloween House",
+    "region": "Mariana",
+    "location": "Capri",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Christmas House",
+    "region": "Mariana",
+    "location": "Key Lento",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Dino Golf",
+    "region": "Kelly",
+    "location": "Frogswater",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Noflusher Homestead",
+    "region": "Mariana",
+    "location": "Wetman Bay",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Deserted Home",
+    "region": "South Kelly",
+    "location": "Emerald River",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Lovers Lookout",
+    "region": "Lummox",
+    "location": "Mount Kalaga NP",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Pet Cemetery",
+    "region": "Lummox",
+    "location": "Grayson",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Desert Island Piano",
+    "region": "Mariana",
+    "location": "Shoeless Keys",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Promotional Sand Vehicles",
+    "region": "Vice Beach",
+    "location": "Ocean Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Belville Topiary",
+    "region": "South Leonard",
+    "location": "Belville",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Abismo Key Carcass",
+    "region": "Mariana",
+    "location": "Abismo Key",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Wetman Bay Carcass",
+    "region": "Mariana",
+    "location": "Wetman Bay",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Goose Key Carcass",
+    "region": "Mariana",
+    "location": "Mile Zero Air Station",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "C0-B8 Engine",
+    "region": "Lummox",
+    "location": "Mac Alister Gold Mine",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "C0-B8 Debris",
+    "region": "Lummox",
+    "location": "Featherstone Islands",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "C0-B8 Fairing",
+    "region": "Lummox",
+    "location": "Featherstone Islands",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Big Entrance",
+    "region": "Vice Beach",
+    "location": "Dalton Island",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Fingerpost",
+    "region": "Mariana",
+    "location": "Permit Keys",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Spaceship House",
+    "region": "Kelly",
+    "location": "Ambrosia",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Vibrant Pond",
+    "region": "Mariana",
+    "location": "Cottonmouth Lake",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Unidentified Animal Pen (UAP)",
+    "region": "Mariana",
+    "location": "Watson Bay",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Selkie Hole",
+    "region": "South Kelly",
+    "location": "Emerald Springs",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Plunge Masters Deep Sea Chalet",
+    "region": "Mariana",
+    "location": "Key Lento",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Curiosities",
+    "source": "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
+   },
+   {
+    "title": "Leonida Snow",
+    "region": "Vice City",
+    "location": "Downtown",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Gimme All Your Oil",
+    "region": "Vice City",
+    "location": "Decor District",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Flam Gummies",
+    "region": "Vice City",
+    "location": "Panos Plaza",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Grassrivers Visitor Center Statue",
+    "region": "Mariana",
+    "location": "Shoeless Keys",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Junkyard T-Rex",
+    "region": "Lummox",
+    "location": "Tallaloko",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Fatal Incursion Plaque",
+    "region": "Mariana",
+    "location": "Key Lento",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Triangler Sculpture",
+    "region": "Mariana",
+    "location": "Corsair Key",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Chariot to Valhalla",
+    "region": "Lummox",
+    "location": "Southwest Lummox",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Monument of Leonida",
+    "region": "Kelly",
+    "location": "Port Gellhorn",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Mother Rushwood",
+    "region": "Lummox",
+    "location": "Millport",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Large Lure",
+    "region": "Vice Beach",
+    "location": "Ocean Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Catalan Blvd Garden",
+    "region": "Vice City",
+    "location": "Bayside",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Colossus",
+    "region": "Vice City",
+    "location": "Peacock Bay",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Blanco Memorial",
+    "region": "Vice Beach",
+    "location": "Salton Memorial Island",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Buckskin Swamp Totem",
+    "region": "South Kelly",
+    "location": "Buckskin Swamp",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Pixel Fountain",
+    "region": "Vice City",
+    "location": "Tequesta",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Thrillbilly Mascot",
+    "region": "Kelly",
+    "location": "Frogswater",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "The Grand Turkey of Capri",
+    "region": "Mariana",
+    "location": "Capri",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Neptune Rises",
+    "region": "Vice Beach",
+    "location": "Washington Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Vice Museum of Art Sculpture",
+    "region": "Vice Beach",
+    "location": "Washington Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "The Wonder Whale",
+    "region": "Mariana",
+    "location": "Key Lento",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Princes Robot Bubblegum Statue",
+    "region": "Vice Beach",
+    "location": "Washington Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Monument of Leonidan Supremacy",
+    "region": "Kelly",
+    "location": "Manifest Canyon",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Sculptures",
+    "source": "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
+   },
+   {
+    "title": "Mariana County Billboard",
+    "region": "Mariana > Grassrivers/North Mariana",
+    "location": "O Richardson Hunting Supplies; Westseite des Billboards zwischen Highway-Spuren",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Peewees Billboards (Belohnung: nach 4 Scans bei Peewees in Belville mit dem Manager sprechen -> Mr Enigma x Peewees Cap + T-Shirt)",
+    "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "title": "Vice-Dale Billboard",
+    "region": "Vice City > Balsero",
+    "location": "NW Ron Stop'n'Snack; Westseite, S der Highway-Auffahrt",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Peewees Billboards (Belohnung: nach 4 Scans bei Peewees in Belville mit dem Manager sprechen -> Mr Enigma x Peewees Cap + T-Shirt)",
+    "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "title": "Leonard County Billboard",
+    "region": "Leonard > Waning Sands",
+    "location": "Ostufer Lake Leonida nahe Mount Hailes Club; Nordseite, Ostseite des Highways",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Peewees Billboards (Belohnung: nach 4 Scans bei Peewees in Belville mit dem Manager sprechen -> Mr Enigma x Peewees Cap + T-Shirt)",
+    "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "title": "Lummox County Billboard",
+    "region": "Lummox > Mount Kalaga NP",
+    "location": "SO Grayson am Highway; Nordseite, Westseite des Highways",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Peewees Billboards (Belohnung: nach 4 Scans bei Peewees in Belville mit dem Manager sprechen -> Mr Enigma x Peewees Cap + T-Shirt)",
+    "source": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
+   },
+   {
+    "title": "No Flusher Tag #1",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #2",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #3",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #4",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #5",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #6",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #7",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #8",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #9",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #10",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #11",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #12",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #13",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #14",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   },
+   {
+    "title": "No Flusher Tag #15",
+    "region": "Vice-Dale County",
+    "location": "nur Screenshots in der Quelle, kein Text",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: No Flusher Tags. Leserkommentar: Der 10. Tag soll eine Nebenquest (Kontakt-HQ, Auto stehlen) starten, danach seien restliche Tags nicht scanbar - unbestaetigt; erst alle Tags scannen.",
+    "source": "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-waink-scan-locations/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ "mags": {
+  "howItWorks": "Items aufheben und lesen; pro Titel zaehlt eine Kopie (Duplikate in festen Orten). 27 Magazine/Buecher/Comics + 7 Book Swaps (Little Library). Style-Magazine sind ausgenommen (siehe styles). Manche Orte durch Story verpassbar, Buecher aber anderswo wiederfindbar.",
+  "unlock": "nicht gefunden",
+  "trigger": "Lesen am Fundort",
+  "tools": "keine",
+  "expected": 30,
+  "found": 34,
+  "tracking": "Progress > Collections > Exploration > Magazines, Books & Comics / Book Swaps. Das Spiel zeigt nicht, welche gelesen sind.",
+  "items": [
+   {
+    "title": "Orca A Whole Different Animal",
+    "region": "Mariana > Southwind",
+    "location": "Inside Chicky's Tiki Bar, auf einem Tisch",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Remote Strike",
+    "region": "Mariana > Southwind",
+    "location": "Dock-Gebaeude NO von Chicky's Tiki Bar, untere Deck-Ebene, Tisch",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Dicked Down in Deep Space",
+    "region": "Mariana > Key Lento",
+    "location": "Hof eines Hauses oestlich Coastal Auto Care, Tisch",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "RX Men",
+    "region": "Mariana > Key Lento",
+    "location": "247 Key Lento, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Off the Hook",
+    "region": "Mariana > Key Lento",
+    "location": "247 Key Lento, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "¡BOMBAZO!",
+    "region": "Vice-Dale > Hamlet",
+    "location": "247 Hamlet, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Special Friends Force",
+    "region": "Vice-Dale > Hamlet",
+    "location": "247 Hamlet, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Body Copy",
+    "region": "Vice-Dale > Hamlet",
+    "location": "247 Hamlet, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Law and Litigation in Leonida",
+    "region": "Vice-Dale > Hamlet",
+    "location": "Mittleres Apartmenthaus westlich Mariana's Cafeteria, 2. Stock, linke Wohnung (Einbruch), Tisch hinter der Tuer",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Two Pricks in the Bush",
+    "region": "Mariana > Capri",
+    "location": "Haus an der NW-Strasse, oben an der Treppe, rechtes Schlafzimmer, auf dem Bett",
+    "chapter": "",
+    "tip": "Bewohner greifen meist an; ausknocken",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Driveshaft",
+    "region": "Vice City > Southside",
+    "location": "Xero Food Mart Southside, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "PÊCHE",
+    "region": "Vice City > Southside",
+    "location": "Xero Food Mart Southside, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "High Rollerz",
+    "region": "Vice City > Tequesta Retreat",
+    "location": "Neben Gebaeude an der Nordspitze, unter Pavillon, Tisch",
+    "chapter": "",
+    "tip": "Karte (Collectible Card) in der Naehe",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Passion B.C.",
+    "region": "Vice City > Little Cuba",
+    "location": "Motel direkt oestlich Fast Cash Pfandhaus, 2. Stock, Tisch",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Ratface",
+    "region": "Vice City > Little Cuba",
+    "location": "Ron Stop'n'Snack Little Cuba, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Ashes of Glory",
+    "region": "Vice City > La Perle",
+    "location": "Haus noerdlich von Tyrones Apartment, Kuechentisch",
+    "chapter": "",
+    "tip": "Karte in der Naehe",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Lights, Camera, Affirmative Action",
+    "region": "Vice City > Stockyard",
+    "location": "Gebaeude zwischen Lot6 Bar und Stockyard Speedshop Rentals, Tisch im zentralen Buero",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Children of Wizard Wang",
+    "region": "Vice City > Stockyard",
+    "location": "Dr Froogal Kleidungsladen, Tisch im hintersten Bereich",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Lethal By Design",
+    "region": "Vice Beach > Ocean Beach",
+    "location": "Quadratisches Apartmenthaus noerdlich vom Park, SW von WHS, 3. Stock NO-Wohnung, Schlafzimmer",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Endowed",
+    "region": "Vice Beach > Leaf Links",
+    "location": "Noerdlichstes Haus, Couch am Pool",
+    "chapter": "",
+    "tip": "1 Wachmann hinten; schnell greifen und weg",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Help Me Help You Help Me",
+    "region": "Leonard > Belville",
+    "location": "Wohnzimmer Haus noerdlich Peewees, rechts neben Andys Haus",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "The Johnsons",
+    "region": "Kelly > Gellhorn",
+    "location": "Alpha Convenience Store Gellhorn, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "11:59",
+    "region": "Kelly > Port Gellhorn",
+    "location": "Eager Beaver Express, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Foiled",
+    "region": "Kelly > Port Gellhorn",
+    "location": "Eager Beaver Express, Magazinregal",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Manly Gaze",
+    "region": "Kelly > Manifest Canyon",
+    "location": "Farmer Scrumpy's Apple Orchard, Rueckseite Haupthaus; Traktor hochklettern, offene Hintertuer; auf Fass",
+    "chapter": "",
+    "tip": "Karte in der Naehe",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "The Cowboy's Prayer is to Die Young",
+    "region": "Lummox > Millport",
+    "location": "Jacob's Tavern, Tisch",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Trigger Happy",
+    "region": "Lummox > Millport",
+    "location": "Holzfaeller-Camp noerdlich Millport, kleines Baubuero, Theke",
+    "chapter": "",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   },
+   {
+    "title": "Book Swap: The Wizard's Ruin: Loud Clap of the Night",
+    "region": "Mariana",
+    "location": "Watson Bay",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Killer Prom",
+    "region": "Mariana",
+    "location": "Key Lento",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Thighlander: A Tale of True Scotsmen",
+    "region": "Vice-Dale",
+    "location": "Southside",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Goodnight, Dollface, Goodnight",
+    "region": "Vice-Dale",
+    "location": "Vespucci Island",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Outback Gas Junkie",
+    "region": "Leonard",
+    "location": "Waning Sands",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Humanity vs Space",
+    "region": "Kelly",
+    "location": "Ambrosia",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   },
+   {
+    "title": "Book Swap: Badlands Revenge: Ride Like Hell",
+    "region": "Mariana",
+    "location": "Capri",
+    "chapter": "",
+    "tip": "Nur Ortsname; genauer Standort der Little Library: nicht gefunden (Seite nur Screenshots).",
+    "source": "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+   "https://www.powerpyx.com/gta-6-all-book-swap-locations/"
+  ]
+ },
+ "flamingos": {
+  "howItWorks": "Pinke Flamingos mit schwarz-weissem Schnabel am Koerper abschiessen; ein Kokainpaket erscheint (nicht fuer Zaehlung noetig, aber an Fence verkaufbar). Gelb-schwarzer Schnabel = Deko, zaehlt nicht.",
+  "unlock": "Kein Kapitel genannt (jederzeit)",
+  "trigger": "Abschuss",
+  "tools": "Schusswaffe; Focus (L3+R3) hilft in Hoehlen",
+  "expected": 100,
+  "found": 125,
+  "tracking": "Progress > Collections > Exploration > Cocaine Flamingos (erscheint nach dem ersten). Keine Karten-Icons, keine Liste.",
+  "items": [
+   {
+    "title": "Flamingo #1",
+    "region": "Mariana County > Riquezas Keys",
+    "location": "Groessere Insel direkt westlich Mile Zero Air Station; Gebaeude oestlich der runden Radarstruktur",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #2",
+    "region": "Mariana County > Permit Keys",
+    "location": "Vor einer Huette am Beach Party Site (WAiNK-Scan)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #3",
+    "region": "Mariana County > Mile Zero Air Station",
+    "location": "SW der Militaerbasis nahe kaputter Bruecke; kleine Huette",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #4",
+    "region": "Mariana County > Mile Zero Air Station",
+    "location": "Strand suedlich der Huette",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #5",
+    "region": "Mariana County > Abismo Key",
+    "location": "Suedlich der Kuestenstrasse zwischen vielen Plastikflamingos",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #6",
+    "region": "Mariana County > Key Lento",
+    "location": "Suedlich The Wonder Whale; vor Haus mit Tierdeko",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #7",
+    "region": "Mariana County > Key Lento",
+    "location": "NW von The Wonder Whale; Ufersteine",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #8",
+    "region": "Mariana County > Key Lento",
+    "location": "Westlich Nifty Threads; Vorgarten am Vogelbad",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #9",
+    "region": "Mariana County > Key Lento",
+    "location": "Suedlich Key Lento Kahuna; vor einem Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #10",
+    "region": "Mariana County > Key Lento",
+    "location": "Oestlich The Rusty Anchor; neben der Strasse",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #11",
+    "region": "Mariana County > Corsair Key",
+    "location": "Suedspitze im Sumpf, wo echte Flamingos stehen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #12",
+    "region": "Mariana County > Grassrivers",
+    "location": "SW Cottonmouth Lake; westlich ausgebrannter Gebaeude",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #13",
+    "region": "Mariana County > Grassrivers",
+    "location": "N Gullet Marsh, Sumpfmitte; im Wasser bei Plastikflamingos",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #14",
+    "region": "Mariana County > Grassrivers",
+    "location": "N Gullet Marsh; in einer Kiste bei Plastikflamingos",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #15",
+    "region": "Mariana County > Watson Bay",
+    "location": "Ostrand; SW-Ecke des Motels, Muell",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #16",
+    "region": "Mariana County > Watson Bay",
+    "location": "SO Globe Oil Gas; hinter vernageltem Haus, in Grube",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #17",
+    "region": "Mariana County > Watson Bay",
+    "location": "Westlich Pay'n'Spray; kleine Terrasse zwischen zwei Gebaeuden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #18",
+    "region": "Mariana County > Watson Bay",
+    "location": "Nordlich Jim's Mini Mart; vor Haus mit Flaggen am Balkon",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #19",
+    "region": "Mariana County > Watson Bay",
+    "location": "Nordseite; Ostecke eines heruntergekommenen Hauses",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #20",
+    "region": "Mariana County > Watson Bay",
+    "location": "Nordseite; Terrasse eines kleinen weissen Hauses",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #21",
+    "region": "Mariana County > Grassrivers",
+    "location": "NW Animal Crackers (Big Pine Rennbereich); Hoehle zwischen zwei Teichen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #22",
+    "region": "Mariana County > Capri",
+    "location": "N Capri Classic; Vorgarten Halloween House (WAiNK)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #23",
+    "region": "Mariana County > Capri",
+    "location": "SW Hair by Clair; Rasen Hotelgebaeude",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #24",
+    "region": "Mariana County > Capri",
+    "location": "W Volcano Coffee Co.; Garten mit vielen Plastikflamingos",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #25",
+    "region": "Mariana County > Capri",
+    "location": "W LTD Gas; vor geschlossenen Laeden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #26",
+    "region": "Mariana County > Capri",
+    "location": "W LTD Gas; unter NO-Ecke der Bruecke",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #27",
+    "region": "Mariana County > Capri",
+    "location": "W LTD Gas; Westseite des bunt bemalten Hauses",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #28",
+    "region": "Mariana County > Belpoint",
+    "location": "Dock am SO-Ende der Insel",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #29",
+    "region": "Mariana County > Belpoint",
+    "location": "SO-Ende; vor grossem weissem Haus (SO)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #30",
+    "region": "Mariana County > Belpoint",
+    "location": "Gleiche Gegend; Ecke des kleinen weissen Hauses (SW)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #31",
+    "region": "Mariana County > Belpoint",
+    "location": "Spitze des Belpoint Lighthouse (WAiNK)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #32",
+    "region": "Mariana County > Belpoint",
+    "location": "Bucht NW der Haeuser; neben umgekipptem Boot",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #33",
+    "region": "Mariana County > Belpoint",
+    "location": "Weststrand mit Containern; neben dem brennenden Haufen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #34",
+    "region": "Mariana County > Belpoint",
+    "location": "Weststrand; im offenen Container",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #35",
+    "region": "Mariana County > Belpoint",
+    "location": "Weststrand; auf gelbem Container teils im Wasser",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #36",
+    "region": "Mariana County > Belpoint",
+    "location": "Nordende; am Dock beim Haus im Wasser",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #37",
+    "region": "Mariana County > Belpoint",
+    "location": "Gleiche Beschreibung wie #36; evtl. Duplikat-Eintrag der Quelle",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #38",
+    "region": "Vice-Dale County > South Vice-Dale",
+    "location": "W T.H. Power Station im Sumpf; 6. untere Reihe von rechts, Nordspitze bei zwei Inseln (Alligatoren)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #39",
+    "region": "Vice-Dale County > Hamlet",
+    "location": "W Hamlet Thrift; vor gruenem Haus westl. Hamlet Police Dept",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #40",
+    "region": "Vice-Dale County > Hamlet",
+    "location": "W Ramon's Groceries; SO-Ecke des oestlichen L-Hauses von dreien",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #41",
+    "region": "Vice-Dale County > Hamlet",
+    "location": "W Hamlet; BMX Stunt Run Startpunkt, Hof voller Muell",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #42",
+    "region": "Vice-Dale County > Bluegrass",
+    "location": "W Phil's Ammu-Nation; in Frachtcontainer bei weissen Pavillons",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #43",
+    "region": "Vice-Dale County > Peacock Bay",
+    "location": "N Peacock Estates Insel; Hof einer Steinkirche am Teich",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #44",
+    "region": "Vice-Dale County > Southside",
+    "location": "NW Joyeria Empenos; vor Haus an Ostseite der Strasse",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #45",
+    "region": "Vice-Dale County > Southside",
+    "location": "N Reggie's Family Soul Food; leeres Eckgrundstueck",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #46",
+    "region": "Vice-Dale County > Southside",
+    "location": "N Kamar Devon Community Center (Raub); vor Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #47",
+    "region": "Vice-Dale County > Peacock Bay",
+    "location": "SO Los Bollos; vor Haus gegenueber Colossus (WAiNK)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #48",
+    "region": "Vice-Dale County > Catalan Key",
+    "location": "Aquarium-Bereich; Nordseite des langen Flamingoteichs, neben gruenem Wagen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #49",
+    "region": "Vice-Dale County > Catalan Key",
+    "location": "Gleiche Beschreibung wie #48",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #50",
+    "region": "Vice-Dale County > Gloriana Key",
+    "location": "Strand in Bucht S der Klaeranlage",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #51",
+    "region": "Vice-Dale County > Tequesta",
+    "location": "O Fleeca; auf Felsen-Wasserspiel vor quadratischem Gebaeude",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #52",
+    "region": "Vice-Dale County > Salton",
+    "location": "W Marbles; vor gelbem Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #53",
+    "region": "Vice-Dale County > Salton",
+    "location": "O Vice City Firearms; eckiges Gebaeude am Fluss, hintere Garagentuer aufbrechen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #54",
+    "region": "Vice-Dale County > West Vice-Dale",
+    "location": "W 247; Ecke des gruenen Toilettengebaeudes",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #55",
+    "region": "Vice-Dale County > West Vice-Dale",
+    "location": "NO Pay'n'Spray; NO-Ecke Baustelle",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #56",
+    "region": "Vice-Dale County > Little Cuba",
+    "location": "SW Little Cuba Souvenir Store; Vorgarten beiges Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #57",
+    "region": "Vice-Dale County > Downtown",
+    "location": "S Top Fun Drones; Downtown-Startpunkt, Ostseite orange Zelte",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #58",
+    "region": "Vice-Dale County > Balsero",
+    "location": "S Cuban Food Counter (Flohmarkt); Beet am Stromkasten",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #59",
+    "region": "Vice-Dale County > Balsero",
+    "location": "W Crown Jewels (Flohmarkt); Weg zwischen Staenden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #60",
+    "region": "Vice-Dale County > Balsero",
+    "location": "W Crown Jewels; auf Regal im Flur zur Aussenwand",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #61",
+    "region": "Vice-Dale County > Balsero",
+    "location": "S Zotico's Bar (Flohmarkt); Betonbarriere an der Strasse",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #62",
+    "region": "Vice-Dale County > Rockridge",
+    "location": "W Salon Belle; Flussufer bei Plastikflamingos",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #63",
+    "region": "Vice-Dale County > Rockridge",
+    "location": "In Dorado Pawn Shop; hinterer Flur an der Wand",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #64",
+    "region": "Vice-Dale County > Bayside",
+    "location": "SO Aldernaey Joe's; Sumerian Hotel, Lobby-Aufzug 5. Stock, S des Schachbretts",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #65",
+    "region": "Vice-Dale County > Crosstown",
+    "location": "O Cross My Heart Tattoos; leeres Grundstueck hinter dem Gebaeude",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #66",
+    "region": "Vice-Dale County > Crosstown",
+    "location": "SO Jack of Hearts; leere Ecke bei \"For Sale\"-Schild",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #67",
+    "region": "Vice-Dale County > La Perle",
+    "location": "SO Aunt Zola's Soul Food; Vorgarten Haus mit Deko",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #68",
+    "region": "Vice-Dale County > La Perle",
+    "location": "NW Tyrones Apartment; Mitte des C-foermigen Gebaeudes, Erdgeschoss",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #69",
+    "region": "Vice-Dale County > Balsero",
+    "location": "W Drip Drops, Bruecke Balsero/La Perle; Holzsteg unter der Bruecke",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #70",
+    "region": "Vice-Dale County > La Perle",
+    "location": "NO Zak's Liquor; Lagerhof, Nordwand",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #71",
+    "region": "Vice-Dale County > Decor District",
+    "location": "SW Nola; Dach-Grasflaeche, Zugang per Rolltreppe/Treppenhaus oestlich",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #72",
+    "region": "Vice-Dale County > Ocean Beach",
+    "location": "O LTD Gas; SW-Ecke des schmalen Apartmenthauses",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #73",
+    "region": "Vice-Dale County > Ocean Beach",
+    "location": "W Callus Schuhladen; Balkon, Treppe an Ostseite",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #74",
+    "region": "Vice-Dale County > Ocean Beach",
+    "location": "S WHS; vor Haus am Park",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #75",
+    "region": "Vice-Dale County > Rialto Islands",
+    "location": "Suedende Vespucci Island, Baustelle; Felsen am Inselrand (Arbeiter rufen Polizei)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #76",
+    "region": "Vice-Dale County > Washington Beach",
+    "location": "Washington Island SO Pay'n'Spray; vor langem Gebaeude hinter Busch",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #77",
+    "region": "Kelly County > Buckskin Swamp",
+    "location": "NO Kowaachobee Cafe; Sumpf nördlich Strasse, zerstoertes Camp",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #78",
+    "region": "Kelly County > Buckskin Swamp",
+    "location": "Gleiche Gegend; bei zerstoertem Baum",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #79",
+    "region": "Kelly County > Draper Island",
+    "location": "Kleine Muellinsel SW Draper Island; unter umgekipptem Kuehlschrank",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #80",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "NW Dirt Merchants; vor rosa Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #81",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "N Moses' Shop; Ecke des gruenen Hauses",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #82",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "NO Delights Cabaret; vor Buero The Avery Inn",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #83",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "W Dunk's Trailer; vor lila Trailer",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #84",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "Westlichste Haeuser; im Pool gegenueber Haus mit Ballons",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #85",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "O La Cascara Motel; Trailerpark, weisse Huette nahe Eisenbahnbruecke",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #86",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "N Cash Flow Payday Loans; mittleres langes Gebaeude am Drive-in",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #87",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "SW Wasteland Off-Road; Hof blaues Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #88",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "N Wasteland Off-Road; Dach gelbes Haus neben Couch",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #89",
+    "region": "Kelly County > Port Gellhorn",
+    "location": "NO-Spitze an Manifest-Canyon-Grenze; Schlamm im Fluss",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #90",
+    "region": "Kelly County > Ambrosia",
+    "location": "Ganz im Sueden hinter Rangierbahnhof; Betonplatte unter Bruecke",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #91",
+    "region": "Kelly County > Ambrosia",
+    "location": "O Top Fun Drones; Ecke blaues Haus Nordseite der Farm",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #92",
+    "region": "Kelly County > Ambrosia",
+    "location": "W The Thirsty Wolf; im flaggenbedeckten Gebaeude mit Staenden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #93",
+    "region": "Kelly County > Ambrosia",
+    "location": "SO Captain Starling's Barber; Ecke Haus neben \"Buddy Krever\"-Flagge",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #94",
+    "region": "Kelly County > Ambrosia",
+    "location": "S Biff's Gun Supply; Vorgarten gegenueber Gebaeude mit Final-Chapter-Bikern",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #95",
+    "region": "Kelly County > Ambrosia",
+    "location": "SW Biff's Gun Supply; vor gruenem Reihenhaus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #96",
+    "region": "Leonard County > Belville",
+    "location": "S Druthers State Bank; Hinterhof neben anderem Flamingo",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #97",
+    "region": "Leonard County > Belville",
+    "location": "N Empowered Electronics; Rasen grosses Haus",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #98",
+    "region": "Leonard County > Waning Sands",
+    "location": "Suedende; Schlamm im Fluss S der grossen Siedlung",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #99",
+    "region": "Leonard County > Waning Sands",
+    "location": "Grosse Siedlung; Hinterhof Haus SW des Teichs mit Pool",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #100",
+    "region": "Leonard County > Waning Sands",
+    "location": "Gleiche Beschreibung wie #99",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #101",
+    "region": "Leonard County > Waning Sands",
+    "location": "SO Alpha Sports; Reihenhaeuser Ostseite Mitte",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #102",
+    "region": "Leonard County > Waning Sands",
+    "location": "SO-Spitze; rosa Haus, Garagen-Seitentuer, Rueckwand (mit Karte)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #103",
+    "region": "Leonard County > Waning Sands",
+    "location": "Gleiches rosa Haus; hinten in rosa Blumenbuschen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #104",
+    "region": "Leonard County > North Leonard",
+    "location": "Lake Leonida; kleine Insel am Nordufer bei umgekipptem Boot",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #105",
+    "region": "Leonard County > Richard Barebone State Park",
+    "location": "Ostufer am Wrack; leicht noerdlich auf Fels",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #106",
+    "region": "Leonard County > Richard Barebone State Park",
+    "location": "Im Wrack am Boden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #107",
+    "region": "Leonard County > Little Hardin Island",
+    "location": "S des Leuchtturms Nordspitze; kleines Felsloch am Wasser",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #108",
+    "region": "Leonard County > Little Hardin Island",
+    "location": "Loch etwas noerdlich von #107",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #109",
+    "region": "Lummox County > Mount Kalaga NP",
+    "location": "NW Mount Kalaga; Cycling Trail Start, von Suedseite der Bruecke springen, in Hoehle NO-Ecke",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #110",
+    "region": "Lummox County > Grayson",
+    "location": "NO Ledford Motorcycle Workshop; Vorgarten",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #111",
+    "region": "Lummox County > Moreau",
+    "location": "NO 247 Gas (West Kalaga); Nordseite Fluss, Schrottbereich auf Fels",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #112",
+    "region": "Lummox County > Moreau",
+    "location": "Gleicher Schrottbereich; ueber Zugwaggons NW von #111, Feuerstelle",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #113",
+    "region": "Lummox County > Moreau",
+    "location": "O Buck Creek Country Store; Ufer oestlich Rangerstation",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #114",
+    "region": "Lummox County > Saint Attaway Islands",
+    "location": "NO Buck Creek; suedliche Insel Westseite, Hoehle (Focus L3+R3 hilft)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #115",
+    "region": "Lummox County > Saint Attaway Islands",
+    "location": "Etwas tiefer in der gleichen Hoehle",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #116",
+    "region": "Lummox County > Bonanza",
+    "location": "NW der Stadt; gegenueber Pier, Felsen",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #117",
+    "region": "Lummox County > Bonanza",
+    "location": "SW; kleine Insel an Regionsgrenze, Westspitze",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #118",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Wrack der Meerwunder; Ostseite am Metallarm",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #119",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Wrack Meerwunder; auf Container",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #120",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Wrack Meerwunder; zwischen zwei Containern",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #121",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Wrack; westlich der Container am Strand",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #122",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Wie #121 (gleiche Beschreibung)",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #123",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "NW des Wracks, naechste Insel; Strand",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #124",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Bucht noerdlich #123; am Boden",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   },
+   {
+    "title": "Flamingo #125",
+    "region": "Lummox County > Featherstone Islands",
+    "location": "Nordost-Spitze der grossen Insel; im Wasser",
+    "chapter": "kein Kapitel noetig (Quelle nennt keins)",
+    "tip": "",
+    "source": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+  ]
+ },
+ "playlists": {
+  "howItWorks": "Poster mit WAiNK scannen schaltet Playlist frei. Sniper of La Perle: 4 Poster (On Demand > The Sniper of La Perle). The Vault Radio: 1 Poster (Radio > The Vault). Hoerbar per Autoradio oder Kopfhoerer.",
+  "unlock": "Kapitel nicht gefunden",
+  "trigger": "Scan",
+  "tools": "WAiNK-App",
+  "expected": 2,
+  "found": 2,
+  "tracking": "Progress > Collections > Exploration > Unique Playlists. Scan-Status nicht anzeigbar.",
+  "items": [
+   {
+    "title": "Sniper of La Perle Poster 1",
+    "region": "Vice City > La Perle",
+    "location": "Beim Kassierer in Aunt Zola's Soul Food",
+    "chapter": "",
+    "tip": "Mit WAiNK-App scannen. Spielen: On Demand > The Sniper of La Perle",
+    "source": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   },
+   {
+    "title": "Sniper of La Perle Poster 2",
+    "region": "Vice City > La Perle",
+    "location": "Tisch neben Eingang in TWA Ponya Tattoo",
+    "chapter": "",
+    "tip": "Mit WAiNK-App scannen. Spielen: On Demand > The Sniper of La Perle",
+    "source": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   },
+   {
+    "title": "Sniper of La Perle Poster 3",
+    "region": "Vice City > La Perle",
+    "location": "Theke neben Verkaeufer in Drip Drops Kleidungsladen",
+    "chapter": "",
+    "tip": "Mit WAiNK-App scannen. Spielen: On Demand > The Sniper of La Perle",
+    "source": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   },
+   {
+    "title": "Sniper of La Perle Poster 4",
+    "region": "Vice City > Crosstown",
+    "location": "Jack of Hearts Club, 2. Stock, oestliche Aufnahmekabine, auf Kiste",
+    "chapter": "",
+    "tip": "Mit WAiNK-App scannen. Spielen: On Demand > The Sniper of La Perle",
+    "source": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   },
+   {
+    "title": "The Vault Radio Poster (rot)",
+    "region": "Vice City > Downtown",
+    "location": "Im Eingang des Nachtclubs The Vault",
+    "chapter": "",
+    "tip": "Mit WAiNK-App scannen. Spielen: Radio > The Vault",
+    "source": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ "styles": {
+  "howItWorks": "79 Styles: Jasons Magazin-Styles 13 (Frisuren/Baerte), Lucias 15 (Haare/Make-up), Magazin-Tattoos 17 (beim Tattoo Studio), Luxus-Uhren 34 (einsammeln, oft bei Gang Operations; Garderobe > Accessoires). Magazin-Styles werden mit WAiNK gescannt; Haare/Make-up in Hair & Beauty Salon.",
+  "unlock": "Kap. 3 teils noetig (Tuer aufbrechen; Cut-Off Tool nach 'Meet the Heders')",
+  "trigger": "Scan bzw. Aufheben",
+  "tools": "WAiNK-App, Cut-Off Tool (Uhr 33), Hubschrauber (Uhren 27, 33)",
+  "expected": 70,
+  "found": 79,
+  "tracking": "Progress > Collections > Exploration > Discovered Styles (nur Zaehler je Kategorie, keine Namen).",
+  "items": [
+   {
+    "title": "Square Goatee",
+    "region": "Mariana",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Red Braided Cornrows Top Knot",
+    "region": "Mariana",
+    "location": "auf dem Dach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Cowboy Horseshoe Moustache",
+    "region": "Mariana",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Mutton Chops",
+    "region": "Mariana",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Green & Red Shards Buzz Cut",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Rainbow Leopard Buzz Cut",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Hipster Mustache",
+    "region": "Vice-Dale",
+    "location": "Hotelterrasse",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Light Blonde Wave Spikes",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Lumberjack",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Rose Buzz Cut",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Van Dyke",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Blonde-Brown Side Part Curtains",
+    "region": "Vice-Dale",
+    "location": "Emerald Hotel, Aufzug zum Pool",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Platinum Undercut Mullet",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Jasons Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   },
+   {
+    "title": "Pop Star",
+    "region": "Mariana",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Sunset Beach",
+    "region": "Mariana",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "High Bun & Mymy Clip",
+    "region": "Mariana",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Gothic Garnet",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Ear Web Buzz Cut",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "80's Pop Shimmer",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Rose High Twin Buns - Room 05",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Floral Bun & Wavy Framing",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Tiger Eyes",
+    "region": "Vice-Dale",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Pixie Cut",
+    "region": "Vice-Dale",
+    "location": "Albany Hotel Dach: SW-Seiteneingang, Aufzug und Treppe, zwei Leitern, auf Spa-Terrasse fallen lassen",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Orange-Purple Neon Cat Eye",
+    "region": "Vice-Dale",
+    "location": "Hotel-Penthouse ueber den Ost-Aufzug",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Spiky Bun & Framing",
+    "region": "Vice-Dale",
+    "location": "Annabelle Hotel, Lieferanteneingang Thompson Avenue, Aufzug zum Dach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Diamond Adorned Pink Cat Eye",
+    "region": "Leonard",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Smokey Blue",
+    "region": "Kelly",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "Lila-Brown 90s Beachy Wave",
+    "region": "Kelly",
+    "location": "nur Screenshots",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Lucias Magazin-Styles",
+    "source": "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   },
+   {
+    "title": "The Freedom Raft",
+    "region": "Mariana",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Backyard Wrestler Belt & Luchadora",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Humanatee and Seductive Mermaid",
+    "region": "Vice-Dale",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Vice City Monster Sculpture",
+    "region": "Vice-Dale",
+    "location": "Unter einer Bruecke, am Sockel der Neptun-Statue",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "The Tower Tarot & the High Priestess",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Men Are From Mars & Women Are From Venus",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Tee'd Off Dino",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Bridge to Enlightenment",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Circle of Hell Skull",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Home Sweet Home",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Glide or Die Hovercraft",
+    "region": "Kelly",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Beached Cargo",
+    "region": "Lummox",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Wandering Cowboy & Wandering Cowgirl",
+    "region": "Lummox",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Zombie Deer",
+    "region": "Lummox",
+    "location": "In einem Gebaeude",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden). Gebaeude wird durch das Pet-Semetary-Easter-Egg freigeschaltet",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Fairyland Forest Gnome",
+    "region": "Lummox",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Graffiti Point",
+    "region": "Lummox",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Even Death Can't Part Us & One Life, One Love",
+    "region": "Lummox",
+    "location": "nicht gefunden",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Magazin-Tattoos (beim Tattoo Studio anwenden)",
+    "source": "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   },
+   {
+    "title": "Novak Laurent Alcazar (Steel & Opaline Salmon)",
+    "region": "Mariana",
+    "location": "Obergeschoss eines Hauses",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Tuer aufbrechen: Kap. 3 noetig",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Quantum (Black)",
+    "region": "Mariana",
+    "location": "Gang-Versteck, oben",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Octane 'Elite' (Bobby Ambrose Gold)",
+    "region": "Mariana",
+    "location": "Gang-Versteck, oben, kleiner Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Royal Ashore Chrono (Navy)",
+    "region": "Mariana",
+    "location": "Obergeschoss Villa, kleiner weisser Tisch zwischen zwei schwarzen Stuehlen",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Argonaut (Steel)",
+    "region": "Mariana",
+    "location": "Schlafzimmer eines Hauses",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Royal Ashore (Croc-O-Dial Seafoam)",
+    "region": "Mariana",
+    "location": "Obergeschoss Villa, neben dem Bett",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador (Diamonds & Platinum)",
+    "region": "Mariana",
+    "location": "Obergeschoss Villa, unter dem TV",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore (Lucia)",
+    "region": "Mariana",
+    "location": "Bodensafe in gestrandeter Yacht",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Safe-Code 731997 (hinter Gemaelde); Code aus Quelle, ggf. pro Spiel anders - pruefen",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore (Rose)",
+    "region": "Vice-Dale",
+    "location": "Gang-Versteck, Kueche",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Argonaut (Bijoux Fantaisie)",
+    "region": "Vice-Dale",
+    "location": "Gang-Versteck, Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore (Black Ceramic)",
+    "region": "Vice-Dale",
+    "location": "Flughafen, Lost & Found Raum",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Octane Plutus",
+    "region": "Vice-Dale",
+    "location": "Oberste Etage, Schlafzimmer",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Argonaut (Haute Fantaisie)",
+    "region": "Vice-Dale",
+    "location": "Balkon",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Aufs Dach klettern, auf Balkon fallen",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador (Rose Gold)",
+    "region": "Vice-Dale",
+    "location": "Port Terminal E, Regal mit Geschenktueten",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Haute Grandeur (Yellow Gold & Opaline White)",
+    "region": "Vice-Dale",
+    "location": "2. Etage, im Safe",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador (Gold)",
+    "region": "Vice-Dale",
+    "location": "Casa Guardia Gang Operation, oberste Etage",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Treppe im Gebaeude",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore (White Gold & Sapphire Pave)",
+    "region": "Vice-Dale",
+    "location": "Gang-Versteck, Buero oben",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Submerge (Yellow Gold & Green)",
+    "region": "Vice-Dale",
+    "location": "Weisses Gebaeude, Roboterraum",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). SO-Tuer aufbrechen, zwei weisse Tueren, Roboter-Kombo L2+R1/LT+RB",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Octane Midas (Diamonds & Gold)",
+    "region": "Vice-Dale",
+    "location": "Gang-Versteck, Schreibtisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Argonaut (Rose Gold)",
+    "region": "Vice-Dale",
+    "location": "In Gebaeude, im Safe",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador Breakfast (Platinum)",
+    "region": "Vice-Dale",
+    "location": "Gebaeude, Erdgeschoss",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Safe-Code 955214, auf dem Dach zu finden (Code ggf. pro Spiel anders)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador (Diamonds & Gold)",
+    "region": "Vice-Dale",
+    "location": "Obergeschoss, vor dem TV",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore Chrono (Rose)",
+    "region": "Vice-Dale",
+    "location": "Obergeschoss Villa, kleiner Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Octane Kaleidoscope (Gold & Sapphire)",
+    "region": "Vice-Dale",
+    "location": "Obergeschoss Villa, Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Quantum (Navy)",
+    "region": "Vice-Dale",
+    "location": "Garage",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Submerge Ratface",
+    "region": "Vice-Dale",
+    "location": "Hotel-Dach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). West-Aufzug zum Penthouse, SW-Tuer",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Green)",
+    "region": "Vice-Dale",
+    "location": "Dach suedlich Ocean Beach",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Hubschrauber landen; Couch am Flamingo-Pool",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore (Silver)",
+    "region": "Vice-Dale",
+    "location": "Strand",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Solo-Zufallsereignis, nur morgens; dem bellenden Hund folgen",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red)",
+    "region": "Vice-Dale",
+    "location": "Ocean Beach / Rialto Island",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Belohnung Zufallsbegegnung Gene (nach Hause fahren, Alibi fuer Frau)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "B&G Ark Royal Ashore Titanic (Black Rose)",
+    "region": "Leonard",
+    "location": "Villa-Schlafzimmer",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Octane Orca (Platinum)",
+    "region": "Kelly",
+    "location": "Bowlingbahn Gang-Versteck, Hinterbuero, Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Crowex Ambassador Sprunk (Platinum)",
+    "region": "Lummox",
+    "location": "Obergeschoss Haus, neben Tisch",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)",
+    "region": "Lummox",
+    "location": "Gelber Container oben auf Containerstapel",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires). Hubschrauber; Cut-Off Tool (Kap. 3 Meet the Heders) noetig",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   },
+   {
+    "title": "Uhr #34 (unbekannt)",
+    "region": "unbekannt",
+    "location": "in Quelle nicht dokumentiert",
+    "chapter": "nicht gefunden",
+    "tip": "Kategorie: Luxus-Uhren (Einsammeln, Garderobe > Accessoires)",
+    "source": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-styles-locations/",
+   "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/",
+   "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/",
+   "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
+   "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+  ]
+ },
+ "smash": {
+  "howItWorks": "Vitrinen zerschlagen und Hinterraum-Safe leeren (nur Vitrine reicht evtl. nicht). Juwelier: Personal einschuechtern, Hinterraum, Alarmanlage ausschalten. Beute an Fence verkaufen. 15 Pfandhaeuser + 20 Juweliere.",
+  "unlock": "Pfandhaeuser: Kap. 2 nach 'Coffee Break' (Mitte); Juweliere: Kap. 3 nach 'Yasmani's Jewelry Jobs' (Mitte)",
+  "trigger": "Karte: Robberies > Smash 'n' Grabs",
+  "tools": "keine genannt",
+  "expected": 34,
+  "found": 35,
+  "tracking": "Karte > Robberies (Geldsack) > Smash 'n' Grabs; hellgruen = erledigt, dunkelgruen = offen. Trophy 'Sneakthief' (Bronze): Juwelier unentdeckt ausrauben.",
+  "items": [
+   {
+    "title": "The Siren's Chest",
+    "region": "Mariana County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Timeless Peculiars",
+    "region": "Mariana County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Victoria Lee Jeweler",
+    "region": "Mariana County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Hamlet Pawn",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Joyeria Empenos",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Ernesto's Pawn",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Donovan Banks & Co.",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Plush",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Pawn City",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Icegem Diamonds & Watches",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Richardson Jewelry & Diamonds",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "All That Glitters",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Peacock",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Fast Cash",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "The Jewelry Place",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Crown Jewels",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Dorado Pawn Shop",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "White Sands Jewelry Pawn",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Down Town Pawn",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Vice City Pawn",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Pawn Stash",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Blanc & Giroux",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Roval Jewelry",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Covgari",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Akoya Jewelers",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Marshal's",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Casa De Empeno",
+    "region": "Vice-Dale County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Rococo Rich",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Legendary Custom Jewelry",
+    "region": "Vice-Dale County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Brilliant Cuts",
+    "region": "Leonard County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $9k-20k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Skala",
+    "region": "Leonard County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Kowalski",
+    "region": "Leonard County",
+    "location": "Juwelier; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 3 nach 'Yasmani's Jewelry Jobs'",
+    "tip": "Beute ca. $14k-25k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Buck's Jewelry & Pawn",
+    "region": "Kelly County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Avery Pawn",
+    "region": "Kelly County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $1k-10k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   },
+   {
+    "title": "Florence & Co.",
+    "region": "Kelly County",
+    "location": "Pfandhaus; genauer Standort/Strasse: nicht gefunden",
+    "chapter": "Kap. 2 nach 'Coffee Break'",
+    "tip": "Beute ca. $4.5k-12k. Vitrinen zerschlagen UND Hinterraum-Safe leeren.",
+    "source": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ },
+ "stickups": {
+  "howItWorks": "Waffe auf Personal hinter der Kasse richten, Bargeld nehmen, gehen. Pro Laden ca. $100-$3000. 50 verschiedene Laeden. Definition 'fully complete': nicht gefunden.",
+  "unlock": "Kap. 2 nach Mission 'Girls' Trip' (allthings.how); Laeden werden beim Aufdecken der Karte markiert",
+  "trigger": "Pausenkarte ROBBERIES > TARGETS > Stick Ups",
+  "tools": "Schusswaffe",
+  "expected": 50,
+  "found": 91,
+  "tracking": "Map > Robberies > Stick Ups. Gesamtzahl-Konflikt siehe Widersprueche.",
+  "items": [
+   {
+    "title": "Xero Food Mart - Southwind",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Leonida Key Lento Mini Mart",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Key Lento",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Randy's Big Gas Mart",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Poppers Convenience Store",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Jim's Mini Mart",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Grassrivers 1",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Grassrivers 2",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Capri",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "LTD Food Mart - Capri",
+    "region": "Mariana County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Leonida Truck Stop",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Globe Oil Food Center - Hamlet",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Righto Cash & Carry",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ramon's Groceries",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "LTD Food Mart - Hamlet",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Hamlet",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Southside",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Southside",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Wells Rosa",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - West Vice-Dale County",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Tequesta",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Quick Picks Mini Mart",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Downtown",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Little Cuba",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Salton",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Salton",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Delgado & Sons",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Balsero 1",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Balsero 2",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Globe Oil Food Center - Crosstown",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Hugo's Quick-Mart",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "XYZ Market",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Crosstown",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Emilio's Auto Center Food Store",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Rico's Convenience Store",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Rockridge",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Blessed Food Market",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Vetiver Minimarket",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Bayside",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - La Perle",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Bayside",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Washington Beach",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Ron Stop'N'Snack - Washington Beach",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "A&L Surf Mart",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Ocean Beach",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "LTD Food Mart - Ocean Beach",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "!Superprecious! Market",
+    "region": "Vice-Dale County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Belville",
+    "region": "Leonard County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Belville",
+    "region": "Leonard County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Alpha Convenience Store - Belville",
+    "region": "Leonard County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Waning Sands",
+    "region": "Leonard County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Waning Sands",
+    "region": "Leonard County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Buckskin Swamp 1",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Buckskin Swamp 2",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - South Kelly County",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Emerald Springs Country Store",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Tucker's Citrus Farms",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Emerald Springs",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Ambrosia",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Cane Grocery",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Bunch Farms Country Store",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Alpha Convenience Store - Gellhorn",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Sarena's Bargain Store",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Port Gellhorn",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Dale's Shopwell",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Eager Beaver Express",
+    "region": "Kelly County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Huck's Pump N Go",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - West Kalaga",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Redshaw's General Store",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "247 - Millport",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Xero Food Mart - Millport",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Trotman's Supermarket",
+    "region": "Lummox County",
+    "location": "Convenience Store",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   },
+   {
+    "title": "Marbles (Key Lento)",
+    "region": "Mariana County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Pollo Diablo (Hamlet)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Chacey's (Southside)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Peewees (Southside)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Frank's Waffles",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Marbles (Salton)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Pollo Diablo (VCIA)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Chacey's (Salton)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Marbles (West Vice-Dale)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Peewees (Rockridge)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Burger Shot (Ocean Beach)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Pollo Diablo (Ocean Beach)",
+    "region": "Vice-Dale County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Taco Bomb (Belville)",
+    "region": "Leonard County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Peewees (Belville)",
+    "region": "Leonard County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Taco Bomb (Waning Sands)",
+    "region": "Leonard County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Pollo Diablo (Waning Sands)",
+    "region": "Leonard County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Taco Bomb (Gellhorn)",
+    "region": "Kelly County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Marbles (Ambrosia)",
+    "region": "Kelly County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Hank's Waffles",
+    "region": "Kelly County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Taco Bomb (West Kalaga)",
+    "region": "Lummox County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "Pollo Diablo (Millport)",
+    "region": "Lummox County",
+    "location": "Fast-Food",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   },
+   {
+    "title": "One Stop Liquor - Key Lento",
+    "region": "Mariana County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Three Sheets Liquor",
+    "region": "Mariana County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Discount Liquors",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Uncle Jack's Liquor - Tequesta",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Liquor Store",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Palmis Liquor",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Dutch Courage",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Uncle Jack's Liquor - Bayside",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Zak's Liquor",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "One Stop Liquor - Ocean Beach",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Corked Wine Bank",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Ocean Beach Liquor",
+    "region": "Vice-Dale County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Uncle Jack's Liquor - Port Gellhorn",
+    "region": "Kelly County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   },
+   {
+    "title": "Ambrosia Liquors",
+    "region": "Kelly County",
+    "location": "Spirituosenladen",
+    "chapter": "Kap. 2 nach 'Girls' Trip' (allthings.how)",
+    "tip": "Quelle gibt keinen Store-spezifischen Tipp",
+    "source": "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+   "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+   "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+   "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+   "https://allthings.how/gta-6-stick-up-locations/"
+  ]
+ },
+ "fencing": {
+  "howItWorks": "Beute in Tasche (oder Kofferraum), am gruenen Fence-Icon im Container abgeben. Kap. 1 frueh: Bargeld im Briefkasten bei Jasons Haus; spaeter Ueberweisung. Ab Kap. 3 (Yasmani): Waren an eigener Garage abgeben, Fence waehlen. Partner-Fencing: Beute im Kofferraum, Partner mit 'Fence Goods' beauftragen (nicht immer verfuegbar).",
+  "unlock": "Kap. 1 Brian/Donnie; Kap. 2 Moses/Dunk; Kap. 3 Tyrone/Yasmani/Randy",
+  "trigger": "Fence-Icon auf Karte",
+  "tools": "Tasche, Auto mit Kofferraum; WAiNK zum Tracker-Scan bei Autos",
+  "expected": "4 Ziele: $100k Narkotika, $100k Schmuck, $250k markierte Scheine, $200k Fahrzeuge",
+  "found": "7 Fences",
+  "tracking": "Fence-Preise per Hover am Karten-Icon; Trophy 'Dime on the Dollar' (Bronze): $250.000 markierte Scheine; 'Supply & Demand' (Bronze) laut powerpyx mit Randy's Wish List verbunden.",
+  "items": [
+   {
+    "title": "Brian (Fence)",
+    "region": "Mariana > South Key Lento",
+    "location": "",
+    "chapter": "Kap. 1, nach 'Lab Fees'; nach Kap. 1 weg",
+    "tip": "Narkotika/Schmuck/Markierte Scheine: je sehr niedrig",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Donnie (Fence)",
+    "region": "Mariana > South Key Lento",
+    "location": "",
+    "chapter": "Kap. 1; weg nach 'Swamped'",
+    "tip": "Narkotika niedrig, Schmuck/Scheine sehr niedrig",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Moses (Fence, Fahrzeuge)",
+    "region": "Kelly > Port Gellhorn",
+    "location": "Garage",
+    "chapter": "Kap. 2, nach 'Moses (Take A Vehicle to Moses)'; bleibt",
+    "tip": "Nur Autos OHNE Tracker; mit WAiNK-App scannen, dann hinfahren",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Dunk (Fence)",
+    "region": "Kelly > Port Gellhorn",
+    "location": "Trailer",
+    "chapter": "Kap. 2, nach 'Slam Dunk'; zeitweise weg",
+    "tip": "Narkotika niedrig, Schmuck niedrig, Scheine sehr niedrig",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Tyrone (Fence)",
+    "region": "Vice City > La Perle",
+    "location": "",
+    "chapter": "ab Kap. 3, bleibt",
+    "tip": "Narkotika HOCH (bester Narkotika-Abnehmer), Schmuck mittel, Scheine mittel",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Yasmani (Fence)",
+    "region": "Vice City > Little Cuba",
+    "location": "",
+    "chapter": "ab Kap. 3, bleibt",
+    "tip": "Schmuck HOCH, Scheine HOCH, Narkotika mittel; ab hier Waren an der eigenen Garage abgeben und Fence waehlen",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Randy (Fence, Fahrzeuge)",
+    "region": "Vice City > Balsero",
+    "location": "",
+    "chapter": "ab Kap. 3 ('Clonin' Keys, Makin' GS')",
+    "tip": "Nimmt bestimmte Highend-Autos mit Advanced Tracker; Randy's Wish List zahlt deutlich mehr (Sportwagen in perfektem Zustand ca. $35.000+)",
+    "source": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "Pay 'n' Spray (Fahrzeug-Abgabe)",
+    "region": "mehrere",
+    "location": "",
+    "chapter": "Kap. 3",
+    "tip": "Autos mit Standard-Tracker an jedes Pay 'n' Spray liefern (zaehlt fuer Fahrzeug-Fencing laut powerpyx-Checklist)",
+    "source": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "Quelle Narkotika",
+    "region": "",
+    "location": "Gang Operations (39 bei 9 Gangs) + Cocaine Flamingos",
+    "chapter": "",
+    "tip": "$100.000 laeuft meist nebenbei",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   },
+   {
+    "title": "Quelle Schmuck",
+    "region": "",
+    "location": "Juweliere (Smash 'N' Grab)",
+    "chapter": "Kap. 3 nach Yasmani's Jewelry Jobs",
+    "tip": "Vitrinen + Hinterraum-Safe",
+    "source": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+   },
+   {
+    "title": "Quelle Markierte Scheine",
+    "region": "",
+    "location": "Banken, Payday Loans, ATMs (Winde am Auto), Geldtransporter (Sticky Bombs)",
+    "chapter": "Payday/Banken Kap. 3 (Dye Pack Jammer nach 'Credit Check'); Bank Vaults Kap. 5; ATMs/Trucks via Yasmani",
+    "tip": "Bank Vaults zahlen am meisten",
+    "source": "https://www.powerpyx.com/gta-6-all-fence-locations/"
+   }
+  ],
+  "sources": [
+   "https://www.powerpyx.com/gta-6-all-fence-locations/",
+   "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+   "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+  ]
+ }
+}

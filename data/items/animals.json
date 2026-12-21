@@ -1,0 +1,2812 @@
+{
+ "category": "animals",
+ "found": 255,
+ "notes": null,
+ "items": [
+  {
+   "id": "animals-albino-american-alligator",
+   "title": "Albino American Alligator",
+   "region": "Hunting (61)",
+   "location": "Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Albino+American+Alligator+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-albino-spectacled-caiman",
+   "title": "Albino Spectacled Caiman",
+   "region": "Hunting (61)",
+   "location": "Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Albino+Spectacled+Caiman+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-alligator",
+   "title": "American Alligator",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Alligator+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-black-bear",
+   "title": "American Black Bear",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (Mount Kalaga)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Black+Bear+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-crocodile",
+   "title": "American Crocodile",
+   "region": "Hunting (61)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Crocodile+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-red-fox",
+   "title": "American Red Fox",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Red+Fox+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-black-fox",
+   "title": "Black Fox",
+   "region": "Hunting (61)",
+   "location": "Forest (rare, Mill Station Radar Base)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Black+Fox+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blue-axanthic-iguana",
+   "title": "Blue Axanthic Iguana",
+   "region": "Hunting (61)",
+   "location": "Coast, City (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blue+Axanthic+Iguana+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-box-turtle",
+   "title": "Box Turtle",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Box+Turtle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-canada-goose",
+   "title": "Canada Goose",
+   "region": "Hunting (61)",
+   "location": "City, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Canada+Goose+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-cane-toad",
+   "title": "Cane Toad",
+   "region": "Hunting (61)",
+   "location": "Coast, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cane+Toad+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-corn-snake",
+   "title": "Corn Snake",
+   "region": "Hunting (61)",
+   "location": "Coast, Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Corn+Snake+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-coral-snake",
+   "title": "Eastern Coral Snake",
+   "region": "Hunting (61)",
+   "location": "Coast, Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Coral+Snake+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-cottontail-rabbit",
+   "title": "Eastern Cottontail Rabbit",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Cottontail+Rabbit+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-diamondback-rattlesnake",
+   "title": "Eastern Diamondback Rattlesnake",
+   "region": "Hunting (61)",
+   "location": "Coast, Forest (Grassrivers W of LTF Airfield)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Diamondback+Rattlesnake+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-gray-squirrel",
+   "title": "Eastern Gray Squirrel",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Gray+Squirrel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-spotted-skunk",
+   "title": "Eastern Spotted Skunk",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Spotted+Skunk+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gloriana-opossum",
+   "title": "Gloriana Opossum",
+   "region": "Hunting (61)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gloriana+Opossum+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-golden-fox",
+   "title": "Golden Fox",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Golden+Fox+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gray-fox",
+   "title": "Gray Fox",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gray+Fox+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-green-iguana",
+   "title": "Green Iguana",
+   "region": "Hunting (61)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Green+Iguana+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gulf-coast-box-turtle",
+   "title": "Gulf Coast Box Turtle",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gulf+Coast+Box+Turtle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-black-bobcat",
+   "title": "Leonida Black Bobcat",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Black+Bobcat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-black-panther",
+   "title": "Leonida Black Panther",
+   "region": "Hunting (61)",
+   "location": "Forest (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Black+Panther+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-bobcat",
+   "title": "Leonida Bobcat",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Bobcat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-cottonmouth",
+   "title": "Leonida Cottonmouth",
+   "region": "Hunting (61)",
+   "location": "Coast, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Cottonmouth+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-kingsnake",
+   "title": "Leonida Kingsnake",
+   "region": "Hunting (61)",
+   "location": "Forest, Grassland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Kingsnake+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-panther",
+   "title": "Leonida Panther",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Panther+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-wild-turkey",
+   "title": "Leonida Wild Turkey",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Wild+Turkey+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-wild-white-tom",
+   "title": "Leonida Wild White Tom",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Wild+White+Tom+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-marsh-rabbit",
+   "title": "Marsh Rabbit",
+   "region": "Hunting (61)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Marsh+Rabbit+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mosaic-mottled-duck",
+   "title": "Mosaic Mottled Duck",
+   "region": "Hunting (61)",
+   "location": "Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mosaic+Mottled+Duck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mottled-duck",
+   "title": "Mottled Duck",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mottled+Duck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-nile-monitor",
+   "title": "Nile Monitor",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nile+Monitor+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-nine-banded-armadillo",
+   "title": "Nine-Banded Armadillo",
+   "region": "Hunting (61)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nine-Banded+Armadillo+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-north-american-river-otter",
+   "title": "North American River Otter",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+American+River+Otter+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-albino-raccoon",
+   "title": "Northern Albino Raccoon",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland, City (rare, Forest/Wetland at night)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Albino+Raccoon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-black-coyote",
+   "title": "Northern Black Coyote",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Black+Coyote+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-coyote",
+   "title": "Northern Coyote",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Coyote+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-raccoon",
+   "title": "Northern Raccoon",
+   "region": "Hunting (61)",
+   "location": "City, Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Raccoon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-silver-coyote",
+   "title": "Northern Silver Coyote",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Silver+Coyote+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-nutria",
+   "title": "Nutria",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nutria+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-piebald-whitetail-buck",
+   "title": "Piebald Whitetail Buck",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Piebald+Whitetail+Buck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-round-tailed-muskrat",
+   "title": "Round-Tailed Muskrat",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Round-Tailed+Muskrat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-snapping-turtle",
+   "title": "Snapping Turtle",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Snapping+Turtle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-softshell-turtle",
+   "title": "Softshell Turtle",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Softshell+Turtle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-soot-spotted-cottontail-rabbit",
+   "title": "Soot-Spotted Cottontail Rabbit",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Soot-Spotted+Cottontail+Rabbit+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spectacled-caiman",
+   "title": "Spectacled Caiman",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spectacled+Caiman+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spotted-wild-boar",
+   "title": "Spotted Wild Boar",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spotted+Wild+Boar+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-super-red-iguana",
+   "title": "Super Red Iguana",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Super+Red+Iguana+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-black-bear",
+   "title": "Unique Black Bear",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Black+Bear+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-buck",
+   "title": "Unique Buck",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Buck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-coyote",
+   "title": "Unique Coyote",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Coyote+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-crocodile",
+   "title": "Unique Crocodile",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Crocodile+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-panther",
+   "title": "Unique Panther",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Panther+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-swamp-alligator",
+   "title": "Unique Swamp Alligator",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Swamp+Alligator+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-white-fox",
+   "title": "Unique White Fox",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+White+Fox+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-unique-wild-boar",
+   "title": "Unique Wild Boar",
+   "region": "Hunting (61)",
+   "location": "Bret's Hint",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Unique+Wild+Boar+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-white-river-otter",
+   "title": "White River Otter",
+   "region": "Hunting (61)",
+   "location": "Wetland (rare)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+White+River+Otter+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-whitetail-deer",
+   "title": "Whitetail Deer",
+   "region": "Hunting (61)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Whitetail+Deer+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-wild-boar",
+   "title": "Wild Boar",
+   "region": "Hunting (61)",
+   "location": "Forest, Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wild+Boar+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-alpine-goat",
+   "title": "Alpine Goat",
+   "region": "Mammals (18)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alpine+Goat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-quarter-horse",
+   "title": "American Quarter Horse",
+   "region": "Mammals (18)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Quarter+Horse+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-yorkshire-pig",
+   "title": "American Yorkshire Pig",
+   "region": "Mammals (18)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Yorkshire+Pig+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bengal-tiger",
+   "title": "Bengal Tiger",
+   "region": "Mammals (18)",
+   "location": "Captivity (Wildland Zoo, Waxman Island)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bengal+Tiger+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-big-brown-bat",
+   "title": "Big Brown Bat",
+   "region": "Mammals (18)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Big+Brown+Bat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bottlenose-dolphin",
+   "title": "Bottlenose Dolphin",
+   "region": "Mammals (18)",
+   "location": "Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bottlenose+Dolphin+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-brown-rat",
+   "title": "Brown Rat",
+   "region": "Mammals (18)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Brown+Rat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-chimpanzee",
+   "title": "Chimpanzee",
+   "region": "Mammals (18)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chimpanzee+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gulf-coast-sheep",
+   "title": "Gulf Coast Sheep",
+   "region": "Mammals (18)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gulf+Coast+Sheep+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-holstein-cattle",
+   "title": "Holstein Cattle",
+   "region": "Mammals (18)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Holstein+Cattle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-house-mouse",
+   "title": "House Mouse",
+   "region": "Mammals (18)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+House+Mouse+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-humpback-whale",
+   "title": "Humpback Whale",
+   "region": "Mammals (18)",
+   "location": "Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Humpback+Whale+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-manatee",
+   "title": "Leonida Manatee",
+   "region": "Mammals (18)",
+   "location": "Coast, Open sea (Key Lento, Aeroplaza-Flachwasser)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Manatee+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-orca",
+   "title": "Orca",
+   "region": "Mammals (18)",
+   "location": "Captivity, Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Orca+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-rhesus-macaque",
+   "title": "Rhesus Macaque",
+   "region": "Mammals (18)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rhesus+Macaque+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-short-beaked-common-dolphin",
+   "title": "Short-Beaked Common Dolphin",
+   "region": "Mammals (18)",
+   "location": "Coast, Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Short-Beaked+Common+Dolphin+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-sperm-whale",
+   "title": "Sperm Whale",
+   "region": "Mammals (18)",
+   "location": "Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Sperm+Whale+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-white-headed-capuchin",
+   "title": "White-Headed Capuchin",
+   "region": "Mammals (18)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+White-Headed+Capuchin+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-bullfrog",
+   "title": "American Bullfrog",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Wetland, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Bullfrog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gopher-tortoise",
+   "title": "Gopher Tortoise",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Coast, Grassland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gopher+Tortoise+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-green-sea-turtle",
+   "title": "Green Sea Turtle",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Coast, Open sea, Reefs",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Green+Sea+Turtle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-green-tree-frog",
+   "title": "Green Tree Frog",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Green+Tree+Frog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-southern-leopard-frog",
+   "title": "Southern Leopard Frog",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Southern+Leopard+Frog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-southern-toad",
+   "title": "Southern Toad",
+   "region": "Reptiles & Amphibians (6)",
+   "location": "Wetland, Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Southern+Toad+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-shorthair",
+   "title": "American Shorthair",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Shorthair+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-balinese",
+   "title": "Balinese",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Balinese+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bengal",
+   "title": "Bengal",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bengal+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blotched-tabby",
+   "title": "Blotched Tabby",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blotched+Tabby+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bombay",
+   "title": "Bombay",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bombay+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bullworth-longhair",
+   "title": "Bullworth Longhair",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bullworth+Longhair+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-calico",
+   "title": "Calico",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Calico+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-chocolate-longhair",
+   "title": "Chocolate Longhair",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chocolate+Longhair+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-cream-longhair",
+   "title": "Cream Longhair",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cream+Longhair+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-ginger-longhair",
+   "title": "Ginger Longhair",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ginger+Longhair+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-ginger-tabby",
+   "title": "Ginger Tabby",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ginger+Tabby+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mackerel-tabby",
+   "title": "Mackerel Tabby",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mackerel+Tabby+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-persian",
+   "title": "Persian",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Persian+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-ragdoll",
+   "title": "Ragdoll",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ragdoll+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-tabby",
+   "title": "Red Tabby",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Tabby+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-russian-blue",
+   "title": "Russian Blue",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Russian+Blue+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-striped-tabby",
+   "title": "Striped Tabby",
+   "region": "Cats (17, part of Cats & Dogs 34)",
+   "location": "Residential areas (cats per games.gg: residential streets, Starlet Motel Port Gellhorn, Key Lento, Capri)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Striped+Tabby+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-foxhound",
+   "title": "American Foxhound",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Foxhound+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-pit-bull-terrier",
+   "title": "American Pit Bull Terrier",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Pit+Bull+Terrier+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-australian-shepherd",
+   "title": "Australian Shepherd",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Australian+Shepherd+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-belgian-malinois",
+   "title": "Belgian Malinois",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belgian+Malinois+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-border-collie",
+   "title": "Border Collie",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Border+Collie+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-boxer",
+   "title": "Boxer",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Boxer+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-catahoula-cur",
+   "title": "Catahoula Cur",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Catahoula+Cur+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-chihuahua",
+   "title": "Chihuahua",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chihuahua+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-doberman-pinscher",
+   "title": "Doberman Pinscher",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Doberman+Pinscher+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-french-bulldog",
+   "title": "French Bulldog",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+French+Bulldog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-german-shepherd",
+   "title": "German Shepherd",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+German+Shepherd+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gloriana-dog",
+   "title": "Gloriana Dog",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gloriana+Dog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-labrador-retriever",
+   "title": "Labrador Retriever",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Labrador+Retriever+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-maltese-dog",
+   "title": "Maltese Dog",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Maltese+Dog+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-rottweiler",
+   "title": "Rottweiler",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rottweiler+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-standard-poodle",
+   "title": "Standard Poodle",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Standard+Poodle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-yorkshire-terrier",
+   "title": "Yorkshire Terrier",
+   "region": "Dogs (17, part of Cats & Dogs 34)",
+   "location": "Residential areas",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Yorkshire+Terrier+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-anhinga",
+   "title": "American Anhinga",
+   "region": "Birds (60)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Anhinga+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-barn-owl",
+   "title": "American Barn Owl",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Barn+Owl+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-crow",
+   "title": "American Crow",
+   "region": "Birds (60)",
+   "location": "Forest, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Crow+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-flamingo",
+   "title": "American Flamingo",
+   "region": "Birds (60)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Flamingo+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-goldfinch",
+   "title": "American Goldfinch",
+   "region": "Birds (60)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Goldfinch+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-pekin-duck",
+   "title": "American Pekin Duck",
+   "region": "Birds (60)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Pekin+Duck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-robin",
+   "title": "American Robin",
+   "region": "Birds (60)",
+   "location": "City, Grassland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Robin+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-white-ibis",
+   "title": "American White Ibis",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+White+Ibis+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-white-pelican",
+   "title": "American White Pelican",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+White+Pelican+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bald-eagle",
+   "title": "Bald Eagle",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bald+Eagle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-black-vulture",
+   "title": "Black Vulture",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Black+Vulture+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-black-capped-chickadee",
+   "title": "Black-Capped Chickadee",
+   "region": "Birds (60)",
+   "location": "Mountains",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Black-Capped+Chickadee+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blue-jay",
+   "title": "Blue Jay",
+   "region": "Birds (60)",
+   "location": "Forest, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blue+Jay+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blue-and-yellow-macaw",
+   "title": "Blue-and-Yellow Macaw",
+   "region": "Birds (60)",
+   "location": "Captivity, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blue-and-Yellow+Macaw+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-caspian-tern",
+   "title": "Caspian Tern",
+   "region": "Birds (60)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Caspian+Tern+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-common-loon",
+   "title": "Common Loon",
+   "region": "Birds (60)",
+   "location": "Wetland, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Common+Loon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-crested-caracara",
+   "title": "Crested Caracara",
+   "region": "Birds (60)",
+   "location": "Forest, Mountains",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Crested+Caracara+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-cubalaya-chicken",
+   "title": "Cubalaya Chicken",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cubalaya+Chicken+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-double-crested-cormorant",
+   "title": "Double-Crested Cormorant",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Double-Crested+Cormorant+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-brown-pelican",
+   "title": "Eastern Brown Pelican",
+   "region": "Birds (60)",
+   "location": "Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Brown+Pelican+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-eastern-great-horned-owl",
+   "title": "Eastern Great Horned Owl",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eastern+Great+Horned+Owl+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-glossy-ibis",
+   "title": "Glossy Ibis",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Glossy+Ibis+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-golden-eagle",
+   "title": "Golden Eagle",
+   "region": "Birds (60)",
+   "location": "Mountains (Mount Kalaga)",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Golden+Eagle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-great-blue-heron",
+   "title": "Great Blue Heron",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast, Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Great+Blue+Heron+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-great-egret",
+   "title": "Great Egret",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Great+Egret+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-herring-gull",
+   "title": "Herring Gull",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Herring+Gull+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-house-finch",
+   "title": "House Finch",
+   "region": "Birds (60)",
+   "location": "Forest, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+House+Finch+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-house-sparrow",
+   "title": "House Sparrow",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+House+Sparrow+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-indian-peacock",
+   "title": "Indian Peacock",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Indian+Peacock+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-killdeer",
+   "title": "Killdeer",
+   "region": "Birds (60)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Killdeer+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-laughing-gull",
+   "title": "Laughing Gull",
+   "region": "Birds (60)",
+   "location": "Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Laughing+Gull+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leghorn-chicken",
+   "title": "Leghorn Chicken",
+   "region": "Birds (60)",
+   "location": "Farmland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leghorn+Chicken+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-magnificent-frigatebird",
+   "title": "Magnificent Frigatebird",
+   "region": "Birds (60)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Magnificent+Frigatebird+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-monk-parakeet",
+   "title": "Monk Parakeet",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Monk+Parakeet+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-new-world-oriole",
+   "title": "New World Oriole",
+   "region": "Birds (60)",
+   "location": "Forest, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+New+World+Oriole+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-cardinal",
+   "title": "Northern Cardinal",
+   "region": "Birds (60)",
+   "location": "Forest, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Cardinal+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-gannet",
+   "title": "Northern Gannet",
+   "region": "Birds (60)",
+   "location": "Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Gannet+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-mockingbird",
+   "title": "Northern Mockingbird",
+   "region": "Birds (60)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Mockingbird+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-orchard-oriole",
+   "title": "Orchard Oriole",
+   "region": "Birds (60)",
+   "location": "Mountains",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Orchard+Oriole+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-peregrine-falcon",
+   "title": "Peregrine Falcon",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Peregrine+Falcon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-purple-gallinule",
+   "title": "Purple Gallinule",
+   "region": "Birds (60)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Purple+Gallinule+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-bellied-woodpecker",
+   "title": "Red-Bellied Woodpecker",
+   "region": "Birds (60)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red-Bellied+Woodpecker+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-cockaded-woodpecker",
+   "title": "Red-Cockaded Woodpecker",
+   "region": "Birds (60)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red-Cockaded+Woodpecker+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-crowned-parrot",
+   "title": "Red-Crowned Parrot",
+   "region": "Birds (60)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red-Crowned+Parrot+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-shouldered-hawk",
+   "title": "Red-Shouldered Hawk",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red-Shouldered+Hawk+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-tailed-hawk",
+   "title": "Red-Tailed Hawk",
+   "region": "Birds (60)",
+   "location": "Forest",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red-Tailed+Hawk+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-rock-pigeon",
+   "title": "Rock Pigeon",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rock+Pigeon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-roseate-spoonbill",
+   "title": "Roseate Spoonbill",
+   "region": "Birds (60)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Roseate+Spoonbill+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-sanderling",
+   "title": "Sanderling",
+   "region": "Birds (60)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Sanderling+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-scarlet-macaw",
+   "title": "Scarlet Macaw",
+   "region": "Birds (60)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Scarlet+Macaw+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-scrub-jay",
+   "title": "Scrub Jay",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Scrub+Jay+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spot-breasted-oriole",
+   "title": "Spot-Breasted Oriole",
+   "region": "Birds (60)",
+   "location": "City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spot-Breasted+Oriole+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spotted-sandpiper",
+   "title": "Spotted Sandpiper",
+   "region": "Birds (60)",
+   "location": "Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spotted+Sandpiper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-tricolored-heron",
+   "title": "Tricolored Heron",
+   "region": "Birds (60)",
+   "location": "Wetland",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tricolored+Heron+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-trumpeter-swan",
+   "title": "Trumpeter Swan",
+   "region": "Birds (60)",
+   "location": "Freshwater",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Trumpeter+Swan+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-turkey-vulture",
+   "title": "Turkey Vulture",
+   "region": "Birds (60)",
+   "location": "Wetland, Forest, Coast, City",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Turkey+Vulture+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-western-osprey",
+   "title": "Western Osprey",
+   "region": "Birds (60)",
+   "location": "Open sea",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Western+Osprey+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-whooping-crane",
+   "title": "Whooping Crane",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Whooping+Crane+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-wood-stork",
+   "title": "Wood Stork",
+   "region": "Birds (60)",
+   "location": "Wetland, Coast",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wood+Stork+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-yellow-crested-cockatoo",
+   "title": "Yellow-Crested Cockatoo",
+   "region": "Birds (60)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Yellow-Crested+Cockatoo+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-american-eel",
+   "title": "American Eel",
+   "region": "Fish (35)",
+   "location": "Freshwater lake",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+American+Eel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-spadefish",
+   "title": "Atlantic Spadefish",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Spadefish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-spanish-mackerel",
+   "title": "Atlantic Spanish Mackerel",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Spanish+Mackerel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-tarpon",
+   "title": "Atlantic Tarpon",
+   "region": "Fish (35)",
+   "location": "Saltwater gulf",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Tarpon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-thread-herring",
+   "title": "Atlantic Thread Herring",
+   "region": "Fish (35)",
+   "location": "Saltwater Atlantic",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Thread+Herring+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-black-drum",
+   "title": "Black Drum",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Black+Drum+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-black-grouper",
+   "title": "Black Grouper",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Black+Grouper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bluegill",
+   "title": "Bluegill",
+   "region": "Fish (35)",
+   "location": "Freshwater river",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bluegill+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bluestriped-grunt",
+   "title": "Bluestriped Grunt",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bluestriped+Grunt+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-candy-fish",
+   "title": "Candy Fish",
+   "region": "Fish (35)",
+   "location": "Freshwater lake",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Candy+Fish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-channel-catfish",
+   "title": "Channel Catfish",
+   "region": "Fish (35)",
+   "location": "Freshwater swamp",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Channel+Catfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-cobia",
+   "title": "Cobia",
+   "region": "Fish (35)",
+   "location": "Saltwater Atlantic",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cobia+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-common-snook",
+   "title": "Common Snook",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Common+Snook+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-great-barracuda",
+   "title": "Great Barracuda",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Great+Barracuda+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-greater-amberjack",
+   "title": "Greater Amberjack",
+   "region": "Fish (35)",
+   "location": "Saltwater Atlantic",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Greater+Amberjack+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-green-moray-eel",
+   "title": "Green Moray Eel",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Green+Moray+Eel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-hogfish",
+   "title": "Hogfish",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hogfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-lake-chubsucker",
+   "title": "Lake Chubsucker",
+   "region": "Fish (35)",
+   "location": "Freshwater lake",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Lake+Chubsucker+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-largemouth-bass",
+   "title": "Largemouth Bass",
+   "region": "Fish (35)",
+   "location": "Freshwater swamp",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Largemouth+Bass+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-gar",
+   "title": "Leonida Gar",
+   "region": "Fish (35)",
+   "location": "Freshwater swamp",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Gar+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-littlehead-porgy",
+   "title": "Littlehead Porgy",
+   "region": "Fish (35)",
+   "location": "Saltwater gulf",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Littlehead+Porgy+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mahi-mahi",
+   "title": "Mahi Mahi",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mahi+Mahi+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-northern-red-snapper",
+   "title": "Northern Red Snapper",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Northern+Red+Snapper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-permit",
+   "title": "Permit",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Permit+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-red-lionfish",
+   "title": "Red Lionfish",
+   "region": "Fish (35)",
+   "location": "Saltwater gulf",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Lionfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-redbreast-sunfish",
+   "title": "Redbreast Sunfish",
+   "region": "Fish (35)",
+   "location": "Freshwater river",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Redbreast+Sunfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-redfin-pickerel",
+   "title": "Redfin Pickerel",
+   "region": "Fish (35)",
+   "location": "Freshwater swamp",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Redfin+Pickerel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-rock-sea-bass",
+   "title": "Rock Sea Bass",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rock+Sea+Bass+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-salt-fish",
+   "title": "Salt Fish",
+   "region": "Fish (35)",
+   "location": "Freshwater lake",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Salt+Fish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spotted-moray-eel",
+   "title": "Spotted Moray Eel",
+   "region": "Fish (35)",
+   "location": "Saltwater Atlantic",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spotted+Moray+Eel+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-stoplight-parrotfish",
+   "title": "Stoplight Parrotfish",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stoplight+Parrotfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-striped-bass",
+   "title": "Striped Bass",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Striped+Bass+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-tiger-grouper",
+   "title": "Tiger Grouper",
+   "region": "Fish (35)",
+   "location": "Saltwater bay",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tiger+Grouper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-yellowfin-tuna",
+   "title": "Yellowfin Tuna",
+   "region": "Fish (35)",
+   "location": "Saltwater gulf",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Yellowfin+Tuna+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-yellowtail-snapper",
+   "title": "Yellowtail Snapper",
+   "region": "Fish (35)",
+   "location": "Saltwater straits",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Yellowtail+Snapper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-bluefin-tuna",
+   "title": "Atlantic Bluefin Tuna",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Bluefin+Tuna+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-goliath-grouper",
+   "title": "Atlantic Goliath Grouper",
+   "region": "Aquatic (18)",
+   "location": "Coast, Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Goliath+Grouper+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-sailfish",
+   "title": "Atlantic Sailfish",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Sailfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-atlantic-stingray",
+   "title": "Atlantic Stingray",
+   "region": "Aquatic (18)",
+   "location": "Coast, Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Stingray+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blacktip-shark",
+   "title": "Blacktip Shark",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blacktip+Shark+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-blue-land-crab",
+   "title": "Blue Land Crab",
+   "region": "Aquatic (18)",
+   "location": "Coast",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blue+Land+Crab+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bull-shark",
+   "title": "Bull Shark",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bull+Shark+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-giant-oceanic-manta-ray",
+   "title": "Giant Oceanic Manta Ray",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Giant+Oceanic+Manta+Ray+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-great-hammerhead-shark",
+   "title": "Great Hammerhead Shark",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Great+Hammerhead+Shark+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-koi",
+   "title": "Koi",
+   "region": "Aquatic (18)",
+   "location": "Freshwater",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Koi+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-leonida-stone-crab",
+   "title": "Leonida Stone Crab",
+   "region": "Aquatic (18)",
+   "location": "Coast",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Stone+Crab+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-moon-jellyfish",
+   "title": "Moon Jellyfish",
+   "region": "Aquatic (18)",
+   "location": "Coast, Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Moon+Jellyfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-north-atlantic-swordfish",
+   "title": "North Atlantic Swordfish",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Atlantic+Swordfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-nurse-shark",
+   "title": "Nurse Shark",
+   "region": "Aquatic (18)",
+   "location": "Coast, Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nurse+Shark+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-portuguese-man-o-war",
+   "title": "Portuguese Man O' War",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Portuguese+Man+O%27+War+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-spotted-eagle-ray",
+   "title": "Spotted Eagle Ray",
+   "region": "Aquatic (18)",
+   "location": "Coast",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Spotted+Eagle+Ray+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-tiger-shark",
+   "title": "Tiger Shark",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tiger+Shark+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-yellowtail-damselfish",
+   "title": "Yellowtail Damselfish",
+   "region": "Aquatic (18)",
+   "location": "Open sea",
+   "tip": "Swim up close/fish (no catch needed)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Yellowtail+Damselfish+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-alien-frenchie",
+   "title": "Alien Frenchie",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Frenchie+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-baby-bonnet-cat",
+   "title": "Baby Bonnet Cat",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Baby+Bonnet+Cat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-bob-cut-maltese",
+   "title": "Bob-Cut Maltese",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bob-Cut+Maltese+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-burmese-python",
+   "title": "Burmese Python",
+   "region": "Other (23)",
+   "location": "Captivity",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Burmese+Python+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-cartoon-labrador",
+   "title": "Cartoon Labrador",
+   "region": "Other (23)",
+   "location": "Party house, southeastern Key Lento",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cartoon+Labrador+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-diva-poodle",
+   "title": "Diva Poodle",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Diva+Poodle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-dodo",
+   "title": "Dodo",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Dodo+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-festive-poodle",
+   "title": "Festive Poodle",
+   "region": "Other (23)",
+   "location": "Garden in Key Lento",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Festive+Poodle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gertrude",
+   "title": "Gertrude",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gertrude+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-gomez",
+   "title": "Gomez",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gomez+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-karkinos",
+   "title": "Karkinos",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Karkinos+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mutated-american-crocodile",
+   "title": "Mutated American Crocodile",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mutated+American+Crocodile+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mutated-american-herring-gull",
+   "title": "Mutated American Herring Gull",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mutated+American+Herring+Gull+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mutated-eastern-brown-pelican",
+   "title": "Mutated Eastern Brown Pelican",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mutated+Eastern+Brown+Pelican+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-mutated-mottled-duck",
+   "title": "Mutated Mottled Duck",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mutated+Mottled+Duck+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-patriot-cat",
+   "title": "Patriot Cat",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Patriot+Cat+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-polar-bear",
+   "title": "Polar Bear",
+   "region": "Other (23)",
+   "location": "possibly a random event with a stationary zoo truck",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Polar+Bear+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-police-poodle",
+   "title": "Police Poodle",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Police+Poodle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-pretty-pig",
+   "title": "Pretty Pig",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pretty+Pig+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-rainbow-poodle",
+   "title": "Rainbow Poodle",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rainbow+Poodle+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-ride-em-chihuahua",
+   "title": "Ride 'Em Chihuahua",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ride+%27Em+Chihuahua+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-snowbird-raccoon",
+   "title": "Snowbird Raccoon",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Snowbird+Raccoon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  },
+  {
+   "id": "animals-star-spangled-raccoon",
+   "title": "Star-Spangled Raccoon",
+   "region": "Other (23)",
+   "location": "unknown",
+   "tip": "Binoculars: zoom in, hold R1/RB",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Star-Spangled+Raccoon+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ]
+  }
+ ]
+}

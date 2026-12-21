@@ -1,0 +1,494 @@
+{
+ "category": "races",
+ "found": 43,
+ "notes": null,
+ "items": [
+  {
+   "id": "races-little-cuba-run",
+   "title": "Little Cuba Run",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Little+Cuba+Run+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mural-tour",
+   "title": "Mural Tour",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mural+Tour+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-beach-blast",
+   "title": "Beach Blast",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Beach+Blast+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-rialto-run",
+   "title": "Rialto Run",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rialto+Run+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-airport-run",
+   "title": "Airport Run",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Airport+Run+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-freeway-run",
+   "title": "Freeway Run",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Freeway+Run+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-shoreline",
+   "title": "Shoreline",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shoreline+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-the-tunnel",
+   "title": "The Tunnel",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+The+Tunnel+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-port-cruise",
+   "title": "Port Cruise",
+   "region": "Hit 'N Run VC (Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2)",
+   "location": "Vice City / Vice Beach / Gloriana Key",
+   "chapter": 3,
+   "chapterNote": "Chapter 3 (after 'Dealer's Choice')",
+   "tip": "Name-to-location mapping not found; name list taken from the gta.wiki map list",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Port+Cruise+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mountainside",
+   "title": "Mountainside",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mountainside+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-strip-mine",
+   "title": "Strip Mine",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Strip+Mine+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-red-canyon-run",
+   "title": "Red Canyon Run",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Canyon+Run+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-farm-tour",
+   "title": "Farm Tour",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Farm+Tour+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-log-jam",
+   "title": "Log Jam",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Log+Jam+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-golf-tour",
+   "title": "Golf Tour",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Tour+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-wetlands-circuit",
+   "title": "Wetlands Circuit",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wetlands+Circuit+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-landfill",
+   "title": "Landfill",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Landfill+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-grayson",
+   "title": "Grayson",
+   "region": "Animal Crackers (Lummox/Mariana County: Grayson, Redshaw's, Ranchers, Big Pine, 2 each)",
+   "tip": "gta.wiki list has 9 names, PowerPyx 8 races -> discrepancy",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Grayson+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-introduction",
+   "title": "Gellhorn: Introduction",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Introduction+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-basic-loop",
+   "title": "Gellhorn: Basic Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Basic+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-basic-loop-ccw",
+   "title": "Gellhorn: Basic Loop CCW",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Basic+Loop+CCW+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-short-loop",
+   "title": "Gellhorn: Short Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Short+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-short-loop-ccw",
+   "title": "Gellhorn: Short Loop CCW",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Short+Loop+CCW+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-intermediate-loop",
+   "title": "Gellhorn: Intermediate Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Intermediate+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-intermediate-loop-ccw",
+   "title": "Gellhorn: Intermediate Loop CCW",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Intermediate+Loop+CCW+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-long-loop",
+   "title": "Gellhorn: Long Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Long+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-long-loop-ccw",
+   "title": "Gellhorn: Long Loop CCW",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Long+Loop+CCW+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-full-loop",
+   "title": "Gellhorn: Full Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Full+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-full-loop-ccw",
+   "title": "Gellhorn: Full Loop CCW",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Full+Loop+CCW+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-gellhorn-rallycross-loop",
+   "title": "Gellhorn: Rallycross Loop",
+   "region": "Gellhorn International Raceway (Kelly County, S of Port Gellhorn)",
+   "chapterNote": "'Gellhorn Raceway - Introduction' -> series 'Keep it PG' (5 races, Amateur) -> rest",
+   "tip": "gta.wiki list has 12 entries, PowerPyx 11 races (Introduction possibly not counted)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Rallycross+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-skid-loop",
+   "title": "Mud Club: Skid Loop",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Skid+Loop+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-figure-8-blitz",
+   "title": "Mud Club: Figure 8 Blitz",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Figure+8+Blitz+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-big-mud",
+   "title": "Mud Club: Big Mud",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Big+Mud+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-hog-hustle",
+   "title": "Mud Club: Hog Hustle",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Hog+Hustle+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-muck-scramble",
+   "title": "Mud Club: Muck Scramble",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Muck+Scramble+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-dirt-slam",
+   "title": "Mud Club: Dirt Slam",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Dirt+Slam+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-sludge-rush",
+   "title": "Mud Club: Sludge Rush",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Sludge+Rush+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-mud-club-trash-dash",
+   "title": "Mud Club: Trash Dash",
+   "region": "Thrillbilly Mud Club (North Kelly County; 6 Dirt Track + 2 Oval)",
+   "chapter": 2,
+   "chapterNote": "Chapter 2, Billy's optional questline 'Thrillbillies (Check Out the Mud Club)'",
+   "tip": "Dirt/oval assignment per name not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Trash+Dash+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-ambrosia-raceway-oval",
+   "title": "Ambrosia Raceway: Oval",
+   "region": "Ambrosia Raceway (Kelly County, N Ambrosia; Demolition Races x2)",
+   "chapterNote": "marked on the map when approaching",
+   "tip": "gta.wiki lists Oval/Figure 8; PowerPyx only 'Demolition Races (2)'",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Raceway%3A+Oval+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-ambrosia-raceway-figure-8",
+   "title": "Ambrosia Raceway: Figure 8",
+   "region": "Ambrosia Raceway (Kelly County, N Ambrosia; Demolition Races x2)",
+   "chapterNote": "marked on the map when approaching",
+   "tip": "gta.wiki lists Oval/Figure 8; PowerPyx only 'Demolition Races (2)'",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Raceway%3A+Figure+8+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-boone-speedway-speedway-trial",
+   "title": "Boone Speedway: Speedway Trial",
+   "region": "Boone Speedway (Hamlet, Vice-Dale County; Elimination Races x2)",
+   "tip": "gta.wiki lists 3 entries incl. 'Speedway Trial' (probably a Race Challenge); PowerPyx 2 races",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway%3A+Speedway+Trial+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-boone-speedway-oval",
+   "title": "Boone Speedway: Oval",
+   "region": "Boone Speedway (Hamlet, Vice-Dale County; Elimination Races x2)",
+   "tip": "gta.wiki lists 3 entries incl. 'Speedway Trial' (probably a Race Challenge); PowerPyx 2 races",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway%3A+Oval+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  },
+  {
+   "id": "races-boone-speedway-figure-8",
+   "title": "Boone Speedway: Figure 8",
+   "region": "Boone Speedway (Hamlet, Vice-Dale County; Elimination Races x2)",
+   "tip": "gta.wiki lists 3 entries incl. 'Speedway Trial' (probably a Race Challenge); PowerPyx 2 races",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway%3A+Figure+8+location",
+   "sources": [
+    "https://gta.wiki/w/Unique_Races"
+   ]
+  }
+ ]
+}

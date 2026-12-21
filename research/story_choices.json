@@ -1,0 +1,96 @@
+{
+  "sourceKey": {
+    "KGC": "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
+    "GR": "https://gamerant.com/gta-6-all-choices-consequences/",
+    "BB": "https://beebom.com/gta-6-choices-consequences/",
+    "OL": "https://outputlag.com/guides/gta-6-choices-and-consequences/",
+    "VCH": "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
+    "GL": "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+    "PPE": "https://www.powerpyx.com/gta-6-all-endings/",
+    "KGE": "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
+    "XPE": "https://xboxplay.games/gta-6/gta-6-all-endings-explained-how-to-get-the-best-ending-77657",
+    "VGR": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+    "KGR": "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/",
+    "VGP": "https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/",
+    "VGH": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
+    "TAB": "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
+    "PO": "https://www.player.one/gta-6-should-jason-kill-spare-omar-vcia-takedown-mission-164700",
+    "PPT": "https://www.powerpyx.com/gta-6-grand-theft-auto-vI-trophy-guide-roadmap/",
+    "GW": "https://gta.wiki/w/You_Gotta_Know_When_to_Get_Off"
+  },
+  "systems": [
+    {
+      "name": "Relationship Jason/Lucia (4 Stufen)",
+      "howItChanges": "Steigt: gemeinsame Hauptmissionen, Haende halten, SMS-Antworten, nebeneinander schlafen, Kuessen, Raubueberfaelle, Sport/Billard, Minigolf/Tauchen/Kajak/Gym, als Lucia spielen; Mission-Wahlen (Haus-Reparaturen, Day Release Jetski/Haende, Brians Ruhestand erwaehnen, Surf and Turf, Lorena 5000 USD, Safe Word ablehnen, Hidden Charges mit Hilfe, Pool Day Tequila Sunrise, Headliners im Club bleiben). Sinkt: Ignorieren von Texten/Anrufen, Partner verlassen, lange Soloszeit, Partner anfahren, Safe Word teilnehmen, Bricked Up Partner stehen lassen, Brians Ruhestand verschweigen (Streit in Recalibration), Solo-Stripclub. Punktwerte: nicht gefunden.",
+      "effects": "Stufennamen: Running on Empty 1/4, Partners In Crime (VGR) bzw. Not So Hot (KGR/KGE/OL) 2/4, Crazy in Love 3/4, Hot Together 4/4. Anzeige: Jason-and-Lucia-Menue, D-Pad rechts; Herz-Icons. Wirkung: Hot Together = intime Szenen; niedrige Stufe = Trennungs-Prompt (Split Up), schliesst Bridge-Enden; Endbedingung Together = 3 oder 4, bestes Ende 4/4. Keine Stat-Boni. PPT: zaehlt nicht fuer Trophaeen. VGR: Paar kann nicht dauerhaft getrennt werden (Widerspruch zu Trennungs-Prompt).",
+      "sources": ["VGR", "KGR", "KGC", "OL", "BB", "GL", "KGE", "PPT"]
+    },
+    {
+      "name": "Criminal Profile (pro Figur)",
+      "howItChanges": "Tiers: Professional, Hardened, Violent, Psycho, Irredeemable (VGP, VCH). Professional durch Stealth/nicht-toedlich; Violent durch unnoetiges Toeten von Cops/Zivilisten und Erschiessen am Boden liegender Gegner; Psycho durch regelmaessiges Toeten von Haustieren/Zivilisten/Polizei; Irredeemable darueber hinaus, permanent. Mission-Marker: Restrained (Arnold, Halifax, Felipe, Omar, Mattia/Giorgio-Waffe, Bush stoppen, VC Baby helfen) und Ruthless (Mattia schiessen, Yago verlassen laut OL). Punkte/Schwellen: nicht gefunden.",
+      "effects": "Focus-Buffs je Tier (VGP); Psycho verliert Surrender/Verhandeln; Violent+ = Tod auf der Bruecke bei Swim For It (KGE); Professional (beide) fuer bestes Ende; Trophaee Actions Speak Louder (500 Profil-Aktionen, PPT); Polizeiverhalten (PPT). Tiers 1-4 reversibel. Vorab-Berichte (Websuche-Snippet): 4 Tiers + Shattered.",
+      "sources": ["VGP", "VCH", "KGC", "OL", "GR", "PO", "PPT", "KGE"]
+    },
+    {
+      "name": "Family Savings (BuckMe)",
+      "howItChanges": "Einzahlungen aufs Family-Savings-Konto, nicht entnehmbar; Cartel-Heist-Cut zaehlt; nur dieses Konto zaehlt.",
+      "effects": "2 Mio USD: Bestes Ende / Lorena-Credits; 500k-1 Mio: Rocco-Ende; Abes Gebuehr 150.000 USD im Checking vor Protective Custody (KGE). Nach Abspann nachzahlen moeglich (KGE, VCH).",
+      "sources": ["OL", "VCH", "KGE", "GL", "PPE"]
+    },
+    {
+      "name": "Professional-Boni / Perfect Heist",
+      "howItChanges": "Missing Link (Monty voll verhoeren), Company Property (alle Kisten), Bricked Up (roter Beutel), VCIA Takedown (Omar ausser Gefecht). Cartel Heist: alle 10 grossen Stapel.",
+      "effects": "Company Property -> Sprengladungen -> Hidden Charges -> bis ca. 11 Min. Heist-Zeit (VGH). Perfect Heist: Nicole lebt, 150.000 USD; sonst 100.000 USD, Nicole stirbt scripted. Langzeitfolgen: nicht gefunden.",
+      "sources": ["KGC", "VGH", "TAB", "OL"]
+    },
+    {
+      "name": "Wanted Level / Cash (Mission-lokal)",
+      "howItChanges": "Afternoon Delight ablehnen und Steal the Scooter erwischt = Wanted; Welcome to Vice City Geld nehmen/ausgeben.",
+      "effects": "Nur innerhalb der Mission. Crew-/Loyalitaets-/Ruf-System: nicht gefunden.",
+      "sources": ["BB", "GR"]
+    }
+  ],
+  "decisions": [
+    {"mission":"Hey Arnold!","chapter":1,"options":[{"choice":"Arnold toeten","immediate":"keine Auszahlung","longTerm":"Hardened (BB/KGC/VCH) bzw. Violent (OL)"},{"choice":"Arnold verschonen","immediate":"Restrained","longTerm":"Arnold kann zurueckkehren; 10000 USD von Brian in Kap.4 (KGC/GR; VCH: Einzelquelle)"}],"sources":["KGC","BB","GR","OL","VCH"]},
+    {"mission":"Island Dreams","chapter":1,"options":[{"choice":"Hai harpunieren","immediate":"Dobbs lebt","longTerm":"nicht gefunden"},{"choice":"nichts tun","immediate":"Dobbs stirbt","longTerm":"nicht gefunden"}],"sources":["KGC"]},
+    {"mission":"Hausreparaturen / Vorbereitungen vor Coming Home","chapter":1,"options":[{"choice":"erledigen (Reparaturen, Groceries, Flowers, Necklace, Haircut, Kleidung)","immediate":"Herz je Aufgabe","longTerm":"Relationship +"},{"choice":"ignorieren","immediate":"Haus unfertig","longTerm":"Relationship -"},{"choice":"Wandfarbe Stormy Blue/Pastel Peach/Tropical Green","immediate":"kosmetisch","longTerm":"keine"}],"sources":["KGC","BB","OL"]},
+    {"mission":"Coming Home (Donnies Angebot)","chapter":1,"options":[{"choice":"annehmen","immediate":"Szene","longTerm":"R- (BB) / nur Szene (KGC)"},{"choice":"ablehnen","immediate":"-","longTerm":"R+ (BB)"}],"sources":["BB","KGC"]},
+    {"mission":"Down to Earth","chapter":1,"options":[{"choice":"Schmuggler ausschalten","immediate":"-","longTerm":"Professional"},{"choice":"toeten","immediate":"-","longTerm":"Violent"}],"sources":["KGC"]},
+    {"mission":"Day Release","chapter":1,"options":[{"choice":"Jetski zusammen / Haende halten (NINE1NINE, Balkon)","immediate":"Herz","longTerm":"Relationship +"},{"choice":"solo / ignorieren","immediate":"kein Gewinn","longTerm":"-"},{"choice":"Kleid, Mattias Hand/Drogen, Champagner","immediate":"kosmetisch","longTerm":"keine"}],"sources":["KGC","BB","OL"]},
+    {"mission":"Swamped","chapter":1,"options":[{"choice":"Brians Ruhestand erwaehnen","immediate":"Lucia unterstuetzend","longTerm":"Relationship +"},{"choice":"schweigen","immediate":"-","longTerm":"Streit in Recalibration, Relationship -"}],"sources":["KGC","OL","GR","BB"]},
+    {"mission":"Home Sweet Home","chapter":1,"options":[{"choice":"Andy unentdeckt kontaktieren","immediate":"-","longTerm":"Andys Jacke fuer Lucia"},{"choice":"allein fliehen","immediate":"-","longTerm":"keine Jacke"}],"sources":["KGC"]},
+    {"mission":"Girls' Trip","chapter":2,"options":[{"choice":"Kolts defusen (2x)","immediate":"kein Kampf","longTerm":"Lucia Professional (KGC)"},{"choice":"provozieren","immediate":"Faustkampf","longTerm":"-"}],"sources":["KGC","OL"]},
+    {"mission":"Afternoon Delight","chapter":2,"options":[{"choice":"Frankie helfen","immediate":"Jason tanzt, leiser Raub","longTerm":"kein Wanted"},{"choice":"ablehnen","immediate":"lauter Raub, 3 Sterne","longTerm":"-"}],"sources":["KGC","GR","BB","OL"]},
+    {"mission":"What's in the Bag?","chapter":2,"options":[{"choice":"Halskette geben / behalten","immediate":"-","longTerm":"wird bei Mietproblem Pfand, Rueckholung durch Schuldenzahlung"}],"sources":["KGC","GR","BB"]},
+    {"mission":"Dealer's Choice","chapter":3,"options":[{"choice":"Pure","immediate":"friedlich","longTerm":"-"},{"choice":"Cut + Half Price","immediate":"friedlich","longTerm":"-"},{"choice":"Cut + Full Price","immediate":"Schiesserei, Polizei","longTerm":"-"}],"sources":["KGC","GR","BB","OL"]},
+    {"mission":"Dubious Provenance","chapter":3,"options":[{"choice":"Statue geben","immediate":"Crowex-Uhr","longTerm":"Teile 2-3 offen"},{"choice":"ablehnen ohne Rueckruf","immediate":"-","longTerm":"Teile 2-3 + Uhr verpasst"},{"choice":"Halifax erschiessen","immediate":"-","longTerm":"Profil negativ"},{"choice":"Halifax verschonen","immediate":"Loot + 32 Hustler","longTerm":"Profil positiv"}],"sources":["KGC","GR","OL","VCH"]},
+    {"mission":"Meet the Heders","chapter":3,"options":[{"choice":"Surf and Turf","immediate":"-","longTerm":"Relationship +"}],"sources":["KGC"]},
+    {"mission":"Mami Knows Best","chapter":3,"options":[{"choice":"Lorena 5000 USD geben","immediate":"-","longTerm":"Relationship +"},{"choice":"M7-Haus zerstoeren","immediate":"-","longTerm":"Haus dauerhaft veraendert"}],"sources":["KGC"]},
+    {"mission":"Safe Word","chapter":3,"options":[{"choice":"Pool-Shooting ablehnen","immediate":"-","longTerm":"Relationship +"},{"choice":"teilnehmen","immediate":"Lucia lenkt ab","longTerm":"Relationship -"}],"sources":["KGC","GR","OL"]},
+    {"mission":"The Missing Link","chapter":3,"options":[{"choice":"Monty voll verhoeren","immediate":"-","longTerm":"Professional-Bonus, hilft Cartel Heist"},{"choice":"frueh toeten","immediate":"-","longTerm":"Info fehlt"}],"sources":["KGC","OL"]},
+    {"mission":"Company Property / Hidden Charges","chapter":3,"options":[{"choice":"alle Kisten schuetzen","immediate":"Professional-Bonus","longTerm":"3 Ladungen fuer Hidden Charges"},{"choice":"Hidden Charges mit Hilfe","immediate":"-","longTerm":"R+, mehr Tuerme, bis ca. 11 Min. Heist-Zeit"}],"sources":["KGC","VGH"]},
+    {"mission":"Bricked Up","chapter":3,"options":[{"choice":"roten Beutel nehmen","immediate":"3500 USD","longTerm":"Professional-Bonus"},{"choice":"Partner stehen lassen","immediate":"-","longTerm":"Relationship -"}],"sources":["KGC"]},
+    {"mission":"The Cartel Heist","chapter":3,"options":[{"choice":"alle 10 grossen Stapel (Perfect Heist)","immediate":"150000 USD, Nicole lebt","longTerm":"Auswirkung auf spaetere Missionen: nicht gefunden"},{"choice":"nicht alle (Emergency Escape)","immediate":"100000 USD, Nicole stirbt scripted","longTerm":"nicht gefunden"}],"sources":["VGH","KGC","GR","OL","TAB"]},
+    {"mission":"Bad Driver! (optional, vor Power Play)","chapter":4,"options":[{"choice":"Felipe toeten","immediate":"20000 USD von Andrea","longTerm":"Profil negativ (implizit)"},{"choice":"verschonen","immediate":"Collect Felipe's Gift, Impaler","longTerm":"Profil positiv"}],"sources":["KGC","GR","OL","VCH"]},
+    {"mission":"Making Gainz","chapter":4,"options":[{"choice":"Steroide","immediate":"-","longTerm":"Lucia Staerke 5/5"},{"choice":"ablehnen","immediate":"-","longTerm":"4/4"}],"sources":["KGC","GR","VCH"]},
+    {"mission":"Headliners","chapter":4,"options":[{"choice":"Bush weiterschlagen","immediate":"-","longTerm":"Violent"},{"choice":"stoppen","immediate":"-","longTerm":"Restrained"},{"choice":"im Club bleiben","immediate":"-","longTerm":"R+, K17 Pistole Chance"}],"sources":["KGC"]},
+    {"mission":"VCIA Takedown","chapter":4,"options":[{"choice":"Omar toeten","immediate":"keine Belohnung","longTerm":"Profil negativ"},{"choice":"Omar ausser Gefecht","immediate":"Professional-Bonus / Restrained","longTerm":"Auszahlung bleibt 250000 USD (PO)"},{"choice":"Wein: Overly Ripe Grapes / Old Term","immediate":"kein Verdacht / Manager misstrauisch","longTerm":"Nate rettet"}],"sources":["KGC","GR","PO"]},
+    {"mission":"Starting From Zero","chapter":4,"options":[{"choice":"zusammenbleiben (nur bei niedriger R)","immediate":"-","longTerm":"R+"},{"choice":"trennen","immediate":"-","longTerm":"Tower-Pfad, Bridge-Enden gesperrt"},{"choice":"Mattia/Giorgio mit leerer Waffe erschiessen","immediate":"Ruthless","longTerm":"Profil -"},{"choice":"nicht schiessen","immediate":"Restrained","longTerm":"Profil +"}],"sources":["KGC","OL","GR"]},
+    {"mission":"VC Baby","chapter":5,"options":[{"choice":"Mattia helfen","immediate":"ca. 9 min Fahrt","longTerm":"positives Profil (GR)"},{"choice":"ablehnen","immediate":"Beinbruch","longTerm":"Mattia ueberlebt"}],"sources":["KGC","GR","OL"]},
+    {"mission":"Vor Protective Custody","chapter":5,"options":[{"choice":"2 Mio in Family Savings einzahlen","immediate":"nicht entnehmbar","longTerm":"bestes Ende"},{"choice":"trennen (nur bei R 1-2/4)","immediate":"-","longTerm":"Tower-Enden"}],"sources":["OL","KGE","VCH"]},
+    {"mission":"Protective Custody","chapter":5,"options":[{"choice":"Mendez erschiessen","immediate":"Bridge-Pfad","longTerm":"gute Enden moeglich"},{"choice":"warten + Take Deal","immediate":"Penthouse/Swamp","longTerm":"Verrat, schlechte/schlechteste Enden"}],"sources":["GL","PPE","KGE","XPE","OL","VCH"]},
+    {"mission":"The End of the Road","chapter":5,"options":[{"choice":"Swim For It (+Exit)","immediate":"-","longTerm":"abhaengig von Profil, Beziehung, Savings"},{"choice":"No Surrender","immediate":"beide sterben","longTerm":"unabhaengig von Meter (KGE/KGC); Credits unterschiedlich (PPE)"}],"sources":["GL","PPE","KGE","KGC","GR","OL"]},
+    {"mission":"Tower (Split-Up-Pfad)","chapter":5,"options":[{"choice":"Stay Down","immediate":"Jason stirbt","longTerm":"Lucia lebt"},{"choice":"Defend Jason","immediate":"beide sterben","longTerm":"-"}],"sources":["GL","PPE","KGE","KGC"]}
+  ],
+  "endings": [
+    {"name":"Best: Everyone survives / Two Years Later","requirements":"Beide Professional, Hot Together 4/4, 2 Mio Family Savings, Mendez erschiessen, Swim For It, dann Exit","trophies":"Nur Abschluss-Gold 'You Gotta Know When to Get Off' (jedes Ende); keine endingspezifische Trophaee gefunden","sources":["GL","PPE","KGE","XPE","VCH"]},
+    {"name":"Jason Takes the Fall / Jason Imprisoned","requirements":"Hardened (PPE/GL) bzw. Professional/Hardened (KGE), 4/4, unter 2 Mio, Mendez erschiessen, Swim For It","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE","XPE"]},
+    {"name":"Failed Escape (Swim For It, Violent+/Exit verpasst)","requirements":"Psycho/Irredeemable (GL/PPE) bzw. Violent+ (KGE)","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE"]},
+    {"name":"No Surrender","requirements":"No Surrender waehlen; Meter egal (KGE) bzw. Together (GL/PPE), mit 2 Mio andere Credits","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE","PCG-teilweise"]},
+    {"name":"Jason Escapes with Rocco","requirements":"Getrennt, beide Professional, 500k bis 1 Mio Savings (GL/PPE) / mind. 500k (KGE)","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE"]},
+    {"name":"The Sacrifice / Stay Down","requirements":"Tower-Pfad, Stay Down","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE"]},
+    {"name":"Defend Jason","requirements":"Tower-Pfad, Defend Jason","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE"]},
+    {"name":"Mendez's Deal / Swamp / Buried in the Swamp","requirements":"Mendez nicht erschiessen, Take Deal","trophies":"Abschluss-Gold","sources":["GL","PPE","KGE","XPE","VCH"]},
+    {"name":"Anzahl/Replay","requirements":"Zahl uneinig: 8 (KGE), 9 (XPE), 12 gelistet/13+ (GL, PPE). Nach Abspann Rueckkehr vor Protective Custody (KGE, XPE-Hinweis, VCH) bzw. letzten zwei Missionen (PPE/GL); PNR = Bestaetigen von Protective Custody an Abes Tuer","trophies":"'You Gotta Know When to Get Off' (Gold, final mission) unmissbar (PPT, GW)","sources":["KGE","PPE","GL","PPT","GW"]}
+  ]
+}

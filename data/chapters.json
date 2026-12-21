@@ -1,0 +1,53 @@
+{
+ "chapters": [
+  {
+   "number": 0,
+   "name": "Prologue",
+   "pointOfNoReturn": null,
+   "note": "A single linear Lucia mission, no free roam, no collectibles (readdork, single source)."
+  },
+  {
+   "number": 1,
+   "name": "Just Like Paradise",
+   "pointOfNoReturn": "Tourist Trap"
+  },
+  {
+   "number": 2,
+   "name": "Paradise Lost",
+   "pointOfNoReturn": "Checking Out"
+  },
+  {
+   "number": 3,
+   "name": "Tits, Ass, Drug Money",
+   "pointOfNoReturn": "The Cartel Heist"
+  },
+  {
+   "number": 4,
+   "name": "Vice City, Baby",
+   "pointOfNoReturn": "Sunset"
+  },
+  {
+   "number": 5,
+   "name": "Top of the World, Ma",
+   "pointOfNoReturn": "Protective Custody"
+  }
+ ],
+ "regions": [
+  "Vice City",
+  "Leonida Keys",
+  "Grassrivers",
+  "Port Gellhorn",
+  "Ambrosia",
+  "Mount Kalaga"
+ ],
+ "counties": [
+  "Lummox",
+  "Leonard",
+  "Kelly",
+  "Vice-Dale",
+  "Mariana"
+ ],
+ "regionUnlocks": [],
+ "regionNote": "After \"Gone Fishing\" (Ch. 1) no area is locked by chapter per games.gg; the map is revealed by visiting. Single source.",
+ "characterNotes": "Jason-only: Bret's Target Decks, Tyrone's first lab (gtaboss). Lucia missions: Prologue, Down to Earth, Home Sweet Home, Ambulance Chaser etc. (keengamer). Meditations per character; shared spots count once per character; vault robberies benefit from partner. Other per-activity limits: not found."
+}

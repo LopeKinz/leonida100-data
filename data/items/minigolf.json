@@ -1,0 +1,60 @@
+{
+ "category": "minigolf",
+ "found": 5,
+ "notes": null,
+ "items": [
+  {
+   "id": "minigolf-king-gator-adventure-golf",
+   "title": "King Gator Adventure Golf",
+   "region": "Buckskin Swamp (PowerPyx: Vice-Dale County; other sources: Kelly County)",
+   "location": "Swamp theme",
+   "tip": "Par 42 (search summary, unverified). The brochure at the brochure stand updates the map",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+King+Gator+Adventure+Golf+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-golf-course-locations"
+   ]
+  },
+  {
+   "id": "minigolf-frontier-adventure-golf",
+   "title": "Frontier Adventure Golf",
+   "region": "Waning Sands, Leonard County",
+   "location": "Western theme, near Mount Hailes Country Club",
+   "tip": "Par 43 (unverified); both locations doable in one trip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Frontier+Adventure+Golf+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-golf-course-locations-and-mini-golf/"
+   ]
+  },
+  {
+   "id": "minigolf-dino-golf-challenge",
+   "title": "Dino Golf Challenge",
+   "region": "Frogswater, Kelly County",
+   "location": "abandoned",
+   "tip": "No challenges, but counts toward 100%",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Dino+Golf+Challenge+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-golf-course-locations-and-mini-golf/"
+   ]
+  },
+  {
+   "id": "minigolf-leaf-links-golf-challenge-normales-golf-zaehlt-n",
+   "title": "Leaf Links Golf Challenge (regular golf, does not count toward mini golf)",
+   "region": "Vice Beach",
+   "tip": "Not mini golf",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leaf+Links+Golf+Challenge+%28normales+Golf%2C+zaehlt+nicht+fuer+Minigolf%29+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-golf-course-locations"
+   ]
+  },
+  {
+   "id": "minigolf-mount-hailes-golf-challenge-normales-golf-zaehlt",
+   "title": "Mount Hailes Golf Challenge (regular golf, does not count toward mini golf)",
+   "region": "Leonard County, Waning Sands",
+   "tip": "Not mini golf",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mount+Hailes+Golf+Challenge+%28normales+Golf%2C+zaehlt+nicht+fuer+Minigolf%29+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-golf-course-locations"
+   ]
+  }
+ ]
+}

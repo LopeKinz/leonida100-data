@@ -1,0 +1,1845 @@
+{
+ "vehicles": {
+  "_meta": {
+   "stand": "2026-12-21",
+   "status": "Vollstaendige Liste der 277 Basismodelle NICHT gefunden. Nur Teillisten, siehe Quellen. Keine Liste ist als 1:1-Abgleich verifiziert."
+  },
+  "theclick_named_checklist": {
+   "source": "https://www.theclick.gg/?p=126375",
+   "note": "Seite selbst: 'working reference', nicht 1:1 verifiziert fuer die 277 Slots; 264 Namen vs 277 Slots, Klassen weichen in beide Richtungen ab; Namen z.T. ohne Hersteller.",
+   "stated_class_totals": {
+    "Coupes": 18,
+    "Muscle": 26,
+    "Sports": 13,
+    "Supercars": 9,
+    "Sedans": 29,
+    "SUVs": 23,
+    "Pickups": 17,
+    "Off-road": 8,
+    "Vans": 14,
+    "Bikes": 29,
+    "Watercraft": 28,
+    "Aircraft": 16,
+    "Service_and_utility": 47
+   },
+   "classes": {
+    "Coupes": [
+     "'85 Futo",
+     "'90 Elegy",
+     "'97 Penumbra FF",
+     "Akane",
+     "Apoc",
+     "Blista Compact",
+     "Cypher",
+     "FR36",
+     "Hustler",
+     "Paragon",
+     "Penumbra",
+     "Vectre",
+     "Windsor Drop",
+     "'90 Willard Lasso",
+     "'93 Dundreary Arcturus",
+     "Benefactor Schutzen"
+    ],
+    "Muscle": [
+     "'55 Stanier",
+     "'65 Buccaneer",
+     "'65 Chino",
+     "'65 Dominator",
+     "'68 Stallion",
+     "'70 Ganado",
+     "'72 Picador",
+     "'72 Tulip",
+     "'74 Vamos",
+     "'77 Manana",
+     "'77 Phoenix",
+     "'78 Tulip M-100",
+     "'82 Ruiner",
+     "Dominator",
+     "Dominator ASP",
+     "Dominator GT",
+     "Gauntlet Hellfire",
+     "Slamvan",
+     "Vigero ZX Convertible",
+     "Albany Hermes",
+     "Bravado Gauntlet Custom",
+     "Vapid Dominator GTX",
+     "'59 Albany Devanity",
+     "'55 Declasse Bobcat 500",
+     "'67 Declasse Yosemite",
+     "'64 Invetero Coquette",
+     "'72 Schyster Deviant",
+     "'67 Sirius Transgressor"
+    ],
+    "Sports": [
+     "'64 Mamba GT",
+     "'85 Sentinel",
+     "'88 Comet",
+     "8F Drafter",
+     "Banshee",
+     "Carbonizzare",
+     "Comet S2",
+     "Coquette",
+     "Coquette D10",
+     "Growler",
+     "Neon",
+     "Schafter V12",
+     "Sultan",
+     "Pfister Comet S2 Cabrio",
+     "Grotti Itali GTO",
+     "Grotti Bestia GTS",
+     "Ocelot Locust",
+     "Vysser Neo"
+    ],
+    "Supercars": [
+     "'95 Cheetah",
+     "'96 Infernus",
+     "Emerus",
+     "Furia",
+     "Itali RSX",
+     "Tempesta",
+     "Vitello",
+     "Zorrusso",
+     "Truffade Thrax"
+    ],
+    "Sedans": [
+     "'07 Buffalo",
+     "'71 Parkland",
+     "'85 Emperor",
+     "'92 Grouse",
+     "'95 Impaler SZ",
+     "'98 Feroci",
+     "Animus",
+     "Asterope GZ",
+     "Bogan",
+     "Chavos",
+     "Greta",
+     "Impaler",
+     "Intruder",
+     "Jugular",
+     "Lowline",
+     "PMP 700",
+     "Primo",
+     "Raiden",
+     "Schafter",
+     "Stanier",
+     "Stratum",
+     "Sugoi",
+     "Tailgater S",
+     "Transient",
+     "V-STR",
+     "Benefactor Schafter S",
+     "'19 Bravado Buffalo",
+     "'85 Schyster Woodland",
+     "'61 Sirius Sungrazer",
+     "Vapid Stanier G2"
+    ],
+    "SUVs": [
+     "'82 Crawler",
+     "'95 Hellion",
+     "Aleutian",
+     "Allander",
+     "Astron",
+     "Baller",
+     "Baller ST-D",
+     "Dorado",
+     "Dubsta",
+     "Granger",
+     "Granger 3600LX",
+     "Jubilee",
+     "Kamacho",
+     "Landstalker XL",
+     "Mesa",
+     "Montagne",
+     "Rebla GTS",
+     "Toros",
+     "XLS",
+     "Vapid Montagne XL",
+     "Albany Cavalcade XL",
+     "Bravado Gresley XT",
+     "Canis Seminole Frontier",
+     "Lampadati Novak",
+     "Karin Vivanite"
+    ],
+    "Pickups": [
+     "'70 Reclaimer",
+     "'81 Walton",
+     "'84 Bobcat XL",
+     "'86 Rancher",
+     "Bison",
+     "Bison 900",
+     "Caracara 4x4",
+     "Contender",
+     "Reclaimer",
+     "Riata",
+     "Sandking XL",
+     "Sandking XT",
+     "Yosemite 1500",
+     "Bravado Bison 1800",
+     "Bravado Bison 3800",
+     "Vapid Montagne Pickup"
+    ],
+    "Off-road": [
+     "'67 Dominator Buggy",
+     "'73 Injection",
+     "'77 Bandito",
+     "Blast",
+     "Outlaw",
+     "Rebel",
+     "Wastelander",
+     "Bravado Swamp Blaster",
+     "Vapid Marshall",
+     "Vapid Liberator"
+    ],
+    "Vans": [
+     "'74 Youga",
+     "'78 Journey",
+     "'79 Youga XL",
+     "'83 Moocher",
+     "'98 Burrito",
+     "Boxville",
+     "Rumpo",
+     "Shifter",
+     "Sojourn",
+     "Speedo",
+     "Youga Classic"
+    ],
+    "Bikes": [
+     "'72 Enduro",
+     "Alvino V1",
+     "Aphid",
+     "Avarus",
+     "Boomazoom",
+     "Carbon RS",
+     "Cruiser",
+     "Double-T",
+     "Fan-E",
+     "Lombike",
+     "Manchez",
+     "Nightblade",
+     "Nimbe",
+     "Ragno",
+     "Sanchez",
+     "Scorcher",
+     "SFB 1000",
+     "Sovereign",
+     "Street Blazer",
+     "Verus",
+     "Zombie Bobber",
+     "Tuff BMX",
+     "Principe Esskey",
+     "Western Cliffhanger",
+     "Del Perro Erode",
+     "Principe Lectro",
+     "Ubermacht FCR 1000",
+     "Pegassi Bati 801"
+    ],
+    "Watercraft": [
+     "Airboat 09",
+     "Clarion",
+     "Dinghy",
+     "Kayak",
+     "Marquis",
+     "S23 CCS",
+     "Seashark",
+     "Speeder",
+     "Squalo",
+     "Tao",
+     "Seashark Azure",
+     "Seashark Hydroblast",
+     "Seashark Sedna",
+     "Calder CB69",
+     "Calder Shasa",
+     "Calder Torlan",
+     "Calder Yakuruna",
+     "Dingus Como",
+     "Dingus Nepa",
+     "Hulls Flatdeck",
+     "Hulls Sea Enchantress",
+     "Rugger Fortune",
+     "Rugger Hemming",
+     "Lure Predator L20S",
+     "Lure Predator L208"
+    ],
+    "Aircraft": [
+     "Buzzard",
+     "Dodo",
+     "Duster",
+     "Mallard",
+     "Mammatus",
+     "Maverick",
+     "Nimbus",
+     "Sea Sparrow",
+     "Shamal",
+     "SuperVolito",
+     "Swift",
+     "Hauners P-996 Lazer",
+     "Botticher 015A",
+     "Lapwing 300-H",
+     "Lapwing Streamer 216-C",
+     "Buckingham Volatus",
+     "Blimp",
+     "Bottcher 020",
+     "Decker Crake"
+    ],
+    "Service_and_utility": [
+     "'80 Yankee",
+     "'81 Phantom Custom",
+     "Airtug",
+     "Ambulance",
+     "B3000 Excavator",
+     "Biff",
+     "Brigade",
+     "Caddy",
+     "D7700",
+     "Dashound",
+     "Furrow TC 2350",
+     "Guardian TX2",
+     "Hauler",
+     "Iota",
+     "MB2-10",
+     "Mule",
+     "Packer",
+     "Police Riot",
+     "Pumper",
+     "Rental Bus",
+     "Rhino Tank",
+     "Rubble",
+     "Taxi",
+     "Hauners APC",
+     "Mammoth Patriot",
+     "MTL Dump",
+     "Brute Stockade",
+     "Brute Airport Bus",
+     "JoBuilt Flatbed"
+    ]
+   },
+   "names_total": 264
+  },
+  "timesaver_gg_list": {
+   "source": "https://timesaver.gg/tools/gta-6/cars",
+   "note": "139 Modelle, Seite sagt 277 Basismodelle gesamt; einige 'verifying'/'Class not listed'.",
+   "names": [
+    "Progen Emerus",
+    "Pegassi Vitello",
+    "Bravado Gauntlet Hellfire",
+    "Piccia Furia",
+    "Pfister Comet S2",
+    "Pegassi Tempesta",
+    "Grandforma Zorrusso",
+    "Grotti Itali RSX",
+    "'96 Pegassi Infernus",
+    "Nagasaki SFB 1000",
+    "Pfister Neon",
+    "Albany V-STR",
+    "Invetero Coquette D10",
+    "'64 Declasse Mamba GT",
+    "Principe Alvino V1",
+    "Nagasaki Carbon RS",
+    "'95 Grotti Cheetah",
+    "Ocelot Jugular",
+    "Grotti Carbonizzare",
+    "Ascot Paragon",
+    "'88 Pfister Comet",
+    "Invetero Coquette",
+    "Benefactor Shafter V12",
+    "Bravado Banshee",
+    "Buckingham Windsor Drop",
+    "Pegassi Toros",
+    "'19 Bravado Buffalo",
+    "'50 Albany Hermes",
+    "Buckingham Jubilee",
+    "Gallivanter Baller ST-D",
+    "Obey 8F Drafter",
+    "Pfister Astron",
+    "'07 Bravado Buffalo",
+    "'65 Vapid Dominator",
+    "'97 Maibatsu Penumbra FF",
+    "Gallivanter Baller",
+    "'67 Vapid Dominator Buggy",
+    "Emperor Sultan",
+    "Ubermacht Apoc",
+    "'70 Vapid Ganado",
+    "'85 Ubermacht Sentinel",
+    "'93 Dundreary Arcturus",
+    "Benefactor Dubsta",
+    "Ubermacht Rebla GTS",
+    "'20 Declasse Impaler",
+    "Obey Animus",
+    "'67 Transgressor",
+    "'85 Dinka Blista",
+    "Karin Contender",
+    "Vapid Stanier G2",
+    "'59 Albany Devanity",
+    "'74 Declasse Vamos",
+    "Karin Asterope GZ",
+    "Vapid Riata",
+    "Western Nightblade",
+    "Western Zombie Bobber",
+    "'85 Karin Futo",
+    "Declasse Akane",
+    "Declasse Yosemite 1500",
+    "Vapid Aleutian",
+    "'84 Declasse Bobcat XL",
+    "'80 Declasse Impaler",
+    "'95 Bravado Bison 900",
+    "Vapid Reclaimer",
+    "'55 Vapid Stanier",
+    "'72 Dinka Enduro",
+    "Maibatsu Manchez",
+    "Maibatsu Sanchez",
+    "Vapid Montagne XL",
+    "'61 Sirius Sungrazer",
+    "'77 BF Bandito",
+    "Karin Allander",
+    "'98 Declasse Burrito",
+    "Mer-Can Outlaw",
+    "'32 Vapid Hustler",
+    "'56 Vapid Slamvan",
+    "'95 Annis Hellion",
+    "'55 Declasse Bobcat 500",
+    "Interstate Ambulance",
+    "'82 Canis Crawler",
+    "'78 Osprey Journey",
+    "'97 Interstate Benson",
+    "Brute Police Riot",
+    "'81 Jobuilt Phantom Custom",
+    "Whiffler Dashound",
+    "Maibatsu Boomazoom",
+    "'72 Declasse Picador",
+    "'72 Deviant",
+    "'77 Imponte Phoenix",
+    "'79 Bravado Youga XL",
+    "'81 Declasse Walton",
+    "'84 Karin Rebel",
+    "Airboat 09",
+    "Airgator Airboat 09",
+    "Albany Cavalcade XL",
+    "B3000 Excavator",
+    "Bombora S23 CCS",
+    "Bottcher Buzzard",
+    "Bottcher Duster",
+    "Bravado Bison",
+    "Bravado Bison 1800",
+    "Bravado Bison 3800",
+    "Bravado Bogan",
+    "Bravado Dorado",
+    "Brimstone Golfer",
+    "Brute Boxville",
+    "Buckingham Maverick",
+    "Calder CB69",
+    "Calder Torlan",
+    "Canis Kamacho",
+    "Clarion",
+    "Crest Kayak",
+    "Dingus Como",
+    "Dinka Chavos XS",
+    "Hauners APC",
+    "Hauners P-996 Lazer",
+    "Hauners Rhino Tank",
+    "HVY Airtug",
+    "HVY Bulldozer",
+    "Inflatable Flamingo",
+    "Lapwing Mallard",
+    "LCC Avarus",
+    "Mammoth Dodo",
+    "Mer-Can Blast",
+    "MTL Pumper",
+    "Nagasaki Sea Sparrow",
+    "Pfister Growler",
+    "Reynolds Kit Car",
+    "Seashark Azure",
+    "Shitzu Squalo",
+    "Speeder 700 GT",
+    "Truffade Thrax",
+    "Tuff BMX",
+    "Ubermacht Cypher",
+    "Vapid Caracara 4x4",
+    "Vapid Stanier G2 Taxi",
+    "Venturas Blvd Elegy",
+    "Walter Cruiser",
+    "Whiffler Bus"
+   ]
+  },
+  "games_gg_list": {
+   "source": "https://games.gg/grand-theft-auto-vi/guides/gta-6-vehicles-list/",
+   "note": "~160 Namen von 277; Gruppen 157 Autos, 29 Bikes, 28 Wasser, 16 Luft, 47 Service; 557 Eintraege = 277 Basis + 280 Standout. Namen nur in der Quelle (nicht dupliziert, siehe .md)."
+  }
+ },
+ "weapons": {
+  "_meta": {
+   "stand": "2026-12-21",
+   "source": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "note": "Quelle nennt 196 Eintraege (66 Standard, 130 Unique); hier uebernommen: 66 Standard + 129 Unique = 195 Zeilen (Abrufwerkzeug meldete selbst 193, Zaehlabweichung ungeklaert, 1 Variante fehlt ggf.). Schreibweise BZI Vatra / Hauners H-AT laut KeenGamer. 'N/A' = Quelle nennt keinen Fundort. Wortlaut vom Abrufwerkzeug uebernommen, teils gekuerzt (CPD Moreland 850 abgeschnitten)."
+  },
+  "standard": [
+   {
+    "name": "Scorpio Nipper .38",
+    "type": "Pistol",
+    "price": "$550",
+    "how_to_get": "Purchase from Ammu-Nation with Standard or Expanded inventory.",
+    "standard": true
+   },
+   {
+    "name": "Girardi ES9",
+    "type": "Pistol",
+    "price": "$700",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Klose K17",
+    "type": "Pistol",
+    "price": "$975",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Duke 1922",
+    "type": "Pistol",
+    "price": "$1,050",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Girardi ES18",
+    "type": "Pistol",
+    "price": "$1,550",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Klose K17 MCD",
+    "type": "Pistol",
+    "price": "$1,700",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Schlamm DRX",
+    "type": "Pistol",
+    "price": "$2,100",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Fairview Kalinga .50",
+    "type": "Pistol",
+    "price": "$3,100",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Wortham WCR1",
+    "type": "Revolver",
+    "price": "$600",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional gun store inventory.",
+    "standard": true
+   },
+   {
+    "name": "Hawk & Little .38",
+    "type": "Revolver",
+    "price": "$1,075",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Duke Mustang .357",
+    "type": "Revolver",
+    "price": "$1,800",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Scorpio Akulus",
+    "type": "Revolver",
+    "price": "$3,000",
+    "how_to_get": "Purchase from an Expanded or Hunting Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Hawk & Little Morgan",
+    "type": "Revolver",
+    "price": "N/A",
+    "how_to_get": "Personalized versions are available from Ammu-Nation for Ultimate Edition owners.",
+    "standard": true
+   },
+   {
+    "name": "Wortham W-10",
+    "type": "SMG",
+    "price": "$825",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Zhang Wu Type 9",
+    "type": "SMG",
+    "price": "$1,100",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "BZI Vatra",
+    "type": "SMG",
+    "price": "$1,200",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Deever Tech DSG",
+    "type": "SMG",
+    "price": "$1,350",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Schlamm DW-9",
+    "type": "SMG",
+    "price": "$1,750",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Vom Feuer VF5",
+    "type": "SMG",
+    "price": "$2,325",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Vom Feuer VF5C",
+    "type": "SMG",
+    "price": "$2,600",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "ADB PD-90",
+    "type": "SMG",
+    "price": "$3,350",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Fortune & Son Moreland 850",
+    "type": "Shotgun",
+    "price": "$700",
+    "how_to_get": "Purchase from Ammu-Nation. Available at a discount during Gear Up in Chapter 1.",
+    "standard": true
+   },
+   {
+    "name": "Fortune & Son Gorse 425",
+    "type": "Shotgun",
+    "price": "$850",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Shrewsbury Drifter",
+    "type": "Shotgun",
+    "price": "$1,150",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Shrewsbury Hobo",
+    "type": "Shotgun",
+    "price": "$1,325",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Mason & Keen Longshot",
+    "type": "Shotgun",
+    "price": "$1,425",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Mason & Keen Shortstraw",
+    "type": "Shotgun",
+    "price": "$1,625",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Girardi AZ1200",
+    "type": "Shotgun",
+    "price": "$2,300",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Girardi Verro",
+    "type": "Shotgun",
+    "price": "$2,700",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Girardi Super400",
+    "type": "Shotgun",
+    "price": "$2,825",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Kozlov KVGA-12",
+    "type": "Shotgun",
+    "price": "$3,650",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Goodwin Comshot 12",
+    "type": "Shotgun",
+    "price": "$3,825",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Kozlov KZ-59",
+    "type": "Assault rifle",
+    "price": "$1,250",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Duke 556",
+    "type": "Assault rifle",
+    "price": "$1,450",
+    "how_to_get": "Purchase from Ammu-Nation, including Chuck's Tackle & Shot.",
+    "standard": true
+   },
+   {
+    "name": "Kozlov Hind",
+    "type": "Assault rifle",
+    "price": "$1,700",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Hillinger Heathen",
+    "type": "Assault rifle",
+    "price": "$2,450",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "ADB FRA",
+    "type": "Assault rifle",
+    "price": "$2,900",
+    "how_to_get": "Purchase from Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Vom Feuer VF-G1",
+    "type": "Assault rifle",
+    "price": "$3,700",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Hawk & Little Mediator",
+    "type": "Tactical rifle",
+    "price": "$900",
+    "how_to_get": "Purchase from Ammu-Nation. Available at a discount during Gear Up in Chapter 1.",
+    "standard": true
+   },
+   {
+    "name": "Wortham W-14",
+    "type": "Tactical rifle",
+    "price": "$1,400",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Hillinger M306",
+    "type": "Tactical rifle",
+    "price": "$2,375",
+    "how_to_get": "Purchase from an Expanded or Hunting Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Hillinger M306 TMR",
+    "type": "Tactical rifle",
+    "price": "$2,550",
+    "how_to_get": "Earn gold medals in the shooting range challenges to unlock it for purchase.",
+    "standard": true
+   },
+   {
+    "name": "Wortham W-22",
+    "type": "Small game rifle",
+    "price": "N/A",
+    "how_to_get": "Progress through Bret Vogel's hunting activities as Jason.",
+    "standard": true
+   },
+   {
+    "name": "Fortune & Son Laird 350",
+    "type": "Sniper",
+    "price": "$950",
+    "how_to_get": "Purchase from Ammu-Nation, including hunting gun stores.",
+    "standard": true
+   },
+   {
+    "name": "Shrewsbury SM-69",
+    "type": "Sniper",
+    "price": "$1,850",
+    "how_to_get": "Purchase from an Expanded or Hunting Ammu-Nation after unlocking additional inventory.",
+    "standard": true
+   },
+   {
+    "name": "Shrewsbury SMS-01",
+    "type": "Sniper",
+    "price": "$2,150",
+    "how_to_get": "Complete Bret Vogel's ninth hunting quest to unlock it for purchase.",
+    "standard": true
+   },
+   {
+    "name": "Fairview FF-SR",
+    "type": "Sniper",
+    "price": "$2,950",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Fairview FF-50",
+    "type": "Sniper",
+    "price": "$3,975",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "ADB M350",
+    "type": "Machine gun",
+    "price": "$10,000",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Goodwin LMG 6",
+    "type": "Machine gun",
+    "price": "$15,250",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Hillinger Boomer",
+    "type": "Launcher",
+    "price": "$12,000",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Deever Tech GLR40",
+    "type": "Launcher",
+    "price": "$15,500",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation or collect it from the garage at Sunrise Motel in Tequesta.",
+    "standard": true
+   },
+   {
+    "name": "Hauners H-AT",
+    "type": "Launcher",
+    "price": "$16,000",
+    "how_to_get": "Purchase from an Expanded Ammu-Nation or find an unowned copy inside the underground armory near Griffin Shooting Range in Balsero.",
+    "standard": true
+   },
+   {
+    "name": "Baseball Bat",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "Find one leaning against the railing of a wooden beachfront deck in Key Lento.",
+    "standard": true
+   },
+   {
+    "name": "Brass Knuckles",
+    "type": "Melee",
+    "price": "$95",
+    "how_to_get": "Purchase from Ammu-Nation for $95.",
+    "standard": true
+   },
+   {
+    "name": "Hammer",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "Collect from world weapon pickups, including tool storage areas.",
+    "standard": true
+   },
+   {
+    "name": "Golf Club",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "Find one underneath a porch with a golf practice area in Key Lento.",
+    "standard": true
+   },
+   {
+    "name": "Knife",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "Purchase available knife types from Ammu-Nation or collect them during exploration.",
+    "standard": true
+   },
+   {
+    "name": "Heavy-Duty Blade",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": true
+   },
+   {
+    "name": "Wrench",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "Available as a world weapon pickup in Key Lento.",
+    "standard": true
+   },
+   {
+    "name": "Pool Cue",
+    "type": "Melee",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": true
+   },
+   {
+    "name": "Switchblade",
+    "type": "Melee",
+    "price": "$290",
+    "how_to_get": "Purchase from Ammu-Nation for $290.",
+    "standard": true
+   },
+   {
+    "name": "Flash Grenade",
+    "type": "Explosive",
+    "price": "N/A",
+    "how_to_get": "Check Ammu-Nation's explosive inventory.",
+    "standard": true
+   },
+   {
+    "name": "Frag Grenade",
+    "type": "Explosive",
+    "price": "$140",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   },
+   {
+    "name": "Molotov",
+    "type": "Explosive",
+    "price": "N/A",
+    "how_to_get": "Check Ammu-Nation's explosive inventory.",
+    "standard": true
+   },
+   {
+    "name": "Sticky Bomb",
+    "type": "Explosive",
+    "price": "$185",
+    "how_to_get": "Purchase from Ammu-Nation.",
+    "standard": true
+   }
+  ],
+  "unique_variants": [
+   {
+    "name": "Assassin Nipper .38",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Complete the spy boat puzzle and search the floor hatch of the wrecked boat in southeastern Permit Keys.",
+    "standard": false
+   },
+   {
+    "name": "Low Point Nipper .38",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Search the rooftop of the payday loan store in Little Cuba, near the air-conditioning units.",
+    "standard": false
+   },
+   {
+    "name": "Mahi Nipper .38",
+    "type": "Unique pistol",
+    "price": "$1,160",
+    "how_to_get": "Purchase from Chuck's Tackle & Shot in Key Lento after Gear Up.",
+    "standard": false
+   },
+   {
+    "name": "Turnt Nipper .38",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Find the crashed paratrike hanging from a tree at the northern end of Bobcat Bight.",
+    "standard": false
+   },
+   {
+    "name": "Zodiac Nipper .38",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Loot the Ocean Beach Lab Illegal Operation.",
+    "standard": false
+   },
+   {
+    "name": "Duval Signature ES9",
+    "type": "Unique pistol",
+    "price": "Ultimate Edition",
+    "how_to_get": "Retrieve from a weapon locker as Jason.",
+    "standard": false
+   },
+   {
+    "name": "Quarter Mile ES9",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Loot Chatfield Storage & Logistics on Waxman Island.",
+    "standard": false
+   },
+   {
+    "name": "Sand Storm ES9",
+    "type": "Unique pistol",
+    "price": "$1,470",
+    "how_to_get": "Purchase from Big Shots in Hamlet.",
+    "standard": false
+   },
+   {
+    "name": "The Guardian ES18",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Loot the Saber Shipping Yard Illegal Operation in Little Cuba.",
+    "standard": false
+   },
+   {
+    "name": "Caminos Signature K17",
+    "type": "Unique pistol",
+    "price": "Ultimate Edition",
+    "how_to_get": "Retrieve from a weapon locker as Lucia.",
+    "standard": false
+   },
+   {
+    "name": "DWNPLY's K17",
+    "type": "Unique pistol",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "EJ's K17",
+    "type": "Unique pistol",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "PTT Youngin$ K17",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Loot the Kamar Devon Community Center Illegal Operation in Southside.",
+    "standard": false
+   },
+   {
+    "name": "San4San K17",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Loot Sound4Sound Studio in Stockyard.",
+    "standard": false
+   },
+   {
+    "name": "Nite Raptor K17",
+    "type": "Unique pistol",
+    "price": "$2,050",
+    "how_to_get": "Purchase from Black Eagle in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Dumpster K17 MCD",
+    "type": "Unique pistol",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Stoner K17 MCD",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "On the nightstand inside Room 115 of Big Day Motel, north of Ambrosia.",
+    "standard": false
+   },
+   {
+    "name": "The Patriarch DRX",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Underwater beside a submerged car in southwestern Kalaga Reservoir.",
+    "standard": false
+   },
+   {
+    "name": "Rogue Alpha DRX",
+    "type": "Unique pistol",
+    "price": "$4,410",
+    "how_to_get": "Purchase from Quickscope in Downtown Vice City.",
+    "standard": false
+   },
+   {
+    "name": "Brainwasher 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Complete the Brainwashing Program inside the hidden bunker in North Mariana County.",
+    "standard": false
+   },
+   {
+    "name": "Brian's 1922",
+    "type": "Unique pistol",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Deadringer 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "On the floor of a mobile home along the southern bank of the Moreau River.",
+    "standard": false
+   },
+   {
+    "name": "Money Bag 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "On the couch inside the same Moreau River mobile home containing the Deadringer.",
+    "standard": false
+   },
+   {
+    "name": "Martha's 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Search the abandoned Outlaw's Cabin in Moreau.",
+    "standard": false
+   },
+   {
+    "name": "Monty's 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Collect from the photo room during The Missing Link in Chapter 3.",
+    "standard": false
+   },
+   {
+    "name": "Raul's 1922",
+    "type": "Unique pistol",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Russo's 1922",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Inside the safe in President Russo's bunker on Sharktooth Island.",
+    "standard": false
+   },
+   {
+    "name": "The Silver 1922",
+    "type": "Unique pistol",
+    "price": "$2,210",
+    "how_to_get": "Purchase from Big Shots in Hamlet.",
+    "standard": false
+   },
+   {
+    "name": "Black Eagle Import Kalinga .50",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Inside the office safe at the Black Eagle warehouse in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Convict Kalinga .50",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Search the collapsed underground passage beneath a barn north of Leonida State Prison.",
+    "standard": false
+   },
+   {
+    "name": "Gil's Kalinga .50",
+    "type": "Unique pistol",
+    "price": "Free",
+    "how_to_get": "Open the practice safe during Safe Word in Chapter 3.",
+    "standard": false
+   },
+   {
+    "name": "Iron & Oak WCR-1",
+    "type": "Unique revolver",
+    "price": "$1,260",
+    "how_to_get": "Purchase from Iron & Oak in Stockyard.",
+    "standard": false
+   },
+   {
+    "name": "Cargo H&L .38",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Inside a yellow Scoop shipping container at Port Vice City.",
+    "standard": false
+   },
+   {
+    "name": "Donnie's H&L .38",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Search the trunk of Donnie's car during Don Gone in Chapter 1.",
+    "standard": false
+   },
+   {
+    "name": "Lyle's H&L .38",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Inside the trunk of a car parked in an abandoned barn in Bonanza.",
+    "standard": false
+   },
+   {
+    "name": "Ride Free H&L .38",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Loot the Biker Hideout along the southern shore of Lake Leonida.",
+    "standard": false
+   },
+   {
+    "name": "Jack Sheepe H&L .38",
+    "type": "Unique revolver",
+    "price": "$2,260",
+    "how_to_get": "Purchase from Biff's Gun Supply in Ambrosia. Requires the Ultimate Edition.",
+    "standard": false
+   },
+   {
+    "name": "Couch Potato Mustang .357",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Lower the couch hanging from a tree outside the trailer on Tanglewood Lane, Port Gellhorn, then sit on it.",
+    "standard": false
+   },
+   {
+    "name": "Honky Tonk Mustang .357",
+    "type": "Unique revolver",
+    "price": "$3,780",
+    "how_to_get": "Purchase from Phil's Ammu-Nation in Southside.",
+    "standard": false
+   },
+   {
+    "name": "Kingfishers Akulus",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Search the Sunrise RV Park Illegal Operation north of Cottonmouth Lake.",
+    "standard": false
+   },
+   {
+    "name": "Swamp Bait Akulus",
+    "type": "Unique revolver",
+    "price": "Free",
+    "how_to_get": "Inside a damaged waterfront cabin in the marsh southwest of Hamlet.",
+    "standard": false
+   },
+   {
+    "name": "Bae-Luxe's W-10",
+    "type": "Unique SMG",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Chromium W-10",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot the La Perle Trap House Illegal Operation.",
+    "standard": false
+   },
+   {
+    "name": "Little Friend W-10",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Inside the bloodstained second-floor room at Sunlite Motel on Shore Drive, Ocean Beach.",
+    "standard": false
+   },
+   {
+    "name": "Roxy's W-10",
+    "type": "Unique SMG",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Tyrone's W-10",
+    "type": "Unique SMG",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Moneymaker W-10",
+    "type": "Unique SMG",
+    "price": "$1,557",
+    "how_to_get": "Purchase from Tequesta Guns & Ammo.",
+    "standard": false
+   },
+   {
+    "name": "Marabunta Grande Type 9",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot the Weed Grow Illegal Operation northeast of Lake Tallaloko.",
+    "standard": false
+   },
+   {
+    "name": "Neon Sunset Type 9",
+    "type": "Unique SMG",
+    "price": "$2,310",
+    "how_to_get": "Purchase from Vice City Firearms in Salton.",
+    "standard": false
+   },
+   {
+    "name": "Conspiracist Type 9",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Inside the underground armory beneath a mobile home near Griffin Shooting Range in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Eris Fresh DSG",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot the Illegal Goods Store in Southside. Requires Ultimate Edition content.",
+    "standard": false
+   },
+   {
+    "name": "Pocketblast DSG",
+    "type": "Unique SMG",
+    "price": "N/A",
+    "how_to_get": "Purchase from Griffin Shooting Range.",
+    "standard": false
+   },
+   {
+    "name": "Chronic Vatra",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot the Industrial Weed Grow Illegal Operation in North Mariana County.",
+    "standard": false
+   },
+   {
+    "name": "Double Cross Vatra",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "On the seabed west of Bobcat Key.",
+    "standard": false
+   },
+   {
+    "name": "Kolt & Associates Vatra",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot the June Warehouse Illegal Operation in Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Spangled Vatra",
+    "type": "Unique SMG",
+    "price": "$2,520",
+    "how_to_get": "Purchase from Jackson Firearms in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Furry DW-9",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Associated with the furry random encounter on Mirimar Drive in Crosstown.",
+    "standard": false
+   },
+   {
+    "name": "Dazzler DW-9",
+    "type": "Unique SMG",
+    "price": "$3,680",
+    "how_to_get": "Purchase from Iron & Oak in Stockyard.",
+    "standard": false
+   },
+   {
+    "name": "Crabshack VF5",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Inside the boathouse at the abandoned research outpost in Pelican Valley.",
+    "standard": false
+   },
+   {
+    "name": "Guardia Brothers VF5",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Loot Saber Shipping Facility in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Midlife Crisis VF5",
+    "type": "Unique SMG",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Scrapper VF5C",
+    "type": "Unique SMG",
+    "price": "Free",
+    "how_to_get": "Search the upper floor of La Cascara Motel in Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Gutterball Moreland 850",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Inside a weapon case at Kingpin Bowling in Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Watcher Pro Moreland 850",
+    "type": "Unique shotgun",
+    "price": "$1,470",
+    "how_to_get": "Purchase from Tactical Outlet Guns in Belville.",
+    "standard": false
+   },
+   {
+    "name": "CPD Moreland 850",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "During the By Invitation Only secret encounter in Capri, collect it from the open trunk of a police car (page text truncated in fetch).",
+    "standard": false
+   },
+   {
+    "name": "San4San Gorse 425",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Loot the Parlor Apartments Illegal Operation in Rockridge.",
+    "standard": false
+   },
+   {
+    "name": "Smuggler Gorse 425",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Beside a wrecked smuggler's boat on a small island in the Permit Keys.",
+    "standard": false
+   },
+   {
+    "name": "Basher Gorse 425",
+    "type": "Unique shotgun",
+    "price": "$1,790",
+    "how_to_get": "Purchase from Pawn & Gun in Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Dirty Drifter",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Inside the trunk of a blue car caught in a mudslide beside the coastal road in Bonanza.",
+    "standard": false
+   },
+   {
+    "name": "Darknite Drifter",
+    "type": "Unique shotgun",
+    "price": "$2,420",
+    "how_to_get": "Purchase from Gellhorn Outfitters in Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Marabunta Grande Hobo",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Inside the warehouse behind Hamlet Pawn.",
+    "standard": false
+   },
+   {
+    "name": "Backdoor Hobo",
+    "type": "Unique shotgun",
+    "price": "$2,502",
+    "how_to_get": "Purchase from Zenon's Pawn Shop in La Perle.",
+    "standard": false
+   },
+   {
+    "name": "Final Chapter Shortstraw",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Loot the Hog Stars Garage Illegal Operation in Ambrosia.",
+    "standard": false
+   },
+   {
+    "name": "Woodhatch Longshot",
+    "type": "Unique shotgun",
+    "price": "$2,990",
+    "how_to_get": "Purchase from Woodhatch in Capri.",
+    "standard": false
+   },
+   {
+    "name": "Nitepower AZ1200",
+    "type": "Unique shotgun",
+    "price": "$4,830",
+    "how_to_get": "Purchase from Black Eagle in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Throttler Verro",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Loot the Farm Fix Meth Lab in Belville.",
+    "standard": false
+   },
+   {
+    "name": "Hostile Super400",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Loot the Mill Station Radar Base in Grassrivers.",
+    "standard": false
+   },
+   {
+    "name": "Bruiser Super400",
+    "type": "Unique shotgun",
+    "price": "$5,930",
+    "how_to_get": "Purchase from Vice City Gun & Pawn in Rockridge.",
+    "standard": false
+   },
+   {
+    "name": "Final Chapter KVGA-12",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Loot the Irons Building Supply Illegal Operation in Ambrosia.",
+    "standard": false
+   },
+   {
+    "name": "Hellspawn Comshot 12",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Defeat Satan during the Circles of Hell encounter and collect the shotgun beside the wooden throne.",
+    "standard": false
+   },
+   {
+    "name": "Unpacked Comshot 12",
+    "type": "Unique shotgun",
+    "price": "Free",
+    "how_to_get": "Behind the upstairs bathroom door inside a house on the northwestern coast of Key Lento.",
+    "standard": false
+   },
+   {
+    "name": "Clunker 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Inside a weapon case at Brooks Boatworks in northern Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Cockroach Xtreme 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Behind a stack of toilet paper inside the garage at Sunrise Motel in Tequesta.",
+    "standard": false
+   },
+   {
+    "name": "Cold War 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Inside the underground bunker in Big Pine, North Mariana County.",
+    "standard": false
+   },
+   {
+    "name": "GRX 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot the Leonida Carrier Warehouse in Balsero.",
+    "standard": false
+   },
+   {
+    "name": "Kolt & Associates 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Inside a weapon case near a safe at the Kolt & Associates Stash House in northern Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Raul's CQB 556",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Obtained during Raul's story mission involving his yacht.",
+    "standard": false
+   },
+   {
+    "name": "Raul's Heist 556",
+    "type": "Unique assault rifle",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Star Spangled 556",
+    "type": "Unique assault rifle",
+    "price": "$3,050",
+    "how_to_get": "Purchase from Phil's Ammu-Nation in Southside.",
+    "standard": false
+   },
+   {
+    "name": "Kingpin Heathen",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Search the room containing two safes at Vespucci Mansion on Vespucci Island.",
+    "standard": false
+   },
+   {
+    "name": "Vice City Heathen",
+    "type": "Unique assault rifle",
+    "price": "$5,150",
+    "how_to_get": "Purchase from Prestige Firearms in Ocean Beach.",
+    "standard": false
+   },
+   {
+    "name": "La Polilla Negra VF-G1",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot the La Polilla Negra Watson Bay Safehouse.",
+    "standard": false
+   },
+   {
+    "name": "Drug Mule KZ-59",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Underneath a sunken speedboat off the northern coast of the Riquezas Keys.",
+    "standard": false
+   },
+   {
+    "name": "La Polilla Negra KZ-59",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot Palmer Fishing Warehouse near Watson Bay.",
+    "standard": false
+   },
+   {
+    "name": "Marabunta Grande KZ-59",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot Nova Auto Junkyard in Hamlet.",
+    "standard": false
+   },
+   {
+    "name": "Nightmare KZ-59",
+    "type": "Unique assault rifle",
+    "price": "N/A",
+    "how_to_get": "Purchase from Rodgers Ranch & Shooting Range near Port Gellhorn.",
+    "standard": false
+   },
+   {
+    "name": "Pete's KZ-59",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Collect from the table inside the red-door room at Sundown Private Airfield during Pete's questline.",
+    "standard": false
+   },
+   {
+    "name": "San4San KZ-59",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot Janjak's Garage in La Perle.",
+    "standard": false
+   },
+   {
+    "name": "Little Cuba Hind",
+    "type": "Unique assault rifle",
+    "price": "$3,570",
+    "how_to_get": "Purchase from Martez Empenos in Little Cuba.",
+    "standard": false
+   },
+   {
+    "name": "Guardia Brothers FRA",
+    "type": "Unique assault rifle",
+    "price": "Free",
+    "how_to_get": "Loot Casa Guardia in Little Cuba.",
+    "standard": false
+   },
+   {
+    "name": "Kingfishers W-22",
+    "type": "Unique small game rifle",
+    "price": "Free",
+    "how_to_get": "Inside a weapon case on the kitchen counter at the Fishing Shacks Illegal Operation in Wetman Bay.",
+    "standard": false
+   },
+   {
+    "name": "Redneck W-22",
+    "type": "Unique small game rifle",
+    "price": "Free",
+    "how_to_get": "Inside an abandoned yellow railway carriage beside the river in Moreau.",
+    "standard": false
+   },
+   {
+    "name": "Mossy Mediator",
+    "type": "Unique tactical rifle",
+    "price": "$1,890",
+    "how_to_get": "Purchase from Barrage Gun Supply in Southwind.",
+    "standard": false
+   },
+   {
+    "name": "Copperheads W-14",
+    "type": "Unique tactical rifle",
+    "price": "Free",
+    "how_to_get": "Inside a shipping container containing sporting equipment in Millport.",
+    "standard": false
+   },
+   {
+    "name": "Black Eagle Import M306 TMR",
+    "type": "Unique tactical rifle",
+    "price": "Free",
+    "how_to_get": "Search the caged storage area inside the Black Eagle warehouse in Balsero as Lucia.",
+    "standard": false
+   },
+   {
+    "name": "Shack Attack W-14",
+    "type": "Unique tactical rifle",
+    "price": "N/A",
+    "how_to_get": "Purchase from Richardson Hunting Supplies.",
+    "standard": false
+   },
+   {
+    "name": "Hunter's Laird 350",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Complete the roadside hunting accident encounter in Grassrivers near Hamlet.",
+    "standard": false
+   },
+   {
+    "name": "Kingfishers Laird 350",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Loot the Manatee Motel Illegal Operation in Gullet Marsh.",
+    "standard": false
+   },
+   {
+    "name": "Mister Mangrove Laird 350",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Obtained during Help Kirk Find Mr. Mangrove as Lucia in Chapter 2.",
+    "standard": false
+   },
+   {
+    "name": "Twin's Laird 350",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Underneath a hunting platform in the woods east of Kalaga Reservoir.",
+    "standard": false
+   },
+   {
+    "name": "Fincredible Laird 350",
+    "type": "Unique sniper",
+    "price": "$2,000",
+    "how_to_get": "Purchase from Guns Aplenty! in Watson Bay.",
+    "standard": false
+   },
+   {
+    "name": "Cruel Huntsman's SM-69",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "On the wooden walkway outside the abandoned hunting cabin in Pelican Valley.",
+    "standard": false
+   },
+   {
+    "name": "Killtelligence SM-69",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Given by Bret Vogel when you begin his hunting questline in Chapter 2.",
+    "standard": false
+   },
+   {
+    "name": "Firebreak SM-69",
+    "type": "Unique sniper",
+    "price": "$3,890",
+    "how_to_get": "Purchase from Rusty Willis Jr. Hunting Supplies in Lummox County.",
+    "standard": false
+   },
+   {
+    "name": "FIB SM-69",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "On a skyscraper rooftop between two hospitals in Washington Beach, after the associated mission.",
+    "standard": false
+   },
+   {
+    "name": "Gun Nut SMS-01",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Inside a weapon case on the kitchen counter of a beach house southeast of The Wonder Whale in Key Lento.",
+    "standard": false
+   },
+   {
+    "name": "IAA SMS-01",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "On the rooftop of Aichi Condominiums on Northside Avenue, Washington Beach, after the associated mission.",
+    "standard": false
+   },
+   {
+    "name": "Internal Affairs FF-SR",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "On the helipad rooftop of a skyscraper on Northside Avenue, Washington Beach, after the associated encounter.",
+    "standard": false
+   },
+   {
+    "name": "Island Poacher FF-50",
+    "type": "Unique sniper",
+    "price": "Free",
+    "how_to_get": "Survive the hunting encounter on Hyde Island and collect the hunter's rifle.",
+    "standard": false
+   },
+   {
+    "name": "Francisco's LMG 6",
+    "type": "Unique machine gun",
+    "price": "Free",
+    "how_to_get": "Collect during the VCIA Takedown mission at Vice City International Airport.",
+    "standard": false
+   },
+   {
+    "name": "Mercenary LMG 6",
+    "type": "Unique machine gun",
+    "price": "Free",
+    "how_to_get": "Inside a yellow Scoop shipping container in the northern section of the Port Vice City cargo yard.",
+    "standard": false
+   },
+   {
+    "name": "Bae-Luxe's Bat",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Obtained during the Cooties mission in Chapter 3.",
+    "standard": false
+   },
+   {
+    "name": "Buntosaurus Bat",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Inside one of the batting cages at Dino Golf in Frogswater.",
+    "standard": false
+   },
+   {
+    "name": "Candy Suxxx Bat",
+    "type": "Unique melee",
+    "price": "N/A",
+    "how_to_get": "N/A",
+    "standard": false
+   },
+   {
+    "name": "Cursed Knife",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Complete the Ghost Ship Easter egg associated with St. Lucia Lighthouse on Little Hardin Island.",
+    "standard": false
+   },
+   {
+    "name": "Explorer's Knife",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Inside the flooded underground Emerald River caves, accessed through Selkie Hole.",
+    "standard": false
+   },
+   {
+    "name": "Shark Knife",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Inside an underwater ravine north of the Saint Attaway Islands, near a sunken shark cage.",
+    "standard": false
+   },
+   {
+    "name": "Soldier's Combat Knife",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Inside the partially submerged tank between Bobcat Bight and Bobcat Key.",
+    "standard": false
+   },
+   {
+    "name": "Tallaloko Knife",
+    "type": "Unique melee",
+    "price": "Free",
+    "how_to_get": "Inside the locked upstairs room of Evergreen Cabin on the western side of Lake Tallaloko.",
+    "standard": false
+   }
+  ]
+ }
+}

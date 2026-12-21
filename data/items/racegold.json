@@ -1,0 +1,150 @@
+{
+ "category": "racegold",
+ "found": 13,
+ "notes": null,
+ "items": [
+  {
+   "id": "racegold-ambrosia-raceway-trial",
+   "title": "Ambrosia Raceway Trial",
+   "region": "Race Challenge",
+   "location": "Ambrosia Raceway (Kelly County)",
+   "tip": "Fast motorcycle (Nagasaki SFB 1000) or tuned sports car; an untuned SFB 1000 manages 11-12 s. 1 lap; gold under 15 s",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Raceway+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-hamlet-bmx-stunt-run",
+   "title": "Hamlet BMX Stunt Run",
+   "region": "Race Challenge",
+   "location": "Hamlet (Vice-Dale County)",
+   "tip": "Vehicle not named (BMX). Pink rings give time; ramps/hills back and forth for airtime; gold 3,000 airtime points before time runs out",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet+BMX+Stunt+Run+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-boone-speedway-trial",
+   "title": "Boone Speedway Trial",
+   "region": "Race Challenge",
+   "location": "Boone Speedway (Hamlet)",
+   "tip": "Offroad buggy in front of the speedway or your own tuned offroad vehicle. 1 lap; 2nd lap easier thanks to carried-over speed; gold time not given, parked buggies suffice",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-gellhorn-raceway-trial",
+   "title": "Gellhorn Raceway Trial",
+   "region": "Race Challenge",
+   "location": "Gellhorn Raceway (Port Gellhorn)",
+   "tip": "Fully tuned superbike/supercar, e.g. maxed Nagasaki SFB 1000 with boost. Gold 3:15 (3:10 with a perfect run); gta.wiki: one of the hardest, skippable",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn+Raceway+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-gellhorn-dragway-trial",
+   "title": "Gellhorn Dragway Trial",
+   "region": "Race Challenge",
+   "location": "Gellhorn Dragway",
+   "tip": "Tuned Nagasaki SFB 1000 with 'Racing Build - Elite' kit + boost (mod shop in southern Vice City). Drag race; gold 12 s",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn+Dragway+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-kalaga-cycling-trial",
+   "title": "Kalaga Cycling Trial",
+   "region": "Race Challenge",
+   "location": "Kalaga / Mount Kalaga (near the summit)",
+   "tip": "Bicycle at the start point. Accelerate fully downhill, hold R2/RT + tap X/A quickly; on a mistake 'Restart Trial'; gold time not found",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+Cycling+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-air-time-stunt-run",
+   "title": "Mud Club Air Time Stunt Run",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "Fully tuned Maibatsu Sanchez + boost (Dirt Merchants, Port Gellhorn). Full flips off the big middle ramp, 4 jumps (2 per side); gold 1,600 points in 30 s",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Air+Time+Stunt+Run+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-drag-trial",
+   "title": "Mud Club Drag Trial",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "As above (Sanchez + boost). Drag race, full nitro charge, dry middle lane (sides have water); gold time not given (~7.5 s achieved)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Drag+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-hill-climb-trial",
+   "title": "Mud Club Hill Climb Trial",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "As above. Drive up with nitro; gold: summit in 20 s",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Hill+Climb+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-dirt-track-trial",
+   "title": "Mud Club Dirt Track Trial",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "As above. Finish the mud track; gold 2:45",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Dirt+Track+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-oval-trial",
+   "title": "Mud Club Oval Trial",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "As above. 1 lap; gold 20 s",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Oval+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-mud-club-swamp-run-trial",
+   "title": "Mud Club Swamp Run Trial",
+   "region": "Race Challenge",
+   "location": "Thrillbilly Mud Club",
+   "tip": "On foot (no vehicle). Foot race; gold = 1st place; stay close to the leader and bump him, look behind you",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club+Swamp+Run+Trial+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  },
+  {
+   "id": "racegold-waning-sands-motocross-stunt-run",
+   "title": "Waning Sands Motocross Stunt Run",
+   "region": "Race Challenge",
+   "location": "Waning Sands (Leonard County)",
+   "tip": "Fully tuned Maibatsu Sanchez (available at the start). Points from airtime, drifts, ramps; pink rings for time; full flip +400; gold 3,000 points",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands+Motocross+Stunt+Run+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ]
+  }
+ ]
+}

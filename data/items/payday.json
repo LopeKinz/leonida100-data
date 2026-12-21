@@ -1,0 +1,98 @@
+{
+ "category": "payday",
+ "found": 7,
+ "notes": "All 7 fully confirmed (powerpyx + finalboss). Progress: Map > Robberies > Payday Loans, light green = done. Trophy 'A Long Road'. Yasmani requires 2 Payday robberies before his van tips.",
+ "items": [
+  {
+   "id": "payday-quick-buck-hamlet",
+   "title": "Quick Buck - Hamlet",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$5-15k; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Quick+Buck+-+Hamlet+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-payline-loans-247",
+   "title": "Payline Loans 247",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$5-15k; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Payline+Loans+247+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-payday-loans-store-southside",
+   "title": "Payday Loans Store - Southside",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$5-15k; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Payday+Loans+Store+-+Southside+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-payday-loans-store-little-cuba",
+   "title": "Payday Loans Store - Little Cuba",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$15-25k, highest yield; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Payday+Loans+Store+-+Little+Cuba+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-payday-loans-store-rockridge",
+   "title": "Payday Loans Store - Rockridge",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$5-15k; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Payday+Loans+Store+-+Rockridge+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-quick-buck-la-perle",
+   "title": "Quick Buck - La Perle",
+   "region": "Vice-Dale County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$5-15k; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Quick+Buck+-+La+Perle+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  },
+  {
+   "id": "payday-cash-flow",
+   "title": "Cash Flow",
+   "region": "Kelly County",
+   "chapter": 3,
+   "trigger": "From Chapter 3 after 'Credit Check'; locations appear automatically as a green hand on the map. Threaten the teller, take the counter cash, loot the back-room safe, flee. Dye Pack Jammer for fencing. Character not specified.",
+   "tip": "$2-10k, only store in Kelly County; loot counter + back-room safe.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cash+Flow+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/"
+   ]
+  }
+ ]
+}

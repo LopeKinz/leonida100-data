@@ -1,0 +1,75 @@
+{
+"_note": "Only data read on the cited pages. null = not found. Most guides give no unlock chapter for most categories. Chapter counts conflict (see chapters.conflict).",
+"prologue": {
+  "exists": true,
+  "text": "Prologue = Lucia mission (mission 1 of 91, listed under Chapter 1 by keengamer; gtaboss lists it as its own row 'Lucia only'). Whether free roam/collectibles exist during it: not found. games.gg implies free roam only after Gone Fishing (Jason, Chapter 1).",
+  "sources": ["https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/","https://www.gtaboss.gg/gta-6/100-percent-completion-checklist","https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-map-unlock-how-to-reveal-full-map/"]
+},
+"categories": {
+"story":{"unlockChapter":0,"unlockNote":"Ab Prolog (Lucia)","trigger":"Hauptmissionen; 100%-Menue (Progress > Stats > 100% Completion) erscheint erst nach Story-Ende","beforeContinuing":"Story zaehlt 50 % (gtaboss)","sources":["https://www.gtaboss.gg/gta-6/100-percent-completion-checklist","https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"optional":{"unlockChapter":null,"unlockNote":"Verteilt ab Kapitel 1-2 (Shirley, Kyle, Billy, Bret, Yago, Shayna); siehe missables","trigger":"Meist Anruf/Marker; einzelne optionale Missionen verschwinden","beforeContinuing":"Zeitbegrenzte vor Kapitelende, Rest nach Abspann","sources":["https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/","https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"gangops":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":null,"beforeContinuing":"Operationen respawnen wenn man Wertgegenstand zurueckliess, Wartezeit lang","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"bankjobs":{"unlockChapter":3,"unlockNote":"Kapitel 3, 'Credit Check' (Meet Raul's Crew); powerpyx: Yasmani-Questline Kap. 3 (skippable)","trigger":"Nach Credit Check bei Raul's Crew","beforeContinuing":"Erst ab Kapitel 3","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"]},
+"payday":{"unlockChapter":3,"unlockNote":"Kapitel 3, Credit Check","trigger":"Nach Credit Check","beforeContinuing":"Erst ab Kapitel 3","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"smash":{"unlockChapter":null,"unlockNote":"nicht gefunden (Billy-Missionen 'Twist Wrist, Smash, Grab' ab Kap. 2 laut keengamer, kein Beleg fuer Freischaltung)","trigger":null,"beforeContinuing":"Nur Schaufenster zerschlagen reicht evtl. nicht","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+"stickups":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Jeder Laden einmal; Wiederholung zaehlt nicht","beforeContinuing":"Nebenbei","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"fence-narc":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Drogen aus Gang Operations und Cocaine Flamingos verkaufen","beforeContinuing":"Laeuft nebenbei","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"fence-jewel":{"unlockChapter":3,"unlockNote":"Kapitel 3, Yasmani's Jewelry Jobs","trigger":"Juwelier-Ueberfaelle nach Yasmani-Quest","beforeContinuing":"Erst ab Kapitel 3","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"fence-bills":{"unlockChapter":3,"unlockNote":"Markierte Scheine aus Banken/Payday (Kap. 3, abgeleitet)","trigger":"Banken/Payday ausrauben, hehlen","beforeContinuing":"Nach Freischaltung","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"vaults":{"unlockChapter":4,"unlockNote":"Kapitel 4, optionale Mission 'That's Where The Money Is...'","trigger":"Mission abschliessen; Tresorraub = 4 Sterne; Partner mitbringen hilft","beforeContinuing":"Ab Kap. 4, kann nach Abspann","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+"fence-veh":{"unlockChapter":2,"unlockNote":"Kapitel 2, 'Take A Vehicle to Moses'; Kap. 3 bringt Standard-Tracker-Fahrzeuge","trigger":"Fahrzeuge zu Moses liefern; Randys Wunschliste zahlt mehr; Moses verlangt sechs in fester Reihenfolge (gtaboss)","beforeContinuing":"Ab Kap. 2 nebenbei","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"]},
+"kenton":{"unlockChapter":1,"unlockNote":"Nach 'Island Dreams' in Kapitel 1; waehrend Story zeitweise nicht verfuegbar","trigger":"Kenton-Questline; naechste Quest erscheint erst nach Wartezeit (powerpyx)","beforeContinuing":"Frueh starten, kehrt spaeter zurueck","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"]},
+"cards":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Nur komplette Sets zaehlen","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"waink-loc":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Wahrzeichen/Skulpturen zu Fuss scannen","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"underwater":{"unlockChapter":1,"unlockNote":"Kapitel 1, Kentons Tauchgaenge","trigger":"Entspricht den 7 Kenton-Sets","beforeContinuing":"Mit Kenton","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"mags":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"27 Lesestuecke + 7 Book Swaps","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"meditation":{"unlockChapter":1,"unlockNote":"Balkon-Meditation (Jasons Haus laut games.gg/gtaboss; Lucia nach 'Down to Earth' laut keengamer) nur bis Ende Kap. 1; Ascent erst wenn alle anderen fertig","trigger":"Pro Charakter; Spots fuer beide zaehlen je einmal","beforeContinuing":"Balkon VOR Ende Kapitel 1","sources":["https://www.gtaboss.gg/gta-6/100-percent-completion-checklist","https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+"flamingos":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Koerper treffen; Deko-Flamingos haben gelb-schwarze Schnaebel","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"playlists":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Poster scannen","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"styles":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Magazine/Uhren mit WAiNK scannen","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"races":{"unlockChapter":3,"unlockNote":"'Join a Street Race' (Yago Quest 1) Kap. 3; Unique Races allgemein nicht gefunden","trigger":null,"beforeContinuing":"Race Against Yago zeitkritisch","sources":["https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+"racegold":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Eigener Medaillenzaehler","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"shooting":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"$5 Waiver Pass beim Verkaeufer jedes Schiessstands","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"]},
+"videogames":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Heim-TV/Arcade; Starten genuegt","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"pool":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Gegner besiegen","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"minigolf":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Nur Minigolf, normaler Golfplatz zaehlt nicht","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"hoops":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Kartenfilter fuer entdeckte Plaetze","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"drones":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Top Fun, 14 Orte x 3 Trials","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"stunts":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"130 Stunt Jumps, 202 Under the Bridges, 40 Knife Flights, 25 Base Jumps","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"challenges":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Viele laufen ueber andere Aktivitaeten","beforeContinuing":"Langsamste zuletzt","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"bret":{"unlockChapter":2,"unlockNote":"Kapitel 2, nach 'Coffee Break'; nur Jason; 'Veteran Hunted' (Bret) ab Kap. 2","trigger":"Bret schreibt Jason nach Coffee Break; als Jason spielen","beforeContinuing":"Nur als Jason","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.gtaboss.gg/gta-6/100-percent-completion-checklist","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+"vehicles":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Basismodelle scannen; Standout-Fahrzeuge zaehlen nicht","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"weapons":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Ammu-Nation (Expanded = groesseres Sortiment)","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]},
+"animals":{"unlockChapter":null,"unlockNote":"nicht gefunden","trigger":"Mit Fernglas studieren, Toeten nicht noetig","beforeContinuing":null,"sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]}
+},
+"missables":[
+{"title":"Shirley's errands (Get Shirley's Rum, Steal the Scooter)","chapter":1,"ifMissed":"Missable side tasks; games.gg says 100% stays achievable","trigger":"Nur in Kapitel 1; Ausloeser nicht gefunden","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+{"title":"Balcony meditation (Jason's House per games.gg/gtaboss; Lucia balcony after 'Down to Earth' per keengamer; possibly trophy Positive Mental Attitude)","chapter":1,"ifMissed":"gtaboss: 'can be missed for good'. 100% needs 15 of 18 meditations (games.gg), so probably not blocking 100% but may block a trophy","trigger":"Balkon vor Ende Kap. 1 aufsuchen","sources":["https://www.gtaboss.gg/gta-6/100-percent-completion-checklist","https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/","https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+{"title":"Race Against Yago","chapter":3,"ifMissed":"time-sensitive/missable; effect on 100% not stated","trigger":"Folgt auf 'Join a Street Race' (Yago-Quest)","sources":["https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/","https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"]},
+{"title":"This Is a Free Call From... (Shayna)","chapter":4,"ifMissed":"missable; effect not stated","trigger":"nicht gefunden","sources":["https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"]},
+{"title":"Some optional missions disappear","chapter":null,"ifMissed":"games.gg: 100% remains achievable","trigger":"-","sources":["https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"]}
+],
+"chapters":{
+"count":5,
+"conflict":"keengamer + powerpyx: Prologue + 5 chapters (keengamer 91 missions; game8 title says 94; a search summary mentioned 87-93, unverified). games.gg lists only Chapters 1-4, gtaboss Prologue + 1-3 (likely partial). 5 is most common.",
+"list":[
+{"n":1,"name":"Just Like Paradise","missions":22,"note":"keengamer counts Prologue (Lucia) as mission 1"},
+{"n":2,"name":"Paradise Lost","missions":11},
+{"n":3,"name":"Tits Ass Drug Money","missions":26},
+{"n":4,"name":"Vice City, Baby","missions":25},
+{"n":5,"name":"Top of the World, Ma","missions":7}
+],
+"sources":["https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/","https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"]
+},
+"regionUnlocks":[
+{"region":"all of Leonida","chapter":1,"note":"games.gg: after Gone Fishing no region locked by chapter; map starts blank/fogged, reveal by visiting. Only Mile Zero Air Station (Leonida Keys) gives a high wanted level. Single source.","sources":["https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-map-unlock-how-to-reveal-full-map/"]}
+],
+"characterNotes":"Jason-only: Bret's Target Decks, Tyrone's first lab (gtaboss). Lucia missions: Prologue, Down to Earth, Home Sweet Home, Ambulance Chaser etc. (keengamer). Meditations per character; shared spots count once per character; vault robberies benefit from partner. Other per-activity limits: not found.",
+"regions":{
+"confirmed":["Vice City","Leonida Keys","Grassrivers","Port Gellhorn","Ambrosia","Mount Kalaga"],
+"wrong":["Vice Beach (not found as a region; Ocean Beach is a Vice City district)"],
+"allKnown":["Counties: Lummox, Leonard, Kelly, Vice-Dale, Mariana","Southwind","Pelican Valley","Key Lento","Waning Sands","Catalan Bay","Catalan Key","Dalton Island","Gloriana Key","Tequesta Retreat","Lake Leonida","Watson Bay","Gambit Bay","Washington Beach","Mount Kalaga National Park (in Lummox County)","Draper Island","Capri","Vice City districts: Ocean Beach, Little Cuba, Tisha-Wocka, VC Port"],
+"note":"Ambrosia is a region within Leonard County.",
+"sources":["https://rockstarreport.com/features/gta-6-map-locations-confirmed-leaked-rumoured-leonida","https://www.pcgamer.com/games/grand-theft-auto/gta6-map"]
+}
+}

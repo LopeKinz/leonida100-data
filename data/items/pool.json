@@ -1,0 +1,89 @@
+{
+ "category": "pool",
+ "found": 8,
+ "notes": null,
+ "items": [
+  {
+   "id": "pool-the-rusty-anchor",
+   "title": "The Rusty Anchor",
+   "region": "Mariana County > Key Lento",
+   "location": "Same table as in the Chapter 1 mission 'Coming Home' (Jason vs. Mattia)",
+   "tip": "Opponent is not always present: come back later or reload the game",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+The+Rusty+Anchor+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-skeeter-s",
+   "title": "Skeeter's",
+   "region": "Vice-Dale County > Hamlet",
+   "location": "South edge of Hamlet, table on the south side of the building",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Skeeter%27s+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-zotico-s",
+   "title": "Zotico's",
+   "region": "Vice City > Balsero (PowerPyx: 'Baslero')",
+   "location": "West edge of Balsero, table on the east side of the bar",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zotico%27s+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-the-thirsty-wolf",
+   "title": "The Thirsty Wolf",
+   "region": "Leonard County > Belville",
+   "location": "Northwest edge of Belville, table on the north side",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+The+Thirsty+Wolf+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-jacob-s-tavern",
+   "title": "Jacob's Tavern",
+   "region": "Lummox County > Milport (Millport)",
+   "location": "East side of Milport next to Pay 'n' Spray, table on the north side",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Jacob%27s+Tavern+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-delights-cabaret",
+   "title": "Delights Cabaret",
+   "region": "Kelly County > Port Gellhorn",
+   "location": "Table in the middle of the building",
+   "tip": "If not defeated by the end of Chapter 2: can be done later after it reopens (games.gg: missable in Ch. 2, can be made up later)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Delights+Cabaret+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-kowaachobee-cafe-bar",
+   "title": "Kowaachobee Cafe & Bar",
+   "region": "Kelly County > Buckskin Swamp",
+   "location": "Right on the highway through Buckskin Swamp, table on the west side",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kowaachobee+Cafe+%26+Bar+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-pool-opponent-locations"
+   ]
+  },
+  {
+   "id": "pool-solo-tische-kein-gegner",
+   "title": "Solo tables (no opponent)",
+   "location": "Isla Tropical, Tiki Touchdown, Riquezas Keys, The White Clam, Dalton Island, Tisha-Wocka Flea Market, Grand Majestic, Sands of Time, Sumerian Hotel, Pegassi Residences",
+   "tip": "Do not count toward 100%; useful for challenges (Triple Bank, 8-Ball Break)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Solo-Tische+%28kein+Gegner%29+location",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/"
+   ]
+  }
+ ]
+}

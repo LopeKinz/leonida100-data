@@ -1,0 +1,1237 @@
+{
+ "underwater": {
+  "expected": 33,
+  "found": 33,
+  "items": [
+   {
+    "title": "Burg Facility 1",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Westlich der Mile Zero Air Station, unter gelber Oberflaechenplattform",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Burg Facility 2",
+    "region": "Leonard County",
+    "chapter": null,
+    "tip": "Oestlich von Little Hardin Island, unter gelber Plattform",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Burg Facility 3",
+    "region": "Kelly County",
+    "chapter": null,
+    "tip": "Westlich vor der Kueste (Wild Hog Point), unter gelber Plattform",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Burg Facility 4",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Noerdlich der Mile Zero Air Station, unter gelber Plattform",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Burg Facility 5",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento, gelbe Plattform an der Oberflaeche",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Nuestra Señora De Las Ética Laxa",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Kenton-Wrack suedlich von Key Lento (Leonida Straits)",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Nuestra Señora De La Noche",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Kenton-Wrack suedlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Nuestra Señora Del Ocio",
+    "region": "Mariana County",
+    "chapter": "1",
+    "tip": "Kenton-Wrack oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams). Nuestra Señora Del Ocio schaltet sich in Kapitel 1 (Island Dreams) frei.",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Nuestra Señora Lujuriosa",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Kenton-Wrack suedlich von Key Lento, nahe Urca De Cinco Torres",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Urca De Cinco Torres",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Kenton-Wrack vor der Kueste von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Urca De Santa Sierra",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Kenton-Wrack oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Aquatic Bones",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Tiefes offenes Wasser nahe Bobcat Key, ca. 20 m tief",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Bobcat Key Carcass",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Nordwestlich von Watson Bay, suedlich der Landebahn von Bobcat Key",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Capri Sound Carcass",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Zwischen Capri und Belpoint, flach (ca. 5 m)",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Leonida Bay Carcass",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedwestlich von Watson Bay, ca. 10 m tief",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Coral Farm",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedlich der Mile Zero Air Station, oestlich des Wrecked Galleon",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Kraken Sculpture",
+    "region": "Vice-Dale County",
+    "chapter": null,
+    "tip": "Weit draussen suedlich von Gloriana Key nahe Kartenrand",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Selfie Circle",
+    "region": "Kelly County",
+    "chapter": null,
+    "tip": "Vor Vice Beach/Ocean Drive: Ring aus versunkenen Statuen",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Trolley Car Reefs",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedoestlich der Leonida Bay",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Underwater Hotel",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich draussen, nahe Riff suedlich der Trolley Car Reefs",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Downed Private Jet",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedwestlich der Mile Zero Air Station",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Freighter Wreck",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Old Shipwreck",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedoestlich von Key Lento, nahe Kenton-Wracks",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sailboat Wreck",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich vom noerdlichen Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Submerged Fishing Boat",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sunken Fighter Plane",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Nordoestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sunken Fishing Vessel",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Suedlich von Key Lento zwischen den Kenton-Wracks",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sunken Helicopter",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento nahe Freighter Wreck",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sunken Passenger Jet",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Tiefes Wasser suedoestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Sunken Yacht",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Wrecked Galleon",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Ganz im Sueden, suedlich der Mile Zero Air Station",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Wrecked Sailing Ship",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Oestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   },
+   {
+    "title": "Wrecked Submarine",
+    "region": "Mariana County",
+    "chapter": null,
+    "tip": "Tiefes Wasser suedoestlich von Key Lento",
+    "trigger": "Per Boot zur Position fahren und abtauchen; Taucherausruestung empfohlen (liegt auf manchen Booten). Tauchen ab Kapitel 1 (Island Dreams).",
+    "source": "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide ; https://www.powerpyx.com/?p=380060"
+   }
+  ],
+  "notes": "Namen: gfinityesports (Hinweise) + PowerPyx (Counties). Regionen widersprechen sich: Gfinity nennt z.B. Burg 2 'Eastern Leonida', Burg 3 'Wild Hog Point', Selfie Circle 'Vice-Dale'; PowerPyx nennt Burg 2=Leonard, Burg 3/Selfie=Kelly, Kraken=Vice-Dale, Rest Mariana. Region hier = PowerPyx. Nur Del Ocio hat Kapitel (1, Island Dreams) laut Gfinity. Allgemein: Boot + Tauchen, Scuba-Ausruestung empfohlen; Fortschritt Menue > Collections > Exploration > Points of Interest > Underwater Discoveries. Metalldetektor (ab Kap. 1) ist fuer Dublonen, nicht Discoveries. Kenton-Schatzsets zaehlen nicht zu den 33 (Suchsnippet). Wie eine Discovery registriert wird: nicht beschrieben."
+ },
+ "shooting": {
+  "expected": 42,
+  "found": 42,
+  "items": [
+   {
+    "title": "3-Point Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 30 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 30 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "3-Point Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 30 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 30 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "3-Point Range - Advanced",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 40 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 40 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hook Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 25 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 25 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hook Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 35 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 35 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hook Range - Advanced",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 35 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 35 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Loop Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 35 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 35 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Loop Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 40 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 40 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Loop Range - Advanced",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold: 45 s (Zeitlimit-Parcours, Pistole/Schrotflinte/Gewehr).",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Gold: in 45 s schaffen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Maze Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 30 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch 3-Point Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 30 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Maze Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 35 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch 3-Point Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 35 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Maze Range - Master",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 40 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch 3-Point Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 40 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Compound Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 60 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Maze Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 60 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Compound Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 45 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Maze Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 45 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Compound Range - Master",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 55 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Maze Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 55 s; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Villa Range - Beginner",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 50 s uebrig.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Compound Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 50 s uebrig; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Villa Range - Intermediate",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 50 s uebrig.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Compound Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 50 s uebrig; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Villa Range - Master",
+    "region": "Griffin Shooting Range (Balsero, NW von Vice City, nahe Black Eagle Ammu-Nation)",
+    "chapter": null,
+    "tip": "Gold-Ziel laut KeenGamer (Stufennamen dort abweichend): 50 s uebrig.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Wird durch Compound Range freigeschaltet. Gold-Ziel (Reihenfolge der 3 Stufen): 50 s uebrig; Stufennamen weichen zwischen Quellen ab.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Market Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: <=3 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: <=3 s. Schaltet Cops & Robbers Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Market Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: <=8 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: <=8 s. Schaltet Cops & Robbers Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Market Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: <=12 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: <=12 s. Schaltet Cops & Robbers Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Market Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: <=15 s.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: <=15 s. Schaltet Cops & Robbers Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Zombie Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: SMG. Gold: 6000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: SMG. Gold: 6000 Punkte. Schaltet Alien Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Zombie Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Shotgun. Gold: 6000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Shotgun. Gold: 6000 Punkte. Schaltet Alien Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Zombie Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Assault Rifle. Gold: 8000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Assault Rifle. Gold: 8000 Punkte. Schaltet Alien Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Zombie Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Shotgun. Gold: 10000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Shotgun. Gold: 10000 Punkte. Schaltet Alien Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hunting Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: 2500 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: 2500 Punkte. Schaltet Saloon Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hunting Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Shotgun. Gold: 5000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Shotgun. Gold: 5000 Punkte. Schaltet Saloon Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hunting Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Tactical Rifle. Gold: 8000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Tactical Rifle. Gold: 8000 Punkte. Schaltet Saloon Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Hunting Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol. Gold: 10000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol. Gold: 10000 Punkte. Schaltet Saloon Range frei.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Saloon Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Revolver. Gold: 4000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Revolver. Gold: 4000 Punkte. Wird durch Hunting Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Saloon Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Tactical Rifle. Gold: 7500 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Tactical Rifle. Gold: 7500 Punkte. Wird durch Hunting Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Saloon Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Revolver. Gold: 6500 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Revolver. Gold: 6500 Punkte. Wird durch Hunting Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Saloon Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Tactical Rifle. Gold: 8000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Tactical Rifle. Gold: 8000 Punkte. Wird durch Hunting Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Cops & Robbers Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Sniper Rifle. Gold: 1200 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Sniper Rifle. Gold: 1200 Punkte. Wird durch Market Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Cops & Robbers Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Sniper Rifle. Gold: 1750 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Sniper Rifle. Gold: 1750 Punkte. Wird durch Market Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Cops & Robbers Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Sniper Rifle. Gold: 3000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Sniper Rifle. Gold: 3000 Punkte. Wird durch Market Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Cops & Robbers Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Sniper Rifle. Gold: 5000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Sniper Rifle. Gold: 5000 Punkte. Wird durch Market Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Alien Range - Beginner",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol/Revolver. Gold: 8000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol/Revolver. Gold: 8000 Punkte. Wird durch Zombie Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Alien Range - Intermediate",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol/Revolver. Gold: 4500 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol/Revolver. Gold: 4500 Punkte. Wird durch Zombie Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Alien Range - Advanced",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: SMG/Assault Rifle. Gold: 6000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: SMG/Assault Rifle. Gold: 6000 Punkte. Wird durch Zombie Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   },
+   {
+    "title": "Alien Range - Master",
+    "region": "Rodgers Ranch & Shooting Range (NO von Port Gellhorn, Kelly County)",
+    "chapter": null,
+    "tip": "Waffe: Pistol/Revolver (Master laut PowerPyx; KeenGamer: unklar). Gold: 14000 Punkte.",
+    "trigger": "Beim Verkaeufer Waiver Pass kaufen (5 $), Challenge auf Karte waehlen, Startpunkt, Stufe waehlen. Fehlende Waffe: Leihwaffe 10 $ (reicht fuer Gold). Waffe: Pistol/Revolver (Master laut PowerPyx; KeenGamer: unklar). Gold: 14000 Punkte. Wird durch Zombie Range freigeschaltet.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/ ; https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges"
+   }
+  ],
+  "notes": "2 Raenge, 12 Challenges. Kapitel-Freischaltung in keiner Quelle genannt. Voraussetzung: Waiver Pass 5 $. Freischalt-Ketten (KeenGamer): 3-Point>Maze>Compound>Villa; Hunting>Saloon; Market>Cops&Robbers; Zombie>Alien; Start von Hook/Loop/Market/Zombie/Hunting unklar. KONFLIKT: Stufennamen Maze/Compound/Villa: PowerPyx Beginner/Intermediate/Master, KeenGamer Intermediate/Advanced/Master; Gold-Werte dort positional zugeordnet. Griffin-Waffen nur als Mix Pistole/Schrotflinte/Gewehr. Alien Master: Waffe bei KeenGamer unklar, PowerPyx Pistol/Revolver. Trophaee The Shootist = alle 42 Gold. Suchsnippets (nicht selbst gelesen): je 25 Bronze/Silber/Gold schalten Max Ammo/Infinite Ammo/No Reload frei."
+ },
+ "drones": {
+  "expected": 42,
+  "found": 42,
+  "items": [
+   {
+    "title": "Hamlet: Deep Roots (Trial 1)",
+    "region": "Hamlet",
+    "chapter": null,
+    "tip": "Par-Zeit 1:31.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:31 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Hamlet: Power Station South (Trial 2)",
+    "region": "Hamlet",
+    "chapter": null,
+    "tip": "Par-Zeit 1:26.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:26 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Hamlet: Power Station North (Trial 3)",
+    "region": "Hamlet",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Watson Bay: Leonida RC Raceway (Trial 1)",
+    "region": "Watson Bay",
+    "chapter": null,
+    "tip": "Par-Zeit 1:27.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:27 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Watson Bay: Watson Bay (Trial 2)",
+    "region": "Watson Bay",
+    "chapter": null,
+    "tip": "Par-Zeit 1:34.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:34 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Watson Bay: Marshland Animal Park (Trial 3)",
+    "region": "Watson Bay",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Capri: Capri Train Station (Trial 1)",
+    "region": "Capri",
+    "chapter": null,
+    "tip": "Par-Zeit 1:50.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:50 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Capri: Ravella Drive (Trial 2)",
+    "region": "Capri",
+    "chapter": null,
+    "tip": "Par-Zeit 1:51.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:51 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Capri: Capri Lake (Trial 3)",
+    "region": "Capri",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Buckskin Swamp: Kowaachobee Village (Trial 1)",
+    "region": "Buckskin Swamp",
+    "chapter": null,
+    "tip": "Par-Zeit 1:24.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:24 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Buckskin Swamp: Swampy Sal's Safari Park (Trial 2)",
+    "region": "Buckskin Swamp",
+    "chapter": null,
+    "tip": "Par-Zeit 1:40.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:40 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Buckskin Swamp: Camp Moonflower (Trial 3)",
+    "region": "Buckskin Swamp",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Balsero: Navitrak (Trial 1)",
+    "region": "Balsero",
+    "chapter": null,
+    "tip": "Par-Zeit 1:29.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:29 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Balsero: Apollo Aggregates (Trial 2)",
+    "region": "Balsero",
+    "chapter": null,
+    "tip": "Par-Zeit 1:27.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:27 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Balsero: Tisha-Wocka Flea Market (Trial 3)",
+    "region": "Balsero",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Downtown: Future Leonida Art Museum (Trial 1)",
+    "region": "Downtown",
+    "chapter": null,
+    "tip": "Par-Zeit 1:47.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:47 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Downtown: Shoreline Market (Trial 2)",
+    "region": "Downtown",
+    "chapter": null,
+    "tip": "Par-Zeit 2:01.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 2:01 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Downtown: Wildland Zoo (Trial 3)",
+    "region": "Downtown",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Dalton Island: Avarice Petroleum (Trial 1)",
+    "region": "Dalton Island",
+    "chapter": null,
+    "tip": "Par-Zeit 1:53.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:53 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Dalton Island: The Jamaica (Trial 2)",
+    "region": "Dalton Island",
+    "chapter": null,
+    "tip": "Par-Zeit 1:16.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:16 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Dalton Island: Ivory Towers (Trial 3)",
+    "region": "Dalton Island",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Vice Beach: Leaf Links (Trial 1)",
+    "region": "Vice Beach",
+    "chapter": null,
+    "tip": "Par-Zeit 1:30.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:30 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Vice Beach: Vice Regal Hotel (Trial 2)",
+    "region": "Vice Beach",
+    "chapter": null,
+    "tip": "Par-Zeit 1:41.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:41 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Vice Beach: St. Vitus Medical Center (Trial 3)",
+    "region": "Vice Beach",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Waning Sands: Hot Skidz (Trial 1)",
+    "region": "Waning Sands",
+    "chapter": null,
+    "tip": "Par-Zeit 1:39.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:39 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Waning Sands: Thundergolf (Trial 2)",
+    "region": "Waning Sands",
+    "chapter": null,
+    "tip": "Par-Zeit 1:57.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:57 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Waning Sands: Evergreen Mall (Trial 3)",
+    "region": "Waning Sands",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Ambrosia: Captain O'Malley Marina (Trial 1)",
+    "region": "Ambrosia",
+    "chapter": null,
+    "tip": "Par-Zeit 2:03.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 2:03 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Ambrosia: Allied Crystal (Trial 2)",
+    "region": "Ambrosia",
+    "chapter": null,
+    "tip": "Par-Zeit 2:02.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 2:02 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Ambrosia: Waste Transfer Services (Trial 3)",
+    "region": "Ambrosia",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Port Gellhorn: Manifest Canyon (Trial 1)",
+    "region": "Port Gellhorn",
+    "chapter": null,
+    "tip": "Par-Zeit 1:28.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:28 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Port Gellhorn: Red Apple Orchard (Trial 2)",
+    "region": "Port Gellhorn",
+    "chapter": null,
+    "tip": "Par-Zeit 1:12.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:12 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Port Gellhorn: Port Gellhorn (Trial 3)",
+    "region": "Port Gellhorn",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Draper Island: Draper Island Terminal (Trial 1)",
+    "region": "Draper Island",
+    "chapter": null,
+    "tip": "Par-Zeit 1:49.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:49 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Draper Island: Draper Refinery East (Trial 2)",
+    "region": "Draper Island",
+    "chapter": null,
+    "tip": "Par-Zeit 1:44.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:44 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Draper Island: Draper Refinery West (Trial 3)",
+    "region": "Draper Island",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Moreau Sawmill: Abandoned Mining Pit (Trial 1)",
+    "region": "Moreau Sawmill",
+    "chapter": null,
+    "tip": "Par-Zeit 1:03.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:03 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Moreau Sawmill: Adler Creek (Trial 2)",
+    "region": "Moreau Sawmill",
+    "chapter": null,
+    "tip": "Par-Zeit 1:21.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:21 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Moreau Sawmill: Macalister Gold Mine (Trial 3)",
+    "region": "Moreau Sawmill",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Millport: Millport (Trial 1)",
+    "region": "Millport",
+    "chapter": null,
+    "tip": "Par-Zeit 1:31.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 1:31 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Millport: Rushwood Logging (Trial 2)",
+    "region": "Millport",
+    "chapter": null,
+    "tip": "Par-Zeit 2:08.",
+    "trigger": "Karte > Activities > Top Fun Drones, blauen Marker am Standort ansteuern. Par-Zeit 2:08 unterbieten.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   },
+   {
+    "title": "Millport: Tallaloko Lakeside Resort (Trial 3)",
+    "region": "Millport",
+    "chapter": null,
+    "tip": "Dritter Kurs, keine Par-Zeit; nach beiden Par-Zeiten offen.",
+    "trigger": "Erst nach Par-Zeit-Siegen in Trial 1 und 2 dieses Standorts freigeschaltet; ohne Par-Zeit, nur beenden.",
+    "source": "https://finalboss.io/gta-6-drone-time-trials ; https://www.magicgameworld.com/gta-6-top-fun-drone-races-all-14-locations-and-how-to-unlock-every-trial/"
+   }
+  ],
+  "notes": "14 Standorte und 42 Trial-Namen aus finalboss.io (Par-Zeiten); magicgameworld bestaetigt dieselben 14 Standortnamen. Region = Standortname (Quellen nennen keine uebergeordnete Region/Kapitel). Voraussetzung: Karte > Activities > Top Fun Drones. Trophaee Top Fun: ein Sieg je Standort; 100%: alle 42 (Trial 3 nur beenden). Ungeprueft: ein Suchsnippet ordnet Tallaloko Lakeside Resort Dalton Island zu (PowerPyx-Seite nicht gelesen)."
+ },
+ "bret": {
+  "expected": 15,
+  "found": 15,
+  "items": [
+   {
+    "title": "Target Deck 1: Whitetail Buck, Whitetail Doe",
+    "region": "Abandoned Concrete Plant, Kalaga River, Mount Kalaga National Park",
+    "chapter": "2",
+    "tip": "Tagsueber jagen; Truck, um beide Hirsche in einer Fahrt zu transportieren.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: SM-69; Pickup mitnehmen.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 2: Leonida Wild White Tom, Eastern Spotted Skunk, Wild Boar",
+    "region": "Adler Creek, Bonanza, Mount Kalaga National Park",
+    "chapter": "2",
+    "tip": "Truthahn tagsueber im Gras, Skunk nach 20 Uhr im Wald; Eber per Foto-Prompt.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22 (Truthahn, Skunk); SM-69 (Eber).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 3: Cane Toad, Nutria, Nile Monitor",
+    "region": "East/West Buckskin Swamp, Pelican Valley",
+    "chapter": "2",
+    "tip": "Kroeten tagsueber auf Schlamm, Nutria per Focus-Spuren; Alligatoren beachten.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 4: Golden Fox, Eastern Diamondback Rattlesnake, Nine-Banded Armadillo",
+    "region": "Central West, East Kelly County, Kelly River",
+    "chapter": "2",
+    "tip": "Klapperschlange nach Gehoer finden. Belohnung: Camo Hunting Outfit.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: Mediator (Fuchs); W-22 (Schlange, Gurteltier).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 5: Northern Black Coyote, Black Fox, Leonida Black Panther",
+    "region": "Big Pine, North Kelly County, Gullet Marsh",
+    "chapter": "2",
+    "tip": "Normale Tiere zaehlen nicht, Namen pruefen; Abstand zum Panther halten.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: Mediator (Kojote, Fuchs); SM-69 (Panther).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 6: American Crocodile, Leonida Cottonmouth Snake, Marsh Rabbit",
+    "region": "East/South Pelican Valley, Abismo Key",
+    "chapter": "2",
+    "tip": "Krokodil fotografieren zur Abholung; Schlange und Hase selbst tragen.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: SM-69 (Krokodil); W-22 (Schlange, Hase).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 7: Northern Albino Raccoon, Canada Goose, North American White River Otter",
+    "region": "Foothills, Kelly River, North Kelly County",
+    "chapter": "2",
+    "tip": "Albino-Waschbaer nur nachts.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 8: Gloriana Opossum, Spotted Wild Boar, American Black Bear",
+    "region": "Millport, Gellhorn, Grayson",
+    "chapter": "2",
+    "tip": "Nachts jagen; gefleckten Eber unter normalen suchen; Foto-Prompt fuer Eber/Baer.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22 (Opossum); SM-69 (Eber, Baer).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 9: Gulf Coast Box Turtle, Blue Axanthic Iguana, Leonida Black Bobcat",
+    "region": "Tola Bay, North Bobcat Key, Bobcat Creek",
+    "chapter": "2",
+    "tip": "Luchs am schwersten zu finden. Belohnung: SMS-01 und Killtelligence Provisions Shirt.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22 (Schildkroete, Leguan); Mediator (Luchs).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 10: Round-Tailed Muskrat, Albino American Alligator, Mosaic Mottled Duck",
+    "region": "Buckskin Swamp, Lake Leonida, Kelly River",
+    "chapter": "2",
+    "tip": "Alligator halb versunken im Flachwasser suchen.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22 (Bisamratte, Ente); SM-69 (Alligator).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 11: Super Red Iguana, Softshell Turtle, Piebald Whitetail Buck",
+    "region": "Hamlet, Corsair Key, Abismo Key",
+    "chapter": "2",
+    "tip": "Erst Ufer fuer Reptilien, dann Inland fuer den Hirsch.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: W-22 (Leguan, Schildkroete); SM-69 (Hirsch).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 12: Northern Silver Coyote, Soot-Spotted Cottontail Rabbit, Albino Spectacled Caiman",
+    "region": "Emerald River, Pelican River, Gullet Marsh",
+    "chapter": "2",
+    "tip": "Hase nachts im Gullet-Marsh-Wald oder an Pelican-River-Strassen.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: Mediator (Kojote); W-22 (Hase); SM-69 (Kaiman).",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 13: Unique Panther",
+    "region": "Belpoint Island, westlich von Capri",
+    "chapter": "2",
+    "tip": "Zentraler Strasse folgen, Focus fuer Spuren; Kadaver fotografieren. Evtl. Fair-Game-Trophaee (erstes Unique-Tier).",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: SM-69; Boot oder Helikopter zur Insel.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 14: Unique Coyote (goldbraun)",
+    "region": "Felder noerdlich von Belville, oestlicher Graben",
+    "chapter": "2",
+    "tip": "Kadaver selbst zur Huette bringen.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: Hawk & Little Mediator.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   },
+   {
+    "title": "Target Deck 15: Unique White Fox",
+    "region": "Howe Dairy, nordl. Emerald Springs (Felder zwischen Highway und Freizeitpark)",
+    "chapter": "2",
+    "tip": "Focus zum Orten. Belohnung: Bret's Rebel Truck.",
+    "trigger": "Nach Coffee Break und Veteran Hunted (Kap. 2) schickt Bret die Decks nacheinander per SMS; Karte > Activities > Target Deck. Ausruestung: Hawk & Little Mediator.",
+    "source": "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/ ; https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   }
+  ],
+  "notes": "Freischaltung: Coffee Break (Kap. 2), dann Veteran Hunted; Bret sendet Decks per SMS einzeln. Kein Kapitel pro Deck genannt (chapter '2' = Startkapitel). Quellen: KeenGamer (Orte/Waffen) + PowerPyx (Tiere). Abweichung Deck 15: PowerPyx Feld zw. Highway und Emerald-Springs-Freizeitpark, KeenGamer Howe Dairy/N-Emerald Springs (kompatibel). PowerPyx nennt bei Deck 1 nur 3 Orte wie KeenGamer; Deck 2-12 Orte nur bei KeenGamer. Suchsnippet: Push Square widerspricht intern, wer das Wildschwein in Deck 2 sammelt (nicht gelesen)."
+ },
+ "meditation": {
+  "expected": 18,
+  "found": 18,
+  "items": [
+   {
+    "title": "Jason's House Balcony (Kapitel 1)",
+    "region": "Key Lento, Mariana County",
+    "chapter": "1",
+    "tip": "Missable: nur in Kapitel 1; Lucia laedt morgens nach Down to Earth ein.",
+    "trigger": "Szene in Kapitel 1: nach Down to Earth Lucia auf den Balkon folgen und Quest-Popup annehmen. Nicht auf der Karte. Zaehlt fuer 100%-Checkliste (15 von 18), laut PowerPyx NICHT fuer Positive Mental Attitude.",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+   },
+   {
+    "title": "Smooth Sand (Jason)",
+    "region": "Mariana County",
+    "chapter": "2",
+    "tip": "Sandbank noerdlich von Belpoint, westlich von Capri (Boot)",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Smooth Sand (Lucia)",
+    "region": "Mariana County",
+    "chapter": "2",
+    "tip": "Sandbank noerdlich von Belpoint, westlich von Capri (Boot)",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Swamp (Jason)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Holzsteg am Aussichtsturm im Buckskin Swamp (Airboat am schnellsten)",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Swamp (Lucia)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Holzsteg am Aussichtsturm im Buckskin Swamp (Airboat am schnellsten)",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Worn Stone (Jason)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Ufer des Emerald River bei Camp Moonflower",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Worn Stone (Lucia)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Ufer des Emerald River bei Camp Moonflower",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Red Rocks (Jason)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Manifest Canyon, wo Bahnlinie die Strasse kreuzt",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Red Rocks (Lucia)",
+    "region": "Kelly County",
+    "chapter": "2",
+    "tip": "Manifest Canyon, wo Bahnlinie die Strasse kreuzt",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Water Wheel (Jason)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Wasserrad bei Lawton Co. Paper Mill, suedl. Moreau",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Water Wheel (Lucia)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Wasserrad bei Lawton Co. Paper Mill, suedl. Moreau",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Jutting Cliff (Jason)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Felsvorsprung am Turm ueber der Mine, Mount Kalaga NP",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Jutting Cliff (Lucia)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Felsvorsprung am Turm ueber der Mine, Mount Kalaga NP",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Waterfall (Jason)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Nordwestlich von Tallaloko ueber dem Wasserfall",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Waterfall (Lucia)",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Nordwestlich von Tallaloko ueber dem Wasserfall",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Seaside (Jason)",
+    "region": "Leonard County",
+    "chapter": "2",
+    "tip": "Felsvorsprung am Strand oestlich von Waning Sands",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Seaside (Lucia)",
+    "region": "Leonard County",
+    "chapter": "2",
+    "tip": "Felsvorsprung am Strand oestlich von Waning Sands",
+    "trigger": "Freies Roaming ab Coffee Break (Kap. 2), wenn Lucia spielbar ist; jeder Spot einmal mit Jason und einmal mit Lucia. Karte > Exploration > Meditate Around Leonida. (Charakterzuordnung je Spot nicht quellenbelegt.)",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/ ; https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
+   },
+   {
+    "title": "Ascent Mountain",
+    "region": "Lummox County",
+    "chapter": "2",
+    "tip": "Steinkreis am Gipfel des Mount Kalaga.",
+    "trigger": "Erscheint erst, wenn alle anderen Meditationen erledigt sind; Karten-Popup meldet das neue Symbol.",
+    "source": "https://powerpyx.com/gta-6-all-meditation-spot-locations ; https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+   }
+  ],
+  "notes": "KONFLIKT: PowerPyx/KeenGamer: Balkon Kap. 1 + 8 Spots x2 + Ascent = 18; PowerPyx: Balkon zaehlt NICHT fuer Positive Mental Attitude (17 noetig), KeenGamer unklar. VGC: kein Balkon-Spot, 9 Spots x2 Charaktere = 18, Tutorial-Meditation am Dock bei Jasons Haus ('Down To Earth'), Fallback 'Coffee Break' Kap. 2. 100%-Checkliste: beliebige 15 von 18. Spots ab Kap. 2 (Lucia spielbar); 'Learn to Meditate Together' erscheint, falls Kap.-1-Meditation uebersprungen, und muss fuer Freischaltung der Spots erledigt werden (PowerPyx). Regionsabweichungen: Smooth Sand (PowerPyx/KeenGamer westl. Capri, VGC Belpoint-Nordspitze); Worn Stone (Camp Moonflower vs Emerald Springs); Waterfall; Jutting Cliff. Charakter je Spot nicht belegt, Jason/Lucia in Titeln nur Platzhalter. Tracking: Progress Menu > Collections > Exploration > Meditations."
+ }
+}

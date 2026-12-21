@@ -1,0 +1,1398 @@
+{
+ "category": "stickups",
+ "found": 107,
+ "notes": null,
+ "items": [
+  {
+   "id": "stickups-xero-food-mart-southwind",
+   "title": "Xero Food Mart - Southwind",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Southwind+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-leonida-key-lento-mini-mart",
+   "title": "Leonida Key Lento Mini Mart",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Key+Lento+Mini+Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-key-lento",
+   "title": "247 - Key Lento",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Key+Lento+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-randy-s-big-gas-mart",
+   "title": "Randy's Big Gas Mart",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Randy%27s+Big+Gas+Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-poppers-convenience-store",
+   "title": "Poppers Convenience Store",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Poppers+Convenience+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-jim-s-mini-mart",
+   "title": "Jim's Mini Mart",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Jim%27s+Mini+Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-grassrivers-1",
+   "title": "Xero Food Mart - Grassrivers 1",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Grassrivers+1+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-grassrivers-2",
+   "title": "Xero Food Mart - Grassrivers 2",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Grassrivers+2+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-capri",
+   "title": "Xero Food Mart - Capri",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Capri+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ltd-food-mart-capri",
+   "title": "LTD Food Mart - Capri",
+   "region": "Mariana County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Capri+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-leonida-truck-stop",
+   "title": "Leonida Truck Stop",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Truck+Stop+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-globe-oil-food-center-hamlet",
+   "title": "Globe Oil Food Center - Hamlet",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Globe+Oil+Food+Center+-+Hamlet+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-righto-cash-carry",
+   "title": "Righto Cash & Carry",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Righto+Cash+%26+Carry+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ramon-s-groceries",
+   "title": "Ramon's Groceries",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ramon%27s+Groceries+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ltd-food-mart-hamlet",
+   "title": "LTD Food Mart - Hamlet",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Hamlet+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-hamlet",
+   "title": "247 - Hamlet",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Hamlet+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-southside",
+   "title": "Xero Food Mart - Southside",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Southside+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-southside",
+   "title": "Ron Stop'N'Snack - Southside",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Southside+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-wells-rosa",
+   "title": "Wells Rosa",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Wells+Rosa+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-west-vice-dale-county",
+   "title": "247 - West Vice-Dale County",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+West+Vice-Dale+County+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-tequesta",
+   "title": "Xero Food Mart - Tequesta",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Tequesta+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-quick-picks-mini-mart",
+   "title": "Quick Picks Mini Mart",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Quick+Picks+Mini+Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-downtown",
+   "title": "247 - Downtown",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Downtown+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-little-cuba",
+   "title": "Ron Stop'N'Snack - Little Cuba",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Little+Cuba+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-salton",
+   "title": "Xero Food Mart - Salton",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Salton+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-salton",
+   "title": "Ron Stop'N'Snack - Salton",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Salton+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-delgado-sons",
+   "title": "Delgado & Sons",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Delgado+%26+Sons+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-balsero-1",
+   "title": "Ron Stop'N'Snack - Balsero 1",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+1+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-balsero-2",
+   "title": "Ron Stop'N'Snack - Balsero 2",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+2+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-globe-oil-food-center-crosstown",
+   "title": "Globe Oil Food Center - Crosstown",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Globe+Oil+Food+Center+-+Crosstown+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-hugo-s-quick-mart",
+   "title": "Hugo's Quick-Mart",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hugo%27s+Quick-Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xyz-market",
+   "title": "XYZ Market",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+XYZ+Market+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-crosstown",
+   "title": "Xero Food Mart - Crosstown",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Crosstown+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-emilio-s-auto-center-food-store",
+   "title": "Emilio's Auto Center Food Store",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Emilio%27s+Auto+Center+Food+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-rico-s-convenience-store",
+   "title": "Rico's Convenience Store",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rico%27s+Convenience+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-rockridge",
+   "title": "Xero Food Mart - Rockridge",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Rockridge+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-blessed-food-market",
+   "title": "Blessed Food Market",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Blessed+Food+Market+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-vetiver-minimarket",
+   "title": "Vetiver Minimarket",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vetiver+Minimarket+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-bayside",
+   "title": "247 - Bayside",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Bayside+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-la-perle",
+   "title": "Xero Food Mart - La Perle",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+La+Perle+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-bayside",
+   "title": "Ron Stop'N'Snack - Bayside",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Bayside+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-washington-beach",
+   "title": "247 - Washington Beach",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Washington+Beach+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ron-stop-n-snack-washington-beach",
+   "title": "Ron Stop'N'Snack - Washington Beach",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Washington+Beach+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-a-l-surf-mart",
+   "title": "A&L Surf Mart",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+A%26L+Surf+Mart+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-ocean-beach",
+   "title": "247 - Ocean Beach",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Ocean+Beach+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ltd-food-mart-ocean-beach",
+   "title": "LTD Food Mart - Ocean Beach",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Ocean+Beach+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-superprecious-market",
+   "title": "!Superprecious! Market",
+   "region": "Vice-Dale County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+%21Superprecious%21+Market+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-belville",
+   "title": "Xero Food Mart - Belville",
+   "region": "Leonard County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Belville+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-belville",
+   "title": "247 - Belville",
+   "region": "Leonard County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Belville+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-alpha-convenience-store-belville",
+   "title": "Alpha Convenience Store - Belville",
+   "region": "Leonard County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alpha+Convenience+Store+-+Belville+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-waning-sands",
+   "title": "Xero Food Mart - Waning Sands",
+   "region": "Leonard County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Waning+Sands+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-waning-sands",
+   "title": "247 - Waning Sands",
+   "region": "Leonard County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Waning+Sands+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-buckskin-swamp-1",
+   "title": "Xero Food Mart - Buckskin Swamp 1",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Buckskin+Swamp+1+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-buckskin-swamp-2",
+   "title": "Xero Food Mart - Buckskin Swamp 2",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Buckskin+Swamp+2+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-south-kelly-county",
+   "title": "Xero Food Mart - South Kelly County",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+South+Kelly+County+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-emerald-springs-country-store",
+   "title": "Emerald Springs Country Store",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Emerald+Springs+Country+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-tucker-s-citrus-farms",
+   "title": "Tucker's Citrus Farms",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tucker%27s+Citrus+Farms+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-emerald-springs",
+   "title": "247 - Emerald Springs",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Emerald+Springs+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-ambrosia",
+   "title": "Xero Food Mart - Ambrosia",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Ambrosia+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-cane-grocery",
+   "title": "Cane Grocery",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cane+Grocery+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-bunch-farms-country-store",
+   "title": "Bunch Farms Country Store",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bunch+Farms+Country+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-alpha-convenience-store-gellhorn",
+   "title": "Alpha Convenience Store - Gellhorn",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alpha+Convenience+Store+-+Gellhorn+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-sarena-s-bargain-store",
+   "title": "Sarena's Bargain Store",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Sarena%27s+Bargain+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-port-gellhorn",
+   "title": "247 - Port Gellhorn",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Port+Gellhorn+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-dale-s-shopwell",
+   "title": "Dale's Shopwell",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Dale%27s+Shopwell+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-eager-beaver-express",
+   "title": "Eager Beaver Express",
+   "region": "Kelly County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Eager+Beaver+Express+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-huck-s-pump-n-go",
+   "title": "Huck's Pump N Go",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Huck%27s+Pump+N+Go+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-west-kalaga",
+   "title": "247 - West Kalaga",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+West+Kalaga+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-redshaw-s-general-store",
+   "title": "Redshaw's General Store",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Redshaw%27s+General+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-247-millport",
+   "title": "247 - Millport",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Millport+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-xero-food-mart-millport",
+   "title": "Xero Food Mart - Millport",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Millport+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-trotman-s-supermarket",
+   "title": "Trotman's Supermarket",
+   "region": "Lummox County",
+   "location": "Convenience Store",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Trotman%27s+Supermarket+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-marbles-key-lento",
+   "title": "Marbles (Key Lento)",
+   "region": "Mariana County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Key+Lento%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-pollo-diablo-hamlet",
+   "title": "Pollo Diablo (Hamlet)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Hamlet%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-chacey-s-southside",
+   "title": "Chacey's (Southside)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chacey%27s+%28Southside%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-peewees-southside",
+   "title": "Peewees (Southside)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Southside%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-frank-s-waffles",
+   "title": "Frank's Waffles",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Frank%27s+Waffles+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-marbles-salton",
+   "title": "Marbles (Salton)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Salton%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-pollo-diablo-vcia",
+   "title": "Pollo Diablo (VCIA)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28VCIA%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-chacey-s-salton",
+   "title": "Chacey's (Salton)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chacey%27s+%28Salton%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-marbles-west-vice-dale",
+   "title": "Marbles (West Vice-Dale)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28West+Vice-Dale%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-peewees-rockridge",
+   "title": "Peewees (Rockridge)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Rockridge%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-burger-shot-ocean-beach",
+   "title": "Burger Shot (Ocean Beach)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Burger+Shot+%28Ocean+Beach%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-pollo-diablo-ocean-beach",
+   "title": "Pollo Diablo (Ocean Beach)",
+   "region": "Vice-Dale County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Ocean+Beach%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-taco-bomb-belville",
+   "title": "Taco Bomb (Belville)",
+   "region": "Leonard County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Belville%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-peewees-belville",
+   "title": "Peewees (Belville)",
+   "region": "Leonard County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Belville%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-taco-bomb-waning-sands",
+   "title": "Taco Bomb (Waning Sands)",
+   "region": "Leonard County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Waning+Sands%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-pollo-diablo-waning-sands",
+   "title": "Pollo Diablo (Waning Sands)",
+   "region": "Leonard County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Waning+Sands%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-taco-bomb-gellhorn",
+   "title": "Taco Bomb (Gellhorn)",
+   "region": "Kelly County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Gellhorn%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-marbles-ambrosia",
+   "title": "Marbles (Ambrosia)",
+   "region": "Kelly County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Ambrosia%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-hank-s-waffles",
+   "title": "Hank's Waffles",
+   "region": "Kelly County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hank%27s+Waffles+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-taco-bomb-west-kalaga",
+   "title": "Taco Bomb (West Kalaga)",
+   "region": "Lummox County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28West+Kalaga%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-pollo-diablo-millport",
+   "title": "Pollo Diablo (Millport)",
+   "region": "Lummox County",
+   "location": "Fast-Food",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Millport%29+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-one-stop-liquor-key-lento",
+   "title": "One Stop Liquor - Key Lento",
+   "region": "Mariana County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+One+Stop+Liquor+-+Key+Lento+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-three-sheets-liquor",
+   "title": "Three Sheets Liquor",
+   "region": "Mariana County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Three+Sheets+Liquor+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-discount-liquors",
+   "title": "Discount Liquors",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Discount+Liquors+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-uncle-jack-s-liquor-tequesta",
+   "title": "Uncle Jack's Liquor - Tequesta",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Tequesta+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-liquor-store",
+   "title": "Liquor Store",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Liquor+Store+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-palmis-liquor",
+   "title": "Palmis Liquor",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Palmis+Liquor+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-dutch-courage",
+   "title": "Dutch Courage",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Dutch+Courage+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-uncle-jack-s-liquor-bayside",
+   "title": "Uncle Jack's Liquor - Bayside",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Bayside+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-zak-s-liquor",
+   "title": "Zak's Liquor",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zak%27s+Liquor+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-one-stop-liquor-ocean-beach",
+   "title": "One Stop Liquor - Ocean Beach",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+One+Stop+Liquor+-+Ocean+Beach+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-corked-wine-bank",
+   "title": "Corked Wine Bank",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Corked+Wine+Bank+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ocean-beach-liquor",
+   "title": "Ocean Beach Liquor",
+   "region": "Vice-Dale County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ocean+Beach+Liquor+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-uncle-jack-s-liquor-port-gellhorn",
+   "title": "Uncle Jack's Liquor - Port Gellhorn",
+   "region": "Kelly County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Port+Gellhorn+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  },
+  {
+   "id": "stickups-ambrosia-liquors",
+   "title": "Ambrosia Liquors",
+   "region": "Kelly County",
+   "location": "Spirituosenladen",
+   "chapter": 2,
+   "chapterNote": "Ch. 2 after 'Girls' Trip' (allthings.how)",
+   "tip": "Source gives no store-specific tip",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Liquors+location",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+   ]
+  }
+ ]
+}

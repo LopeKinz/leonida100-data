@@ -1,0 +1,205 @@
+{
+ "missables": [
+  {
+   "id": "miss-balcony-meditation",
+   "title": "Balcony meditation (Jason's house)",
+   "chapter": 1,
+   "character": "Jason",
+   "deadline": "End of Chapter 1",
+   "trigger": "After \"Down to Earth\", on the balcony of Jason's house (Key Lento)",
+   "consequence": "Meditation is gone for good",
+   "blocks100": false,
+   "trophyRisk": "Positive Mental Attitude",
+   "status": "disputed",
+   "note": "100% needs only 15/18. Whether the trophy needs the balcony is disputed (PowerPyx: no; keengamer/sortiraparis: possibly). Do it to be safe.",
+   "sources": [
+    "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
+    "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+   ]
+  },
+  {
+   "id": "miss-shirley-errands",
+   "title": "Shirley's jobs: Get Shirley's Rum / Steal the Scooter",
+   "chapter": 1,
+   "character": "Jason",
+   "deadline": "Start of \"Tourist Trap\"",
+   "trigger": "Job from Shirley in Key Lento",
+   "consequence": "Both jobs vanish",
+   "blocks100": false,
+   "status": "confirmed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-ring-the-bell",
+   "title": "Ring the Bell!",
+   "chapter": 1,
+   "deadline": "Per GTA Base before Brian in \"Swamped\"; per game-checklists until \"Tourist Trap\"",
+   "consequence": "Side task missed",
+   "blocks100": false,
+   "status": "disputed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-card-vicki",
+   "title": "Collectible card Vicki (Delights Dancers)",
+   "chapter": 2,
+   "deadline": "Before \"Checking Out\"",
+   "trigger": "Starlet Motel, bathroom floor next to reception",
+   "consequence": "Card at the motel is gone (alternate spot on a Southside rooftop reported)",
+   "blocks100": false,
+   "status": "disputed",
+   "note": "Does not block 100%, since only 15/18 sets are needed.",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gta6.mgn.gg/collectible-card-locations"
+   ]
+  },
+  {
+   "id": "miss-card-victor",
+   "title": "Collectible card Victor Maravilla",
+   "chapter": 2,
+   "deadline": "Before \"Checking Out\"",
+   "trigger": "Starlet Motel, kitchen fridge",
+   "consequence": "Card at the motel is gone",
+   "blocks100": false,
+   "status": "disputed",
+   "note": "Location conflict Gellhorn vs. Ambrosia (mgn.gg).",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gta6.mgn.gg/collectible-card-locations"
+   ]
+  },
+  {
+   "id": "miss-card-bryson",
+   "title": "Collectible card Bryson Powers",
+   "chapter": 2,
+   "deadline": "To be safe, before \"Checking Out\"",
+   "trigger": "Starlet Motel, washing machine in the laundry room",
+   "consequence": "Possibly gone; game-checklists found it elsewhere later",
+   "blocks100": false,
+   "status": "disputed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-dubious-provenance",
+   "title": "Dubious Provenance (Halifax)",
+   "chapter": 3,
+   "deadline": "End of Chapter 3",
+   "trigger": "Declined the statue? Call Halifax back",
+   "consequence": "Parts 2 and 3 plus the Crowex watch are lost",
+   "status": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "id": "miss-race-yago",
+   "title": "Race Against Yago",
+   "chapter": 3,
+   "character": "Jason",
+   "deadline": "Unknown; disappears if you wait too long",
+   "trigger": "Text from Yago a few in-game days after \"Bumper to Bumper\", hourglass marker",
+   "consequence": "Race gone for good ($3,800 prize)",
+   "trophyRisk": "Strangers & Freaks",
+   "status": "disputed",
+   "note": "PowerPyx counts Yago's strand toward the Strangers & Freaks trophy; another source says it is not needed for 100%.",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "id": "miss-free-call",
+   "title": "This Is a Free Call From… (Shayna)",
+   "chapter": 4,
+   "character": "Lucia",
+   "deadline": "Short window after the call",
+   "trigger": "After \"Lawyer Up\" (another source: \"Child's Play\"), near Hamlet",
+   "consequence": "Raph's house job is lost (about $6,500)",
+   "blocks100": false,
+   "status": "confirmed",
+   "note": "Per PowerPyx it counts toward neither 100% nor a trophy.",
+   "sources": [
+    "https://www.videogameschronicle.com/"
+   ]
+  },
+  {
+   "id": "miss-bad-driver",
+   "title": "Bad Driver! (Felipe)",
+   "chapter": 4,
+   "deadline": "Start of \"Power Play\"",
+   "consequence": "Side task gone",
+   "status": "confirmed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-eddie-party",
+   "title": "Attend Eddie Acosta's Party",
+   "chapter": 4,
+   "deadline": "Invitation is time-limited",
+   "consequence": "Per GTA Base it costs you $50,000",
+   "status": "unverified",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-donnie-revolver",
+   "title": "Donnie's H&L .38",
+   "chapter": 1,
+   "character": "Jason",
+   "deadline": "Before the car is destroyed",
+   "trigger": "Open the trunk",
+   "consequence": "Unique weapon lost",
+   "status": "confirmed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-francisco-lmg",
+   "title": "Francisco's LMG-6",
+   "chapter": 4,
+   "deadline": "During \"VCIA Takedown\"",
+   "trigger": "Pick it up during the mission",
+   "consequence": "Unique weapon lost",
+   "status": "confirmed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-pete-kz59",
+   "title": "Pete's KZ-59",
+   "deadline": "Pilot Pete's first mission",
+   "trigger": "Red room in the hangar",
+   "consequence": "Possibly lost (permanent lock unconfirmed)",
+   "status": "disputed",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-mags-jason-house",
+   "title": "Magazines in Jason's house",
+   "chapter": 1,
+   "character": "Jason",
+   "deadline": "End of Chapter 1",
+   "trigger": "Jason's house",
+   "consequence": "Magazines possibly lost (count unconfirmed)",
+   "blocks100": false,
+   "status": "unverified",
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  }
+ ]
+}

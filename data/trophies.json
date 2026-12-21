@@ -1,0 +1,1055 @@
+{
+ "trophies": [
+  {
+   "id": "t-vice-got-a-price",
+   "name": "Vice Got a Price!",
+   "grade": "Platinum",
+   "gamerscore": 0,
+   "description": "Congratulations! You're a Leonida Legend.",
+   "hidden": false,
+   "howToGet": "All other 54 trophies",
+   "chapterNote": "End",
+   "missable": false,
+   "tips": "Unlocks last.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-just-like-paradise",
+   "name": "Just Like Paradise",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Complete Gone Fishing.",
+   "hidden": true,
+   "howToGet": "Mission 'Gone Fishing' (first story mission)",
+   "chapter": 1,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-paradise-lost",
+   "name": "Paradise Lost",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Complete Chapter 1.",
+   "hidden": true,
+   "howToGet": "Complete Chapter 1",
+   "chapter": 1,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-t-s-ass-drug-money",
+   "name": "T**s Ass Drug Money",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Complete Chapter 2.",
+   "hidden": true,
+   "howToGet": "Complete Chapter 2 (name censored in sources)",
+   "chapter": 2,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-vice-city-baby",
+   "name": "Vice City, Baby!",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Complete Chapter 3.",
+   "hidden": true,
+   "howToGet": "Complete Chapter 3",
+   "chapter": 3,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-top-of-the-world-ma",
+   "name": "Top Of The World, Ma",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Complete Chapter 4.",
+   "hidden": true,
+   "howToGet": "Complete Chapter 4",
+   "chapter": 4,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-you-gotta-know-when-to-get-off",
+   "name": "You Gotta Know When to Get Off",
+   "grade": "Gold",
+   "gamerscore": 50,
+   "description": "Complete the final mission.",
+   "hidden": true,
+   "howToGet": "Final mission 'The End of the Road'",
+   "chapter": 5,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-trust",
+   "name": "Trust",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Complete Breakfast Run.",
+   "hidden": true,
+   "howToGet": "Mission 'Breakfast Run'",
+   "chapter": 2,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-break-the-bank",
+   "name": "Break the Bank",
+   "grade": "Bronze",
+   "gamerscore": 25,
+   "description": "Complete The Cartel Heist.",
+   "hidden": true,
+   "howToGet": "Mission 'The Cartel Heist'",
+   "chapter": 3,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-family-matters",
+   "name": "Family Matters",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete Child's Play.",
+   "hidden": true,
+   "howToGet": "Mission 'Child's Play'",
+   "chapter": 4,
+   "missable": false,
+   "tips": "Notification appears in the apartment after the mission (AT).",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-dwnfall",
+   "name": "DWNFALL",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete Headliners.",
+   "hidden": true,
+   "howToGet": "Mission 'Headliners'",
+   "chapter": 4,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-hi-jacked",
+   "name": "Hi-Jacked",
+   "grade": "Bronze",
+   "gamerscore": 25,
+   "description": "Complete VCIA Takedown.",
+   "hidden": true,
+   "howToGet": "Mission 'VCIA Takedown'",
+   "chapter": 4,
+   "missable": false,
+   "tips": "Notification in the pool scene 'Two weeks later' (AT).",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-snow-storm",
+   "name": "Snow Storm",
+   "grade": "Bronze",
+   "gamerscore": 25,
+   "description": "Complete Operation Savage Glory.",
+   "hidden": true,
+   "howToGet": "Mission 'Operation Savage Glory'",
+   "chapter": 5,
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-a-long-road",
+   "name": "A Long Road",
+   "grade": "Gold",
+   "gamerscore": 100,
+   "description": "Attain 100% Completion.",
+   "hidden": false,
+   "howToGet": "100% checklist (Progress > Stats > 100% Completion), unlocks after the story",
+   "chapterNote": "after story",
+   "missable": false,
+   "tips": "Hardest trophy (PP 4/10, ~100 h). Only 70 of 80 challenges required.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-cunning-stunts",
+   "name": "Cunning Stunts",
+   "grade": "Silver",
+   "gamerscore": 40,
+   "description": "Complete 250 Stunts.",
+   "hidden": false,
+   "howToGet": "Stunt Jumps, Under the Bridges (fastest), Knife Flights, Base Jumps",
+   "missable": false,
+   "tips": "Checklist requires ~300 stunts; 397 in total (GL).",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-master-of-none",
+   "name": "Master of None",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Try each type of activity once.",
+   "hidden": false,
+   "howToGet": "9 activity types once each (fishing, hunting, golf, shooting range, pool, basketball, video games, racing, stunt)",
+   "missable": false,
+   "tips": "Usually comes naturally.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-the-shootist",
+   "name": "The Shootist",
+   "grade": "Silver",
+   "gamerscore": 40,
+   "description": "Earn a gold medal in all Shooting Range challenges.",
+   "hidden": false,
+   "howToGet": "All 42 shooting range gold medals",
+   "missable": false,
+   "tips": "Checklist requires all.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-top-fun",
+   "name": "Top Fun",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Win a Top Fun Drone Race at every location.",
+   "hidden": false,
+   "howToGet": "Win drone races at all 14 locations",
+   "missable": false,
+   "tips": "Checklist requires all.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-earn-cash-not-kudos",
+   "name": "Earn Cash, Not Kudos",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Win 20 different races.",
+   "hidden": false,
+   "howToGet": "Win 20 different races (40 locations per PP)",
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-baited-my-tackle",
+   "name": "Baited My Tackle",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Beat Cal in a fishing challenge.",
+   "hidden": false,
+   "howToGet": "Cal's text after the Ch. 1 mission 'Feng Shui' marks a fishing spot west of Key Lento",
+   "chapter": 1,
+   "chapterNote": "from Ch. 1",
+   "missable": false,
+   "tips": "Purple icon.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-stick-fiddler",
+   "name": "Stick Fiddler",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Complete an arcade game.",
+   "hidden": false,
+   "howToGet": "All levels of one arcade game (3 on the home TV, 'Bang For Your Buck' in arcades)",
+   "missable": false,
+   "tips": "Challenges don't need to be completed.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-road-to-rehabilitation",
+   "name": "Road to Rehabilitation",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete the final mission for Andy.",
+   "hidden": true,
+   "howToGet": "Andy's questline (Lucia only), from Ch. 3, 5 quests",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "tips": "Quests remain available after the story (PP).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-this-was-no-boat-accident",
+   "name": "This Was No Boat Accident",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete the final mission for Kenton.",
+   "hidden": true,
+   "howToGet": "Kenton's questline, marked from Ch. 1; 3 quests incl. 'Maritime Dispute' (Ch. 3+) per PP; 7 wrecks per GL",
+   "chapter": 1,
+   "chapterNote": "from Ch. 1",
+   "missable": false,
+   "missableReason": "Kenton temporarily unavailable after Ch. 1, but not missable (PP).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-the-lone-rider",
+   "name": "The Lone Rider",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete the final mission for Billy.",
+   "hidden": true,
+   "howToGet": "Billy's questline from Ch. 2 after 'Coffee Break', 5 quests",
+   "chapter": 2,
+   "chapterNote": "from Ch. 2",
+   "missable": false,
+   "tips": "Quests remain available after the story (PP).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-strangers-freaks",
+   "name": "Strangers & Freaks",
+   "grade": "Silver",
+   "gamerscore": 30,
+   "description": "Complete 8 mission strands for strangers across the state of Leonida.",
+   "hidden": false,
+   "howToGet": "8 Strangers & Freaks strands; Moses/Tyrone/Andy/Billy don't count per PP",
+   "missable": false,
+   "tips": "More than 8 strands available. Per GC/PP not part of the 100% checklist.",
+   "comesWith100": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-supply-demand",
+   "name": "Supply & Demand",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Complete the final mission for Randy.",
+   "hidden": true,
+   "howToGet": "Randy's questline from Ch. 3 after 'Clonin' Keys' (16 cars per GL); use Key Cloner",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-spin-on-this",
+   "name": "Spin On This!",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Complete the final mission for Tyrone.",
+   "hidden": true,
+   "howToGet": "Tyrone's questline (Jason only) from Ch. 3 after 'Here, Kitty Kitty'; destroy labs",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "tips": "Jason exclusive.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-positive-mental-attitude",
+   "name": "Positive Mental Attitude",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Meditate at every spot across Leonida.",
+   "hidden": false,
+   "howToGet": "Meditate at all 18 spots (purple icons); with both characters +2",
+   "missableReason": "Disputed: Lucia's meditation on Jason's balcony (morning after 'Down to Earth', Ch. 1) ends with Ch. 1; KG/GL/GC/GF: potentially missable, PP: not required / 0 missable.",
+   "tips": "To be safe, take the Ch. 1 meditation.",
+   "comesWith100": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-fair-game",
+   "name": "Fair Game",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Hunt a unique animal for Bret.",
+   "hidden": true,
+   "howToGet": "Bret's questline (Jason only): hunt a unique animal",
+   "missable": false,
+   "tips": "Fastest option per PP: Snapmatic animals. Bret's 15 Target Decks count toward the checklist.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-don-t-touch-my-deck",
+   "name": "Don't Touch My Deck",
+   "grade": "Silver",
+   "gamerscore": 30,
+   "description": "Complete 3 Collectible Card sets.",
+   "hidden": false,
+   "howToGet": "any 3 of the 18 card sets (checklist: 15 sets)",
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-you-wainker",
+   "name": "You WAiNKer!",
+   "grade": "Silver",
+   "gamerscore": 30,
+   "description": "WAiNK It at 100 locations.",
+   "hidden": false,
+   "howToGet": "100 WAiNK scan objects with the WAiNK app (GC: 100 of 108)",
+   "missable": false,
+   "tips": "TN erroneously says 'spray graffiti'.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-one-last-thing",
+   "name": "One Last Thing",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Complete 50 Challenges.",
+   "hidden": false,
+   "howToGet": "50 of 80 challenges (Progress > Challenges)",
+   "missable": false,
+   "tips": "Checklist needs 70 of 80; comes early, before the checklist.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-hot-together",
+   "name": "Hot Together",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Lose a 4 star Wanted Level with your partner and escape the heat.",
+   "hidden": false,
+   "howToGet": "From Ch. 2 after 'Coffee Break'; unlocks automatically during the bank robbery 'That's Where the Money Is'",
+   "chapter": 2,
+   "chapterNote": "from Ch. 2",
+   "missable": false,
+   "tips": "Easy escape: train tunnel north of Ambrosia. Delayed unlock.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-retail-therapy",
+   "name": "Retail Therapy",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+   "hidden": false,
+   "howToGet": "From Ch. 2: 3 shops in a row, keep the wanted level; good spot: 3 jewelers in northern Vice City",
+   "chapter": 2,
+   "chapterNote": "from Ch. 2",
+   "missable": false,
+   "tips": "Prepare armor, sticky bombs, healing. Delayed unlock.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-whip-it-good",
+   "name": "Whip It Good",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Discover 100 vehicles.",
+   "hidden": false,
+   "howToGet": "Scan vehicles with the WAiNK app",
+   "missable": false,
+   "tips": "Checklist: 200 of 277 base models.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-gunslinger",
+   "name": "Gunslinger",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Take down 5 enemies in a single use of Combat Focus.",
+   "hidden": false,
+   "howToGet": "5 enemies in one Combat Focus activation; adrenaline extends it; spot: Irons Building Supply (gang operation)",
+   "missable": false,
+   "tips": "PP: apparently doesn't work on soldiers/police/civilians (unconfirmed).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-catch-me-if-you-can",
+   "name": "Catch Me If You Can",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Make an unscheduled departure at VCIA.",
+   "hidden": true,
+   "howToGet": "Steal a passenger plane parked at the terminal and fly ~1 km away (E3/E4 easy)",
+   "missable": false,
+   "tips": "Delayed unlock.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-challenging-tank",
+   "name": "Challenging Tank",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Kinda hot in these Rhinos.",
+   "hidden": true,
+   "howToGet": "Steal a tank (Rhino) at Mile Zero Air Station and shoot enemies",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-sneakthief",
+   "name": "Sneakthief",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Rob a jewelry store without being detected.",
+   "hidden": false,
+   "howToGet": "From Ch. 3 (Yasmani's Jewelry Jobs): snap gun, back door, safe code, disable alarm/recordings; e.g. Richardson Jewelry & Diamonds",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-maximum-withdrawal",
+   "name": "Maximum Withdrawal",
+   "grade": "Silver",
+   "gamerscore": 40,
+   "description": "Rob 5 Bank Vaults and escape.",
+   "hidden": false,
+   "howToGet": "From Ch. 4 'That's Where the Money Is': buy tips from Yasmani; 5 of 8 major banks",
+   "chapter": 4,
+   "chapterNote": "from Ch. 4",
+   "missable": false,
+   "tips": "Vaults always trigger 4 stars (GL). Checklist requires all 8.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-a-classic-blitz-play",
+   "name": "A Classic Blitz Play",
+   "grade": "Bronze",
+   "gamerscore": 10,
+   "description": "Rob an Armored Truck and escape.",
+   "hidden": false,
+   "howToGet": "Unlocks automatically in Ch. 4 'That's Where the Money Is'; early: armored truck with a sticky bomb",
+   "chapter": 4,
+   "chapterNote": "from Ch. 4",
+   "missable": false,
+   "tips": "Escape from the red wanted zone.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-the-goodtime-state",
+   "name": "The Goodtime State",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Explore all of Leonida.",
+   "hidden": false,
+   "howToGet": "Uncover the whole map, best by plane",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-pest-control",
+   "name": "Pest Control",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Rob an Illegal Operation belonging to each gang.",
+   "hidden": false,
+   "howToGet": "1 gang operation for each of the 9 gangs (Progress > Gangs)",
+   "missable": false,
+   "tips": "Checklist: all 39.",
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-in-the-beginning",
+   "name": "In The Beginning…",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Enjoy a cocktail with a view on Ocean Beach.",
+   "hidden": true,
+   "howToGet": "Buy an Apple Martini ($10) at the Ocean View Rooftop Bar, take the lift to ROOF, green door, drink next to the bar",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-capital-offense",
+   "name": "Capital Offense",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Smash your way out of a vehicle showroom in classic style.",
+   "hidden": true,
+   "howToGet": "Drive the blue Banshee in the southern Vice City showroom (after Key Cloner) through the window",
+   "missable": false,
+   "tips": "Only this car counts (PP). Delayed unlock. KG/GC: method unconfirmed.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-let-s-go-bowling",
+   "name": "Let's Go Bowling",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Follow-through at the Kolt & Associates' bowling alley.",
+   "hidden": true,
+   "howToGet": "Steal 3 valuables at Kingpin Bowling (Port Gellhorn), shake off the police",
+   "missable": false,
+   "tips": "Can be repeated later when the robbery respawns (PP).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-personal-best",
+   "name": "Personal Best",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "A partnership with mass appeal.",
+   "hidden": true,
+   "howToGet": "Maximize strength for Jason and Lucia (train together at the gym)",
+   "missable": false,
+   "tips": "Training runs in parallel for both.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-actions-speak-louder",
+   "name": "Actions Speak Louder",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Choices made (for better or worse).",
+   "hidden": true,
+   "howToGet": "500 actions affecting the Criminal Profile",
+   "missable": false,
+   "tips": "Largely passive; farmable by running over civilians/police (PP). TN suspects story decisions (contradicts PP/GL).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-bad-luck-i-guess",
+   "name": "Bad Luck, I Guess",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Second time's the charm.",
+   "hidden": true,
+   "howToGet": "After Ch. 3 'Credit Check': rob Payday Loans in Little Cuba as Lucia, flee on foot",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "tips": "Getaway vehicle doesn't count (PP). GL: method unknown/PowerPyx assumes. Delayed unlock.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-the-truth-is-out-there",
+   "name": "The Truth Is Out There",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "What the hell just happened?",
+   "hidden": true,
+   "howToGet": "UFO easter egg: alone, at night after 2 AM near Starlet Motel (Kelly County)",
+   "missable": false,
+   "tips": "Spawn is random, not guaranteed (PP).",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-ten-pin",
+   "name": "Ten Pin",
+   "grade": "Bronze",
+   "gamerscore": 5,
+   "description": "Bowl 'em over with a melee drive-by.",
+   "hidden": true,
+   "howToGet": "Kick over 10 pedestrians with a melee kick from a bike within 60 s",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-dime-on-the-dollar",
+   "name": "Dime on the Dollar",
+   "grade": "Bronze",
+   "gamerscore": 20,
+   "description": "Earn $250,000 laundering Marked Bills through your contacts.",
+   "hidden": false,
+   "howToGet": "From Ch. 3 'Credit Check': rob banks/Payday Loans, sell Marked Bills to fences (Yasmani pays most); cumulative",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "comesWith100": true,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-treat-yo-self",
+   "name": "Treat Yo Self",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Spend $100,000 across all shops.",
+   "hidden": false,
+   "howToGet": "Spend $100,000 in total in shops (weapons, car tuning, tattoos fastest); cumulative",
+   "missable": false,
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-little-boxes",
+   "name": "Little Boxes",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Purchase all garage properties.",
+   "hidden": false,
+   "howToGet": "8 purchasable garages (~$160,000) via the Vice City Real Estate app, from Ch. 2",
+   "chapter": 2,
+   "chapterNote": "from Ch. 2",
+   "missable": false,
+   "tips": "Prerequisite for On the Spot.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "id": "t-on-the-spot",
+   "name": "On the Spot",
+   "grade": "Bronze",
+   "gamerscore": 15,
+   "description": "Register 10 vehicles to the Scooter Bros app.",
+   "hidden": false,
+   "howToGet": "Register 10 vehicles at Moses' Garage (Port Gellhorn); enough garages needed",
+   "chapter": 3,
+   "chapterNote": "from Ch. 3",
+   "missable": false,
+   "missableReason": "Tracker problematic until Ch. 3 (PP).",
+   "tips": "Use cheap vehicles.",
+   "sources": [
+    "https://allthings.how/gta-6-trophy-list/",
+    "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
+    "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
+    "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ]
+  }
+ ],
+ "roadmap": [
+  "Step 1 (60-80 h): Story Ch. 1-5 + optional missions; scan vehicles and study animals early; take the Ch. 1 meditation on Jason's balcony (sources: PP, KG).",
+  "Step 2 (~100 h): 100% checklist (Progress > Stats) incl. 70/80 challenges -> A Long Road (PP, KG).",
+  "Step 3 (10-20 h): the rest: Strangers & Freaks, questlines (Andy/Kenton/Billy/Randy/Tyrone/Bret), meditation, secret trophies, money trophies; then Platinum (PP, GC).",
+  "PowerPyx key facts: difficulty 4/10, approx. 200 h, 1 playthrough, no online trophies, no New Game+, missions not replayable, cheats disable trophies+saving, 15 manual slots."
+ ],
+ "notes": "Xbox: \"Vice Got a Price!\" is a Mythic achievement worth 0 G; the other 54 add up to 1,000 G."
+}

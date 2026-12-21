@@ -1,0 +1,511 @@
+{
+ "category": "shooting",
+ "found": 42,
+ "notes": "2 ranges, 12 challenges. Chapter unlock not stated in any source. Prerequisite: Waiver Pass $5. Unlock chains (KeenGamer): 3-Point>Maze>Compound>Villa; Hunting>Saloon; Market>Cops&Robbers; Zombie>Alien; start of Hook/Loop/Market/Zombie/Hunting unclear. CONFLICT: tier names Maze/Compound/Villa: PowerPyx Beginner/Intermediate/Master, KeenGamer Intermediate/Advanced/Master; gold values there assigned by position. Griffin weapons only as a mix of pistol/shotgun/rifle. Alien Master: weapon unclear at KeenGamer, PowerPyx Pistol/Revolver. Trophy The Shootist = all 42 golds. Search snippets (not read myself): 25 each of Bronze/Silver/Gold unlock Max Ammo/Infinite Ammo/No Reload.",
+ "items": [
+  {
+   "id": "shooting-3-point-range-beginner",
+   "title": "3-Point Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 30 s.",
+   "tip": "Gold: 30 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+3-Point+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-3-point-range-intermediate",
+   "title": "3-Point Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 30 s.",
+   "tip": "Gold: 30 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+3-Point+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-3-point-range-advanced",
+   "title": "3-Point Range - Advanced",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 40 s.",
+   "tip": "Gold: 40 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+3-Point+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hook-range-beginner",
+   "title": "Hook Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 25 s.",
+   "tip": "Gold: 25 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hook+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hook-range-intermediate",
+   "title": "Hook Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 35 s.",
+   "tip": "Gold: 35 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hook+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hook-range-advanced",
+   "title": "Hook Range - Advanced",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 35 s.",
+   "tip": "Gold: 35 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hook+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-loop-range-beginner",
+   "title": "Loop Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 35 s.",
+   "tip": "Gold: 35 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Loop+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-loop-range-intermediate",
+   "title": "Loop Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 40 s.",
+   "tip": "Gold: 40 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Loop+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-loop-range-advanced",
+   "title": "Loop Range - Advanced",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Gold: finish in 45 s.",
+   "tip": "Gold: 45 s (timed course, pistol/shotgun/rifle).",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Loop+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-maze-range-beginner",
+   "title": "Maze Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by 3-Point Range. Gold target (order of the 3 tiers): 30 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 30 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Maze+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-maze-range-intermediate",
+   "title": "Maze Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by 3-Point Range. Gold target (order of the 3 tiers): 35 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 35 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Maze+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-maze-range-master",
+   "title": "Maze Range - Master",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by 3-Point Range. Gold target (order of the 3 tiers): 40 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 40 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Maze+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-compound-range-beginner",
+   "title": "Compound Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Maze Range. Gold target (order of the 3 tiers): 60 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 60 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Compound+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-compound-range-intermediate",
+   "title": "Compound Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Maze Range. Gold target (order of the 3 tiers): 45 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 45 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Compound+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-compound-range-master",
+   "title": "Compound Range - Master",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Maze Range. Gold target (order of the 3 tiers): 55 s; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 55 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Compound+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-villa-range-beginner",
+   "title": "Villa Range - Beginner",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Compound Range. Gold target (order of the 3 tiers): 50 s remaining; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 50 s remaining.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Villa+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-villa-range-intermediate",
+   "title": "Villa Range - Intermediate",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Compound Range. Gold target (order of the 3 tiers): 50 s remaining; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 50 s remaining.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Villa+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-villa-range-master",
+   "title": "Villa Range - Master",
+   "region": "Griffin Shooting Range (Balsero, NW of Vice City, near Black Eagle Ammu-Nation)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Unlocked by Compound Range. Gold target (order of the 3 tiers): 50 s remaining; tier names differ between sources.",
+   "tip": "Gold target per KeenGamer (tier names differ there): 50 s remaining.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Villa+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-market-range-beginner",
+   "title": "Market Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: <=3 s. Unlocks Cops & Robbers Range.",
+   "tip": "Weapon: Pistol. Gold: <=3 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Market+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-market-range-intermediate",
+   "title": "Market Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: <=8 s. Unlocks Cops & Robbers Range.",
+   "tip": "Weapon: Pistol. Gold: <=8 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Market+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-market-range-advanced",
+   "title": "Market Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: <=12 s. Unlocks Cops & Robbers Range.",
+   "tip": "Weapon: Pistol. Gold: <=12 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Market+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-market-range-master",
+   "title": "Market Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: <=15 s. Unlocks Cops & Robbers Range.",
+   "tip": "Weapon: Pistol. Gold: <=15 s.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Market+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-zombie-range-beginner",
+   "title": "Zombie Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: SMG. Gold: 6000 points. Unlocks Alien Range.",
+   "tip": "Weapon: SMG. Gold: 6000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-zombie-range-intermediate",
+   "title": "Zombie Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Shotgun. Gold: 6000 points. Unlocks Alien Range.",
+   "tip": "Weapon: Shotgun. Gold: 6000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-zombie-range-advanced",
+   "title": "Zombie Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Assault Rifle. Gold: 8000 points. Unlocks Alien Range.",
+   "tip": "Weapon: Assault Rifle. Gold: 8000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-zombie-range-master",
+   "title": "Zombie Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Shotgun. Gold: 10000 points. Unlocks Alien Range.",
+   "tip": "Weapon: Shotgun. Gold: 10000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hunting-range-beginner",
+   "title": "Hunting Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: 2500 points. Unlocks Saloon Range.",
+   "tip": "Weapon: Pistol. Gold: 2500 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hunting-range-intermediate",
+   "title": "Hunting Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Shotgun. Gold: 5000 points. Unlocks Saloon Range.",
+   "tip": "Weapon: Shotgun. Gold: 5000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hunting-range-advanced",
+   "title": "Hunting Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Tactical Rifle. Gold: 8000 points. Unlocks Saloon Range.",
+   "tip": "Weapon: Tactical Rifle. Gold: 8000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-hunting-range-master",
+   "title": "Hunting Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol. Gold: 10000 points. Unlocks Saloon Range.",
+   "tip": "Weapon: Pistol. Gold: 10000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-saloon-range-beginner",
+   "title": "Saloon Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Revolver. Gold: 4000 points. Unlocked by Hunting Range.",
+   "tip": "Weapon: Revolver. Gold: 4000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saloon+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-saloon-range-intermediate",
+   "title": "Saloon Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Tactical Rifle. Gold: 7500 points. Unlocked by Hunting Range.",
+   "tip": "Weapon: Tactical Rifle. Gold: 7500 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saloon+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-saloon-range-advanced",
+   "title": "Saloon Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Revolver. Gold: 6500 points. Unlocked by Hunting Range.",
+   "tip": "Weapon: Revolver. Gold: 6500 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saloon+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-saloon-range-master",
+   "title": "Saloon Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Tactical Rifle. Gold: 8000 points. Unlocked by Hunting Range.",
+   "tip": "Weapon: Tactical Rifle. Gold: 8000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saloon+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-cops-robbers-range-beginner",
+   "title": "Cops & Robbers Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Sniper Rifle. Gold: 1200 points. Unlocked by Market Range.",
+   "tip": "Weapon: Sniper Rifle. Gold: 1200 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cops+%26+Robbers+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-cops-robbers-range-intermediate",
+   "title": "Cops & Robbers Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Sniper Rifle. Gold: 1750 points. Unlocked by Market Range.",
+   "tip": "Weapon: Sniper Rifle. Gold: 1750 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cops+%26+Robbers+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-cops-robbers-range-advanced",
+   "title": "Cops & Robbers Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Sniper Rifle. Gold: 3000 points. Unlocked by Market Range.",
+   "tip": "Weapon: Sniper Rifle. Gold: 3000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cops+%26+Robbers+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-cops-robbers-range-master",
+   "title": "Cops & Robbers Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Sniper Rifle. Gold: 5000 points. Unlocked by Market Range.",
+   "tip": "Weapon: Sniper Rifle. Gold: 5000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cops+%26+Robbers+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-alien-range-beginner",
+   "title": "Alien Range - Beginner",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol/Revolver. Gold: 8000 points. Unlocked by Zombie Range.",
+   "tip": "Weapon: Pistol/Revolver. Gold: 8000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Range+-+Beginner+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-alien-range-intermediate",
+   "title": "Alien Range - Intermediate",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol/Revolver. Gold: 4500 points. Unlocked by Zombie Range.",
+   "tip": "Weapon: Pistol/Revolver. Gold: 4500 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Range+-+Intermediate+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-alien-range-advanced",
+   "title": "Alien Range - Advanced",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: SMG/Assault Rifle. Gold: 6000 points. Unlocked by Zombie Range.",
+   "tip": "Weapon: SMG/Assault Rifle. Gold: 6000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Range+-+Advanced+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  },
+  {
+   "id": "shooting-alien-range-master",
+   "title": "Alien Range - Master",
+   "region": "Rodgers Ranch & Shooting Range (NE of Port Gellhorn, Kelly County)",
+   "trigger": "Buy a Waiver Pass from the vendor ($5), choose the challenge on the map, then the start point, then the tier. Missing weapon: rental weapon $10 (enough for gold). Weapon: Pistol/Revolver (Master per PowerPyx; KeenGamer: unclear). Gold: 14000 points. Unlocked by Zombie Range.",
+   "tip": "Weapon: Pistol/Revolver (Master per PowerPyx; KeenGamer: unclear). Gold: 14000 points.",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Range+-+Master+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges",
+    "https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4245 @@
+{
+ "category": "stunts",
+ "found": 397,
+ "notes": null,
+ "items": [
+  {
+   "id": "stunts-stunt-jump-1",
+   "title": "Stunt Jump #1",
+   "region": "Bonanza",
+   "location": "Bonanza",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%231+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-2",
+   "title": "Stunt Jump #2",
+   "region": "Saint Attaway Islands",
+   "location": "Saint Attaway Islands",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%232+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-3",
+   "title": "Stunt Jump #3",
+   "region": "MacAlister Gold Mine",
+   "location": "MacAlister Gold Mine",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%233+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-4",
+   "title": "Stunt Jump #4",
+   "region": "Moreau",
+   "location": "Moreau",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%234+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-5",
+   "title": "Stunt Jump #5",
+   "region": "Moreau",
+   "location": "Moreau",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%235+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-6",
+   "title": "Stunt Jump #6",
+   "region": "Moreau",
+   "location": "Moreau",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%236+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-7",
+   "title": "Stunt Jump #7",
+   "region": "Moreau",
+   "location": "Moreau",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%237+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-8",
+   "title": "Stunt Jump #8",
+   "region": "Grayson",
+   "location": "Grayson",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%238+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-9",
+   "title": "Stunt Jump #9",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%239+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-10",
+   "title": "Stunt Jump #10",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2310+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-11",
+   "title": "Stunt Jump #11",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2311+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-12",
+   "title": "Stunt Jump #12",
+   "region": "Millport",
+   "location": "Millport",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2312+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-13",
+   "title": "Stunt Jump #13",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2313+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-14",
+   "title": "Stunt Jump #14",
+   "region": "Millport",
+   "location": "Millport",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2314+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-15",
+   "title": "Stunt Jump #15",
+   "region": "Grayson",
+   "location": "Grayson",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2315+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-16",
+   "title": "Stunt Jump #16",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2316+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-17",
+   "title": "Stunt Jump #17",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2317+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-18",
+   "title": "Stunt Jump #18",
+   "region": "Dawson Dam",
+   "location": "Dawson Dam",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2318+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-19",
+   "title": "Stunt Jump #19",
+   "region": "Little Hardin Island",
+   "location": "Little Hardin Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2319+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-20",
+   "title": "Stunt Jump #20",
+   "region": "Little Hardin Island",
+   "location": "Little Hardin Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2320+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-21",
+   "title": "Stunt Jump #21",
+   "region": "Ambrosia",
+   "location": "Ambrosia",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2321+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-22",
+   "title": "Stunt Jump #22",
+   "region": "Manifest Canyon",
+   "location": "Manifest Canyon",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2322+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-23",
+   "title": "Stunt Jump #23",
+   "region": "Draper Island",
+   "location": "Draper Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2323+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-24",
+   "title": "Stunt Jump #24",
+   "region": "Draper Island",
+   "location": "Draper Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2324+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-25",
+   "title": "Stunt Jump #25",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2325+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-26",
+   "title": "Stunt Jump #26",
+   "region": "Manifest Canyon",
+   "location": "Manifest Canyon",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2326+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-27",
+   "title": "Stunt Jump #27",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2327+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-28",
+   "title": "Stunt Jump #28",
+   "region": "Manifest Canyon",
+   "location": "Manifest Canyon",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2328+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-29",
+   "title": "Stunt Jump #29",
+   "region": "Ambrosia",
+   "location": "Ambrosia",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2329+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-30",
+   "title": "Stunt Jump #30",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2330+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-31",
+   "title": "Stunt Jump #31",
+   "region": "Waning Sands",
+   "location": "Waning Sands",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2331+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-32",
+   "title": "Stunt Jump #32",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2332+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-33",
+   "title": "Stunt Jump #33",
+   "region": "Waning Sands",
+   "location": "Waning Sands",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2333+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-34",
+   "title": "Stunt Jump #34",
+   "region": "Ambrosia",
+   "location": "Ambrosia",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2334+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-35",
+   "title": "Stunt Jump #35",
+   "region": "Port Gellhorn",
+   "location": "Port Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2335+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-36",
+   "title": "Stunt Jump #36",
+   "region": "Port Gellhorn",
+   "location": "Port Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2336+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-37",
+   "title": "Stunt Jump #37",
+   "region": "Ambrosia",
+   "location": "Ambrosia",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2337+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-38",
+   "title": "Stunt Jump #38",
+   "region": "Port Gellhorn",
+   "location": "Port Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2338+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-39",
+   "title": "Stunt Jump #39",
+   "region": "Ambrosia",
+   "location": "Ambrosia",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2339+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-40",
+   "title": "Stunt Jump #40",
+   "region": "Port Gellhorn",
+   "location": "Port Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2340+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-41",
+   "title": "Stunt Jump #41",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2341+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-42",
+   "title": "Stunt Jump #42",
+   "region": "Frogswater (Starlet Motel Construction)",
+   "location": "Frogswater (Starlet Motel Construction)",
+   "tip": "Land with a 2-star Wanted Level and a Maibatsu Sanchez (challenge)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2342+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-43",
+   "title": "Stunt Jump #43",
+   "region": "Waning Sands",
+   "location": "Waning Sands",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2343+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-44",
+   "title": "Stunt Jump #44",
+   "region": "Frogswater",
+   "location": "Frogswater",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2344+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-45",
+   "title": "Stunt Jump #45",
+   "region": "Wild Hog Point",
+   "location": "Wild Hog Point",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2345+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-46",
+   "title": "Stunt Jump #46",
+   "region": "Atlantic Island",
+   "location": "Atlantic Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2346+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-47",
+   "title": "Stunt Jump #47",
+   "region": "Emerald Springs",
+   "location": "Emerald Springs",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2347+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-48",
+   "title": "Stunt Jump #48",
+   "region": "Emerald Springs",
+   "location": "Emerald Springs",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2348+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-49",
+   "title": "Stunt Jump #49",
+   "region": "Gellhorn",
+   "location": "Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2349+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-50",
+   "title": "Stunt Jump #50",
+   "region": "Gellhorn",
+   "location": "Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2350+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-51",
+   "title": "Stunt Jump #51",
+   "region": "Emerald Springs",
+   "location": "Emerald Springs",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2351+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-52",
+   "title": "Stunt Jump #52",
+   "region": "South Leonard County",
+   "location": "South Leonard County",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2352+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-53",
+   "title": "Stunt Jump #53",
+   "region": "South Leonard County",
+   "location": "South Leonard County",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2353+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-54",
+   "title": "Stunt Jump #54",
+   "region": "Decor District",
+   "location": "Decor District",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2354+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-55",
+   "title": "Stunt Jump #55",
+   "region": "Stockyard",
+   "location": "Stockyard",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2355+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-56",
+   "title": "Stunt Jump #56",
+   "region": "South Leonard County",
+   "location": "South Leonard County",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2356+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-57",
+   "title": "Stunt Jump #57",
+   "region": "Stockyard",
+   "location": "Stockyard",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2357+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-58",
+   "title": "Stunt Jump #58",
+   "region": "Penmarch Isle",
+   "location": "Penmarch Isle",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2358+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-59",
+   "title": "Stunt Jump #59",
+   "region": "Balsero",
+   "location": "Balsero",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2359+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-60",
+   "title": "Stunt Jump #60",
+   "region": "Washington Beach",
+   "location": "Washington Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2360+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-61",
+   "title": "Stunt Jump #61",
+   "region": "Stockyard",
+   "location": "Stockyard",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2361+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-62",
+   "title": "Stunt Jump #62",
+   "region": "La Perle",
+   "location": "La Perle",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2362+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-63",
+   "title": "Stunt Jump #63",
+   "region": "Oldby Island",
+   "location": "Oldby Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2363+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-64",
+   "title": "Stunt Jump #64",
+   "region": "Vice Beach",
+   "location": "Vice Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2364+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-65",
+   "title": "Stunt Jump #65",
+   "region": "Bayside",
+   "location": "Bayside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2365+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-66",
+   "title": "Stunt Jump #66",
+   "region": "Gellhorn",
+   "location": "Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2366+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-67",
+   "title": "Stunt Jump #67",
+   "region": "Vice Beach",
+   "location": "Vice Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2367+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-68",
+   "title": "Stunt Jump #68",
+   "region": "Gellhorn",
+   "location": "Gellhorn",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2368+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-69",
+   "title": "Stunt Jump #69",
+   "region": "Vice Beach",
+   "location": "Vice Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2369+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-70",
+   "title": "Stunt Jump #70",
+   "region": "South Kelly County",
+   "location": "South Kelly County",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2370+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-71",
+   "title": "Stunt Jump #71",
+   "region": "Balsero",
+   "location": "Balsero",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2371+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-72",
+   "title": "Stunt Jump #72",
+   "region": "Balsero",
+   "location": "Balsero",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2372+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-73",
+   "title": "Stunt Jump #73",
+   "region": "Crosstown",
+   "location": "Crosstown",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2373+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-74",
+   "title": "Stunt Jump #74",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2374+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-75",
+   "title": "Stunt Jump #75",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2375+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-76",
+   "title": "Stunt Jump #76",
+   "region": "Buckskin Swamp",
+   "location": "Buckskin Swamp",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2376+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-77",
+   "title": "Stunt Jump #77",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2377+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-78",
+   "title": "Stunt Jump #78",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2378+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-79",
+   "title": "Stunt Jump #79",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2379+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-80",
+   "title": "Stunt Jump #80",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2380+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-81",
+   "title": "Stunt Jump #81",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2381+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-82",
+   "title": "Stunt Jump #82",
+   "region": "Buckskin Swamp",
+   "location": "Buckskin Swamp",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2382+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-83",
+   "title": "Stunt Jump #83",
+   "region": "Buckskin Swamp",
+   "location": "Buckskin Swamp",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2383+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-84",
+   "title": "Stunt Jump #84",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2384+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-85",
+   "title": "Stunt Jump #85",
+   "region": "VCIA",
+   "location": "VCIA",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2385+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-86",
+   "title": "Stunt Jump #86",
+   "region": "Downtown",
+   "location": "Downtown",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2386+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-87",
+   "title": "Stunt Jump #87",
+   "region": "Little Cuba",
+   "location": "Little Cuba",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2387+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-88",
+   "title": "Stunt Jump #88",
+   "region": "Little Cuba",
+   "location": "Little Cuba",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2388+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-89",
+   "title": "Stunt Jump #89",
+   "region": "Port Vice City",
+   "location": "Port Vice City",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2389+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-90",
+   "title": "Stunt Jump #90",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2390+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-91",
+   "title": "Stunt Jump #91",
+   "region": "Port Vice City",
+   "location": "Port Vice City",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2391+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-92",
+   "title": "Stunt Jump #92",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2392+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-93",
+   "title": "Stunt Jump #93",
+   "region": "Tequesta",
+   "location": "Tequesta",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2393+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-94",
+   "title": "Stunt Jump #94",
+   "region": "Downtown",
+   "location": "Downtown",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2394+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-95",
+   "title": "Stunt Jump #95",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2395+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-96",
+   "title": "Stunt Jump #96",
+   "region": "Salton",
+   "location": "Salton",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2396+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-97",
+   "title": "Stunt Jump #97",
+   "region": "Tequesta",
+   "location": "Tequesta",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2397+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-98",
+   "title": "Stunt Jump #98",
+   "region": "VCIA",
+   "location": "VCIA",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2398+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-99",
+   "title": "Stunt Jump #99",
+   "region": "VCIA",
+   "location": "VCIA",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%2399+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-100",
+   "title": "Stunt Jump #100",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23100+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-101",
+   "title": "Stunt Jump #101",
+   "region": "North Mariana County",
+   "location": "North Mariana County",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23101+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-102",
+   "title": "Stunt Jump #102",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23102+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-103",
+   "title": "Stunt Jump #103",
+   "region": "Tequesta",
+   "location": "Tequesta",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23103+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-104",
+   "title": "Stunt Jump #104",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23104+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-105",
+   "title": "Stunt Jump #105",
+   "region": "Tequesta",
+   "location": "Tequesta",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23105+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-106",
+   "title": "Stunt Jump #106",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23106+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-107",
+   "title": "Stunt Jump #107",
+   "region": "Southside",
+   "location": "Southside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23107+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-108",
+   "title": "Stunt Jump #108",
+   "region": "Tequesta",
+   "location": "Tequesta",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23108+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-109",
+   "title": "Stunt Jump #109",
+   "region": "Dalton Island",
+   "location": "Dalton Island",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23109+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-110",
+   "title": "Stunt Jump #110",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23110+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-111",
+   "title": "Stunt Jump #111",
+   "region": "Southside",
+   "location": "Southside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23111+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-112",
+   "title": "Stunt Jump #112",
+   "region": "Breakwater Quarry",
+   "location": "Breakwater Quarry",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23112+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-113",
+   "title": "Stunt Jump #113",
+   "region": "Southside",
+   "location": "Southside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23113+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-114",
+   "title": "Stunt Jump #114",
+   "region": "Big Pine",
+   "location": "Big Pine",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23114+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-115",
+   "title": "Stunt Jump #115",
+   "region": "Southside",
+   "location": "Southside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23115+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-116",
+   "title": "Stunt Jump #116",
+   "region": "Peacock Estates",
+   "location": "Peacock Estates",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23116+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-117",
+   "title": "Stunt Jump #117",
+   "region": "Southside",
+   "location": "Southside",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23117+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-118",
+   "title": "Stunt Jump #118",
+   "region": "Hamlet",
+   "location": "Hamlet",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23118+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-119",
+   "title": "Stunt Jump #119",
+   "region": "Boone Speedway",
+   "location": "Boone Speedway",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23119+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-120",
+   "title": "Stunt Jump #120",
+   "region": "Shoeless Keys",
+   "location": "Shoeless Keys",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23120+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-121",
+   "title": "Stunt Jump #121",
+   "region": "Shoeless Keys",
+   "location": "Shoeless Keys",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23121+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-122",
+   "title": "Stunt Jump #122",
+   "region": "Corsair Key",
+   "location": "Corsair Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23122+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-123",
+   "title": "Stunt Jump #123",
+   "region": "Shoeless Keys",
+   "location": "Shoeless Keys",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23123+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-124",
+   "title": "Stunt Jump #124",
+   "region": "Key Lento",
+   "location": "Key Lento",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23124+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-125",
+   "title": "Stunt Jump #125",
+   "region": "Maroon Key",
+   "location": "Maroon Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23125+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-126",
+   "title": "Stunt Jump #126",
+   "region": "Southwind",
+   "location": "Southwind",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23126+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-127",
+   "title": "Stunt Jump #127",
+   "region": "Goose Key",
+   "location": "Goose Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23127+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-128",
+   "title": "Stunt Jump #128",
+   "region": "Maroon Key",
+   "location": "Maroon Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23128+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-129",
+   "title": "Stunt Jump #129",
+   "region": "Goose Key",
+   "location": "Goose Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23129+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-stunt-jump-130",
+   "title": "Stunt Jump #130",
+   "region": "Abismo Key",
+   "location": "Abismo Key",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Stunt+Jump+%23130+location",
+   "sources": [
+    "https://allthings.how/gta-6-stunt-jump-locations/"
+   ]
+  },
+  {
+   "id": "stunts-saltrock-bridge",
+   "title": "Saltrock Bridge",
+   "region": "Mariana County",
+   "location": "Saltrock Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saltrock+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-permit-causeway",
+   "title": "Permit Causeway",
+   "region": "Mariana County",
+   "location": "Permit Causeway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Permit+Causeway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-keylime-causeway",
+   "title": "Keylime Causeway",
+   "region": "Mariana County",
+   "location": "Keylime Causeway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Keylime+Causeway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-old-fort-road-bridge",
+   "title": "Old Fort Road Bridge",
+   "region": "Mariana County",
+   "location": "Old Fort Road Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Old+Fort+Road+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-lento-causeway",
+   "title": "Lento Causeway",
+   "region": "Mariana County",
+   "location": "Lento Causeway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Lento+Causeway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-key-lento",
+   "title": "North Key Lento",
+   "region": "Mariana County",
+   "location": "North Key Lento",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Key+Lento+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-isla-maldia",
+   "title": "South Isla Maldia",
+   "region": "Mariana County",
+   "location": "South Isla Maldia",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Isla+Maldia+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-isla-maldia",
+   "title": "Isla Maldia",
+   "region": "Mariana County",
+   "location": "Isla Maldia",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Isla+Maldia+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-isla-maldia",
+   "title": "North Isla Maldia",
+   "region": "Mariana County",
+   "location": "North Isla Maldia",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Isla+Maldia+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-atlee-river",
+   "title": "Atlee River",
+   "region": "Mariana County",
+   "location": "Atlee River",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlee+River+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bluegrass-south",
+   "title": "Bluegrass South",
+   "region": "Mariana County",
+   "location": "Bluegrass South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bluegrass+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-fuzzard-drain-canal-railroad-west",
+   "title": "Fuzzard Drain Canal Railroad West",
+   "region": "Mariana County",
+   "location": "Fuzzard Drain Canal Railroad West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fuzzard+Drain+Canal+Railroad+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bluegrass-north",
+   "title": "Bluegrass North",
+   "region": "Mariana County",
+   "location": "Bluegrass North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bluegrass+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-seabell-avenue",
+   "title": "Seabell Avenue",
+   "region": "Mariana County",
+   "location": "Seabell Avenue",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Seabell+Avenue+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-mariana-county-railroad-southeast",
+   "title": "North Mariana County Railroad Southeast",
+   "region": "Mariana County",
+   "location": "North Mariana County Railroad Southeast",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Mariana+County+Railroad+Southeast+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-mariana-county-railroad-southwest",
+   "title": "North Mariana County Railroad Southwest",
+   "region": "Mariana County",
+   "location": "North Mariana County Railroad Southwest",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Mariana+County+Railroad+Southwest+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-mariana-county-overpass",
+   "title": "North Mariana County Overpass",
+   "region": "Mariana County",
+   "location": "North Mariana County Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Mariana+County+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-east-big-pine",
+   "title": "East Big Pine",
+   "region": "Mariana County",
+   "location": "East Big Pine",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+East+Big+Pine+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-east-watson-bay",
+   "title": "East Watson Bay",
+   "region": "Mariana County",
+   "location": "East Watson Bay",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+East+Watson+Bay+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-watson-bay",
+   "title": "Watson Bay",
+   "region": "Mariana County",
+   "location": "Watson Bay",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Watson+Bay+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gavin-s-creek-east",
+   "title": "Gavin's Creek East",
+   "region": "Mariana County",
+   "location": "Gavin's Creek East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gavin%27s+Creek+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-watson-bay",
+   "title": "North Watson Bay",
+   "region": "Mariana County",
+   "location": "North Watson Bay",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Watson+Bay+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gavin-s-creek-west",
+   "title": "Gavin's Creek West",
+   "region": "Mariana County",
+   "location": "Gavin's Creek West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gavin%27s+Creek+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bobcat-key-south",
+   "title": "Bobcat Key South",
+   "region": "Mariana County",
+   "location": "Bobcat Key South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Key+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bobcat-key-central",
+   "title": "Bobcat Key Central",
+   "region": "Mariana County",
+   "location": "Bobcat Key Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Key+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-snd-station-footbridge",
+   "title": "SND Station Footbridge",
+   "region": "Mariana County",
+   "location": "SND Station Footbridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+SND+Station+Footbridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-goliath-global-quarry",
+   "title": "Goliath Global Quarry",
+   "region": "Mariana County",
+   "location": "Goliath Global Quarry",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Goliath+Global+Quarry+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-caprice-city-canal",
+   "title": "Caprice City Canal",
+   "region": "Mariana County",
+   "location": "Caprice City Canal",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Caprice+City+Canal+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-breakwater-quarry",
+   "title": "Breakwater Quarry",
+   "region": "Mariana County",
+   "location": "Breakwater Quarry",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Breakwater+Quarry+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-mariana-county-railroad-west",
+   "title": "North Mariana County Railroad West",
+   "region": "Mariana County",
+   "location": "North Mariana County Railroad West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Mariana+County+Railroad+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bobcat-key-north",
+   "title": "Bobcat Key North",
+   "region": "Mariana County",
+   "location": "Bobcat Key North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Key+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-nehrling-river-west",
+   "title": "Nehrling River West",
+   "region": "Mariana County",
+   "location": "Nehrling River West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nehrling+River+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-nehrling-river-railroad",
+   "title": "Nehrling River Railroad",
+   "region": "Mariana County",
+   "location": "Nehrling River Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nehrling+River+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-nehrling-river-east",
+   "title": "Nehrling River East",
+   "region": "Mariana County",
+   "location": "Nehrling River East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Nehrling+River+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-capri-island",
+   "title": "Capri Island",
+   "region": "Mariana County",
+   "location": "Capri Island",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Capri+Island+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-muspachee-river-east",
+   "title": "Muspachee River East",
+   "region": "Vice-Dale County",
+   "location": "Muspachee River East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Muspachee+River+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-cargo-road",
+   "title": "Cargo Road",
+   "region": "Vice-Dale County",
+   "location": "Cargo Road",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Cargo+Road+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-vice-dale-county-northeast",
+   "title": "West Vice-Dale County Northeast",
+   "region": "Vice-Dale County",
+   "location": "West Vice-Dale County Northeast",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Vice-Dale+County+Northeast+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-vice-dale-county-south",
+   "title": "West Vice-Dale County South",
+   "region": "Vice-Dale County",
+   "location": "West Vice-Dale County South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Vice-Dale+County+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-vice-dale-county-north",
+   "title": "West Vice-Dale County North",
+   "region": "Vice-Dale County",
+   "location": "West Vice-Dale County North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Vice-Dale+County+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-salton-overpass",
+   "title": "Salton Overpass",
+   "region": "Vice-Dale County",
+   "location": "Salton Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Salton+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tisha-wocka-flea-market-bridge",
+   "title": "Tisha-Wocka Flea Market Bridge",
+   "region": "Vice-Dale County",
+   "location": "Tisha-Wocka Flea Market Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tisha-Wocka+Flea+Market+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-balsero-overpass-west",
+   "title": "Balsero Overpass West",
+   "region": "Vice-Dale County",
+   "location": "Balsero Overpass West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero+Overpass+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-balsero-overpass-central",
+   "title": "Balsero Overpass Central",
+   "region": "Vice-Dale County",
+   "location": "Balsero Overpass Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero+Overpass+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tisha-wocka-flea-market-west",
+   "title": "Tisha-Wocka Flea Market West",
+   "region": "Vice-Dale County",
+   "location": "Tisha-Wocka Flea Market West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tisha-Wocka+Flea+Market+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tisha-wocka-flea-market-central",
+   "title": "Tisha-Wocka Flea Market Central",
+   "region": "Vice-Dale County",
+   "location": "Tisha-Wocka Flea Market Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tisha-Wocka+Flea+Market+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tisha-wocka-flea-market-east",
+   "title": "Tisha-Wocka Flea Market East",
+   "region": "Vice-Dale County",
+   "location": "Tisha-Wocka Flea Market East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tisha-Wocka+Flea+Market+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-balsero-overpass-south",
+   "title": "Balsero Overpass South",
+   "region": "Vice-Dale County",
+   "location": "Balsero Overpass South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero+Overpass+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-auto-world",
+   "title": "Leonida Auto World",
+   "region": "Vice-Dale County",
+   "location": "Leonida Auto World",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Auto+World+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-omega-parkway",
+   "title": "Omega Parkway",
+   "region": "Vice-Dale County",
+   "location": "Omega Parkway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Omega+Parkway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-s-17-canal-swing-bridge",
+   "title": "S-17 Canal Swing Bridge",
+   "region": "Vice-Dale County",
+   "location": "S-17 Canal Swing Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+S-17+Canal+Swing+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-power-and-light",
+   "title": "Leonida Power And Light",
+   "region": "Vice-Dale County",
+   "location": "Leonida Power And Light",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Power+And+Light+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal-southeast",
+   "title": "Leonida Canal Southeast",
+   "region": "Vice-Dale County",
+   "location": "Leonida Canal Southeast",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+Southeast+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal-southwest",
+   "title": "Leonida Canal Southwest",
+   "region": "Vice-Dale County",
+   "location": "Leonida Canal Southwest",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+Southwest+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-balsero-overpass-east",
+   "title": "Balsero Overpass East",
+   "region": "Vice-Dale County",
+   "location": "Balsero Overpass East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero+Overpass+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-ron-gas-balsero",
+   "title": "Ron Gas - Balsero",
+   "region": "Vice-Dale County",
+   "location": "Ron Gas - Balsero",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Gas+-+Balsero+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-fleeca-field-stadium",
+   "title": "Fleeca Field Stadium",
+   "region": "Vice-Dale County",
+   "location": "Fleeca Field Stadium",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca+Field+Stadium+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-vice-river-north",
+   "title": "Vice River North",
+   "region": "Vice-Dale County",
+   "location": "Vice River North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+River+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-vice-river-south",
+   "title": "Vice River South",
+   "region": "Vice-Dale County",
+   "location": "Vice River South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+River+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-royale-street",
+   "title": "West Royale Street",
+   "region": "Vice-Dale County",
+   "location": "West Royale Street",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Royale+Street+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-fuzzard-drain-canal-railroad-east",
+   "title": "Fuzzard Drain Canal Railroad East",
+   "region": "Vice-Dale County",
+   "location": "Fuzzard Drain Canal Railroad East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fuzzard+Drain+Canal+Railroad+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-southside-west",
+   "title": "Southside West",
+   "region": "Vice-Dale County",
+   "location": "Southside West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Southside+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bluegrass-railroad-bridge",
+   "title": "Bluegrass Railroad Bridge",
+   "region": "Vice-Dale County",
+   "location": "Bluegrass Railroad Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bluegrass+Railroad+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-fuzzard-drain-canal",
+   "title": "Fuzzard Drain Canal",
+   "region": "Vice-Dale County",
+   "location": "Fuzzard Drain Canal",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fuzzard+Drain+Canal+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-pelican-river",
+   "title": "Pelican River",
+   "region": "Vice-Dale County",
+   "location": "Pelican River",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Pelican+River+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-hamlet-overpass",
+   "title": "Hamlet Overpass",
+   "region": "Vice-Dale County",
+   "location": "Hamlet Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bright-maw-pass",
+   "title": "Bright Maw Pass",
+   "region": "Vice-Dale County",
+   "location": "Bright Maw Pass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bright+Maw+Pass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-emory-avenue",
+   "title": "Emory Avenue",
+   "region": "Vice-Dale County",
+   "location": "Emory Avenue",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Emory+Avenue+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-vice-dale-county-overpass",
+   "title": "South Vice-Dale County Overpass",
+   "region": "Vice-Dale County",
+   "location": "South Vice-Dale County Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Vice-Dale+County+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-catalan-key-west",
+   "title": "Catalan Key West",
+   "region": "Vice-Dale County",
+   "location": "Catalan Key West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Catalan+Key+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tequesta-bridge",
+   "title": "Tequesta Bridge",
+   "region": "Vice-Dale County",
+   "location": "Tequesta Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tequesta+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-downtown-southeast",
+   "title": "Downtown Southeast",
+   "region": "Vice-Dale County",
+   "location": "Downtown Southeast",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown+Southeast+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-downtown-southwest",
+   "title": "Downtown Southwest",
+   "region": "Vice-Dale County",
+   "location": "Downtown Southwest",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown+Southwest+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-port-vc-bridge",
+   "title": "Port VC Bridge",
+   "region": "Vice-Dale County",
+   "location": "Port VC Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Port+VC+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gloriana-key-north",
+   "title": "Gloriana Key North",
+   "region": "Vice-Dale County",
+   "location": "Gloriana Key North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gloriana+Key+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-catalan-key-east",
+   "title": "Catalan Key East",
+   "region": "Vice-Dale County",
+   "location": "Catalan Key East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Catalan+Key+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gloriana-key-west",
+   "title": "Gloriana Key West",
+   "region": "Vice-Dale County",
+   "location": "Gloriana Key West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gloriana+Key+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-catalan-key-south",
+   "title": "Catalan Key South",
+   "region": "Vice-Dale County",
+   "location": "Catalan Key South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Catalan+Key+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-waxman-island-east",
+   "title": "Waxman Island East",
+   "region": "Vice-Dale County",
+   "location": "Waxman Island East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Waxman+Island+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-starfish-island",
+   "title": "Starfish Island",
+   "region": "Vice-Dale County",
+   "location": "Starfish Island",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Starfish+Island+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-macalister-causeway",
+   "title": "Macalister Causeway",
+   "region": "Vice-Dale County",
+   "location": "Macalister Causeway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Macalister+Causeway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-rivo-bridge",
+   "title": "Rivo Bridge",
+   "region": "Vice-Dale County",
+   "location": "Rivo Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Rivo+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-casanova-island-bridge",
+   "title": "Casanova Island Bridge",
+   "region": "Vice-Dale County",
+   "location": "Casanova Island Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Casanova+Island+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-ajax-gym-lawton-theater",
+   "title": "Ajax Gym/Lawton Theater",
+   "region": "Vice-Dale County",
+   "location": "Ajax Gym/Lawton Theater",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ajax+Gym%2FLawton+Theater+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-vineyard-drive-west",
+   "title": "Vineyard Drive West",
+   "region": "Vice-Dale County",
+   "location": "Vineyard Drive West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vineyard+Drive+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-oleander-boulevard",
+   "title": "Oleander Boulevard",
+   "region": "Vice-Dale County",
+   "location": "Oleander Boulevard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Oleander+Boulevard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-washington-beach-footbridge",
+   "title": "Washington Beach Footbridge",
+   "region": "Vice-Dale County",
+   "location": "Washington Beach Footbridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Washington+Beach+Footbridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-bonita-court-footbridge",
+   "title": "Bonita Court Footbridge",
+   "region": "Vice-Dale County",
+   "location": "Bonita Court Footbridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bonita+Court+Footbridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-vineyard-drive-east",
+   "title": "Vineyard Drive East",
+   "region": "Vice-Dale County",
+   "location": "Vineyard Drive East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Vineyard+Drive+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-mariposa-avenue",
+   "title": "Mariposa Avenue",
+   "region": "Vice-Dale County",
+   "location": "Mariposa Avenue",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Mariposa+Avenue+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-washington-beach-west",
+   "title": "Washington Beach West",
+   "region": "Vice-Dale County",
+   "location": "Washington Beach West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Washington+Beach+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-oleander-bridge",
+   "title": "Oleander Bridge",
+   "region": "Vice-Dale County",
+   "location": "Oleander Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Oleander+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-atlantic-avenue",
+   "title": "Atlantic Avenue",
+   "region": "Vice-Dale County",
+   "location": "Atlantic Avenue",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Avenue+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-flamingo-parkway-south",
+   "title": "Flamingo Parkway South",
+   "region": "Vice-Dale County",
+   "location": "Flamingo Parkway South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+Parkway+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-flamingo-parkway-north",
+   "title": "Flamingo Parkway North",
+   "region": "Vice-Dale County",
+   "location": "Flamingo Parkway North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+Parkway+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tidal-avenue",
+   "title": "Tidal Avenue",
+   "region": "Vice-Dale County",
+   "location": "Tidal Avenue",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tidal+Avenue+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-delamore-bridge",
+   "title": "Delamore Bridge",
+   "region": "Vice-Dale County",
+   "location": "Delamore Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Delamore+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-atlantic-causeway",
+   "title": "Atlantic Causeway",
+   "region": "Vice-Dale County",
+   "location": "Atlantic Causeway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Atlantic+Causeway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-catalan-boulevard",
+   "title": "Catalan Boulevard",
+   "region": "Vice-Dale County",
+   "location": "Catalan Boulevard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Catalan+Boulevard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-del-rio-boulevard",
+   "title": "Del Rio Boulevard",
+   "region": "Vice-Dale County",
+   "location": "Del Rio Boulevard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Del+Rio+Boulevard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-s-17-canal-drawbridge-central",
+   "title": "S-17 Canal Drawbridge Central",
+   "region": "Vice-Dale County",
+   "location": "S-17 Canal Drawbridge Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+S-17+Canal+Drawbridge+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-s-17-canal-drawbridge-south",
+   "title": "S-17 Canal Drawbridge South",
+   "region": "Vice-Dale County",
+   "location": "S-17 Canal Drawbridge South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+S-17+Canal+Drawbridge+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-s-17-canal-drawbridge-north",
+   "title": "S-17 Canal Drawbridge North",
+   "region": "Leonard County",
+   "location": "S-17 Canal Drawbridge North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+S-17+Canal+Drawbridge+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-canal-east",
+   "title": "Belville Canal East",
+   "region": "Leonard County",
+   "location": "Belville Canal East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Canal+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-caledonia-boulevard",
+   "title": "Caledonia Boulevard",
+   "region": "Leonard County",
+   "location": "Caledonia Boulevard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Caledonia+Boulevard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-town-overpass",
+   "title": "Belville Town Overpass",
+   "region": "Leonard County",
+   "location": "Belville Town Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Town+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-east-overpass",
+   "title": "Belville East Overpass",
+   "region": "Leonard County",
+   "location": "Belville East Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+East+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-east-railroad",
+   "title": "Belville East Railroad",
+   "region": "Leonard County",
+   "location": "Belville East Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+East+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-north-railroad",
+   "title": "Belville North Railroad",
+   "region": "Leonard County",
+   "location": "Belville North Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+North+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-mouth-east",
+   "title": "Tybee Channel Mouth East",
+   "region": "Leonard County",
+   "location": "Tybee Channel Mouth East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+Mouth+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-south",
+   "title": "Tybee Channel South",
+   "region": "Leonard County",
+   "location": "Tybee Channel South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-evergreen-mall-bridge",
+   "title": "Evergreen Mall Bridge",
+   "region": "Leonard County",
+   "location": "Evergreen Mall Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Evergreen+Mall+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-railroad-south",
+   "title": "Tybee Channel Railroad South",
+   "region": "Leonard County",
+   "location": "Tybee Channel Railroad South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+Railroad+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-mall-drive",
+   "title": "West Mall Drive",
+   "region": "Leonard County",
+   "location": "West Mall Drive",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Mall+Drive+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-central",
+   "title": "Tybee Channel Central",
+   "region": "Leonard County",
+   "location": "Tybee Channel Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-waning-sands-central",
+   "title": "Waning Sands Central",
+   "region": "Leonard County",
+   "location": "Waning Sands Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leith-river-south",
+   "title": "Leith River South",
+   "region": "Leonard County",
+   "location": "Leith River South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leith+River+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leith-river-central",
+   "title": "Leith River Central",
+   "region": "Leonard County",
+   "location": "Leith River Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leith+River+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leith-river-north",
+   "title": "Leith River North",
+   "region": "Leonard County",
+   "location": "Leith River North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leith+River+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-waning-sands-overpass",
+   "title": "Waning Sands Overpass",
+   "region": "Leonard County",
+   "location": "Waning Sands Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-waning-sands-railroad",
+   "title": "Waning Sands Railroad",
+   "region": "Leonard County",
+   "location": "Waning Sands Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-richard-barebone-overpass-west",
+   "title": "Richard Barebone Overpass West",
+   "region": "Leonard County",
+   "location": "Richard Barebone Overpass West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Richard+Barebone+Overpass+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-richard-barebone-overpass-east",
+   "title": "Richard Barebone Overpass East",
+   "region": "Leonard County",
+   "location": "Richard Barebone Overpass East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Richard+Barebone+Overpass+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-leonard-county-overpass",
+   "title": "North Leonard County Overpass",
+   "region": "Leonard County",
+   "location": "North Leonard County Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Leonard+County+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-leonard-county-railway",
+   "title": "North Leonard County Railway",
+   "region": "Leonard County",
+   "location": "North Leonard County Railway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Leonard+County+Railway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-north",
+   "title": "Tybee Channel North",
+   "region": "Leonard County",
+   "location": "Tybee Channel North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tybee-channel-railroad-north",
+   "title": "Tybee Channel Railroad North",
+   "region": "Leonard County",
+   "location": "Tybee Channel Railroad North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tybee+Channel+Railroad+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-canal-north",
+   "title": "Belville Canal North",
+   "region": "Leonard County",
+   "location": "Belville Canal North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Canal+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-canal-railroad",
+   "title": "Belville Canal Railroad",
+   "region": "Leonard County",
+   "location": "Belville Canal Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Canal+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-belville-canal-south",
+   "title": "Belville Canal South",
+   "region": "Leonard County",
+   "location": "Belville Canal South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Canal+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-county-route-62",
+   "title": "County Route 62",
+   "region": "Leonard County",
+   "location": "County Route 62",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+County+Route+62+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-ambrosia-east-railroad-south",
+   "title": "Ambrosia East Railroad South",
+   "region": "Leonard County",
+   "location": "Ambrosia East Railroad South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+East+Railroad+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-leonard-county-railroad-north",
+   "title": "South Leonard County Railroad North",
+   "region": "Leonard County",
+   "location": "South Leonard County Railroad North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Leonard+County+Railroad+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-leonard-county-railroad-south",
+   "title": "South Leonard County Railroad South",
+   "region": "Leonard County",
+   "location": "South Leonard County Railroad South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Leonard+County+Railroad+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-leonard-county-overpass-north",
+   "title": "North Leonard County Overpass North",
+   "region": "Kelly County",
+   "location": "North Leonard County Overpass North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Leonard+County+Overpass+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kalaga-river",
+   "title": "Kalaga River",
+   "region": "Kelly County",
+   "location": "Kalaga River",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+River+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kalaga-river-railroad",
+   "title": "Kalaga River Railroad",
+   "region": "Kelly County",
+   "location": "Kalaga River Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+River+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kalaga-river-mouth",
+   "title": "Kalaga River Mouth",
+   "region": "Kelly County",
+   "location": "Kalaga River Mouth",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+River+Mouth+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-kelly-county-overpass-east",
+   "title": "North Kelly County Overpass East",
+   "region": "Kelly County",
+   "location": "North Kelly County Overpass East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Kelly+County+Overpass+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-mouth",
+   "title": "Saputka River Mouth",
+   "region": "Kelly County",
+   "location": "Saputka River Mouth",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+Mouth+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-frogswater-railroad",
+   "title": "North Frogswater Railroad",
+   "region": "Kelly County",
+   "location": "North Frogswater Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Frogswater+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-railroad-east",
+   "title": "Saputka River Railroad East",
+   "region": "Kelly County",
+   "location": "Saputka River Railroad East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+Railroad+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-kelly-county-overpass-west",
+   "title": "North Kelly County Overpass West",
+   "region": "Kelly County",
+   "location": "North Kelly County Overpass West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Kelly+County+Overpass+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-allied-crystal-pipeline",
+   "title": "Allied Crystal Pipeline",
+   "region": "Kelly County",
+   "location": "Allied Crystal Pipeline",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Allied+Crystal+Pipeline+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-ambrosia-east-railroad-north",
+   "title": "Ambrosia East Railroad North",
+   "region": "Kelly County",
+   "location": "Ambrosia East Railroad North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+East+Railroad+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kelly-river-railroad-west",
+   "title": "Kelly River Railroad West",
+   "region": "Kelly County",
+   "location": "Kelly River Railroad West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kelly+River+Railroad+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kelly-river-railroad-east",
+   "title": "Kelly River Railroad East",
+   "region": "Kelly County",
+   "location": "Kelly River Railroad East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kelly+River+Railroad+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal-north",
+   "title": "Leonida Canal North",
+   "region": "Kelly County",
+   "location": "Leonida Canal North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal",
+   "title": "Leonida Canal",
+   "region": "Kelly County",
+   "location": "Leonida Canal",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal-south",
+   "title": "Leonida Canal South",
+   "region": "Kelly County",
+   "location": "Leonida Canal South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-leonida-canal-railroad",
+   "title": "Leonida Canal Railroad",
+   "region": "Kelly County",
+   "location": "Leonida Canal Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Canal+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-buckskin-swamp-southeast",
+   "title": "Buckskin Swamp Southeast",
+   "region": "Kelly County",
+   "location": "Buckskin Swamp Southeast",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp+Southeast+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-buckskin-swamp-southwest",
+   "title": "Buckskin Swamp Southwest",
+   "region": "Kelly County",
+   "location": "Buckskin Swamp Southwest",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp+Southwest+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-buckskin-swamp-channels",
+   "title": "Buckskin Swamp Channels",
+   "region": "Kelly County",
+   "location": "Buckskin Swamp Channels",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp+Channels+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-gellhorn-overpass",
+   "title": "North Gellhorn Overpass",
+   "region": "Kelly County",
+   "location": "North Gellhorn Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Gellhorn+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kelly-river-south",
+   "title": "Kelly River South",
+   "region": "Kelly County",
+   "location": "Kelly River South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kelly+River+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-graffiti-bridge",
+   "title": "Graffiti Bridge",
+   "region": "Kelly County",
+   "location": "Graffiti Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Graffiti+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kelly-river-north",
+   "title": "Kelly River North",
+   "region": "Kelly County",
+   "location": "Kelly River North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kelly+River+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-railroad",
+   "title": "Saputka River Railroad",
+   "region": "Kelly County",
+   "location": "Saputka River Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-east",
+   "title": "Saputka River East",
+   "region": "Kelly County",
+   "location": "Saputka River East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-providence-canyon-railroad",
+   "title": "Providence Canyon Railroad",
+   "region": "Kelly County",
+   "location": "Providence Canyon Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Providence+Canyon+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-draper-island-east",
+   "title": "Draper Island East",
+   "region": "Kelly County",
+   "location": "Draper Island East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river",
+   "title": "Saputka River",
+   "region": "Kelly County",
+   "location": "Saputka River",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-west",
+   "title": "Saputka River West",
+   "region": "Kelly County",
+   "location": "Saputka River West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-railroad-west",
+   "title": "Saputka River Railroad West",
+   "region": "Kelly County",
+   "location": "Saputka River Railroad West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+Railroad+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-saputka-river-railroad-north",
+   "title": "Saputka River Railroad North",
+   "region": "Kelly County",
+   "location": "Saputka River Railroad North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Saputka+River+Railroad+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-draper-island-bridge",
+   "title": "Draper Island Bridge",
+   "region": "Kelly County",
+   "location": "Draper Island Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-draper-island-south",
+   "title": "Draper Island South",
+   "region": "Kelly County",
+   "location": "Draper Island South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gowing-railroad-bridge",
+   "title": "Gowing Railroad Bridge",
+   "region": "Kelly County",
+   "location": "Gowing Railroad Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gowing+Railroad+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-overpass-east",
+   "title": "Raceway Overpass East",
+   "region": "Kelly County",
+   "location": "Raceway Overpass East",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Overpass+East+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gellhorn-international-raceway",
+   "title": "Gellhorn International Raceway",
+   "region": "Kelly County",
+   "location": "Gellhorn International Raceway",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn+International+Raceway+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-paddock-bridge",
+   "title": "Raceway Paddock Bridge",
+   "region": "Kelly County",
+   "location": "Raceway Paddock Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Paddock+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-parking",
+   "title": "Raceway Parking",
+   "region": "Kelly County",
+   "location": "Raceway Parking",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Parking+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-gellhorn-rally-x",
+   "title": "Gellhorn Rally X",
+   "region": "Kelly County",
+   "location": "Gellhorn Rally X",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn+Rally+X+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-stands",
+   "title": "Raceway Stands",
+   "region": "Kelly County",
+   "location": "Raceway Stands",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Stands+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-xero-billboard",
+   "title": "Xero Billboard",
+   "region": "Kelly County",
+   "location": "Xero Billboard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Billboard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-chepalle-billboard",
+   "title": "Chepalle Billboard",
+   "region": "Kelly County",
+   "location": "Chepalle Billboard",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Chepalle+Billboard+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-kelly-county-overpass",
+   "title": "South Kelly County Overpass",
+   "region": "Kelly County",
+   "location": "South Kelly County Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Kelly+County+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-overpass-south",
+   "title": "Raceway Overpass South",
+   "region": "Kelly County",
+   "location": "Raceway Overpass South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Overpass+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-overpass-central",
+   "title": "Raceway Overpass Central",
+   "region": "Kelly County",
+   "location": "Raceway Overpass Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Overpass+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-raceway-overpass-north",
+   "title": "Raceway Overpass North",
+   "region": "Kelly County",
+   "location": "Raceway Overpass North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Raceway+Overpass+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-muspachee-river-west",
+   "title": "Muspachee River West",
+   "region": "Kelly County",
+   "location": "Muspachee River West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Muspachee+River+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-terrapin-road",
+   "title": "Terrapin Road",
+   "region": "Kelly County",
+   "location": "Terrapin Road",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Terrapin+Road+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-emerald-bridge",
+   "title": "Emerald Bridge",
+   "region": "Kelly County",
+   "location": "Emerald Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Emerald+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-capri-bay-railroad",
+   "title": "Capri Bay Railroad",
+   "region": "Kelly County",
+   "location": "Capri Bay Railroad",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Capri+Bay+Railroad+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-kalaga-overpass-west",
+   "title": "West Kalaga Overpass West",
+   "region": "Lummox County",
+   "location": "West Kalaga Overpass West",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Kalaga+Overpass+West+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-kalaga-overpass-south",
+   "title": "West Kalaga Overpass South",
+   "region": "Lummox County",
+   "location": "West Kalaga Overpass South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Kalaga+Overpass+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-kalaga-overpass-north",
+   "title": "West Kalaga Overpass North",
+   "region": "Lummox County",
+   "location": "West Kalaga Overpass North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Kalaga+Overpass+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-moreau-railroad-south",
+   "title": "West Moreau Railroad South",
+   "region": "Lummox County",
+   "location": "West Moreau Railroad South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Moreau+Railroad+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-moreau-railroad-north",
+   "title": "West Moreau Railroad North",
+   "region": "Lummox County",
+   "location": "West Moreau Railroad North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Moreau+Railroad+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-west-moreau-overpass",
+   "title": "West Moreau Overpass",
+   "region": "Lummox County",
+   "location": "West Moreau Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+West+Moreau+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-macalister-gold-mine",
+   "title": "Macalister Gold Mine",
+   "region": "Lummox County",
+   "location": "Macalister Gold Mine",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Macalister+Gold+Mine+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kalaga-reservoir",
+   "title": "Kalaga Reservoir",
+   "region": "Lummox County",
+   "location": "Kalaga Reservoir",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+Reservoir+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-south-kalaga-overpass",
+   "title": "South Kalaga Overpass",
+   "region": "Lummox County",
+   "location": "South Kalaga Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+South+Kalaga+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-kalaga-river-south",
+   "title": "Kalaga River South",
+   "region": "Lummox County",
+   "location": "Kalaga River South",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+River+South+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-north-kalaga-bridge",
+   "title": "North Kalaga Bridge",
+   "region": "Lummox County",
+   "location": "North Kalaga Bridge",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+North+Kalaga+Bridge+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-macalister-river-central",
+   "title": "Macalister River Central",
+   "region": "Lummox County",
+   "location": "Macalister River Central",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Macalister+River+Central+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-macalister-river-north",
+   "title": "Macalister River North",
+   "region": "Lummox County",
+   "location": "Macalister River North",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Macalister+River+North+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-interstate-297-overpass",
+   "title": "Interstate 297 Overpass",
+   "region": "Lummox County",
+   "location": "Interstate 297 Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Interstate+297+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-east-lummox-county-overpass",
+   "title": "East Lummox County Overpass",
+   "region": "Lummox County",
+   "location": "East Lummox County Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+East+Lummox+County+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-tallaloko-river",
+   "title": "Tallaloko River",
+   "region": "Lummox County",
+   "location": "Tallaloko River",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Tallaloko+River+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-millport-overpass",
+   "title": "Millport Overpass",
+   "region": "Lummox County",
+   "location": "Millport Overpass",
+   "tip": "Plane/heli, through the middle between the supports; less traffic at night (~10 PM-5 AM)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Millport+Overpass+location",
+   "sources": [
+    "https://www.powerpyx.com/?p=381132"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-1",
+   "title": "Knife Flight #1",
+   "region": "Washington Island",
+   "location": "Washington Island (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%231+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-2",
+   "title": "Knife Flight #2",
+   "region": "Washington Island",
+   "location": "Washington Island (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%232+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-3",
+   "title": "Knife Flight #3",
+   "region": "Washington Island",
+   "location": "Washington Island (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%233+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-4",
+   "title": "Knife Flight #4",
+   "region": "Washington Beach",
+   "location": "Washington Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%234+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-5",
+   "title": "Knife Flight #5",
+   "region": "Washington Beach",
+   "location": "Washington Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%235+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-6",
+   "title": "Knife Flight #6",
+   "region": "Washington Beach",
+   "location": "Washington Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%236+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-7",
+   "title": "Knife Flight #7",
+   "region": "Bayside",
+   "location": "Bayside (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%237+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-8",
+   "title": "Knife Flight #8",
+   "region": "Crosstown",
+   "location": "Crosstown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%238+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-9",
+   "title": "Knife Flight #9",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%239+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-10",
+   "title": "Knife Flight #10",
+   "region": "Panos Plaza",
+   "location": "Panos Plaza (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2310+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-11",
+   "title": "Knife Flight #11",
+   "region": "Panos Plaza",
+   "location": "Panos Plaza (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2311+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-12",
+   "title": "Knife Flight #12",
+   "region": "Panos Plaza",
+   "location": "Panos Plaza (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2312+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-13",
+   "title": "Knife Flight #13",
+   "region": "Panos Plaza",
+   "location": "Panos Plaza (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2313+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-14",
+   "title": "Knife Flight #14",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2314+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-15",
+   "title": "Knife Flight #15",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2315+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-16",
+   "title": "Knife Flight #16",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2316+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-17",
+   "title": "Knife Flight #17",
+   "region": "Ocean Beach",
+   "location": "Ocean Beach (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2317+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-18",
+   "title": "Knife Flight #18",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2318+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-19",
+   "title": "Knife Flight #19",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2319+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-20",
+   "title": "Knife Flight #20",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2320+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-21",
+   "title": "Knife Flight #21",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2321+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-22",
+   "title": "Knife Flight #22",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2322+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-23",
+   "title": "Knife Flight #23",
+   "region": "Downtown",
+   "location": "Downtown (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2323+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-24",
+   "title": "Knife Flight #24",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2324+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-25",
+   "title": "Knife Flight #25",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2325+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-26",
+   "title": "Knife Flight #26",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2326+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-27",
+   "title": "Knife Flight #27",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2327+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-28",
+   "title": "Knife Flight #28",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2328+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-29",
+   "title": "Knife Flight #29",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2329+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-30",
+   "title": "Knife Flight #30",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2330+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-31",
+   "title": "Knife Flight #31",
+   "region": "Tequesta Retreat",
+   "location": "Tequesta Retreat (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2331+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-32",
+   "title": "Knife Flight #32",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2332+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-33",
+   "title": "Knife Flight #33",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2333+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-34",
+   "title": "Knife Flight #34",
+   "region": "Tequesta",
+   "location": "Tequesta (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2334+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-35",
+   "title": "Knife Flight #35",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2335+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-36",
+   "title": "Knife Flight #36",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2336+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-37",
+   "title": "Knife Flight #37",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2337+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-38",
+   "title": "Knife Flight #38",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2338+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-39",
+   "title": "Knife Flight #39",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2339+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-knife-flight-40",
+   "title": "Knife Flight #40",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay (Vice City, numbered north to south)",
+   "tip": "Roll the plane 90 degrees and fly through the gap; use a nimble light aircraft",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+Flight+%2340+location",
+   "sources": [
+    "https://allthings.how/gta-6-knife-flight-locations/"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-1-bluegrass-antenna-mast",
+   "title": "Base Jump #1: Bluegrass Antenna Mast",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%231%3A+Bluegrass+Antenna+Mast+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-2-eternity-apartments",
+   "title": "Base Jump #2: Eternity Apartments",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%232%3A+Eternity+Apartments+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-3-the-borough-condominiums",
+   "title": "Base Jump #3: The Borough Condominiums",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%233%3A+The+Borough+Condominiums+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-4-sahara-tower",
+   "title": "Base Jump #4: Sahara Tower",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%234%3A+Sahara+Tower+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-5-fenestra-plaza",
+   "title": "Base Jump #5: Fenestra Plaza",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%235%3A+Fenestra+Plaza+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-6-tequesta-tides-hotel-spa-south",
+   "title": "Base Jump #6: Tequesta Tides Hotel & Spa South",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%236%3A+Tequesta+Tides+Hotel+%26+Spa+South+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-7-tequesta-tides-hotel-spa-west",
+   "title": "Base Jump #7: Tequesta Tides Hotel & Spa West",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%237%3A+Tequesta+Tides+Hotel+%26+Spa+West+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-8-tequesta-tides-hotel-spa-north",
+   "title": "Base Jump #8: Tequesta Tides Hotel & Spa North",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%238%3A+Tequesta+Tides+Hotel+%26+Spa+North+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-9-rico-huxley-hotels",
+   "title": "Base Jump #9: Rico Huxley Hotels",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%239%3A+Rico+Huxley+Hotels+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-10-pike-financial-center",
+   "title": "Base Jump #10: Pike Financial Center",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2310%3A+Pike+Financial+Center+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-11-heath-bank",
+   "title": "Base Jump #11: Heath Bank",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2311%3A+Heath+Bank+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-12-valdemar-on-the-river",
+   "title": "Base Jump #12: Valdemar on the River",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2312%3A+Valdemar+on+the+River+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-13-vice-civic-center",
+   "title": "Base Jump #13: Vice Civic Center",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2313%3A+Vice+Civic+Center+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-14-arcadia-towers-south",
+   "title": "Base Jump #14: Arcadia Towers South",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2314%3A+Arcadia+Towers+South+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-15-arcadia-towers-east",
+   "title": "Base Jump #15: Arcadia Towers East",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2315%3A+Arcadia+Towers+East+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-16-maven-residences",
+   "title": "Base Jump #16: Maven Residences",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2316%3A+Maven+Residences+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-17-the-sumerian",
+   "title": "Base Jump #17: The Sumerian",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2317%3A+The+Sumerian+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-18-one-stracathro-tower",
+   "title": "Base Jump #18: One Stracathro Tower",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2318%3A+One+Stracathro+Tower+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-19-archipelago-apartments-north",
+   "title": "Base Jump #19: Archipelago Apartments North",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2319%3A+Archipelago+Apartments+North+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-20-high-life-hotel",
+   "title": "Base Jump #20: High Life Hotel",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2320%3A+High+Life+Hotel+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-21-la-villette",
+   "title": "Base Jump #21: La Villette",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2321%3A+La+Villette+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-22-crimson-palms",
+   "title": "Base Jump #22: Crimson Palms",
+   "region": "Vice-Dale County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2322%3A+Crimson+Palms+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-23-providence-canyon-antenna-mast",
+   "title": "Base Jump #23: Providence Canyon Antenna Mast",
+   "region": "Kelly County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2323%3A+Providence+Canyon+Antenna+Mast+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-24-mount-kalaga",
+   "title": "Base Jump #24: Mount Kalaga",
+   "region": "Lummox County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2324%3A+Mount+Kalaga+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  },
+  {
+   "id": "stunts-base-jump-25-kalaga-outcrop",
+   "title": "Base Jump #25: Kalaga Outcrop",
+   "region": "Lummox County",
+   "location": "elevated (tower/roof/mountain)",
+   "tip": "Equip a parachute beforehand; fly through the rings; par time not required (completion only)",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Base+Jump+%2325%3A+Kalaga+Outcrop+location",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-base-jump-locations"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1972 @@
+{
+ "missions": [
+  {
+   "number": 1,
+   "id": "m01-prologue",
+   "name": "Prologue",
+   "chapter": 0,
+   "character": "Lucia",
+   "region": "Hamlet Correctional, flashback",
+   "trigger": "Game start",
+   "unlocks": [
+    "Ch. 1 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "m02-gone-fishing",
+   "name": "Gone Fishing",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Cal",
+   "region": "Pelican Valley, Brian's Marina (GW, RD)",
+   "trigger": "Start: Mariana County, directly after Prologue",
+   "unlocks": [
+    "Jason's house in Key Lento",
+    "Trophy Just Like Paradise",
+    "Jason's house (RD)"
+   ],
+   "missables": [
+    "Donnie's cash in white-and-red trailer (optional, reputation)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://powerpyx.com/gta-6-gone-fishing-walkthrough",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 3,
+   "id": "m03-gear-up",
+   "name": "Gear Up",
+   "chapter": 1,
+   "character": "Jason",
+   "region": "Ammu-Nation, Key Lento",
+   "trigger": "self-started",
+   "unlocks": [
+    "Longarm (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 4,
+   "id": "m04-just-a-scratch",
+   "name": "Just a Scratch",
+   "chapter": 1,
+   "character": "Jason",
+   "region": "Coastal Auto Care, Key Lento",
+   "trigger": "self",
+   "unlocks": [
+    "Free Ganado Retro Build at Coastal Auto Care (Pro Builds menu)",
+    "Mod shop (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 5,
+   "id": "m05-lab-fees",
+   "name": "Lab Fees",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Brian (title: Collect Brian's Rent)",
+   "region": "Moonstone Boutique, Key Lento (RD); gift shop lab (GW)",
+   "trigger": "self (Brian's rent)",
+   "unlocks": [
+    "Brian's lockup as fence (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 6,
+   "id": "m06-unwanted-attention",
+   "name": "Unwanted Attention",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Cal (title: Go See Cal)",
+   "region": "Hamlet, police impound",
+   "trigger": "Cal",
+   "unlocks": [
+    "Police scanner app (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 7,
+   "id": "m07-pipework",
+   "name": "Pipework",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Mandy (title: Collect Mandy's Rent)",
+   "region": "Mandy's house, Key Lento",
+   "trigger": "Brian/Mandy (after 4 missions)",
+   "missables": [
+    "Optional Shirley tasks (Rum, Scooter) listed right after in PowerPyx"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 8,
+   "id": "m08-hey-arnold",
+   "name": "Hey Arnold!",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Brian (title: Meet Brian)",
+   "region": "Crastenburg pool bar, radar station, docks",
+   "trigger": "Brian Heder",
+   "unlocks": [
+    "Island Dreams (RD)"
+   ],
+   "missables": [
+    "Story choice (spare/kill Arnold) cannot be redone on same save"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 9,
+   "id": "m09-island-dreams",
+   "name": "Island Dreams",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Kenton",
+   "region": "Wreck diving off Key Lento",
+   "trigger": "Kenton Rees",
+   "unlocks": [
+    "Kenton dive/treasure activity (per KeenGamer)",
+    "Kenton dives (RD, GG)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 10,
+   "id": "m10-feng-shui",
+   "name": "Feng Shui",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Cal (title: Meet Cal)",
+   "region": "Jason's house",
+   "trigger": "Cal via text",
+   "unlocks": [
+    "Andy clothes errand for Lucia becomes available",
+    "Home console games, Catch a Bigger Fish, Lucia errands (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 11,
+   "id": "m11-coming-home",
+   "name": "Coming Home",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Lucia's release",
+   "region": "Hamlet Correctional, Rusty Anchor",
+   "trigger": "Lucia's release",
+   "unlocks": [
+    "Lucia moves in (RD)"
+   ],
+   "missables": [
+    "Deadline: homecoming errands (clothes, necklace, flowers, groceries, haircut) and house repairs before this mission"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 12,
+   "id": "m12-buck-me",
+   "name": "Buck Me",
+   "chapter": 1,
+   "character": "Jason",
+   "region": "Fleeca Bank, Key Lento",
+   "trigger": "Lucia",
+   "unlocks": [
+    "BuckMe app + Family Savings (cap $5,000 in Ch.1)",
+    "RydeMe app (per OfZen: after this mission)",
+    "BuckMe app, Family Savings (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/"
+   ]
+  },
+  {
+   "number": 13,
+   "id": "m13-clean-up-after-donnie",
+   "name": "Clean Up After Donnie",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Donnie (Donnie's Drop)",
+   "region": "Fishing spot near Hamlet (RD); Grassrivers (GW)",
+   "trigger": "Donnie",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 14,
+   "id": "m14-down-to-earth",
+   "name": "Down to Earth",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Brian (title: Meet Brian)",
+   "region": "Brian's Marina, Bobcat Bay",
+   "trigger": "Brian",
+   "unlocks": [
+    "Afterwards: Lucia's balcony meditation (first of 18, unlocks Focus)",
+    "first meditation (RD)"
+   ],
+   "missables": [
+    "Balcony meditation only in Ch.1 per KeenGamer (XboxPlay: can be done in Ch.2 after Coffee Break) -> conflict"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 15,
+   "id": "m15-clear-skies",
+   "name": "Clear Skies",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Donnie (Join Donnie On A Job)",
+   "region": "Southwind-Airstrips",
+   "trigger": "Brian, then Donnie",
+   "unlocks": [
+    "Building a Life; WAiNK scan (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 16,
+   "id": "m16-day-release",
+   "name": "Day Release",
+   "chapter": 1,
+   "character": "Jason+Lucia",
+   "giver": "Mattia, Kat (Meet Mattia & Kat)",
+   "region": "Rusty Anchor, Yacht, Vice City",
+   "trigger": "Mattia",
+   "unlocks": [
+    "Clock Out (RD)"
+   ],
+   "missables": [
+    "Lucia's sunglasses on the yacht (during mission)",
+    "Clock Out optional (pickup Lucia, by 4 PM)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 17,
+   "id": "m17-swamped",
+   "name": "Swamped",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Brian, Lorrie",
+   "region": "Kingfisher-Camp, Grassrivers",
+   "trigger": "Brian",
+   "missables": [
+    "Ring the Bell (Cal invite) only before meeting Brian at start",
+    "Donnie stops fencing Lost Drugs after this mission"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 18,
+   "id": "m18-don-gone",
+   "name": "Don Gone",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Donnie (Head to Donnie's Trailer)",
+   "region": "Donnie's trailer, Key Lento",
+   "trigger": "Brian",
+   "unlocks": [
+    "H&L .38 in the trunk (RD)"
+   ],
+   "missables": [
+    "Donnie's H&L .38 revolver (check car trunk)",
+    "Donnie's sunglasses (trailer)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 19,
+   "id": "m19-recalibration",
+   "name": "Recalibration",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Cal (Talk to Lucia / Cal)",
+   "region": "Liquor store, Cal's, fishing spot",
+   "trigger": "Lucia",
+   "unlocks": [
+    "Point of no return (RD)"
+   ],
+   "missables": [
+    "Recommended: manual save before this (leads into Tourist Trap)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 20,
+   "id": "m20-tourist-trap",
+   "name": "Tourist Trap",
+   "chapter": 1,
+   "character": "Jason",
+   "giver": "Mattia/Kat call; starts when Jason picks Lucia up from work",
+   "region": "Grassrivers Visitor Center",
+   "trigger": "Mattia",
+   "unlocks": [
+    "Loss of Jason's house (RD)"
+   ],
+   "missables": [
+    "POINT OF NO RETURN Ch.1: lose Key Lento house, carried/stash cash, BuckMe checking, cars; keep Family Savings, unique weapons, relationship",
+    "Shirley's Rum + Steal the Scooter missable"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 21,
+   "id": "m21-home-sweet-home",
+   "name": "Home Sweet Home",
+   "chapter": 1,
+   "character": "Lucia",
+   "region": "Jason's house, Key Lento",
+   "trigger": "directly after Tourist Trap",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 22,
+   "id": "m22-discharge-time",
+   "name": "Discharge Time",
+   "chapter": 1,
+   "character": "B (WG) / L (RD)",
+   "region": "Vice City Hospital",
+   "trigger": "Free roam returns at start of Ch.2 (KeenGamer)",
+   "unlocks": [
+    "Kap. 2 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 23,
+   "id": "m23-what-s-in-the-bag",
+   "name": "What's in the Bag?",
+   "chapter": 2,
+   "character": "Lucia",
+   "region": "Starlet Motel, Port Gellhorn",
+   "trigger": "Region: Port Gellhorn / Starlet Motel (SpawningPoint)",
+   "unlocks": [
+    "Lucia open world (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 24,
+   "id": "m24-ambulance-chaser",
+   "name": "Ambulance Chaser",
+   "chapter": 2,
+   "character": "Lucia",
+   "region": "Barn near Starlet",
+   "trigger": "Story",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 25,
+   "id": "m25-just-moved-in",
+   "name": "Just Moved In",
+   "chapter": 2,
+   "character": "Lucia",
+   "region": "Gas station/Alpha Store near the motel",
+   "trigger": "Story",
+   "unlocks": [
+    "Relationship boost (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 26,
+   "id": "m26-girls-trip",
+   "name": "Girls' Trip",
+   "chapter": 2,
+   "character": "Lucia",
+   "region": "Port Gellhorn, Delights, Dunks Trailer",
+   "trigger": "Motel reception",
+   "missables": [
+    "Vicki's special dance at Delight's: visit promptly after this mission (XboxPlay)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 27,
+   "id": "m27-moses",
+   "name": "Moses",
+   "chapter": 2,
+   "character": "Lucia",
+   "giver": "Moses",
+   "region": "Watkins Auto Parts",
+   "trigger": "Moses",
+   "unlocks": [
+    "Scooter Bros app + Vice City Real Estate app (after Moses quest, per OfZen)",
+    "Slim Jim, Scooter Bros, vehicle registration; WAiNK scan (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/"
+   ]
+  },
+  {
+   "number": 28,
+   "id": "m28-daily-driver",
+   "name": "Daily Driver",
+   "chapter": 2,
+   "character": "Lucia",
+   "giver": "Moses (Steal the Crawler for Moses)",
+   "region": "Old Traders Union area",
+   "trigger": "Moses",
+   "unlocks": [
+    "Port Gellhorn garage, Vice City Real Estate (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 29,
+   "id": "m29-slam-dunk",
+   "name": "Slam Dunk",
+   "chapter": 2,
+   "character": "Lucia",
+   "giver": "Dunk",
+   "region": "Docks, Kolts compound",
+   "trigger": "Dunk",
+   "unlocks": [
+    "Dunk as fence (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 30,
+   "id": "m30-breakfast-run",
+   "name": "Breakfast Run",
+   "chapter": 2,
+   "character": "both",
+   "region": "Hank's Waffles, liquor store",
+   "trigger": "Story",
+   "unlocks": [
+    "Trust trophy, private vehicles (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 31,
+   "id": "m31-coffee-break",
+   "name": "Coffee Break",
+   "chapter": 2,
+   "character": "Jason",
+   "region": "Kelly County / Starlet kitchen",
+   "trigger": "Story",
+   "unlocks": [
+    "Bret's quest start (FinalBoss: after Coffee Break as Jason)",
+    "Free switching, Wyman, Thrillbilly Mud Club (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 32,
+   "id": "m32-afternoon-delight",
+   "name": "Afternoon Delight",
+   "chapter": 2,
+   "character": "Jason+Lucia",
+   "region": "Delights Cabaret",
+   "trigger": "Vicki",
+   "unlocks": [
+    "$10,000 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 33,
+   "id": "m33-checking-out",
+   "name": "Checking Out",
+   "chapter": 2,
+   "character": "Jason+Lucia",
+   "region": "Starlet Motel",
+   "trigger": "Trigger per XboxPlay: bathroom door in motel room",
+   "unlocks": [
+    "Moves story to Vice City",
+    "Ch. 3 (RD)"
+   ],
+   "missables": [
+    "POINT OF NO RETURN Ch.2 (motel closed)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 34,
+   "id": "m34-welcome-to-vice-city",
+   "name": "Welcome to Vice City",
+   "chapter": 3,
+   "character": "Jason",
+   "giver": "Dre'Quan (KeenGamer)",
+   "region": "Jack of Hearts, Bayside Apartment 201",
+   "trigger": "automatic",
+   "unlocks": [
+    "Bayside apartment (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 35,
+   "id": "m35-dealer-s-choice",
+   "name": "Dealer's Choice",
+   "chapter": 3,
+   "character": "Jason",
+   "giver": "Dre'Quan (Go See Dre'Quan)",
+   "region": "La Perle, Crosstown, Southside",
+   "trigger": "Dre'Quan",
+   "unlocks": [
+    "Yago race text (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 36,
+   "id": "m36-meet-the-heders",
+   "name": "Meet the Heders",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Brian, Lorrie",
+   "region": "Effluvia rooftop restaurant",
+   "trigger": "Brian/Lori",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 37,
+   "id": "m37-dubious-provenance",
+   "name": "Dubious Provenance",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "region": "Antiques store, Capri",
+   "trigger": "Story",
+   "unlocks": [
+    "Watch, storage unit (RD)"
+   ],
+   "missables": [
+    "Presenting statue to Halifax makes Caught Slipping unavailable (XboxPlay); later sections must be done before chapter ends"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 38,
+   "id": "m38-mami-knows-best",
+   "name": "Mami Knows Best",
+   "chapter": 3,
+   "character": "Lucia",
+   "giver": "Mia",
+   "region": "Mia's house near M7 (GW)",
+   "trigger": "Mia",
+   "unlocks": [
+    "Andy/Cellerica questline (Lucia) per FinalBoss"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 39,
+   "id": "m39-south-leonida-real-estate",
+   "name": "South Leonida Real Estate",
+   "chapter": 3,
+   "character": "Lucia",
+   "giver": "Mia",
+   "region": "Hamlet (RD) / M7 area (GW)",
+   "trigger": "Mia",
+   "unlocks": [
+    "$2,000 later (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 40,
+   "id": "m40-tyrone",
+   "name": "Tyrone",
+   "chapter": 3,
+   "character": "Jason",
+   "region": "La Perle",
+   "trigger": "Tyrone",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 41,
+   "id": "m41-here-kitty-kitty",
+   "name": "Here, Kitty Kitty",
+   "chapter": 3,
+   "character": "Jason",
+   "giver": "Tyrone",
+   "region": "Charles' apartment, La Perle",
+   "trigger": "Tyrone",
+   "unlocks": [
+    "Tyrone Synthetic Lab markers (FinalBoss)",
+    "Tyrone as fence, Kitty Litter Labs (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 42,
+   "id": "m42-car-service",
+   "name": "Car Service",
+   "chapter": 3,
+   "character": "Lucia",
+   "giver": "Raul",
+   "region": "Salton chop shop, Balsero",
+   "trigger": "Raul",
+   "unlocks": [
+    "$3,000; Randy as fence (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 43,
+   "id": "m43-top-billing",
+   "name": "Top Billing",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Dre'Quan (KeenGamer)",
+   "region": "Jack of Hearts, Peewees, VCIA house",
+   "trigger": "Dimez-Set",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 44,
+   "id": "m44-boobie-time",
+   "name": "Boobie Time",
+   "chapter": 3,
+   "character": "Jason",
+   "giver": "Boobie",
+   "region": "North Vice Ave, Rockridge, Little Cuba (GW)",
+   "trigger": "Boobie",
+   "unlocks": [
+    "Yasmani's jewelry jobs follow (FinalBoss)",
+    "Yasmani as fence (RD)"
+   ],
+   "missables": [
+    "Boobie's apartment laptop: free garage + pink Growler, before Cartel Heist (XboxPlay)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 45,
+   "id": "m45-first-impressions",
+   "name": "First Impressions",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Raul",
+   "region": "Waxman/Rialto Islands, Redwood Suites",
+   "trigger": "Raul",
+   "unlocks": [
+    "$3,000 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 46,
+   "id": "m46-caught-slipping",
+   "name": "Caught Slipping",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "region": "Bayside apartment, Big House Storage",
+   "trigger": "Break-in",
+   "unlocks": [
+    "Bag in locker A726 (RD)"
+   ],
+   "missables": [
+    "Unavailable if statue presented to Halifax in Dubious Provenance (XboxPlay)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 47,
+   "id": "m47-crosstown-traffic",
+   "name": "Crosstown Traffic",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Raul (Lucia) / Karim (Jason)",
+   "region": "Stockyard/La Perle, Vice River (GW)",
+   "trigger": "Raul (L) / Karim (J)",
+   "unlocks": [
+    "$3,000 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 48,
+   "id": "m48-credit-check",
+   "name": "Credit Check",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Raul (Meet Raul's Crew)",
+   "region": "Stockyard, Fleeca banks",
+   "trigger": "Raul",
+   "unlocks": [
+    "Bank Jobs, Dye Pack Jammer, $6,000 (RD, GG)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 49,
+   "id": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "name": "Steal the Zorrusso for Randy (Clonin' Keys, Makin' Gs)",
+   "chapter": 3,
+   "character": "both",
+   "giver": "Randy",
+   "region": "Ocean Beach",
+   "trigger": "Randy",
+   "unlocks": [
+    "Randy wish-list board (FinalBoss)",
+    "Key Cloner, $21,250 + $10,000 (RD)"
+   ],
+   "sources": [
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 50,
+   "id": "m50-sinfrontera-national-bank",
+   "name": "Sinfrontera National Bank",
+   "chapter": 3,
+   "character": "both",
+   "region": "Downtown bank",
+   "trigger": "Cartel Heist prep",
+   "unlocks": [
+    "Security info (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 51,
+   "id": "m51-security-expert",
+   "name": "Security Expert",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Nicole (KeenGamer)",
+   "region": "Nicole Park's house, Waning Sands",
+   "trigger": "Cartel Heist prep",
+   "unlocks": [
+    "Nicole (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 52,
+   "id": "m52-ride-or-die",
+   "name": "Ride or Die",
+   "chapter": 3,
+   "character": "Jason",
+   "giver": "Dre'Quan",
+   "region": "Eris-Store, Downtown",
+   "trigger": "Dre'Quan",
+   "unlocks": [
+    "Car for Cooties (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 53,
+   "id": "m53-company-property",
+   "name": "Company Property",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Brian (Meet Brian)",
+   "region": "Airfield near Hamlet",
+   "trigger": "Cartel Heist prep",
+   "unlocks": [
+    "Explosives (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 54,
+   "id": "m54-the-missing-link",
+   "name": "The Missing Link",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "giver": "Andrea (Lucia)",
+   "region": "Watson Bay, Vice City",
+   "trigger": "Cartel Heist prep",
+   "unlocks": [
+    "Monty's 1992 Pistol, missable (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 55,
+   "id": "m55-safe-word",
+   "name": "Safe Word",
+   "chapter": 3,
+   "character": "Jason+Lucia",
+   "region": "Gil's villa, Peacock Estates (RD); Pornograf villa (GW)",
+   "trigger": "Cartel Heist prep (Steal the Practice Safe)",
+   "unlocks": [
+    "Kalinga .50, $1,500 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 56,
+   "id": "m56-cooties",
+   "name": "Cooties",
+   "chapter": 3,
+   "character": "Lucia",
+   "region": "Crosstown",
+   "trigger": "Shoot the Music Video",
+   "unlocks": [
+    "Bae Luxe bat (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gtaboss.gg/gta-6/story-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 57,
+   "id": "m57-bricked-up",
+   "name": "Bricked Up",
+   "chapter": 3,
+   "character": "both",
+   "giver": "Boobie (KeenGamer)",
+   "region": "Venture Apartments, Rockridge",
+   "trigger": "Boobie",
+   "unlocks": [
+    "$3,500, missable (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 58,
+   "id": "m58-hidden-charges",
+   "name": "Hidden Charges",
+   "chapter": 3,
+   "character": "both",
+   "region": "Garage, Downtown radio towers",
+   "trigger": "Cartel Heist prep",
+   "unlocks": [
+    "Extra heist time (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 59,
+   "id": "m59-the-cartel-heist",
+   "name": "The Cartel Heist",
+   "chapter": 3,
+   "character": "both",
+   "giver": "Raul",
+   "region": "Downtown bank, roof, freeway",
+   "trigger": "Raul",
+   "unlocks": [
+    "$120,000, Ch. 4 (RD)"
+   ],
+   "missables": [
+    "POINT OF NO RETURN Ch.3 (apartment closes; XboxPlay: 'Go Now' ends chapter, 'Hang Out' keeps free roam)",
+    "Race Against Yago lost; Snapmatic post garage/1010 Cheetah"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 60,
+   "id": "m60-ocean-beach",
+   "name": "Ocean Beach",
+   "chapter": 4,
+   "character": "both",
+   "region": "Y Hotel",
+   "trigger": "Y Hotel / Ocean Beach",
+   "unlocks": [
+    "Room 701 (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 61,
+   "id": "m61-another-life",
+   "name": "Another Life",
+   "chapter": 4,
+   "character": "Lucia",
+   "region": "Flashback",
+   "trigger": "-",
+   "unlocks": [
+    "BuckMe Black (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 62,
+   "id": "m62-company-cars",
+   "name": "Company Cars",
+   "chapter": 4,
+   "character": "both",
+   "giver": "Concierge",
+   "region": "Status Auto Imports, Bayside",
+   "trigger": "Concierge Santino",
+   "unlocks": [
+    "free cars (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 63,
+   "id": "m63-lawyer-up",
+   "name": "Lawyer Up",
+   "chapter": 4,
+   "character": "both",
+   "giver": "Abe Gonzalez",
+   "region": "Abe's law office, Downtown",
+   "trigger": "Valentina",
+   "unlocks": [
+    "Shayna mission (VGC)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 64,
+   "id": "m64-party-hard",
+   "name": "Party Hard",
+   "chapter": 4,
+   "character": "both",
+   "region": "Megamundo HQ, Helipad",
+   "trigger": "Work Personal Security",
+   "unlocks": [
+    "Bad Driver!, Photo/Shoot (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 65,
+   "id": "m65-heavy-lifting",
+   "name": "Heavy Lifting",
+   "chapter": 4,
+   "character": "both",
+   "giver": "Raul (Bring Raul the Hard Drive)",
+   "region": "Houseboat, Vinewood Beach; Ajax Gym",
+   "trigger": "Raul",
+   "unlocks": [
+    "Nate side deal (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 66,
+   "id": "m66-photo-shoot",
+   "name": "Photo/Shoot",
+   "chapter": 4,
+   "character": "B (WG, RD)",
+   "giver": "Dre'Quan",
+   "region": "Tequesta roof",
+   "trigger": "Dre'Quan",
+   "unlocks": [
+    "$6,000, W-10 SMGs (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 67,
+   "id": "m67-making-gainz",
+   "name": "Making Gainz",
+   "chapter": 4,
+   "character": "Lucia",
+   "giver": "Raul",
+   "region": "Ajax Gym, Stockyard",
+   "trigger": "VCIA Takedown prep",
+   "unlocks": [
+    "Jason/Lucia not publicly together until VCIA (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 68,
+   "id": "m68-watch-it",
+   "name": "Watch It",
+   "chapter": 4,
+   "character": "Jason",
+   "giver": "Dre'Quan",
+   "region": "VYB nightclub",
+   "trigger": "Dre'Quan",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 69,
+   "id": "m69-cash-injections",
+   "name": "Cash Injections",
+   "chapter": 4,
+   "character": "Lucia",
+   "giver": "Nate",
+   "region": "Ocean Beach",
+   "trigger": "VCIA Takedown prep",
+   "unlocks": [
+    "Synthol sale (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 70,
+   "id": "m70-amateur-hour",
+   "name": "Amateur Hour",
+   "chapter": 4,
+   "character": "Lucia",
+   "giver": "Cisco",
+   "region": "-",
+   "trigger": "VCIA Takedown prep",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 71,
+   "id": "m71-dirty-work",
+   "name": "Dirty Work",
+   "chapter": 4,
+   "character": "both",
+   "giver": "Raina",
+   "region": "-",
+   "trigger": "VCIA Takedown prep",
+   "unlocks": [
+    "Photos ruin Raina (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 72,
+   "id": "m72-too-much-baggage",
+   "name": "Too Much Baggage",
+   "chapter": 4,
+   "character": "Jason",
+   "region": "VCIA",
+   "trigger": "Scope Out the Airport",
+   "unlocks": [
+    "Bugs for Karim (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 73,
+   "id": "m73-adventures-in-babysitting",
+   "name": "Adventures in Babysitting",
+   "chapter": 4,
+   "character": "Jason",
+   "giver": "Andres",
+   "region": "The Vault nightclub",
+   "trigger": "Security for Andrés",
+   "unlocks": [
+    "Rafa kidnapped (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 74,
+   "id": "m74-fresh-evidence",
+   "name": "Fresh Evidence",
+   "chapter": 4,
+   "character": "Jason",
+   "giver": "Dre'Quan",
+   "region": "Dante Freshs Villa",
+   "trigger": "Royce/Dre'Quan",
+   "unlocks": [
+    "Blackmail material (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 75,
+   "id": "m75-power-play",
+   "name": "Power Play",
+   "chapter": 4,
+   "character": "Lucia",
+   "giver": "Kordell's crew",
+   "region": "VCIA",
+   "trigger": "VCIA Takedown prep",
+   "unlocks": [
+    "ends Bad Driver! (RD)"
+   ],
+   "missables": [
+    "Starting it blocks Bad Driver! (XboxPlay)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 76,
+   "id": "m76-child-s-play",
+   "name": "Child's Play",
+   "chapter": 4,
+   "character": "both",
+   "giver": "Rafa (rescue)",
+   "region": "Cement factory",
+   "trigger": "Rescue Rafa",
+   "unlocks": [
+    "Story trophy (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 77,
+   "id": "m77-headliners",
+   "name": "Headliners",
+   "chapter": 4,
+   "character": "both",
+   "region": "VYB club",
+   "trigger": "Help With The Launch Party",
+   "unlocks": [
+    "Story trophy (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 78,
+   "id": "m78-close-surveillance",
+   "name": "Close Surveillance",
+   "chapter": 4,
+   "character": "Jason",
+   "region": "Omar's apartment, Ocean Beach",
+   "trigger": "Spy on the Bodybuilders",
+   "unlocks": [
+    "Senator Fuentes material (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 79,
+   "id": "m79-delivery-method",
+   "name": "Delivery Method",
+   "chapter": 4,
+   "character": "Jason",
+   "giver": "Andrea",
+   "region": "Transport Security Services building",
+   "trigger": "VCIA Takedown prep",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 80,
+   "id": "m80-team-building",
+   "name": "Team Building",
+   "chapter": 4,
+   "character": "Lucia",
+   "giver": "Kordell",
+   "region": "Underground fight club",
+   "trigger": "VCIA Takedown prep",
+   "unlocks": [
+    "brought to Raul (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 81,
+   "id": "m81-fully-catered",
+   "name": "Fully Catered",
+   "chapter": 4,
+   "character": "both",
+   "region": "Airport catering",
+   "trigger": "Steal a Catering Truck",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 82,
+   "id": "m82-vcia-takedown",
+   "name": "VCIA Takedown",
+   "chapter": 4,
+   "character": "both",
+   "region": "Vice City International Airport",
+   "trigger": "Airport heist",
+   "unlocks": [
+    "Hi-Jacked trophy, Yasmani vaults (RD)"
+   ],
+   "missables": [
+    "Mid-chapter cutoff: seals certain Kordell/Francisco rewards (SpawningPoint)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 83,
+   "id": "m83-sunset",
+   "name": "Sunset",
+   "chapter": 4,
+   "character": "both",
+   "region": "Y Hotel, leaving the houseboat",
+   "trigger": "Y Hotel front desk, read note (XboxPlay)",
+   "unlocks": [
+    "Raul dies (RD)"
+   ],
+   "missables": [
+    "POINT OF NO RETURN Ch.4 (Y Hotel closes, free roam locked until Ch.5)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 84,
+   "id": "m84-starting-from-zero",
+   "name": "Starting From Zero",
+   "chapter": 4,
+   "character": "both",
+   "region": "Storage Lockup (GW)",
+   "trigger": "Ch. 4 finale",
+   "unlocks": [
+    "Giorgio Gallo, trophies (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 85,
+   "id": "m85-bird-in-the-hand",
+   "name": "Bird in the Hand",
+   "chapter": 5,
+   "character": "both",
+   "region": "Giorgio's penthouse; Mile Zero Air Station",
+   "trigger": "Hard drive explained",
+   "unlocks": [
+    "Helicopter theft (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 86,
+   "id": "m86-taking-liberties",
+   "name": "Taking Liberties",
+   "chapter": 5,
+   "character": "both",
+   "region": "Giorgio's spa",
+   "trigger": "Albanian killer",
+   "unlocks": [
+    "Pardons (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 87,
+   "id": "m87-vc-baby",
+   "name": "VC Baby",
+   "chapter": 5,
+   "character": "-",
+   "giver": "Mattia",
+   "region": "Giorgio's penthouse",
+   "trigger": "Kat's labor",
+   "unlocks": [
+    "Mattia asks for help (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 88,
+   "id": "m88-doggie-bag",
+   "name": "Doggie Bag",
+   "chapter": 5,
+   "character": "L (RD) / - (WG)",
+   "giver": "Vinny",
+   "region": "Coast Guard HQ, cruise ship (GW: harbor)",
+   "trigger": "Vinny",
+   "unlocks": [
+    "Dog Rocco (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   ]
+  },
+  {
+   "number": 89,
+   "id": "m89-operation-savage-glory",
+   "name": "Operation Savage Glory",
+   "chapter": 5,
+   "character": "both",
+   "region": "Coast Guard HQ",
+   "trigger": "Albanian demand",
+   "unlocks": [
+    "Story trophy (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  },
+  {
+   "number": 90,
+   "id": "m90-protective-custody",
+   "name": "Protective Custody",
+   "chapter": 5,
+   "character": "both",
+   "giver": "Abe",
+   "region": "-",
+   "trigger": "Prompt at Abe's office door: Proceed vs Postpone",
+   "unlocks": [
+    "Mendez choice: shoot (Bridge) / accept deal (Penthouse)",
+    "Giorgio betrays (RD)"
+   ],
+   "missables": [
+    "POINT OF NO RETURN Ch.5: Proceed locks into finale; endings depend on Family Savings, criminal profile, relationship"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
+   ]
+  },
+  {
+   "number": 91,
+   "id": "m91-the-end-of-the-road",
+   "name": "The End of the Road",
+   "chapter": 5,
+   "character": "both",
+   "region": "Giorgio's penthouse",
+   "trigger": "Finale",
+   "unlocks": [
+    "Gold trophy, ending (RD)"
+   ],
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+   ]
+  }
+ ],
+ "optionalTasks": {
+  "required": 100,
+  "requirementSource": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+  "countsAs": [
+   "Moses and Randy car deliveries (+1 each)",
+   "Each Synthetic Lab for Tyrone",
+   "18 Meditations (+2 if done with both Jason and Lucia, per PowerPyx)",
+   "Cal's fishing challenges",
+   "Strangers & Freaks quests",
+   "Story-based optional missions (purple map icons; black bg/pink letters)"
+  ],
+  "note": "PowerPyx estimates 200-300 optional tasks exist; well over 100 done automatically. Nothing missable for 100% (free roam after story).",
+  "storyOptional": [
+   "Get Shirley's Rum (Ch1, missable)",
+   "Steal the Scooter (Ch1, missable)",
+   "Pick up/Drop off Groceries",
+   "Buy Flowers",
+   "Buy Lucia a Necklace",
+   "Get The Chop",
+   "Get Lucia's Clothes",
+   "Find the Lost Drugs",
+   "Clock Out",
+   "Pick Up A Gun",
+   "Hit Avery Pawn",
+   "Hit Kingpin Bowling",
+   "Impounded Vehicle",
+   "Get Your Wheels",
+   "It's A Date!",
+   "Bad Driver! (Find Felipe)",
+   "Dre'Quan's Gift",
+   "Pick Up Shayna (Ch3-4, Lucia, time-sensitive, missable)",
+   "That's Where The Money Is... (Ch4, unlocks bank vaults)",
+   "Attend Eddie Acosta's Party (Ch4)"
+  ],
+  "strangersTrophy": {
+   "requirement": "Complete 8 stranger mission strands (GamesHorizon). Silver trophy per PowerPyx 'counts for Silver' column.",
+   "eightStrands": [
+    {
+     "strand": "The Final Flush",
+     "giver": "Dr. Merle",
+     "chapter": "Any",
+     "location": "Tequesta, Vice City",
+     "chars": "both"
+    },
+    {
+     "strand": "Freddie (Retest Freddie's Defenses / Freddie Gibbs quest)",
+     "giver": "Freddie",
+     "chapter": "Any",
+     "location": "North Leonard County",
+     "chars": "both"
+    },
+    {
+     "strand": "Search for the Skunk Ape",
+     "giver": "Kirk",
+     "chapter": 1,
+     "location": "Flyer at Skeeter's Bar, Hamlet; night only",
+     "chars": "both"
+    },
+    {
+     "strand": "Kyle McKittrick questline",
+     "giver": "Kyle",
+     "chapter": 2,
+     "location": "Starlet Motel flyer, Kelly County",
+     "chars": "both"
+    },
+    {
+     "strand": "Gellhorn's Missing Tourists",
+     "giver": "Alvan / poster",
+     "chapter": 2,
+     "location": "Port Gellhorn",
+     "chars": "both"
+    },
+    {
+     "strand": "Yago street race",
+     "giver": "Yago",
+     "chapter": 3,
+     "location": "Salton, Vice City",
+     "chars": "Jason"
+    },
+    {
+     "strand": "The Unknown Stuntman (Papa Audacity)",
+     "giver": "Papa Audacity",
+     "chapter": 3,
+     "location": "Ocean Beach",
+     "chars": "both"
+    },
+    {
+     "strand": "The Last Mile: Passing the Torch",
+     "giver": "Pilot Pete",
+     "chapter": 4,
+     "location": "Sundown Private Airfield; after Pool Day",
+     "chars": "Jason"
+    }
+   ],
+   "source": "https://gameshorizon.com/guides/how-to-get-the-strangers-freaks-trophy-in-gta-6/",
+   "silverCountingPerPowerPyx": [
+    "Dr. Merle",
+    "Freddie",
+    "Dodos Rising (4 quests)",
+    "Kirk",
+    "Kyle",
+    "Alvan",
+    "Yago",
+    "Papa Audacity",
+    "Pilot Pete"
+   ],
+   "powerpyxSource": "https://powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+  },
+  "strangers": [
+   {
+    "giver": "Shirley",
+    "chapter": 1,
+    "quests": [
+     "Get Shirley's Rum",
+     "Steal the Scooter"
+    ],
+    "missable": true
+   },
+   {
+    "giver": "Kenton",
+    "chapter": 1,
+    "quests": [
+     "Search the Dive Sites",
+     "Check in with Kenton",
+     "Maritime Dispute (Ch3 entry, trophy This Was No Boat Accident)"
+    ]
+   },
+   {
+    "giver": "Cal",
+    "chapter": 1,
+    "quests": [
+     "Catch a Bigger Fish"
+    ]
+   },
+   {
+    "giver": "Kirk",
+    "chapter": 1,
+    "quests": [
+     "Search for the Skunk Ape (night)",
+     "Search for Tree Effigies",
+     "Help Kirk Find Mr. Mangrove (night; ends Ch2)"
+    ]
+   },
+   {
+    "giver": "Kyle",
+    "chapter": 2,
+    "quests": [
+     "Check Out McKittrick Farm",
+     "Collect Chemicals for Kyle",
+     "Buddy? (Check on Kyle)"
+    ]
+   },
+   {
+    "giver": "Alvan",
+    "chapter": 2,
+    "quests": [
+     "Gellhorn's Missing Tourists",
+     "Missing Person"
+    ]
+   },
+   {
+    "giver": "Moses",
+    "chapter": 2,
+    "quests": [
+     "Steal Vehicles for Moses",
+     "Collect Moses' Gift"
+    ]
+   },
+   {
+    "giver": "Bret Vogel",
+    "chapter": 2,
+    "quests": [
+     "Veteran Hunted (Jason)",
+     "Bret's Target Decks"
+    ],
+    "location": "Lummox County (FinalBoss)"
+   },
+   {
+    "giver": "Billy",
+    "chapter": 2,
+    "quests": [
+     "Thrillbillies",
+     "Twist Wrist, Smash, Grab",
+     "Mall Rats",
+     "The Impaler",
+     "Hometown Heroes (trophy The Lone Rider)"
+    ],
+    "location": "Mud Club"
+   },
+   {
+    "giver": "Wyman",
+    "chapter": 2,
+    "quests": [
+     "Find Cars for Wyman (Ultimate Edition exclusive)"
+    ]
+   },
+   {
+    "giver": "Yago",
+    "chapter": 3,
+    "quests": [
+     "Join a Street Race",
+     "Bumper to Bumper (Jason)",
+     "Race Against Yago (time-sensitive, missable)",
+     "Brother to Brother (Jason)"
+    ]
+   },
+   {
+    "giver": "Andy",
+    "chapter": 3,
+    "quests": [
+     "Climbing the Cellerichain",
+     "Pay the Cellerica Fee",
+     "Peach!",
+     "Read the Label",
+     "Puff Puff Pass (trophy Road to Rehabilitation)"
+    ],
+    "character": "Lucia only"
+   },
+   {
+    "giver": "Yasmani",
+    "chapter": 3,
+    "quests": [
+     "Jewelry Jobs",
+     "ATM Jobs",
+     "Payday Loan Jobs",
+     "Steal the Gold Blammer",
+     "Bank Jobs",
+     "That's Where the Money Is... (Ch4 unlocks vaults)",
+     "Tail the Security Van"
+    ]
+   },
+   {
+    "giver": "Randy",
+    "chapter": 3,
+    "quests": [
+     "Randy's Wish List",
+     "Steal the Coquette D10",
+     "Dale Mamba",
+     "Mansion Thrax",
+     "Delivery Day (trophy Supply & Demand)",
+     "Collect the Tempesta"
+    ]
+   },
+   {
+    "giver": "Tyrone",
+    "chapter": 3,
+    "quests": [
+     "Take Out Kitty Litter",
+     "Spin On This (trophy Spin On This!)"
+    ]
+   },
+   {
+    "giver": "Dunk",
+    "chapter": 3,
+    "quests": [
+     "Dunk's Robbery Tips"
+    ]
+   },
+   {
+    "giver": "Papa Audacity",
+    "chapter": 3,
+    "quests": [
+     "The Unknown Stuntman",
+     "Trial by Tire",
+     "Quit Your Job, Sell Your House",
+     "AudaCity Stunts",
+     "Catching a Whale",
+     "The Audacity"
+    ]
+   },
+   {
+    "giver": "Eddie Acosta",
+    "chapter": 4,
+    "quests": [
+     "Attend Eddie Acosta's Party"
+    ]
+   },
+   {
+    "giver": "Pilot Pete",
+    "chapter": 4,
+    "quests": [
+     "The Last Mile: Passing the Torch",
+     "The Last Mile: Backseat Pilot",
+     "Pete's Deliveries (Southpoint Airfield; Avery Allen & Co.; Deliver Packages)"
+    ],
+    "character": "Jason only"
+   },
+   {
+    "giver": "Shayna",
+    "chapter": "3-4",
+    "quests": [
+     "This is a Free Call From... (Lucia, time-sensitive, missable)"
+    ]
+   },
+   {
+    "giver": "Dr. Merle / Freddie / Dodos Rising / Scarlet",
+    "chapter": "Any",
+    "quests": [
+     "The Final Flush",
+     "Retest Freddie's Defenses",
+     "Bring Out the Chimp",
+     "Sisters of the Sea",
+     "Twin Flames",
+     "Dodo Rise",
+     "Scarlet Sun"
+    ]
+   },
+   {
+    "giver": "Secret (unmarked)",
+    "chapter": "Any",
+    "quests": [
+     "No Paws Clause (missable)",
+     "Mind Maze Mushroom",
+     "Hyde Island Kidnapping",
+     "President Russo"
+    ]
+   }
+  ],
+  "strangersSource": "https://powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+ },
+ "countNote": "91 main missions per gamerblurb/keengamer/Dexerto; other counts (103, 151) include optional missions and sub-tasks."
+}

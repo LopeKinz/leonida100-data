@@ -1,0 +1,203 @@
+{
+ "category": "bankjobs",
+ "found": 14,
+ "notes": "The 22 Bank Jobs = 14 small banks + 8 vaults (games.gg, finalboss). Here the 14 small banks; the 8 vaults are listed under 'vaults' and count toward the 22. Conflict: finalboss names the Mariana bank 'Fleeca (Watson Bay area)' and Key Lento as a stray link, games.gg 'Fleeca, Key Lento'. The '(1)/(2)' names of the vault duplicates are my own distinction and may differ in-game. Bonus: trophy 'Maximum Withdrawal' = 5 large vaults.",
+ "items": [
+  {
+   "id": "bankjobs-fleeca-key-lento",
+   "title": "Fleeca, Key Lento",
+   "region": "Key Lento, Mariana County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-20k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Key+Lento+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-shorefront-watson-bay",
+   "title": "Shorefront, Watson Bay",
+   "region": "Watson Bay, Mariana County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-20k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Watson+Bay+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-gibson-brothers-bank",
+   "title": "Gibson Brothers Bank",
+   "region": "Mariana County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "High security, $10-30k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Gibson+Brothers+Bank+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-lombank-peacock-bay",
+   "title": "Lombank, Peacock Bay",
+   "region": "Peacock Bay, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-20k; easier than the Fleeca there",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Peacock+Bay+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-fleeca-peacock-bay",
+   "title": "Fleeca, Peacock Bay",
+   "region": "Peacock Bay, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "High security, $5-20k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Peacock+Bay+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-shorefront-downtown",
+   "title": "Shorefront, Downtown",
+   "region": "Downtown, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-15k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Downtown+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-shorefront-rockridge",
+   "title": "Shorefront, Rockridge",
+   "region": "Rockridge, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-20k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Rockridge+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-lombank-bayside",
+   "title": "Lombank, Bayside",
+   "region": "Bayside, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $15-45k; best ratio",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Bayside+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-fleeca-washington-beach",
+   "title": "Fleeca, Washington Beach",
+   "region": "Washington Beach, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "High security, $10-30k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Washington+Beach+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-lombank-ocean-beach",
+   "title": "Lombank, Ocean Beach",
+   "region": "Ocean Beach, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "High security, $15-45k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Ocean+Beach+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-fleeca-ocean-beach",
+   "title": "Fleeca, Ocean Beach",
+   "region": "Ocean Beach, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-15k; do not confuse with the vault branch",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Ocean+Beach+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-shorefront-ocean-beach",
+   "title": "Shorefront, Ocean Beach",
+   "region": "Ocean Beach, Vice-Dale County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Low security, $5-15k; only Low bank",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Ocean+Beach+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-druthers-state-bank",
+   "title": "Druthers State Bank",
+   "region": "Leonard County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "High security, $15-45k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Druthers+State+Bank+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  },
+  {
+   "id": "bankjobs-shorefront-ambrosia",
+   "title": "Shorefront, Ambrosia",
+   "region": "Ambrosia, Kelly County",
+   "chapter": 3,
+   "trigger": "Unlocked by main mission 'Credit Check (Meet Raul's Crew)' in Chapter 3 (also unlocks the Dye Pack Jammer). Equip a mask, loot the drawer + safe. Character/client not specified.",
+   "tip": "Medium, $5-15k",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Ambrosia+location",
+   "sources": [
+    "https://finalboss.io/gta-6-bank-jobs-vaults",
+    "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+    "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+   ]
+  }
+ ]
+}

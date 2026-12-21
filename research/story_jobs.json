@@ -1,0 +1,917 @@
+{
+ "gangops": {
+  "expected": 39,
+  "found": 39,
+  "items": [
+   {
+    "title": "Fishing Shacks",
+    "group": "Kingfishers",
+    "region": "Middle island of Wetman Bay, western dock",
+    "chapter": 1,
+    "hidden": null,
+    "tip": "Kingfishers: Fruehe Operation (Kapitel 1).",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Sunrise RV Park",
+    "group": "Kingfishers",
+    "region": "North shore of Cottonmouth Lake, SW of Hamlet",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kingfishers: Empfohlen nach Kapitel 2 erneut anzufahren.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Manatee Motel",
+    "group": "Kingfishers",
+    "region": "NE of Cottonmouth Lake, south of Hamlet",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kingfishers: Empfohlen nach Kapitel 2 erneut anzufahren.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Kingpin Bowling",
+    "group": "Kolts & Associates",
+    "region": "South Port Gellhorn",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kolts & Associates: Teil der 5 Kolts-Objekte.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "June Warehouse",
+    "group": "Kolts & Associates",
+    "region": "Port Gellhorn, west of Delights",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kolts & Associates: Notiz im Lager verraet La Cascara Motel.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "La Cascara Motel",
+    "group": "Kolts & Associates",
+    "region": "West Port Gellhorn, near Draper Island railway",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kolts & Associates: Versteckt: Wandkarte in Brooks Boatworks oder Notiz im June Warehouse lesen.",
+    "trigger": "Versteckt: Wandkarte in Brooks Boatworks oder Notiz im June Warehouse lesen. Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Brooks Boatworks",
+    "group": "Kolts & Associates",
+    "region": "North Port Gellhorn, beyond Draper bridge",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kolts & Associates: Wandkarte hier verraet La Cascara Motel.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Stash House",
+    "group": "Kolts & Associates",
+    "region": "North Port Gellhorn, east of Brooks",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Kolts & Associates: Fehlt das Gewehr bei Polizei-Razzia: spaeter zurueck, wenn die Gang da ist.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "M7 Compound",
+    "group": "M7",
+    "region": "Hamlet junkyard, east of Layin' Ink",
+    "chapter": null,
+    "hidden": null,
+    "tip": "M7: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Weed Grow",
+    "group": "M7",
+    "region": "East Lummox County, east of Lake Tallaloko",
+    "chapter": null,
+    "hidden": null,
+    "tip": "M7: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Palmer Fishing Warehouse",
+    "group": "La Polilla Negra",
+    "region": "South Bobcat Key, west of Watson Bay",
+    "chapter": null,
+    "hidden": null,
+    "tip": "La Polilla Negra: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Watson Bay Safehouse",
+    "group": "La Polilla Negra",
+    "region": "East Watson Bay",
+    "chapter": null,
+    "hidden": null,
+    "tip": "La Polilla Negra: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Farm Fix Meth Lab",
+    "group": "Final Chapter",
+    "region": "Farm north of Belville's main road",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Final Chapter: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Biker Hideout",
+    "group": "Final Chapter",
+    "region": "Bar south of Lake Leonida, east of Ambrosia",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Final Chapter: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Hog Stars Garage",
+    "group": "Final Chapter",
+    "region": "Ambrosia, east of Irons Building Supply",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Final Chapter: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Irons Building Supply",
+    "group": "Final Chapter",
+    "region": "Ambrosia, SW of Lake Leonida",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Final Chapter: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Sound4Sond Studio",
+    "group": "San4San",
+    "region": "Stockyard, under La Perle highway interchange",
+    "chapter": null,
+    "hidden": null,
+    "tip": "San4San: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "La Perle Trap House",
+    "group": "San4San",
+    "region": "NW La Perle, south of Zak's Liquor",
+    "chapter": null,
+    "hidden": null,
+    "tip": "San4San: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Illegal Sneaker Trade",
+    "group": "San4San",
+    "region": "Central La Perle, behind Drip Drops",
+    "chapter": null,
+    "hidden": null,
+    "tip": "San4San: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "JanJak's Garage",
+    "group": "San4San",
+    "region": "South La Perle, near Rockridge",
+    "chapter": null,
+    "hidden": null,
+    "tip": "San4San: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Parlor Apartments",
+    "group": "San4San",
+    "region": "Rockridge, near Northbrook Drive",
+    "chapter": null,
+    "hidden": null,
+    "tip": "San4San: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Southside Trap House",
+    "group": "PTT Youngin$",
+    "region": "Southside, by Xero petrol station",
+    "chapter": null,
+    "hidden": null,
+    "tip": "PTT Youngin$: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Kamar Devon Community Center",
+    "group": "PTT Youngin$",
+    "region": "North Southside, opposite bonus store warehouse",
+    "chapter": null,
+    "hidden": null,
+    "tip": "PTT Youngin$: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Saber Shipping Yard",
+    "group": "The Guardia Brothers",
+    "region": "West Little Cuba, by the river",
+    "chapter": null,
+    "hidden": null,
+    "tip": "The Guardia Brothers: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Casa Guardia",
+    "group": "The Guardia Brothers",
+    "region": "NE Little Cuba waterfront, by the highway",
+    "chapter": null,
+    "hidden": null,
+    "tip": "The Guardia Brothers: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Saber Shipping Facility",
+    "group": "The Guardia Brothers",
+    "region": "Balsero, across river from Little Cuba yard",
+    "chapter": null,
+    "hidden": null,
+    "tip": "The Guardia Brothers: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Exotic Animals Front",
+    "group": "Other Criminals",
+    "region": "Behind Three Sheets liquor store, Key Lento",
+    "chapter": 1,
+    "hidden": null,
+    "tip": "Other Criminals: Fruehe Operation (Kapitel 1); wird beim Rum-Kauf fuer Shirley (Tiergeraeusche untersuchen) aufgedeckt.",
+    "trigger": "Beim Rum-Auftrag fuer Shirley in Key Lento Tiergeraeusche hinter Three Sheets untersuchen. Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Mill Station Radar Base",
+    "group": "Other Criminals",
+    "region": "North of Watson Bay, east of the airstrip",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Industrial Weed Grow",
+    "group": "Other Criminals",
+    "region": "NW Breakwater Quarry, by Nehrling River",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Empfohlen nach Kapitel 2.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Slator Towing Inc",
+    "group": "Other Criminals",
+    "region": "Salton, between SW 7th and SW 8th Avenue",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Leonida Carrier Warehouse",
+    "group": "Other Criminals",
+    "region": "Balsero, by US-35 / I-404 interchange",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Cigar Import Front",
+    "group": "Other Criminals",
+    "region": "Back room of Palmis Liquor, Del Rio Blvd, La Perle",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Im Hinterzimmer eines Ladens.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Chatfield Storage & Logistics",
+    "group": "Other Criminals",
+    "region": "Waxman Island waterfront, east of Little Cuba",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Ocean Beach Lab",
+    "group": "Other Criminals",
+    "region": "Back office of Gabriel Wexler's salon, Atlantic Ave",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Im Hinterzimmer eines Salons.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Vespucci Mansion",
+    "group": "Other Criminals",
+    "region": "Neptune Circle, Vespucci Island",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Gas Station Meth Front",
+    "group": "Other Criminals",
+    "region": "NE of Emerald Springs, SW of Ambrosia",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Walker Farm",
+    "group": "Other Criminals",
+    "region": "Frogswater river farm, NW of Dino Golf",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Backroom Weed Front",
+    "group": "Other Criminals",
+    "region": "Back of Pearl House Hair Salon, near Kingpin Bowling",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Empfohlen nach Kapitel 2.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   },
+   {
+    "title": "Carter Mining Boathouse",
+    "group": "Other Criminals",
+    "region": "North Bonanza shore",
+    "chapter": null,
+    "hidden": null,
+    "tip": "Other Criminals: Pluendern, Beute beim Hehler verkaufen.",
+    "trigger": "Operation wird gelb auf der Karte markiert, sobald man den Ort betritt (bis dahin 'Robbery Opportunity'); Quelle: powerpyx. Charakter/Kapitel nicht angegeben.",
+    "source": [
+     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
+     "https://www.theclick.gg/?p=127776",
+     "https://finalboss.io/gta-6-gang-operations"
+    ]
+   }
+  ],
+  "notes": "Namen: powerpyx, finalboss, theclick stimmen ueberein. Regionen nur von theclick (Landmarken, keine Counties). Die Aufteilung 19 Karte / 20 versteckt wird von KEINER gelesenen Quelle bestaetigt (hidden=null); nur La Cascara Motel hat einen belegten Hinweis-Trigger, Exotic Animals Front wird durch Rum-Auftrag aufgedeckt. Allgemein: Karte > Robberies > Illegal Operations; Fortschritt unter Progress > Gangs; Pest Control braucht mind. 1 Ort je Gang; Orte respawnen. PTT Illegal Goods Store (Ultimate Edition) zaehlt nicht. Quellen ohne Angabe zu Charakter (Jason/Lucia) und Kapitel pro Operation. Andere Seiten nennen abweichend 46/22/24 Marker (libertycity, bloxodes, rankedboost; nicht gelesen)."
+ },
+ "bankjobs": {
+  "expected": 22,
+  "found": 14,
+  "items": [
+   {
+    "title": "Fleeca, Key Lento",
+    "region": "Key Lento, Mariana County",
+    "chapter": 3,
+    "tip": "Mittel, $5-20k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Watson Bay",
+    "region": "Watson Bay, Mariana County",
+    "chapter": 3,
+    "tip": "Mittel, $5-20k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Gibson Brothers Bank",
+    "region": "Mariana County",
+    "chapter": 3,
+    "tip": "Hohe Sicherheit, $10-30k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Peacock Bay",
+    "region": "Peacock Bay, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Mittel, $5-20k; leichter als Fleeca dort",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Peacock Bay",
+    "region": "Peacock Bay, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Hohe Sicherheit, $5-20k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Downtown",
+    "region": "Downtown, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Mittel, $5-15k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Rockridge",
+    "region": "Rockridge, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Mittel, $5-20k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Bayside",
+    "region": "Bayside, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Mittel, $15-45k; bestes Verhaeltnis",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Washington Beach",
+    "region": "Washington Beach, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Hohe Sicherheit, $10-30k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Ocean Beach",
+    "region": "Ocean Beach, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Hohe Sicherheit, $15-45k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Ocean Beach",
+    "region": "Ocean Beach, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Mittel, $5-15k; nicht mit Vault-Filiale verwechseln",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Ocean Beach",
+    "region": "Ocean Beach, Vice-Dale County",
+    "chapter": 3,
+    "tip": "Niedrige Sicherheit, $5-15k; einzige Low-Bank",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Druthers State Bank",
+    "region": "Leonard County",
+    "chapter": 3,
+    "tip": "Hohe Sicherheit, $15-45k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Ambrosia",
+    "region": "Ambrosia, Kelly County",
+    "chapter": 3,
+    "tip": "Mittel, $5-15k",
+    "trigger": "Freigeschaltet durch Hauptmission 'Credit Check (Meet Raul's Crew)' in Kapitel 3 (schaltet auch Dye Pack Jammer frei). Maske ausruesten, Schublade + Safe plundern. Charakter/Auftraggeber nicht angegeben.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   }
+  ],
+  "notes": "Die 22 Bank Jobs = 14 Kleinbanken + 8 Vaults (games.gg, finalboss). Hier 14 Kleinbanken; die 8 Vaults stehen unter 'vaults' und zaehlen zu den 22. Konflikt: finalboss nennt Mariana-Bank als 'Fleeca (Watson Bay area)' und Key Lento als Streu-Link, games.gg 'Fleeca, Key Lento'. Namen der Vault-Duplikate '(1)/(2)' sind meine Unterscheidung, im Spiel evtl. anders. Bonus: Trophaeen 'Maximum Withdrawal' = 5 grosse Vaults."
+ },
+ "payday": {
+  "expected": 7,
+  "found": 7,
+  "items": [
+   {
+    "title": "Quick Buck - Hamlet",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$5-15k; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Payline Loans 247",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$5-15k; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Payday Loans Store - Southside",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$5-15k; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Payday Loans Store - Little Cuba",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$15-25k, hoechster Ertrag; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Payday Loans Store - Rockridge",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$5-15k; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Quick Buck - La Perle",
+    "region": "Vice-Dale County",
+    "chapter": 3,
+    "tip": "$5-15k; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   },
+   {
+    "title": "Cash Flow",
+    "region": "Kelly County",
+    "chapter": 3,
+    "tip": "$2-10k, einziger Laden in Kelly County; Theke + Hinterzimmer-Safe plündern.",
+    "trigger": "Ab Kapitel 3 nach 'Credit Check'; Orte erscheinen automatisch als gruene Hand auf der Karte. Teller bedrohen, Tresen-Cash nehmen, Hinterzimmer-Safe plundern, fliehen. Dye Pack Jammer zum Hehlen. Charakter nicht angegeben.",
+    "source": [
+     "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults"
+    ]
+   }
+  ],
+  "notes": "Alle 7 voll belegt (powerpyx + finalboss). Fortschritt: Karte > Robberies > Payday Loans, hellgruen = erledigt. Trophaee 'A Long Road'. Yasmani verlangt 2 Payday-Raubzuege vor seinen Van-Tipps."
+ },
+ "vaults": {
+  "expected": 8,
+  "found": 8,
+  "items": [
+   {
+    "title": "Fleeca, VCIA",
+    "region": "VCIA, Vice City",
+    "chapter": 4,
+    "tip": "Flughafen-Vault, $100-150k",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Tequesta",
+    "region": "Tequesta, Vice City",
+    "chapter": 4,
+    "tip": "$65-110k, niedrigster Vault-Ertrag",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Downtown",
+    "region": "Downtown, Vice City",
+    "chapter": 4,
+    "tip": "$135-205k, hoechster Ertrag",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Downtown",
+    "region": "Downtown, Vice City",
+    "chapter": 4,
+    "tip": "$100-150k",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Ocean Beach (1)",
+    "region": "Ocean Beach, Vice City",
+    "chapter": 4,
+    "tip": "$135-205k, hoechster Ertrag; High Security",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Fleeca, Ocean Beach",
+    "region": "Ocean Beach, Vice City",
+    "chapter": 4,
+    "tip": "$75-135k; nicht mit Kleinbank verwechseln",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Lombank, Ocean Beach (2)",
+    "region": "Ocean Beach, Vice City",
+    "chapter": 4,
+    "tip": "Mittlere Sicherheit, $75-135k; zweiter Lombank-Vault, eigener Job",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   },
+   {
+    "title": "Shorefront, Ocean Beach",
+    "region": "Ocean Beach, Vice City",
+    "chapter": 4,
+    "tip": "$95-140k",
+    "trigger": "Optionale Mission 'That's Where The Money Is... (Wait at the Cafe)' gegen Ende Kapitel 4 nach VCIA Takedown. Nur betretbar, waehrend Geldtransporter-Cash hineingetragen wird: Van folgen, warten bis er haelt. Yasmani verkauft Van-Tipps fuer $10k (nach seinen Vorjobs inkl. 2 Payday-Raubueberfaelle). Sofort 4 Sterne; Fluchtfahrzeug vorbereiten. Vault, Schublade und Safe plundern.",
+    "source": [
+     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
+     "https://finalboss.io/gta-6-bank-jobs-vaults",
+     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
+    ]
+   }
+  ],
+  "notes": "Alle 8 belegt (games.gg, finalboss). Ocean Beach hat 2 Lombank-Vaults."
+ }
+}
