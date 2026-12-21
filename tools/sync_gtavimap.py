@@ -69,6 +69,16 @@ def fetch(path):
         return r.read()
 
 
+def icon_exists(name):
+    req = urllib.request.Request(SITE + f"images/icons/{name}.png", method="HEAD",
+                                 headers={"User-Agent": "leonida100-data-sync"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status == 200 and r.headers.get("Content-Type", "").startswith("image/")
+    except Exception:
+        return False
+
+
 def fetch_json(path):
     return json.loads(fetch(path))
 
@@ -170,6 +180,7 @@ def main():
                     "key": key,
                     "name": name(key),
                     "group": g.get("group") or "other",
+                    "icon": g.get("icon"),
                     "category": category_for(key),
                     "collectible": bool(g.get("collectible")),
                     "file": f"map/{ds['id']}.json",
@@ -192,6 +203,7 @@ def main():
                 "key": f"wildlife_{sp}",
                 "name": name(sp),
                 "group": "wildlife",
+                "icon": None,
                 "category": "animals",
                 "collectible": False,
                 "file": "map/wildlife.json",
@@ -208,13 +220,18 @@ def main():
     files = {}
     for l in layers:
         files.setdefault(l["file"], []).append({k: v for k, v in l.items() if k != "file"})
+    # Icons stay on GTAVIMap like the screenshots; keep only names that actually resolve.
+    icons = {l["icon"] for l in layers if l["icon"]}
+    ok = {i for i in icons if icon_exists(i)}
+    print(f"icons: {len(ok)}/{len(icons)} resolve")
     index = {
         "source": "GTAVIMap by Jean Ropke",
+        "iconBase": SITE + "images/icons/",
         "sourceUrl": SITE,
         "license": "Data reused under GTAVIMap's terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\" Map tiles and images are loaded from GTAVIMap's CDN.",
         "tiles": {"day": latest["day"], "night": latest["night"]},
         "layers": [{"key": l["key"], "name": l["name"], "group": l["group"], "groupName": name(l["group"]), "category": l["category"],
-                    "collectible": l["collectible"], "file": l["file"], "count": len(l["points"])} for l in layers],
+                    "icon": l["icon"] if l["icon"] in ok else None, "collectible": l["collectible"], "file": l["file"], "count": len(l["points"])} for l in layers],
     }
 
     changed = write(OUT / "index.json", index)
@@ -240,7 +257,7 @@ def write(path, obj):
                       separators=None if path.name in ("index.json", "manifest.json") else (",", ":")) + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == body:
         return False
-    path.write_text(body, encoding="utf-8")
+    path.write_text(body, encoding="utf-8", newline="\n")
     return True
 
 

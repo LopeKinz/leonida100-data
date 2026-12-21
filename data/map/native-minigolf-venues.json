@@ -1,1 +1,1 @@
-{"layers":[{"key":"native_minigolf_venues","name":"Mini Golf","group":"sports","category":"minigolf","collectible":false,"points":[{"id":"map-native_minigolf_venues-native_shop_region_f8852000_1095425683","title":"Frontier Mini Golf","x":0.634484,"y":0.389663}]}]}
+{"layers":[{"key":"native_minigolf_venues","name":"Mini Golf","group":"sports","icon":"mini_golf_courses_blip","category":"minigolf","collectible":false,"points":[{"id":"map-native_minigolf_venues-native_shop_region_f8852000_1095425683","title":"Frontier Mini Golf","x":0.634484,"y":0.389663}]}]}

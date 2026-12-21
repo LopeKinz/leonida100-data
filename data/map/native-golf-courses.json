@@ -1,1 +1,1 @@
-{"layers":[{"key":"native_golf_courses","name":"Golf courses","group":"sports","category":"minigolf","collectible":false,"points":[{"id":"map-native_golf_courses-native_golf_course_leaf_links","title":"Leaf Links Golf Course","x":0.676917,"y":0.447721}]}]}
+{"layers":[{"key":"native_golf_courses","name":"Golf courses","group":"sports","icon":"golf_courses_blip","category":"minigolf","collectible":false,"points":[{"id":"map-native_golf_courses-native_golf_course_leaf_links","title":"Leaf Links Golf Course","x":0.676917,"y":0.447721}]}]}
