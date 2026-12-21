@@ -181,6 +181,8 @@ def main():
                     "name": name(key),
                     "group": g.get("group") or "other",
                     "icon": g.get("icon"),
+                    # The site tints some icons (e.g. magazine kinds) with a per-layer color.
+                    "color": g["color"] if re.fullmatch(r"#[0-9a-fA-F]{6}", str(g.get("color", ""))) else None,
                     "category": category_for(key),
                     "collectible": bool(g.get("collectible")),
                     "file": f"map/{ds['id']}.json",
@@ -204,6 +206,7 @@ def main():
                 "name": name(sp),
                 "group": "wildlife",
                 "icon": None,
+                "color": None,
                 "category": "animals",
                 "collectible": False,
                 "file": "map/wildlife.json",
@@ -231,7 +234,7 @@ def main():
         "license": "Data reused under GTAVIMap's terms: \"You may reuse the data collected by GTAVIMap, subject to the rights of the game's owners.\" Map tiles and images are loaded from GTAVIMap's CDN.",
         "tiles": {"day": latest["day"], "night": latest["night"]},
         "layers": [{"key": l["key"], "name": l["name"], "group": l["group"], "groupName": name(l["group"]), "category": l["category"],
-                    "icon": l["icon"] if l["icon"] in ok else None, "collectible": l["collectible"], "file": l["file"], "count": len(l["points"])} for l in layers],
+                    "icon": l["icon"] if l["icon"] in ok else None, "color": l["color"], "collectible": l["collectible"], "file": l["file"], "count": len(l["points"])} for l in layers],
     }
 
     changed = write(OUT / "index.json", index)
