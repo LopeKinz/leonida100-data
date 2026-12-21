@@ -79,13 +79,14 @@ for f in sorted(x for x in listed if x.startswith("items/")):
         if not chapter_ok(it.get("chapter")): err(f"{w}: chapter must be null or 0-5")
         if it.get("status") not in (None, "confirmed", "disputed", "unverified"): err(f"{w}: bad status")
         urls_ok(it.get("sources"), w)
-        if "unlockedBy" in it: unlocked_by.append((w, it["unlockedBy"]))
+        for k in ("unlockedBy", "availableUntil"):
+            if k in it: unlocked_by.append((w, it[k]))
     scan_language(d, f)
 
 missions = (load("missions.json") or {}).get("missions", [])
 mission_ids = {m.get("id") for m in missions}
 for w, mid in unlocked_by:
-    if mid not in mission_ids: err(f"{w}: unlockedBy unknown mission {mid}")
+    if mid not in mission_ids: err(f"{w}: unlockedBy/availableUntil unknown mission {mid}")
 for m in missions:
     w = f"missions.json:{m.get('number')}"
     unique(m.get("id"), "missions.json")
