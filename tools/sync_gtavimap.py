@@ -100,6 +100,26 @@ def media_urls(value):
     return [MEDIA + s for s in shots if isinstance(s, str)]
 
 
+def title_key(t):
+    t = re.sub(r"[^a-z0-9]", "", t.lower())
+    return re.sub(r"\d+", lambda m: str(int(m.group())), t)
+
+
+def item_index():
+    """category -> {normalized title: item id}, only for titles that are unique in their list."""
+    index = {}
+    for f in (DATA / "items").glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        seen, dupes = {}, set()
+        for it in d["items"]:
+            k = title_key(it["title"])
+            if k in seen:
+                dupes.add(k)
+            seen[k] = it["id"]
+        index[d["category"]] = {k: v for k, v in seen.items() if k not in dupes}
+    return index
+
+
 def main():
     text = {k: v for k, v in flatten(fetch_json("locales/en.json")) if isinstance(v, str)}
 
@@ -110,6 +130,8 @@ def main():
     tiles = fetch_json("data/tile-versions.json")
     latest = tiles["versions"][tiles["latest"]]
 
+    items = item_index()
+    linked = 0
     layers, seen = [], set()
     for ds in datasets:
         groups = fetch_json(ds["path"])
@@ -134,6 +156,11 @@ def main():
                     p["desc"] = desc
                 if m.get("doorCode"):
                     p["code"] = str(m["doorCode"])
+                # Same object as an entry of our checklist list: share one tick.
+                item = items.get(category_for(key) or "", {}).get(title_key(p["title"]))
+                if item:
+                    p["item"] = item
+                    linked += 1
                 imgs = media_urls(m.get("screenshot"))
                 if imgs:
                     p["images"] = imgs
@@ -204,7 +231,7 @@ def main():
         manifest["files"] = listed
         manifest["updated"] = datetime.date.today().isoformat()
         write(manifest_path, manifest)
-    print(f"{len(layers)} layers, {total} points, {len(files)} files, changed={changed}")
+    print(f"{len(layers)} layers, {total} points ({linked} linked to checklist items), {len(files)} files, changed={changed}")
 
 
 def write(path, obj):

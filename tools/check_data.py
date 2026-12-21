@@ -119,6 +119,7 @@ if map_index:
             if l.get("key") not in layer_keys: err(f"{f}: layer {l.get('key')} missing from map/index.json")
             for p in l.get("points", []):
                 if not (0 <= p.get("x", -1) <= 1 and 0 <= p.get("y", -1) <= 1): err(f"{f}: point outside map {p}")
+                if "item" in p and p["item"] not in ids: err(f"{f}: point links to unknown item {p['item']}")
                 if "id" in p:
                     if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
                     unique(p["id"], f)

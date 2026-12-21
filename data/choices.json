@@ -1,8 +1,8 @@
 {
  "systems": [
   {
-   "name": "Rises with: joint main missions, holding hands, text replies, sleeping next to each other, kissing, heists, sports/pool, mini golf/diving/kayak/gym, playing as Lucia; mission choices (house repairs, Day Release jet ski/hands, mentioning Brian's retirement, Surf and Turf, Lorena $5,000, declining Safe Word, Hidden Charges with help, Pool Day Tequila Sunrise, staying in the club in Headliners). Falls with: ignoring texts/calls, abandoning the partner, long solo time, running over the partner, taking part in Safe Word, leaving the partner standing in Bricked Up, withholding Brian's retirement (argument in Recalibration), solo strip club. Point values: not found.",
-   "howItChanges": "Relationship Jason/Lucia (4 tiers)",
+   "name": "Relationship (Jason & Lucia)",
+   "howItChanges": "Rises with: joint main missions, holding hands, text replies, sleeping next to each other, kissing, heists, sports/pool, mini golf/diving/kayak/gym, playing as Lucia; mission choices (house repairs, Day Release jet ski/hands, mentioning Brian's retirement, Surf and Turf, Lorena $5,000, declining Safe Word, Hidden Charges with help, Pool Day Tequila Sunrise, staying in the club in Headliners). Falls with: ignoring texts/calls, abandoning the partner, long solo time, running over the partner, taking part in Safe Word, leaving the partner standing in Bricked Up, withholding Brian's retirement (argument in Recalibration), solo strip club. Point values: not found.",
    "effects": "Tier names: Running on Empty 1/4, Partners In Crime (VGR) or Not So Hot (KGR/KGE/OL) 2/4, Crazy in Love 3/4, Hot Together 4/4. Display: Jason-and-Lucia menu, D-pad right; heart icons. Effect: Hot Together = intimate scenes; low tier = split-up prompt (Split Up), closes Bridge endings; ending condition Together = 3 or 4, best ending 4/4. No stat bonuses. PPT: does not count toward trophies. VGR: the couple cannot be permanently separated (contradicts the split-up prompt).",
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
@@ -16,7 +16,7 @@
    ]
   },
   {
-   "name": "Criminal Profile (pro Figur)",
+   "name": "Criminal Profile (per character)",
    "howItChanges": "Tiers: Professional, Hardened, Violent, Psycho, Irredeemable (VGP, VCH). Professional through stealth/non-lethal play; Violent through unnecessary killing of cops/civilians and shooting downed enemies; Psycho through regularly killing pets/civilians/police; Irredeemable beyond that, permanent. Mission markers: Restrained (stop Arnold, Halifax, Felipe, Omar, Mattia/Giorgio weapon, Bush, help with VC Baby) and Ruthless (shoot Mattia, leave Yago per OL). Points/thresholds: not found.",
    "effects": "Focus buffs per tier (VGP); Psycho loses Surrender/negotiation; Violent+ = death on the bridge in Swim For It (KGE); Professional (both) for the best ending; trophy Actions Speak Louder (500 profile actions, PPT); police behavior (PPT). Tiers 1-4 reversible. Early reports (web search snippet): 4 tiers + Shattered.",
    "sources": [
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "name": "Professional-Boni / Perfect Heist",
+   "name": "Professional Bonuses / Perfect Heist",
    "howItChanges": "Missing Link (interrogate Monty fully), Company Property (all crates), Bricked Up (red bag), VCIA Takedown (incapacitate Omar). Cartel Heist: all 10 big stacks.",
    "effects": "Company Property -> explosive charges -> Hidden Charges -> up to approx. 11 min heist time (VGH). Perfect Heist: Nicole lives, $150,000; otherwise $100,000, Nicole dies scripted. Long-term consequences: not found.",
    "sources": [
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "name": "Wanted Level / Cash (Mission-lokal)",
+   "name": "Wanted Level / Cash (mission-local)",
    "howItChanges": "Declining Afternoon Delight and getting caught in Steal the Scooter = Wanted; Welcome to Vice City take/spend money.",
    "effects": "Only within the mission. Crew/loyalty/reputation system: not found.",
    "sources": [

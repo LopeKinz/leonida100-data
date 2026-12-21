@@ -35,13 +35,13 @@
    "unlockChapter": 0,
    "unlockNote": "From the prologue (Lucia)",
    "trigger": "Main missions; the 100% menu (Progress > Stats > 100% Completion) only appears after the story ends",
-   "beforeContinuing": "Story counts 50% (gtaboss)",
    "tip": "All 91 main missions. The 100% checklist is only visible after the credits under Progress > Stats, but counts from the start of the game.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+story+missions+walkthrough",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
-   ]
+   ],
+   "notes": "Story counts 50% (gtaboss)"
   },
   {
    "id": "optional",
@@ -74,10 +74,9 @@
    "mandatory": true,
    "hours": 8,
    "unlockNote": "not found",
-   "beforeContinuing": "Operations respawn if you left a valuable behind; long wait",
    "tip": "19 are on the map, 20 are hidden and only start via rumors/hints.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+39+gang+operations",
-   "notes": "Names: powerpyx, finalboss, theclick agree. Regions only from theclick (landmarks, not counties). The 19 map / 20 hidden split is confirmed by NO source read (hidden=null); only La Cascara Motel has a documented hint trigger, Exotic Animals Front is revealed by the rum job. General: Map > Robberies > Illegal Operations; progress under Progress > Gangs; Pest Control needs at least 1 location per gang; locations respawn. PTT Illegal Goods Store (Ultimate Edition) does not count. Sources give no info on character (Jason/Lucia) and chapter per operation. Other sites give differing marker counts of 46/22/24 (libertycity, bloxodes, rankedboost; not read).",
+   "notes": "Names: powerpyx, finalboss, theclick agree. Regions only from theclick (landmarks, not counties). The 19 map / 20 hidden split is confirmed by NO source read (hidden=null); only La Cascara Motel has a documented hint trigger, Exotic Animals Front is revealed by the rum job. General: Map > Robberies > Illegal Operations; progress under Progress > Gangs; Pest Control needs at least 1 location per gang; locations respawn. PTT Illegal Goods Store (Ultimate Edition) does not count. Sources give no info on character (Jason/Lucia) and chapter per operation. Other sites give differing marker counts of 46/22/24 (libertycity, bloxodes, rankedboost; not read). Operations respawn if you left a valuable behind; long wait",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ],
@@ -96,10 +95,9 @@
    "unlockChapter": 3,
    "unlockNote": "Chapter 3, 'Credit Check' (Meet Raul's Crew); powerpyx: Yasmani questline Ch. 3 (skippable)",
    "trigger": "After Credit Check at Raul's Crew",
-   "beforeContinuing": "Only from Chapter 3",
    "tip": "All 22 needed, no buffer.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+bank+jobs",
-   "notes": "The 22 Bank Jobs = 14 small banks + 8 vaults (games.gg, finalboss). Here: 14 small banks; the 8 vaults are listed under 'vaults' and count toward the 22. Conflict: finalboss calls Mariana bank 'Fleeca (Watson Bay area)' and Key Lento a stray link, games.gg 'Fleeca, Key Lento'. The vault duplicate names '(1)/(2)' are my own distinction, may differ in-game. Bonus: trophy 'Maximum Withdrawal' = 5 large vaults.",
+   "notes": "The 22 Bank Jobs = 14 small banks + 8 vaults (games.gg, finalboss). Here: 14 small banks; the 8 vaults are listed under 'vaults' and count toward the 22. Conflict: finalboss calls Mariana bank 'Fleeca (Watson Bay area)' and Key Lento a stray link, games.gg 'Fleeca, Key Lento'. The vault duplicate names '(1)/(2)' are my own distinction, may differ in-game. Bonus: trophy 'Maximum Withdrawal' = 5 large vaults. Only from Chapter 3",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
@@ -118,10 +116,9 @@
    "unlockChapter": 3,
    "unlockNote": "Chapter 3, Credit Check",
    "trigger": "After Credit Check",
-   "beforeContinuing": "Only from Chapter 3",
    "tip": "All 7 needed.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+payday+loan+jobs",
-   "notes": "All 7 fully confirmed (powerpyx + finalboss). Progress: Map > Robberies > Payday Loans, light green = done. Trophy 'A Long Road'. Yasmani demands 2 Payday robberies before his van tips.",
+   "notes": "All 7 fully confirmed (powerpyx + finalboss). Progress: Map > Robberies > Payday Loans, light green = done. Trophy 'A Long Road'. Yasmani demands 2 Payday robberies before his van tips. Only from Chapter 3",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ]
@@ -139,7 +136,6 @@
    "unlockChapter": 2,
    "unlockNote": "Pawn shops after \"Coffee Break\" (Ch. 2), jewelry stores after \"Yasmani's Jewelry Jobs\" (Ch. 3)",
    "trigger": "Karte: Robberies > Smash 'n' Grabs",
-   "beforeContinuing": "Smashing only the shop window may not be enough",
    "howItWorks": "Smash the display cases and empty the back-room safe (display case alone may not be enough). Jeweler: intimidate staff, back room, disable the alarm. Sell loot to a fence. 15 pawn shops + 20 jewelers.",
    "tools": "none listed",
    "tracking": "Map > Robberies (money bag) > Smash 'n' Grabs; light green = done, dark green = open. Trophy 'Sneakthief' (Bronze): rob a jeweler undetected.",
@@ -150,7 +146,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ]
+   ],
+   "notes": "Smashing only the shop window may not be enough"
   },
   {
    "id": "stickups",
@@ -165,7 +162,6 @@
    "unlockChapter": 2,
    "unlockNote": "After \"Girls' Trip\" (Ch. 2) per allthings.how; another source says from the start (unverified)",
    "trigger": "Each store once; repeats don't count",
-   "beforeContinuing": "On the side",
    "howItWorks": "Point a weapon at staff behind the register, take the cash, leave. About $100-$3000 per store. 50 different stores. Definition of 'fully complete': not found.",
    "tools": "Firearm",
    "tracking": "Map > Robberies > Stick Ups. For the total-count conflict see Contradictions.",
@@ -178,7 +174,8 @@
     "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
     "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
     "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+   ],
+   "notes": "On the side"
   },
   {
    "id": "fence-narc",
@@ -192,12 +189,12 @@
    "unlockChapter": 1,
    "unlockNote": "Brian/Donnie from Ch. 1; best buyers: Tyrone (high, Ch. 3), Yasmani (medium, Ch. 3), Dunk (low, Ch. 2)",
    "trigger": "Sell drugs from Gang Operations and Cocaine Flamingos",
-   "beforeContinuing": "Happens along the way",
    "tip": "Sell drugs to the fence, cumulative.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+narcotics+money",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ]
+   ],
+   "notes": "Happens along the way"
   },
   {
    "id": "fence-jewel",
@@ -211,12 +208,12 @@
    "unlockChapter": 3,
    "unlockNote": "Chapter 3, Yasmani's Jewelry Jobs",
    "trigger": "Jewelry robberies after the Yasmani quest",
-   "beforeContinuing": "Only from Chapter 3",
    "tip": "Jewelry from Smash 'N' Grabs counts here.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+jewelry",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ]
+   ],
+   "notes": "Only from Chapter 3"
   },
   {
    "id": "fence-bills",
@@ -230,12 +227,12 @@
    "unlockChapter": 3,
    "unlockNote": "Marked bills from banks/Payday (Ch. 3, derived)",
    "trigger": "Rob banks/Payday, fence the loot",
-   "beforeContinuing": "After unlocking",
    "tip": "Launder marked bills from Bank Jobs.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+marked+bills+fence",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ]
+   ],
+   "notes": "After unlocking"
   },
   {
    "id": "vaults",
@@ -250,10 +247,9 @@
    "unlockChapter": 4,
    "unlockNote": "Chapter 4, optional mission 'That's Where The Money Is...'",
    "trigger": "Complete the mission; vault heist = 4 stars; bringing a partner helps",
-   "beforeContinuing": "From Ch. 4, can be done after the credits",
    "tip": "All 8 vaults.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+bank+vaults",
-   "notes": "All 8 confirmed (games.gg, finalboss). Ocean Beach has 2 Lombank vaults. The 22 Bank Jobs = 14 small banks + these 8 vaults; a vault counts in both lines (PowerPyx).",
+   "notes": "All 8 confirmed (games.gg, finalboss). Ocean Beach has 2 Lombank vaults. The 22 Bank Jobs = 14 small banks + these 8 vaults; a vault counts in both lines (PowerPyx). From Ch. 4, can be done after the credits",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
@@ -274,13 +270,13 @@
    "unlockChapter": 2,
    "unlockNote": "Moses from Ch. 2, any Pay 'n' Spray from Ch. 3",
    "trigger": "Deliver vehicles to Moses; Randy's wish list pays more; Moses demands six in a fixed order (gtaboss)",
-   "beforeContinuing": "From Ch. 2, along the way",
    "tip": "Steal expensive cars and hand them in to the fence.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+vehicles+money",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
-   ]
+   ],
+   "notes": "From Ch. 2, along the way"
   },
   {
    "id": "kenton",
@@ -368,10 +364,9 @@
    "unlockChapter": 1,
    "unlockNote": "Chapter 1, Kenton's dives",
    "trigger": "Corresponds to the 7 Kenton sets",
-   "beforeContinuing": "With Kenton",
    "tip": "All 33. Boat plus diving gear, keys first.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+33+underwater+discoveries",
-   "notes": "Names: gfinityesports (hints) + PowerPyx (counties). Regions contradict each other: Gfinity lists e.g. Castle 2 as 'Eastern Leonida', Castle 3 as 'Wild Hog Point', Selfie Circle as 'Vice-Dale'; PowerPyx lists Castle 2=Leonard, Castle 3/Selfie=Kelly, Kraken=Vice-Dale, rest Mariana. Region here = PowerPyx. Only Del Ocio has a chapter (1, Island Dreams) according to Gfinity. General: boat + diving, scuba gear recommended; progress Menu > Collections > Exploration > Points of Interest > Underwater Discoveries. Metal detector (from Ch. 1) is for doubloons, not Discoveries. Kenton treasure sets don't count toward the 33 (search snippet). How a Discovery is registered: not described.",
+   "notes": "Names: gfinityesports (hints) + PowerPyx (counties). Regions contradict each other: Gfinity lists e.g. Castle 2 as 'Eastern Leonida', Castle 3 as 'Wild Hog Point', Selfie Circle as 'Vice-Dale'; PowerPyx lists Castle 2=Leonard, Castle 3/Selfie=Kelly, Kraken=Vice-Dale, rest Mariana. Region here = PowerPyx. Only Del Ocio has a chapter (1, Island Dreams) according to Gfinity. General: boat + diving, scuba gear recommended; progress Menu > Collections > Exploration > Points of Interest > Underwater Discoveries. Metal detector (from Ch. 1) is for doubloons, not Discoveries. Kenton treasure sets don't count toward the 33 (search snippet). How a Discovery is registered: not described. With Kenton",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ]
@@ -719,7 +714,6 @@
    "hours": 5,
    "unlockNote": "not found",
    "trigger": "Many are completed through other activities",
-   "beforeContinuing": "Slowest last",
    "howItWorks": "80 Challenges in 8 categories of 10 (Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle); 70 for 100%, 50 for trophy 'One Last Thing'. Many are completed along the way through other activities. Tracking: Progress > Challenges. Many have 'same day'/series/no-death conditions: save cleanly and do the steps in one session. Recommendation: leave up to 10 hard ones (Helipad Flyovers, Train Landing) for last.",
    "tools": "per challenge (sniper, Molotov, bicycle, plane, parachute etc.)",
    "tip": "70 of 80, spread across 8 categories.",
@@ -729,7 +723,8 @@
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-challenges-guide"
    ],
-   "unlockChapter": null
+   "unlockChapter": null,
+   "notes": "Slowest last"
   },
   {
    "id": "bret",
@@ -744,10 +739,9 @@
    "unlockChapter": 2,
    "unlockNote": "Chapter 2, after 'Coffee Break'; Jason only; 'Veteran Hunted' (Bret) from Ch. 2",
    "trigger": "Bret texts Jason after Coffee Break; play as Jason",
-   "beforeContinuing": "Jason only",
    "tip": "All 15.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bret+target+decks",
-   "notes": "Unlock: Coffee Break (Ch. 2), then Veteran Hunted; Bret sends decks individually by text message. No chapter per deck stated (chapter '2' = starting chapter). Sources: KeenGamer (locations/weapons) + PowerPyx (animals). Discrepancy deck 15: PowerPyx field between highway and Emerald Springs amusement park, KeenGamer Howe Dairy/N-Emerald Springs (compatible). PowerPyx lists only 3 locations for deck 1, like KeenGamer; decks 2-12 locations only at KeenGamer. Search snippet: Push Square contradicts itself on who collects the wild boar in deck 2 (not read).",
+   "notes": "Unlock: Coffee Break (Ch. 2), then Veteran Hunted; Bret sends decks individually by text message. No chapter per deck stated (chapter '2' = starting chapter). Sources: KeenGamer (locations/weapons) + PowerPyx (animals). Discrepancy deck 15: PowerPyx field between highway and Emerald Springs amusement park, KeenGamer Howe Dairy/N-Emerald Springs (compatible). PowerPyx lists only 3 locations for deck 1, like KeenGamer; decks 2-12 locations only at KeenGamer. Search snippet: Push Square contradicts itself on who collects the wild boar in deck 2 (not read). Jason only",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
