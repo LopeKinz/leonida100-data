@@ -1,555 +1,648 @@
 {
  "category": "gangops",
  "found": 39,
- "notes": "Names: powerpyx, finalboss, theclick agree. Regions only from theclick (landmarks, not counties). The split of 19 on map / 20 hidden is confirmed by NO source read (hidden=null); only La Cascara Motel has a documented hint trigger, and Exotic Animals Front is revealed by the rum job. General: Map > Robberies > Illegal Operations; progress under Progress > Gangs; Pest Control needs at least 1 location per gang; locations respawn. The PTT Illegal Goods Store (Ultimate Edition) does not count. Sources give no character (Jason/Lucia) or chapter per operation. Other sites give differing marker counts of 46/22/24 (libertycity, bloxodes, rankedboost; not read).",
  "items": [
   {
    "id": "gangops-fishing-shacks",
    "title": "Fishing Shacks",
-   "region": "Middle island of Wetman Bay, western dock",
+   "group": "Kingfishers",
+   "region": "Wetman Bay",
+   "location": "Western dock of the middle island",
    "chapter": 1,
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kingfishers: early operation (Chapter 1).",
+   "tip": "An early operation you can hit in Chapter 1.",
+   "points": [
+    "map-native_operation_kingfishers-native_operation_compound_2e7a0f25"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fishing+Shacks+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kingfishers"
+   ]
   },
   {
    "id": "gangops-sunrise-rv-park",
    "title": "Sunrise RV Park",
-   "region": "North shore of Cottonmouth Lake, SW of Hamlet",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kingfishers: recommended to revisit after Chapter 2.",
+   "group": "Kingfishers",
+   "region": "Cottonmouth Lake",
+   "location": "North shore, southwest of Hamlet",
+   "tip": "Come back after Chapter 2.",
+   "points": [
+    "map-native_operation_kingfishers-native_operation_region_f8746000_2974269264"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunrise+RV+Park+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kingfishers"
+   ]
   },
   {
    "id": "gangops-manatee-motel",
    "title": "Manatee Motel",
-   "region": "NE of Cottonmouth Lake, south of Hamlet",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kingfishers: recommended to revisit after Chapter 2.",
+   "group": "Kingfishers",
+   "region": "Hamlet",
+   "location": "Northeast of Cottonmouth Lake, south of Hamlet",
+   "tip": "Come back after Chapter 2.",
+   "points": [
+    "map-native_operation_kingfishers-native_operation_region_f874d000_3212822451"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Manatee+Motel+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kingfishers"
+   ]
   },
   {
    "id": "gangops-kingpin-bowling",
    "title": "Kingpin Bowling",
-   "region": "South Port Gellhorn",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kolts & Associates: part of the 5 Kolts items.",
+   "group": "Kolts & Associates",
+   "region": "Port Gellhorn",
+   "location": "South Port Gellhorn",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_region_f875e000_4077901332"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kingpin+Bowling+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kolts & Associates"
+   ]
   },
   {
    "id": "gangops-june-warehouse",
    "title": "June Warehouse",
-   "region": "Port Gellhorn, west of Delights",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kolts & Associates: a note in the storage room reveals La Cascara Motel.",
+   "group": "Kolts & Associates",
+   "region": "Port Gellhorn",
+   "location": "West of Delights",
+   "tip": "A note in the storage room reveals La Cascara Motel.",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_compound_3953cce8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+June+Warehouse+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kolts & Associates"
+   ]
   },
   {
    "id": "gangops-la-cascara-motel",
    "title": "La Cascara Motel",
-   "region": "West Port Gellhorn, near Draper Island railway",
-   "trigger": "Hidden: read the wall map in Brooks Boatworks or the note in the June Warehouse. Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kolts & Associates: hidden: read the wall map in Brooks Boatworks or the note in the June Warehouse.",
+   "group": "Kolts & Associates",
+   "region": "Port Gellhorn",
+   "location": "West Port Gellhorn, near Draper Island railway",
+   "trigger": "Hidden. Read the wall map in Brooks Boatworks or the note in the June Warehouse storage room to reveal it.",
+   "goal": "Find the hidden location and loot it.",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_region_f8756000_2875385451"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+La+Cascara+Motel+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kolts & Associates"
+   ]
   },
   {
    "id": "gangops-brooks-boatworks",
    "title": "Brooks Boatworks",
-   "region": "North Port Gellhorn, beyond Draper bridge",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kolts & Associates: the wall map here reveals La Cascara Motel.",
+   "group": "Kolts & Associates",
+   "region": "Port Gellhorn",
+   "location": "North Port Gellhorn, beyond the Draper bridge",
+   "tip": "The wall map here reveals La Cascara Motel.",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_compound_56e1500e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brooks+Boatworks+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kolts & Associates"
+   ]
   },
   {
    "id": "gangops-stash-house",
    "title": "Stash House",
-   "region": "North Port Gellhorn, east of Brooks",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Kolts & Associates: if the rifle is missing during a police raid, come back later when the gang is there.",
+   "group": "Kolts & Associates",
+   "region": "Port Gellhorn",
+   "location": "North Port Gellhorn, east of Brooks Boatworks",
+   "tip": "If the rifle is missing during a police raid, come back later when the gang is there.",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_compound_4a01380e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stash+House+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Kolts & Associates"
+   ]
   },
   {
    "id": "gangops-m7-compound",
    "title": "M7 Compound",
-   "region": "Hamlet junkyard, east of Layin' Ink",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "M7: loot it, sell the loot to the fence.",
+   "group": "M7",
+   "region": "Hamlet",
+   "location": "Junkyard, east of Layin' Ink",
+   "points": [
+    "map-native_operation_m7-native_operation_region_f8771000_2949232781"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+M7+Compound+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "M7"
+   ]
   },
   {
    "id": "gangops-weed-grow",
    "title": "Weed Grow",
-   "region": "East Lummox County, east of Lake Tallaloko",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "M7: loot it, sell the loot to the fence.",
+   "group": "M7",
+   "region": "Lummox County",
+   "location": "East of Lake Tallaloko",
+   "points": [
+    "map-native_operation_m7-native_operation_region_f877c000_1353467123"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Weed+Grow+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "M7"
+   ]
   },
   {
    "id": "gangops-palmer-fishing-warehouse",
    "title": "Palmer Fishing Warehouse",
-   "region": "South Bobcat Key, west of Watson Bay",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "La Polilla Negra: loot it, sell the loot to the fence.",
+   "group": "La Polilla Negra",
+   "region": "Bobcat Key",
+   "location": "South Bobcat Key, west of Watson Bay",
+   "points": [
+    "map-native_operation_la_polilla_negra-native_operation_compound_dfbba237"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Palmer+Fishing+Warehouse+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "La Polilla Negra"
+   ]
   },
   {
    "id": "gangops-watson-bay-safehouse",
    "title": "Watson Bay Safehouse",
-   "region": "East Watson Bay",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "La Polilla Negra: loot it, sell the loot to the fence.",
+   "group": "La Polilla Negra",
+   "region": "Watson Bay",
+   "location": "East Watson Bay",
+   "points": [
+    "map-native_operation_la_polilla_negra-native_operation_region_f8768000_3655776105"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Watson+Bay+Safehouse+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "La Polilla Negra"
+   ]
   },
   {
    "id": "gangops-farm-fix-meth-lab",
    "title": "Farm Fix Meth Lab",
-   "region": "Farm north of Belville's main road",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Final Chapter: loot it, sell the loot to the fence.",
+   "group": "Final Chapter",
+   "region": "Belville",
+   "location": "Farm north of Belville's main road",
+   "points": [
+    "map-native_operation_final_chapter-native_operation_region_f8730000_3284569884"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Farm+Fix+Meth+Lab+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Final Chapter"
+   ]
   },
   {
    "id": "gangops-biker-hideout",
    "title": "Biker Hideout",
-   "region": "Bar south of Lake Leonida, east of Ambrosia",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Final Chapter: loot it, sell the loot to the fence.",
+   "group": "Final Chapter",
+   "region": "Lake Leonida",
+   "location": "Bar south of Lake Leonida, east of Ambrosia",
+   "points": [
+    "map-native_operation_final_chapter-native_operation_region_f9510000_1864506914"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Biker+Hideout+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Final Chapter"
+   ]
   },
   {
    "id": "gangops-hog-stars-garage",
    "title": "Hog Stars Garage",
-   "region": "Ambrosia, east of Irons Building Supply",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Final Chapter: loot it, sell the loot to the fence.",
+   "group": "Final Chapter",
+   "region": "Ambrosia",
+   "location": "East of Irons Building Supply",
+   "points": [
+    "map-native_operation_final_chapter-native_operation_region_f8725000_3499463095"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hog+Stars+Garage+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Final Chapter"
+   ]
   },
   {
    "id": "gangops-irons-building-supply",
    "title": "Irons Building Supply",
-   "region": "Ambrosia, SW of Lake Leonida",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Final Chapter: loot it, sell the loot to the fence.",
+   "group": "Final Chapter",
+   "region": "Ambrosia",
+   "location": "Southwest of Lake Leonida",
+   "points": [
+    "map-native_operation_final_chapter-native_operation_region_f872b000_1282442584"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Irons+Building+Supply+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Final Chapter"
+   ]
   },
   {
    "id": "gangops-sound4sond-studio",
    "title": "Sound4Sond Studio",
-   "region": "Stockyard, under La Perle highway interchange",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "San4San: loot it, sell the loot to the fence.",
+   "group": "San4San",
+   "region": "Stockyard",
+   "location": "Under the La Perle highway interchange",
+   "points": [
+    "map-native_operation_san4san-native_operation_region_f879e000_3940869760"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sound4Sond+Studio+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "San4San"
+   ]
   },
   {
    "id": "gangops-la-perle-trap-house",
    "title": "La Perle Trap House",
-   "region": "NW La Perle, south of Zak's Liquor",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "San4San: loot it, sell the loot to the fence.",
+   "group": "San4San",
+   "region": "La Perle",
+   "location": "Northwest La Perle, south of Zak's Liquor",
+   "points": [
+    "map-native_operation_san4san-native_operation_region_f8798000_355298735"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+La+Perle+Trap+House+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "San4San"
+   ]
   },
   {
    "id": "gangops-illegal-sneaker-trade",
    "title": "Illegal Sneaker Trade",
-   "region": "Central La Perle, behind Drip Drops",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "San4San: loot it, sell the loot to the fence.",
+   "group": "San4San",
+   "region": "La Perle",
+   "location": "Central La Perle, behind Drip Drops",
+   "points": [
+    "map-native_operation_san4san-native_operation_region_f9517000_1421519766"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Illegal+Sneaker+Trade+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "San4San"
+   ]
   },
   {
    "id": "gangops-janjak-s-garage",
    "title": "JanJak's Garage",
-   "region": "South La Perle, near Rockridge",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "San4San: loot it, sell the loot to the fence.",
+   "group": "San4San",
+   "region": "La Perle",
+   "location": "South La Perle, near Rockridge",
+   "points": [
+    "map-native_operation_san4san-native_operation_region_f8791000_3319294701"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+JanJak%27s+Garage+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "San4San"
+   ]
   },
   {
    "id": "gangops-parlor-apartments",
    "title": "Parlor Apartments",
-   "region": "Rockridge, near Northbrook Drive",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "San4San: loot it, sell the loot to the fence.",
+   "group": "San4San",
+   "region": "Rockridge",
+   "location": "Near Northbrook Drive",
+   "points": [
+    "map-native_operation_san4san-native_operation_region_f87a5000_3391322078"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Parlor+Apartments+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "San4San"
+   ]
   },
   {
    "id": "gangops-southside-trap-house",
    "title": "Southside Trap House",
-   "region": "Southside, by Xero petrol station",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "PTT Youngin$: loot it, sell the loot to the fence.",
+   "group": "PTT Youngin$",
+   "region": "Southside",
+   "location": "By the Xero gas station",
+   "points": [
+    "map-native_operation_ptt_youngin-native_operation_region_f8781000_629595040"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Southside+Trap+House+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "PTT Youngin$"
+   ]
   },
   {
    "id": "gangops-kamar-devon-community-center",
    "title": "Kamar Devon Community Center",
-   "region": "North Southside, opposite bonus store warehouse",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "PTT Youngin$: loot it, sell the loot to the fence.",
+   "group": "PTT Youngin$",
+   "region": "Southside",
+   "location": "North end, opposite the bonus store warehouse",
+   "points": [
+    "map-native_operation_ptt_youngin-native_operation_region_f878b000_3753635938"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kamar+Devon+Community+Center+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "PTT Youngin$"
+   ]
   },
   {
    "id": "gangops-saber-shipping-yard",
    "title": "Saber Shipping Yard",
-   "region": "West Little Cuba, by the river",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "The Guardia Brothers: loot it, sell the loot to the fence.",
+   "group": "The Guardia Brothers",
+   "region": "Little Cuba",
+   "location": "West Little Cuba, by the river",
+   "points": [
+    "map-native_operation_the_guardia_brothers-native_operation_region_f86e5000_2985148503"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Saber+Shipping+Yard+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "The Guardia Brothers"
+   ]
   },
   {
    "id": "gangops-casa-guardia",
    "title": "Casa Guardia",
-   "region": "NE Little Cuba waterfront, by the highway",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "The Guardia Brothers: loot it, sell the loot to the fence.",
+   "group": "The Guardia Brothers",
+   "region": "Little Cuba",
+   "location": "Northeast waterfront, by the highway",
+   "points": [
+    "map-native_operation_the_guardia_brothers-native_operation_region_f8738000_2409525160"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Casa+Guardia+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "The Guardia Brothers"
+   ]
   },
   {
    "id": "gangops-saber-shipping-facility",
    "title": "Saber Shipping Facility",
-   "region": "Balsero, across river from Little Cuba yard",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "The Guardia Brothers: loot it, sell the loot to the fence.",
+   "group": "The Guardia Brothers",
+   "region": "Balsero",
+   "location": "Across the river from the Little Cuba yard",
+   "points": [
+    "map-native_operation_the_guardia_brothers-native_operation_region_f873e000_3062198557"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Saber+Shipping+Facility+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "The Guardia Brothers"
+   ]
   },
   {
    "id": "gangops-exotic-animals-front",
    "title": "Exotic Animals Front",
-   "region": "Behind Three Sheets liquor store, Key Lento",
+   "group": "Other Criminals",
+   "region": "Key Lento",
+   "location": "Behind Three Sheets liquor store",
    "chapter": 1,
-   "trigger": "During the rum job for Shirley in Key Lento, investigate the animal noises behind Three Sheets. Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: early operation (Chapter 1); revealed when buying rum for Shirley (investigate animal noises).",
+   "trigger": "Ask the clerk at Three Sheets Liquor about the animal noises while you get Shirley's rum.",
+   "goal": "Find the hidden front behind the store and loot it.",
+   "tip": "An early operation you can hit in Chapter 1. Hand in the rum first, or a shootout can block Shirley's job.",
+   "points": [
+    "map-criminals-native_criminal_compound_ca5c31e9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Exotic+Animals+Front+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-mill-station-radar-base",
    "title": "Mill Station Radar Base",
-   "region": "North of Watson Bay, east of the airstrip",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Watson Bay",
+   "location": "North of Watson Bay, east of the airstrip",
+   "points": [
+    "map-criminals-native_criminal_compound_c6168629"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mill+Station+Radar+Base+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-industrial-weed-grow",
    "title": "Industrial Weed Grow",
-   "region": "NW Breakwater Quarry, by Nehrling River",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: recommended after Chapter 2.",
+   "group": "Other Criminals",
+   "region": "Breakwater Quarry",
+   "location": "Northwest corner, by the Nehrling River",
+   "tip": "Come back after Chapter 2.",
+   "points": [
+    "map-criminals-native_criminal_compound_4b3cabc3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Industrial+Weed+Grow+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-slator-towing-inc",
    "title": "Slator Towing Inc",
-   "region": "Salton, between SW 7th and SW 8th Avenue",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Salton",
+   "location": "Between SW 7th and SW 8th Avenue",
+   "points": [
+    "map-criminals-native_criminal_compound_28173bc2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Slator+Towing+Inc+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-leonida-carrier-warehouse",
    "title": "Leonida Carrier Warehouse",
-   "region": "Balsero, by US-35 / I-404 interchange",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Balsero",
+   "location": "By the US-35 and I-404 interchange",
+   "points": [
+    "map-criminals-native_criminal_compound_5fe3c3ea"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Carrier+Warehouse+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-cigar-import-front",
    "title": "Cigar Import Front",
-   "region": "Back room of Palmis Liquor, Del Rio Blvd, La Perle",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: in the back room of a store.",
+   "group": "Other Criminals",
+   "region": "La Perle",
+   "location": "Palmis Liquor on Del Rio Boulevard",
+   "goal": "Get into the back room of the store and loot it.",
+   "points": [
+    "map-criminals-native_criminal_compound_fb08eb6e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cigar+Import+Front+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-chatfield-storage-logistics",
    "title": "Chatfield Storage & Logistics",
-   "region": "Waxman Island waterfront, east of Little Cuba",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Waxman Island",
+   "location": "Waterfront, east of Little Cuba",
+   "points": [
+    "map-criminals-native_criminal_compound_c41c3def"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Chatfield+Storage+%26+Logistics+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-ocean-beach-lab",
    "title": "Ocean Beach Lab",
-   "region": "Back office of Gabriel Wexler's salon, Atlantic Ave",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: in the back room of a salon.",
+   "group": "Other Criminals",
+   "region": "Ocean Beach",
+   "location": "Gabriel Wexler's salon, Atlantic Avenue",
+   "goal": "Get into the back office of the salon and loot it.",
+   "points": [
+    "map-criminals-native_criminal_compound_865ff13b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ocean+Beach+Lab+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-vespucci-mansion",
    "title": "Vespucci Mansion",
-   "region": "Neptune Circle, Vespucci Island",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Vespucci Island",
+   "location": "Neptune Circle",
+   "points": [
+    "map-criminals-native_criminal_compound_4058221e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vespucci+Mansion+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-gas-station-meth-front",
    "title": "Gas Station Meth Front",
-   "region": "NE of Emerald Springs, SW of Ambrosia",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Emerald Springs",
+   "location": "Between Emerald Springs and Ambrosia",
+   "points": [
+    "map-criminals-native_criminal_compound_aac2bafb"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gas+Station+Meth+Front+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-walker-farm",
    "title": "Walker Farm",
-   "region": "Frogswater river farm, NW of Dino Golf",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Frogswater",
+   "location": "River farm, northwest of Dino Golf",
+   "points": [
+    "map-criminals-native_criminal_compound_e1be0096"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Walker+Farm+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-backroom-weed-front",
    "title": "Backroom Weed Front",
-   "region": "Back of Pearl House Hair Salon, near Kingpin Bowling",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: recommended after Chapter 2.",
+   "group": "Other Criminals",
+   "region": "Port Gellhorn",
+   "location": "Back of Pearl House Hair Salon",
+   "goal": "Get into the back of the hair salon and loot it.",
+   "tip": "Come back after Chapter 2.",
+   "points": [
+    "map-criminals-native_criminal_compound_7fc09fac"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Backroom+Weed+Front+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   },
   {
    "id": "gangops-carter-mining-boathouse",
    "title": "Carter Mining Boathouse",
-   "region": "North Bonanza shore",
-   "trigger": "Operation turns yellow on the map once you enter the location (until then 'Robbery Opportunity'); source: powerpyx. Character/chapter not specified.",
-   "tip": "Other Criminals: loot it, sell the loot to the fence.",
+   "group": "Other Criminals",
+   "region": "Bonanza",
+   "location": "North Bonanza shore",
+   "points": [
+    "map-criminals-native_criminal_compound_d8e66f3b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carter+Mining+Boathouse+location",
    "sources": [
     "https://finalboss.io/gta-6-gang-operations",
     "https://powerpyx.com/gta-6-all-illegal-gang-operations-locations",
     "https://www.theclick.gg/?p=127776"
-   ],
-   "group": "Other Criminals"
+   ]
   }
  ]
 }

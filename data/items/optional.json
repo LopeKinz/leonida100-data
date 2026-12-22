@@ -1,1510 +1,2123 @@
 {
  "category": "optional",
  "found": 93,
- "notes": "Compiled from KeenGamer (side-mission walkthrough and Strangers & Freaks list), games.gg, allthings.how, finalboss.io and gta6briefing (missables). Covers Strangers & Freaks strands, contact jobs and optional story cards; excludes repeatable categories (stick-ups, bank jobs, races, gang ops, collectibles). Unlock/deadline story missions are given only where a source states them. Chapter placement of Papa Audacity, Dodos Rising, Pilot Pete and the free-roam encounters differs between sources.",
  "items": [
   {
    "id": "optional-get-shirley-s-rum",
    "title": "Get Shirley's Rum",
    "group": "Shirley",
-   "location": "Key Lento (Shirley's trailer, next to Jason's house)",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Shirley's trailer, next to Jason's house",
    "chapter": 1,
-   "chapterNote": "Ch. 1, available until 'Tourist Trap' starts",
+   "chapterNote": "Opens early in Chapter 1 and closes when “Tourist Trap” starts.",
    "availableUntil": "m20-tourist-trap",
-   "trigger": "Talk to Shirley at her place",
-   "tip": "Also leads to cash behind the liquor store. Do both Shirley errands before Tourist Trap.",
+   "trigger": "Talk to Shirley when she calls out near her house on the way to “Pipework”.",
+   "goal": "Buy rum for Shirley at Three Sheets Liquor and bring it back to her.",
+   "reward": "A Focus increase and a boost to your Professional rating.",
+   "tip": "Ask the clerk about the bird noises for extra cash behind the store, but hand in the rum first, because a shootout can block Shirley's job. Finish both errands before “Tourist Trap”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Get+Shirley%27s+Rum",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/get-shirleys-rum"
+   ]
   },
   {
    "id": "optional-steal-the-scooter",
    "title": "Steal the Scooter",
    "group": "Shirley",
-   "location": "Key Lento",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Peggy's house, across the water behind Shirley's",
    "chapter": 1,
-   "chapterNote": "Ch. 1, second Shirley errand; gone once 'Tourist Trap' starts",
+   "chapterNote": "Opens about a day after the rum errand and closes when “Tourist Trap” starts.",
    "after": "optional-get-shirley-s-rum",
    "availableUntil": "m20-tourist-trap",
-   "trigger": "Follows the rum errand; return to Shirley later",
+   "trigger": "Wait about a day after the rum errand, then talk to Shirley when she calls out to you again.",
+   "goal": "Take Peggy's scooter from her driveway and drive it onto Shirley's porch.",
+   "reward": "Shirley's Penumbra, once both errands are done.",
+   "tip": "Peggy cannot recognize Jason, so you can talk your way out or simply drive off. Finish this before “Tourist Trap”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+the+Scooter",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/steal-the-scooter"
+   ]
   },
   {
    "id": "optional-catch-a-bigger-fish",
    "title": "Catch a Bigger Fish",
    "group": "Cal",
-   "location": "Gambit Bay",
+   "character": "Jason",
+   "region": "Gambit Bay",
+   "location": "Marked fishing spot in Gambit Bay",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Feng Shui' and a message from Cal",
+   "chapterNote": "Opens in Chapter 1 after “Feng Shui”, when Cal texts you a challenge.",
    "unlockedBy": "m10-feng-shui",
-   "trigger": "Message from Cal",
-   "tip": "Sources do not say when it expires.",
+   "trigger": "Answer Cal's text after “Feng Shui” and sail to the marked spot.",
+   "goal": "Catch a stoplight parrotfish over 2 lbs and send it to Cal.",
+   "reward": "A Focus increase and the Baited My Tackle trophy.",
+   "tip": "Use the boat moored at Jason's house while you still have it, then drop anchor before you cast. The challenge stays open after Chapter 1.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Catch+a+Bigger+Fish",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/missions/catch-a-bigger-fish"
+   ]
   },
   {
    "id": "optional-ring-the-bell",
    "title": "Ring the Bell!",
    "group": "Cal",
-   "location": "Cal at the Rusty Anchor, Key Lento",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "The Rusty Anchor bar",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Day Release'; must be done before 'Swamped' (one source: until 'Tourist Trap')",
+   "chapterNote": "Opens after “Day Release”, when Cal texts you on the way to meet Brian.",
    "unlockedBy": "m16-day-release",
    "availableUntil": "m17-swamped",
-   "trigger": "Cal's marker at the Rusty Anchor",
-   "tip": "Deadline disputed: GTA Base says before Swamped, game-checklists says it can still start until Tourist Trap. Do it before Swamped to be safe.",
+   "trigger": "Answer Cal's text after “Day Release” and go to the Rusty Anchor before you meet Brian.",
+   "goal": "Have a drink with Cal at the Rusty Anchor, then drive him home.",
+   "reward": "Rusty Anchor merchandise you can then buy at the bar.",
+   "tip": "Guides disagree on the deadline, either “Swamped” or “Tourist Trap”, so do it before “Swamped”. Turning down the ride home twice ends it with no reward.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ring+the+Bell%21",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "disputed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/ring-the-bell"
+   ]
   },
   {
    "id": "optional-repair-jason-s-house",
    "title": "Repair Jason's House",
    "group": "Jason's house",
-   "location": "Jason's house, Key Lento",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Jason's house",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only; errands due before 'Coming Home' starts",
-   "trigger": "Repair marker at the house (steps, roof, bedroom wall, railing, then painting)",
-   "tip": "Raises partner relationship per choices data.",
+   "chapterNote": "Chapter 1 only; finish the repairs before “Coming Home” starts.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Use the repair markers at the house, starting with the front steps.",
+   "goal": "Fix the front steps, roof, bedroom wall and workout railing, then paint the wall.",
+   "reward": "Lucia notices the repairs and your relationship improves.",
+   "tip": "You cannot do these after Chapter 1, because the house is lost when it ends.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Repair+Jason%27s+House",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed",
-   "availableUntil": "m11-coming-home"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/coming-home"
+   ]
   },
   {
    "id": "optional-find-the-lost-drugs",
    "title": "Find the Lost Drugs",
    "group": "Chapter 1 errands",
-   "location": "Marked swamp locations",
+   "character": "Jason",
+   "region": "Pelican Valley",
+   "location": "Four search areas in the swamps",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Down to Earth', before the chapter ends",
-   "trigger": "Map markers in the swamp",
+   "chapterNote": "Opens after “Down to Earth” and closes when “Tourist Trap” starts.",
+   "availableUntil": "m20-tourist-trap",
+   "trigger": "Take the call after “Down to Earth”, then pick the task from the Story list.",
+   "goal": "Search four swamp areas for drug packages, then sell them to a fence.",
+   "reward": "Nine drug packages worth about $3,400 to Donnie or $2,720 to Brian.",
+   "tip": "Bring a gun, because armed men and alligators guard some packages. Sell to Donnie before “Clear Skies” to be safe, since guides disagree on when he stops paying.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Find+the+Lost+Drugs",
    "sources": [
     "https://allthings.how/gta-6-optional-missions/",
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed",
-   "availableUntil": "m20-tourist-trap"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/find-the-lost-drugs",
+    "https://allthings.how/gta-6-find-the-lost-drugs-locations/"
+   ]
   },
   {
    "id": "optional-clock-out",
    "title": "Clock Out",
    "group": "Chapter 1 errands",
-   "location": "Lucia's workplace",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Key Lento Community Center, Lucia's workplace",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Day Release'; timed",
+   "chapterNote": "Opens the day after “Day Release”, when Lucia finishes her shift early.",
    "unlockedBy": "m16-day-release",
-   "trigger": "Pick Lucia up after work",
-   "tip": "Pick her up before 4 pm or the job fails.",
+   "trigger": "Accept Lucia's call during the day after “Day Release”.",
+   "goal": "Pick Lucia up from work and drive her home before 4 PM.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "Arrive in a vehicle, because she will not walk home. The call does not always come and may need a high relationship level.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Clock+Out",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/clock-out"
+   ]
   },
   {
    "id": "optional-donnie-s-lost-drugs",
    "title": "Donnie's Lost Drugs",
    "group": "Donnie",
-   "location": "Donnie's sunken boat near Corsair Key",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Search area off Corsair Key, north of Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Don Gone'",
+   "chapterNote": "Opens after “Don Gone”, when Brian marks the sunken boat.",
    "unlockedBy": "m18-don-gone",
-   "trigger": "Marker after Don Gone",
+   "trigger": "Take the job Brian marks on the map after “Don Gone”.",
+   "goal": "Dive for the drugs on Donnie's sunken boat and sell them to Brian.",
+   "reward": "$1,200 when you sell the drugs to Brian.",
+   "tip": "Steal a boat near the shore, since swimming out takes too long. The wreck is in the south-east part of the search area.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Donnie%27s+Lost+Drugs",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/donnies-lost-drugs"
+   ]
   },
   {
    "id": "optional-pick-up-groceries-drop-off-groceries",
-   "title": "Pick Up Groceries / Drop Off Groceries",
+   "title": "Pick Up Groceries",
    "group": "Chapter 1 errands",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Marked grocery store in Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only",
-   "tip": "Location not given by the source.",
+   "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Follow the marker to the grocery store after “Feng Shui”.",
+   "goal": "Buy three items at the grocery store and carry them into Jason's house.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "Each item is paid for when you take it off the shelf, so skip the register. Put the bags in your trunk, then carry them inside.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pick+Up+Groceries+%2F+Drop+Off+Groceries",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified",
-   "availableUntil": "m11-coming-home"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/pick-up-groceries"
+   ]
   },
   {
    "id": "optional-buy-flowers",
    "title": "Buy Flowers",
    "group": "Chapter 1 errands",
-   "location": "Flower seller",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Flower stand in south Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only",
+   "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Follow the marker to the flower stand after “Feng Shui”.",
+   "goal": "Buy flowers for Lucia from the vendor.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "Roses cost $25 and a large bouquet costs $10. Both work, and the flowers are delivered to the house for you.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buy+Flowers",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified",
-   "availableUntil": "m11-coming-home"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/buy-flowers"
+   ]
   },
   {
    "id": "optional-buy-lucia-a-necklace",
    "title": "Buy Lucia a Necklace",
    "group": "Chapter 1 errands",
-   "location": "The Siren's Chest, Key Lento",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "The Siren's Chest, south Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only",
+   "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Follow the marker to The Siren's Chest after “Feng Shui”.",
+   "goal": "Buy a custom gold chain for Lucia at The Siren's Chest.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "It costs $475. Worth buying, because in Chapter 2 Lucia can offer the necklace as collateral for an easier outcome in a later mission.",
+   "status": "unverified",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f887f000_719118033"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buy+Lucia+a+Necklace",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified",
-   "availableUntil": "m11-coming-home"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/buy-lucia-a-necklace"
+   ]
   },
   {
    "id": "optional-get-the-chop",
    "title": "Get The Chop",
    "group": "Chapter 1 errands",
-   "location": "Barnacle Beauties",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Barnacle Beauties, next to The Siren's Chest",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only",
+   "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Follow the marker to Barnacle Beauties after “Feng Shui”.",
+   "goal": "Pay for a new haircut or beard trim at Barnacle Beauties.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "Hairstyles do not stay unlocked, so you pay again to return to an old look.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Get+The+Chop",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified",
-   "availableUntil": "m11-coming-home"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/get-the-chop"
+   ]
   },
   {
    "id": "optional-get-lucia-s-clothes",
    "title": "Get Lucia's Clothes",
    "group": "Chapter 1 errands",
-   "location": "Andy at Manatee's Rest",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Manatee's Rest bar",
    "chapter": 1,
-   "chapterNote": "Ch. 1 only",
+   "chapterNote": "Opens some time after “Feng Shui”, when Andy calls; finish it before Lucia comes home.",
+   "availableUntil": "m11-coming-home",
+   "trigger": "Answer Andy's call after “Feng Shui” and go to Manatee's Rest.",
+   "goal": "Collect a bag of clothes for Lucia from her friend Andy.",
+   "reward": "Your relationship with Lucia improves.",
+   "tip": "Keep the bag in your trunk and bring it along when you collect Lucia, and drive carefully so you do not lose it.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Get+Lucia%27s+Clothes",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified",
-   "availableUntil": "m11-coming-home"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/get-lucias-clothes"
+   ]
   },
   {
    "id": "optional-search-the-dive-sites",
    "title": "Search the Dive Sites",
-   "group": "Strangers & Freaks: Kenton",
+   "group": "Kenton",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Key Lento",
    "location": "Island Dreams Boat Charters, Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Island Dreams'; strand continues into later chapters",
+   "chapterNote": "Opens after “Island Dreams” and continues into Chapter 3.",
    "unlockedBy": "m09-island-dreams",
-   "tip": "Overlaps with the Kenton treasure sets category (items/kenton.json); counts toward the Strangers & Freaks trophy.",
+   "trigger": "Finish “Island Dreams”, then check Kenton's marked dive sites on the map.",
+   "goal": "Dive wrecks with a metal detector, dig up treasure and sell it to Kenton.",
+   "reward": "Cash for the treasures, plus the This Was No Boat Accident trophy.",
+   "tip": "Take a boat with scuba gear. Kenton marks the sites a few at a time, and nothing here is missable.",
+   "status": "confirmed",
+   "layers": [
+    "native_kentons_treasures"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Search+the+Dive+Sites",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/search-the-dive-sites"
+   ]
   },
   {
    "id": "optional-check-in-with-kenton",
    "title": "Check in with Kenton",
-   "group": "Strangers & Freaks: Kenton",
+   "group": "Kenton",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Kenton's shop, Key Lento",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Island Dreams'; strand continues into later chapters",
-   "after": "optional-search-the-dive-sites",
+   "chapterNote": "Opens after you clear Kenton's first dive sites and some time passes.",
    "unlockedBy": "m09-island-dreams",
-   "tip": "Overlaps with the Kenton treasure sets category (items/kenton.json); counts toward the Strangers & Freaks trophy.",
+   "after": "optional-search-the-dive-sites",
+   "trigger": "Clear the first dive sites, sell the treasure to Kenton, then wait for his call.",
+   "goal": "Visit Kenton's shop for a short scene.",
+   "reward": "Kenton marks three more dive sites.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Check+in+with+Kenton",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/search-the-dive-sites"
+   ]
   },
   {
    "id": "optional-maritime-dispute",
    "title": "Maritime Dispute",
-   "group": "Strangers & Freaks: Kenton",
-   "chapter": 1,
-   "chapterNote": "Ch. 1, after 'Island Dreams'; strand continues into later chapters",
-   "after": "optional-check-in-with-kenton",
+   "group": "Kenton",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Key Lento",
+   "location": "Kenton's shop, Key Lento",
+   "chapter": 3,
+   "chapterNote": "Opens in Chapter 3, after you clear three dive sites and see “Check in with Kenton”.",
    "unlockedBy": "m09-island-dreams",
-   "tip": "Overlaps with the Kenton treasure sets category (items/kenton.json); counts toward the Strangers & Freaks trophy.",
+   "after": "optional-check-in-with-kenton",
+   "trigger": "Wait for Kenton's call in Chapter 3, then go to his shop.",
+   "goal": "Sail to Gambit Bay and dive for cargo from a sunken plane.",
+   "reward": "Kenton marks his last two dive sites.",
+   "tip": "Needs a boat trip with scuba gear. It closes out Kenton's strand, so finish the dive sites first.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Maritime+Dispute",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/maritime-disputes"
+   ]
   },
   {
    "id": "optional-search-for-the-skunk-ape",
    "title": "Search for the Skunk Ape",
-   "group": "Strangers & Freaks: Kirk",
-   "location": "Kirk's swamp, Pelican River; flyer at the Rusty Anchor (Key Lento) or Skeeter's (Hamlet)",
+   "group": "Kirk",
+   "strand": "Strangers & Freaks",
+   "region": "Pelican River",
+   "location": "Kirk's truck in the swamp, near Pelican River",
    "chapter": 1,
-   "chapterNote": "Ch. 1; start by reading Kirk's flyer",
-   "trigger": "Find the flyer, call Kirk, go to the swamp at night",
-   "tip": "Night only. Counts toward the Strangers & Freaks trophy.",
+   "chapterNote": "Opens in Chapter 1 once you read one of Kirk's flyers.",
+   "trigger": "Read a Skunk Ape flyer, such as the one at Skeeter's bar in Hamlet, call Kirk and meet him at night.",
+   "goal": "Follow Kirk's drone through the swamp and chase Mr. Mangrove.",
+   "reward": "About $750 to $1,000 from Kirk.",
+   "tip": "Night only, so sleep in your bed to pass the time. Bring a flashlight. The strand counts toward the trophy.",
+   "status": "confirmed",
+   "layers": [
+    "native_skunk_ape_mystery"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Search+for+the+Skunk+Ape",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+    "https://allthings.how/gta-6-optional-missions/"
+   ]
   },
   {
    "id": "optional-search-for-tree-effigies",
    "title": "Search for Tree Effigies",
-   "group": "Strangers & Freaks: Kirk",
-   "location": "Swamp",
+   "group": "Kirk",
+   "strand": "Strangers & Freaks",
+   "region": "Pelican Valley",
+   "location": "Search area over Pelican Valley",
    "chapter": 1,
-   "chapterNote": "Ch. 1, after the first Kirk mission",
+   "chapterNote": "Opens after “Search for the Skunk Ape”, once Kirk texts you.",
    "after": "optional-search-for-the-skunk-ape",
-   "trigger": "Continues Kirk's strand",
+   "trigger": "Finish the first Kirk mission and wait for his text.",
+   "goal": "Find three carved tree effigies and send Kirk their locations.",
+   "tip": "All three effigies sit inside the pink search circle, and you can inspect them in any order.",
+   "status": "confirmed",
+   "layers": [
+    "kirk_effigy"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Search+for+Tree+Effigies",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/search-for-tree-effigies",
+    "https://allthings.how/gta-6-chapter-4-missions-list/"
+   ]
   },
   {
    "id": "optional-help-kirk-find-mr-mangrove",
    "title": "Help Kirk Find Mr. Mangrove",
-   "group": "Strangers & Freaks: Kirk",
-   "location": "Swamp",
+   "group": "Kirk",
+   "strand": "Strangers & Freaks",
+   "region": "Pelican Valley",
+   "location": "Cottonmouth Lake",
    "chapter": 2,
-   "chapterNote": "Ch. 2 (final mission of the strand), night only, as Lucia",
+   "chapterNote": "Opens a few days after “Search for Tree Effigies”, usually in Chapter 2.",
    "after": "optional-search-for-tree-effigies",
-   "trigger": "Continues Kirk's strand",
-   "tip": "Per KeenGamer it needs Lucia at night.",
+   "trigger": "Wait for Kirk's text a few days after the effigies mission, then go at night.",
+   "goal": "Hunt Mr. Mangrove from Kirk's helicopter, then choose how it ends.",
+   "reward": "The Mister Mangrove Laird 350 rifle and up to $10,000, depending on your choice.",
+   "tip": "Guides disagree on whether Lucia is required, so play it as Lucia at night to be safe. Every ending counts toward the trophy.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Help+Kirk+Find+Mr.+Mangrove",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove"
+   ]
   },
   {
    "id": "optional-check-out-mckittrick-farm",
    "title": "Check Out McKittrick Farm",
-   "group": "Strangers & Freaks: Kyle McKittrick",
+   "group": "Kyle McKittrick",
+   "strand": "Strangers & Freaks",
+   "region": "Port Gellhorn",
+   "location": "Flyer outside the Starlet Motel, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2 (strand finishes in Ch. 3); some sources show later parts in Ch. 4-5",
-   "trigger": "Flyer outside Starlet Motel (Port Gellhorn), then visit McKittrick Farm",
-   "tip": "Save first (missables list). A reader says Kyle's strand can start in Ch. 1 via the plane near Frogswater; unconfirmed.",
+   "chapterNote": "Opens in Chapter 2 once you read Kyle's flyer.",
+   "trigger": "Read Kyle's pilot-job flyer outside the Starlet Motel reception, then go to the airstrip east of the motel.",
+   "goal": "Fly Kyle's crop duster and spray the field he marks.",
+   "reward": "$400 from Kyle.",
+   "tip": "Save first. If you kill Kyle or crash his plane, his later missions may not start.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Check+Out+McKittrick+Farm",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
+   ]
   },
   {
    "id": "optional-collect-chemicals-for-kyle",
    "title": "Collect Chemicals for Kyle",
-   "group": "Strangers & Freaks: Kyle McKittrick",
+   "group": "Kyle McKittrick",
+   "strand": "Strangers & Freaks",
+   "region": "Leonard County",
+   "location": "Chemical warehouse in Leonard County",
    "chapter": 2,
-   "chapterNote": "Ch. 2 (strand finishes in Ch. 3); some sources show later parts in Ch. 4-5",
+   "chapterNote": "Opens about a day after “Check Out McKittrick Farm”.",
    "after": "optional-check-out-mckittrick-farm",
-   "trigger": "Kyle's group text",
+   "trigger": "Wait about a day for Kyle's group text, then go to the warehouse pin.",
+   "goal": "Pick up a van of chemicals from a warehouse and drive it to Kyle's farm.",
+   "reward": "$1,000 and a permanent Stamina boost from the strawberry Kyle offers.",
+   "tip": "The sellers ask $5,000 (haggle to $3,000), or you can fight and take the van. Always accept Kyle's strawberry.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Chemicals+for+Kyle",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/collect-chemicals-for-kyle",
+    "https://allthings.how/gta-6-hazardous-materials-walkthrough/"
+   ]
   },
   {
    "id": "optional-buddy",
    "title": "Buddy?",
-   "group": "Strangers & Freaks: Kyle McKittrick",
+   "group": "Kyle McKittrick",
+   "strand": "Strangers & Freaks",
+   "region": "Frogswater",
+   "location": "McKittrick Farm, Frogswater",
    "chapter": 2,
-   "chapterNote": "Ch. 2 (strand finishes in Ch. 3); some sources show later parts in Ch. 4-5",
+   "chapterNote": "Opens late, sometimes not until the middle of Chapter 3, after Kyle's “McKittrick Berry” text.",
    "after": "optional-collect-chemicals-for-kyle",
-   "trigger": "Kyle's group text ('Check out my McKittrick Berry!')",
-   "tip": "Pause menu shows 'Check on Kyle'. Counts toward the trophy.",
+   "trigger": "Reply to Kyle's group text, then pick “Check on Kyle” in the Story list.",
+   "goal": "Go back to McKittrick Farm and find out what is wrong with Kyle.",
+   "reward": "Up to $5,000, depending on your choice.",
+   "tip": "Either way it counts toward the trophy. The pause menu shows this job as “Buddy…?”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buddy%3F",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/buddy",
+    "https://allthings.how/gta-6-buddy-check-on-kyle-walkthrough/"
+   ]
   },
   {
    "id": "optional-gellhorn-s-missing-tourists",
    "title": "Gellhorn's Missing Tourists",
-   "group": "Strangers & Freaks: Alvan West",
-   "location": "Starlet Motel, Port Gellhorn; abandoned warehouse opposite Moses's garage",
+   "group": "Alvan West",
+   "strand": "Strangers & Freaks",
+   "region": "Port Gellhorn",
+   "location": "Missing persons poster, Starlet Motel office",
    "chapter": 2,
-   "chapterNote": "Ch. 2",
-   "trigger": "Missing-persons posters at the Starlet Motel",
-   "tip": "Counts toward the trophy per KeenGamer. Unlock point relative to story missions not stated.",
+   "chapterNote": "Opens in Chapter 2 once you inspect a missing persons poster.",
+   "trigger": "Inspect a missing persons poster, such as the one in the Starlet Motel office, then go to the abandoned warehouse.",
+   "goal": "Photograph clues in the abandoned warehouse and report three finds to the tip line.",
+   "tip": "Enter the warehouse through the crawlspace at the back and use Focus in the dark.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%27s+Missing+Tourists",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "confirmed"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
+   ]
   },
   {
    "id": "optional-missing-person",
    "title": "Missing Person",
-   "group": "Strangers & Freaks: Alvan West",
-   "location": "Abandoned mine (final encounter)",
+   "group": "Alvan West",
+   "strand": "Strangers & Freaks",
+   "region": "Port Gellhorn",
+   "location": "Abandoned warehouse, across from Moses's garage",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after the first Alvan West mission",
+   "chapterNote": "Opens after “Gellhorn's Missing Tourists”, once the tip line makes a last request.",
    "after": "optional-gellhorn-s-missing-tourists",
-   "trigger": "Continues the missing-persons case",
-   "tip": "Pause menu name: 'Return to the Trophy Room'.",
+   "trigger": "Finish the first Alvan West mission, then return alone to the abandoned warehouse trophy room.",
+   "goal": "Answer the tip line's last request and see the case through.",
+   "tip": "Go in alone. If Jason and Lucia arrive together the mission ends early. The pause menu calls it “Return to the Trophy Room”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Missing+Person",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/missing-person"
+   ]
   },
   {
    "id": "optional-steal-vehicles-for-moses",
    "title": "Steal Vehicles for Moses",
    "group": "Moses",
+   "region": "Port Gellhorn",
    "location": "Moses's garage, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after Moses's intro mission",
+   "chapterNote": "Opens in Chapter 2 once Moses texts you the first vehicle.",
    "unlockedBy": "m27-moses",
-   "tip": "Does not count for the Strangers & Freaks trophy (PowerPyx via trophy data).",
+   "trigger": "Finish Moses's intro missions, then wait for his text naming the first vehicle.",
+   "goal": "Steal six vehicles Moses names, one at a time, and deliver each to his shop.",
+   "reward": "$18,610 for all six, plus a bonus for each car's condition.",
+   "tip": "Drive carefully for the condition bonus. Moses texts a photo of each car, and the WAiNK app confirms you have the right one.",
+   "status": "confirmed",
+   "layers": [
+    "moses_vehicles"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+Vehicles+for+Moses",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+   ]
   },
   {
    "id": "optional-collect-moses-gift",
    "title": "Collect Moses' Gift",
    "group": "Moses",
+   "region": "Port Gellhorn",
    "location": "Moses's garage, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after the vehicle deliveries",
-   "after": "optional-steal-vehicles-for-moses",
+   "chapterNote": "Opens in Chapter 2 once you deliver the last vehicle on Moses's list.",
    "unlockedBy": "m27-moses",
+   "after": "optional-steal-vehicles-for-moses",
+   "trigger": "Deliver all six vehicles, then read Moses's text about a gift at his shop.",
+   "goal": "Open the small garage next to the main one and take Moses' gift.",
+   "reward": "Moses' Sultan, a unique street racer.",
+   "tip": "Register the Sultan to keep it, or sell it for cash.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Moses%27+Gift",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/collect-moses-gift"
+   ]
   },
   {
    "id": "optional-veteran-hunted",
    "title": "Veteran Hunted",
    "group": "Bret Vogel",
-   "location": "Lummox County, near Mount Kalaga",
+   "character": "Jason",
+   "region": "Lummox County",
+   "location": "Killtelligence Provisions, near Mount Kalaga",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after 'Coffee Break' (Jason only)",
+   "chapterNote": "Opens in Chapter 2 some time after “Coffee Break”.",
    "unlockedBy": "m31-coffee-break",
-   "trigger": "Go alone as Jason to Bret's marker",
-   "tip": "The 15 hunting decks are tracked separately (items/bret.json).",
+   "trigger": "As Jason, go alone to Bret's marker after his text, once “Coffee Break” is done.",
+   "goal": "Track and shoot a deer with Bret's rifle, then bring the carcass to his processing area.",
+   "reward": "$500 from Bret and the Killtelligence SM-69 hunting rifle.",
+   "tip": "Lucia cannot start it. If the card shows a padlock, come back later. A single head or heart shot keeps the carcass pristine.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Veteran+Hunted",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/strangers/veteran-hunted",
+    "https://allthings.how/gta-6-meet-bret-walkthrough/"
+   ]
   },
   {
    "id": "optional-thrillbillies",
    "title": "Thrillbillies",
-   "group": "Billy (Thrillbillies)",
+   "group": "Billy",
+   "region": "Kelly County",
    "location": "Thrillbilly Mud Club, Kelly County",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after 'Coffee Break'",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”, when Wyman points you to the mud club.",
    "unlockedBy": "m31-coffee-break",
-   "trigger": "Visit the Mud Club",
-   "tip": "Billy has his own trophy.",
+   "trigger": "Visit the Thrillbilly Mud Club after “Coffee Break”.",
+   "goal": "Buy outfits, rent a dirt bike and beat at least one member of Billy's crew in a race.",
+   "reward": "Up to $2,500, depending on your finishing position.",
+   "tip": "You do not have to win, just avoid finishing last. The Sanchez bike costs more but is faster. Billy's strand has its own trophy.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Thrillbillies",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/missions/thrillbillies",
+    "https://allthings.how/gta-6-race-billys-crew-walkthrough/"
+   ]
   },
   {
    "id": "optional-twist-wrist-smash-grab",
    "title": "Twist Wrist, Smash, Grab",
-   "group": "Billy (Thrillbillies)",
-   "location": "Behind the Malibu, Ocean Beach (later)",
+   "group": "Billy",
+   "region": "Port Gellhorn",
+   "location": "Bench behind Crossroad Park Mini Mall",
    "chapter": 2,
-   "chapterNote": "Ch. 2, follows Thrillbillies",
+   "chapterNote": "Opens in Chapter 2, a few in-game hours after “Thrillbillies”.",
    "after": "optional-thrillbillies",
-   "trigger": "Billy's jobs",
-   "tip": "Sources disagree whether this is one mission or three ('Twist Wrist', 'Smash', 'Grab').",
+   "trigger": "Wait for Billy's text after “Thrillbillies”, then use the bench at the marker to text him.",
+   "goal": "Ride with Billy's crew, blow open an armored van's rear doors and escape with the bag.",
+   "reward": "$2,000.",
+   "tip": "Go slowly on the dark wooded trail, since it is easy to crash. Park the dirt bike afterwards and register it at Moses's shop to keep it.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Twist+Wrist%2C+Smash%2C+Grab",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/missions/twist-wrist-smash-grab",
+    "https://allthings.how/gta-6-twist-wrist-smash-grab-walkthrough/"
+   ]
   },
   {
    "id": "optional-mall-rats",
    "title": "Mall Rats",
-   "group": "Billy (Thrillbillies)",
-   "location": "Jewelry store at the Ocean Beach mall",
-   "chapter": 2,
-   "chapterNote": "Ch. 2 onwards, after Join Billy on a Job; solo only",
+   "group": "Billy",
+   "region": "Ocean Beach",
+   "location": "Behind the Malibu, Ocean Beach",
+   "chapter": 3,
+   "chapterNote": "Opens in Chapter 3, often around “Credit Check”, after “Twist Wrist, Smash, Grab”.",
    "after": "optional-twist-wrist-smash-grab",
+   "trigger": "Wait for Billy's message, then meet him behind the Malibu in Ocean Beach, armed.",
+   "goal": "Ride dirt bikes into the mall, rob the jewelry store and escape the police.",
+   "reward": "$12,000.",
+   "tip": "Start it solo, without your partner. It can take a long time for Billy to get in touch.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mall+Rats",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/mall-rats"
+   ]
   },
   {
    "id": "optional-the-impaler",
    "title": "The Impaler",
-   "group": "Billy (Thrillbillies)",
-   "chapter": 2,
-   "chapterNote": "Ch. 2 onwards, in Billy's chain",
+   "group": "Billy",
+   "region": "Ambrosia",
+   "location": "Police impound, Ambrosia",
+   "chapter": 3,
+   "chapterNote": "Opens in Chapter 3, a few in-game days after “Mall Rats”.",
    "after": "optional-mall-rats",
+   "trigger": "Wait for Billy's call and Wyman's text, then reply to Wyman to mark the impound.",
+   "goal": "Steal the police cruiser from the Ambrosia impound, lose the cops and drop it in a rail tunnel.",
+   "tip": "Expect a three-star wanted level. The railway tunnel north of Ambrosia is a reliable escape route.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Impaler",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/the-impaler"
+   ]
   },
   {
    "id": "optional-hometown-heroes",
    "title": "Hometown Heroes",
-   "group": "Billy (Thrillbillies)",
-   "chapter": 2,
-   "chapterNote": "Ch. 2 onwards, final Billy mission",
+   "group": "Billy",
+   "character": "Jason & Lucia",
+   "region": "Kelly County",
+   "location": "Thrillbilly Mud Club, Kelly County",
+   "chapter": 3,
+   "chapterNote": "Opens in Chapter 3, a few in-game days after “The Impaler”.",
    "after": "optional-the-impaler",
+   "trigger": "Wait for Billy's text, then meet the crew at the Mud Club.",
+   "goal": "Join Billy's crew for their biggest job yet, then split the cash after you escape.",
+   "reward": "$10,000 and the Lone Rider trophy.",
+   "tip": "Both of you take part, so the other character joins in the opening scene if only one shows up.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hometown+Heroes",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/strangers/hometown-heroes"
+   ]
   },
   {
    "id": "optional-find-cars-for-wyman",
    "title": "Find Cars for Wyman",
    "group": "Wyman",
-   "location": "Mud Club",
+   "region": "Capri",
+   "location": "Wyman's World Auto Salvage Co., east of Capri",
    "chapter": 2,
-   "chapterNote": "Ch. 2, after Thrillbillies and collecting Wyman's Dominator Buggy; Ultimate Edition only",
-   "tip": "Can vanish if not started in Ch. 2 (one report); others finished it later.",
+   "chapterNote": "Opens in Chapter 2 after “Thrillbillies” and Wyman's Dominator Buggy pickup.",
+   "trigger": "Collect Wyman's Dominator Buggy from the Paradise RV Park garage, then wait for his texts.",
+   "goal": "Scan rusty wrecks around Leonida for Wyman: 15 scans across 5 cars.",
+   "reward": "$50 per scan, and each restored car after you pay $1,500.",
+   "tip": "Ultimate Edition only. Start it in Chapter 2 to be safe, since one report says it can disappear.",
+   "status": "disputed",
+   "layers": [
+    "native_wyman_cars"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Find+Cars+for+Wyman",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "disputed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+   ]
   },
   {
    "id": "optional-pick-up-a-gun",
    "title": "Pick Up a Gun",
    "group": "Chapter 2 optional jobs",
-   "location": "Gellhorn Outfitters",
+   "character": "Lucia",
+   "region": "Port Gellhorn",
+   "location": "Gellhorn Outfitters, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2",
+   "chapterNote": "Opens in Chapter 2 after “Girls' Trip” and closes when “Checking Out” starts.",
+   "unlockedBy": "m26-girls-trip",
+   "availableUntil": "m33-checking-out",
+   "trigger": "Follow the marker to Gellhorn Outfitters after “Girls' Trip”.",
+   "goal": "Buy a gun or take back one of your old weapons from the green locker.",
+   "reward": "A weapon of your choice.",
+   "tip": "Recovering your old weapons from the locker is free. The cheapest new gun is $495.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pick+Up+a+Gun",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://games.gg/grand-theft-auto-vi/guides/missable-missions-cutoff-points-grand-theft-auto-6/"
-   ],
-   "status": "unverified",
-   "unlockedBy": "m26-girls-trip",
-   "availableUntil": "m33-checking-out"
+    "https://games.gg/grand-theft-auto-vi/guides/missable-missions-cutoff-points-grand-theft-auto-6/",
+    "https://gtabase.com/gta-6/missions/pick-up-a-gun"
+   ]
   },
   {
    "id": "optional-hit-avery-pawn",
    "title": "Hit Avery Pawn",
    "group": "Chapter 2 optional jobs",
+   "region": "Port Gellhorn",
+   "location": "Avery Pawn, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2",
-   "tip": "Optional robbery card in the story list.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "trigger": "Pick “Hit Avery Pawn” in the Story list, then invite Lucia to join you.",
+   "goal": "Smash the jewelry cases, search the back office and get away from the police.",
+   "reward": "Cash from the stolen goods, sold at Dunk's trailer.",
+   "tip": "The police come once you break a case or a door, so grab what you can and leave. Sell the loot at Dunk's trailer.",
+   "status": "confirmed",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8886000_1821899339"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hit+Avery+Pawn",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/missions/hit-avery-pawn",
+    "https://allthings.how/gta-6-hit-avery-pawn/"
+   ]
   },
   {
    "id": "optional-hit-kingpin-bowling",
    "title": "Hit Kingpin Bowling",
    "group": "Chapter 2 optional jobs",
+   "region": "Port Gellhorn",
+   "location": "Kingpin Bowling, south Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2",
-   "tip": "Optional robbery card in the story list.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "trigger": "Pick “Hit Kingpin Bowling” in the Story list and bring Lucia along.",
+   "goal": "Fight through the bowling alley and loot its safe, shotgun and watch.",
+   "reward": "The unique Gutterball Moreland 850 shotgun, a luxury watch and cash.",
+   "tip": "The safe code is 0300. Bring body armor and sticky bombs. Anything you miss comes back later in Chapter 3.",
+   "status": "confirmed",
+   "points": [
+    "map-native_operation_kolt_associates-native_operation_region_f875e000_4077901332"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hit+Kingpin+Bowling",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/missions/hit-kingpin-bowling",
+    "https://allthings.how/gta-6-kingpin-bowling-safe-code/"
+   ]
   },
   {
    "id": "optional-impounded-vehicle",
    "title": "Impounded Vehicle",
    "group": "Chapter 2 optional jobs",
-   "location": "Police impound",
+   "region": "Port Gellhorn",
+   "location": "Police impound, Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2",
+   "chapterNote": "Opens in Chapter 2 after “Breakfast Run”, when Lucia's car is impounded.",
+   "trigger": "Lucia's car is impounded automatically; follow its marker near the police station.",
+   "goal": "Break Lucia's car out of the impound lot and escape the police.",
+   "reward": "Lucia's personal car is returned.",
+   "tip": "Driving through the fence gives you a two-star wanted level. Later you can recover impounded cars through the Scooter Bros app for a fee.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Impounded+Vehicle",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/impounded-vehicle"
+   ]
   },
   {
    "id": "optional-ufo-abduction-alien-dreams",
-   "title": "UFO Abduction (Alien Dreams)",
+   "title": "UFO Abduction",
    "group": "Alien Dreams",
-   "location": "Quiet roads east of Port Gellhorn; facility south of Hamlet",
+   "region": "Kelly County",
+   "location": "Quiet roads east of Port Gellhorn",
    "chapter": 2,
-   "chapterNote": "Ch. 2 or later; night",
-   "trigger": "Abandoned car with flashing lights at night",
-   "tip": "Listed on KeenGamer's hidden list as 'UFO Abduction', Kelly County.",
+   "chapterNote": "Opens from Chapter 2 onwards, at night.",
+   "trigger": "Find the abandoned car with flashing lights on a dark road east of Port Gellhorn at night.",
+   "goal": "Investigate the car, follow the strange events and escape a secret facility south of Hamlet.",
+   "reward": "Permanent Health, Stamina and Focus increases for both, and The Truth Is Out There trophy.",
+   "tip": "Night only. The facility is south of Hamlet.",
+   "status": "unverified",
+   "layers": [
+    "native_ufo_abduction"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+UFO+Abduction+%28Alien+Dreams%29",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/strangers/ufo-abduction"
+   ]
   },
   {
    "id": "optional-get-your-wheels",
    "title": "Get Your Wheels",
    "group": "Chapter 3 optional jobs",
-   "location": "Pay 'n' Spray / impound recovery",
+   "region": "Vice City",
+   "location": "No marker, complete it anywhere",
    "chapter": 3,
-   "chapterNote": "Ch. 3, start of Vice City",
+   "chapterNote": "Opens at the start of Chapter 3, once you move into your Vice City apartment.",
    "unlockedBy": "m34-welcome-to-vice-city",
+   "trigger": "It is added to the Story list automatically at the start of Chapter 3.",
+   "goal": "Recover an impounded car or register a new one at a Pay 'n' Spray.",
+   "tip": "Recovering a car through the Scooter Bros app costs about $700 to $900. Registering a new one needs a free vehicle slot.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Get+Your+Wheels",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/missions/get-your-wheels"
+   ]
   },
   {
    "id": "optional-join-a-street-race",
    "title": "Join a Street Race",
-   "group": "Strangers & Freaks: Yago",
-   "location": "Salton, Vice City",
+   "group": "Yago",
+   "strand": "Strangers & Freaks",
+   "region": "Salton",
+   "location": "Hit 'n' Run VC meet, Salton, Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, after 'Dealer's Choice' and a message from Manuel",
+   "chapterNote": "Opens in Chapter 3, shortly after “Dealer's Choice”. One guide says Yasmani's jewelry jobs come first, so check your Story list.",
    "unlockedBy": "m35-dealer-s-choice",
-   "trigger": "Street racers at Hit 'n' Run VC",
+   "trigger": "Wait for Manuel's text after “Dealer's Choice”, then talk to the organizer Santiago at the Salton meet.",
+   "goal": "Rent a car or use your own and finish the Shoreline street race.",
+   "reward": "Up to $3,000, depending on your finishing position.",
+   "tip": "Your own car needs a road rating of 500 to 780, or you rent one. Buy-in starts at $300.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Join+a+Street+Race",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/join-a-street-race",
+    "https://allthings.how/gta-6-street-races/"
+   ]
   },
   {
    "id": "optional-bumper-to-bumper",
    "title": "Bumper to Bumper",
-   "group": "Strangers & Freaks: Yago",
+   "group": "Yago",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Little Cuba",
    "location": "Yago's restaurant, Little Cuba",
    "chapter": 3,
-   "chapterNote": "Ch. 3, after the first street race (Jason only)",
+   "chapterNote": "Opens in Chapter 3, a few in-game days after your first street race.",
    "after": "optional-join-a-street-race",
-   "trigger": "Pause menu name: 'Mentor Yago'",
+   "trigger": "Pick “Mentor Yago” in the Story list and visit his restaurant.",
+   "goal": "Upgrade Yago's car at the mod shop, join a race crew and finish the race.",
+   "reward": "$500.",
+   "tip": "If the card shows a lock, sleep at your apartment and try again in the afternoon or evening.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bumper+to+Bumper",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/bumper-to-bumper"
+   ]
   },
   {
    "id": "optional-race-against-yago",
    "title": "Race Against Yago",
-   "group": "Strangers & Freaks: Yago",
-   "location": "Little Cuba",
+   "group": "Yago",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Salton",
+   "location": "Hit 'n' Run VC meet, Salton, Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, a few in-game days after 'Bumper to Bumper'; hourglass marker",
+   "chapterNote": "Opens in Chapter 3, several in-game days after “Bumper to Bumper”, with an hourglass.",
    "after": "optional-bumper-to-bumper",
-   "trigger": "Text from Yago",
-   "tip": "Timed: expires a few in-game days after it appears; no story mission named as deadline. Whether Yago counts for the trophy is disputed in other sources.",
+   "trigger": "Answer Yago's text when the hourglass icon appears in Vice City, then go to the Salton meet.",
+   "goal": "Rent a car and finish the Freeway Run race against Yago.",
+   "reward": "Prize money, up to $3,800 for first place.",
+   "tip": "It expires a few in-game days after it appears. Guides disagree on whether missing it costs the trophy, so race on the day it appears.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Race+Against+Yago",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/race-against-yago"
+   ]
   },
   {
    "id": "optional-brother-to-brother",
    "title": "Brother to Brother",
-   "group": "Strangers & Freaks: Yago",
-   "location": "Yago's restaurant",
+   "group": "Yago",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Little Cuba",
+   "location": "El Rincon Notorio, Little Cuba",
    "chapter": 3,
-   "chapterNote": "Ch. 3 (Jason only); one source shows it as 'Back Up Yago' in Ch. 5",
+   "chapterNote": "Opens a few in-game days after “Race Against Yago”; some guides place it in Chapter 5.",
    "after": "optional-race-against-yago",
-   "trigger": "After the race",
-   "tip": "Chapter disputed: lists put it in Ch. 3, allthings.how shows 'Back Up Yago' in Ch. 5.",
+   "trigger": "Wait for Yago's message, then knock at the back door of El Rincon Notorio, in the afternoon.",
+   "goal": "Back Yago up at a deal in West Vice City and get him out of trouble.",
+   "tip": "The back door may show no prompt in the early morning, so come back in the afternoon. The pause menu calls the card “Back Up Yago”.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brother+to+Brother",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/brother-to-brother",
+    "https://allthings.how/gta-6-brother-to-brother-walkthrough/"
+   ]
   },
   {
    "id": "optional-climbing-the-cellerichain",
    "title": "Climbing the Cellerichain",
-   "group": "Andy (Cellerica)",
+   "group": "Andy",
+   "character": "Lucia",
+   "region": "Belville",
    "location": "Andy's house, Belville",
    "chapter": 3,
-   "chapterNote": "Ch. 3, as Lucia after 'Mami Knows Best' and 'Car Service'",
+   "chapterNote": "Opens in Chapter 3 after “Mami Knows Best” and “Car Service”, when Andy calls.",
    "unlockedBy": "m42-car-service",
-   "trigger": "Wait for Andy's call, then visit",
-   "tip": "Parts 1-3. Andy has her own trophy; completing it unlocks Road to Rehabilitation.",
+   "trigger": "Wait for Andy's call as Lucia, then go to the new address she texts you.",
+   "goal": "Make three short Cellerica package deliveries, returning to Andy's house after each.",
+   "tip": "Split from Jason first, or the card stays greyed out. If the garage shows a padlock, come back later. Andy has her own trophy.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Climbing+the+Cellerichain",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+    "https://allthings.how/gta-6-deliver-cellerica-products/"
+   ]
   },
   {
    "id": "optional-pay-the-cellerica-fee",
    "title": "Pay the Cellerica Fee",
-   "group": "Andy (Cellerica)",
-   "location": "BuckMe payment",
+   "group": "Andy",
+   "character": "Lucia",
+   "region": "Belville",
+   "location": "BuckMe, no travel needed",
    "chapter": 3,
-   "chapterNote": "Ch. 3, Lucia only",
+   "chapterNote": "Opens after “Climbing the Cellerichain”, when Andy calls Lucia.",
+   "unlockedBy": "m42-car-service",
    "after": "optional-climbing-the-cellerichain",
+   "trigger": "Wait for Andy's call as Lucia, then open BuckMe from the Story card.",
+   "goal": "Send Andy the $5,000 initiation fee through BuckMe.",
+   "tip": "Have $5,000 in your BuckMe account first. The card turns into “Join the Cellerica Initiation” once the payment goes through.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pay+the+Cellerica+Fee",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed",
-   "unlockedBy": "m42-car-service"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/pay-the-cellerica-fee",
+    "https://allthings.how/gta-6-cellerica-fee/"
+   ]
   },
   {
    "id": "optional-peach",
    "title": "Peach!",
-   "group": "Andy (Cellerica)",
+   "group": "Andy",
+   "character": "Lucia",
+   "region": "Belville",
+   "location": "Cellerica campus, Belville",
    "chapter": 3,
-   "chapterNote": "Ch. 3, Lucia only",
+   "chapterNote": "Opens after “Pay the Cellerica Fee”, once Andy texts that she is ready.",
+   "unlockedBy": "m42-car-service",
    "after": "optional-pay-the-cellerica-fee",
-   "tip": "Pause menu name: 'Join the Cellerica Initiation'.",
+   "trigger": "Wait for Andy's text as Lucia, then use the bench at the Belville marker.",
+   "goal": "Go through the Cellerica initiation at the campus and visit Cecilia's mansion.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Peach%21",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed",
-   "unlockedBy": "m42-car-service"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/peach",
+    "https://allthings.how/gta-6-deliver-cellerica-products/"
+   ]
   },
   {
    "id": "optional-read-the-label",
    "title": "Read the Label",
-   "group": "Andy (Cellerica)",
-   "location": "Cellerica warehouse",
+   "group": "Andy",
+   "character": "Lucia",
+   "region": "Belville",
+   "location": "Van under the highway overpasses by the river",
    "chapter": 3,
-   "chapterNote": "Ch. 3, Lucia only",
+   "chapterNote": "Opens after “Peach!”, once Cecilia gets in touch.",
+   "unlockedBy": "m42-car-service",
    "after": "optional-peach",
-   "tip": "Pause menu name: 'Retrieve the Cellerica Van'.",
+   "trigger": "Wait for Cecilia's message as Lucia, then go to the marked spot.",
+   "goal": "Win back a stolen van and park it in the warehouse bay in Belville.",
+   "reward": "$1,800 from Cecilia.",
+   "tip": "Park the van inside the marked bay, or the game sends you back to the van. The pause menu calls it “Retrieve the Cellerica Van”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Read+the+Label",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed",
-   "unlockedBy": "m42-car-service"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/read-the-label",
+    "https://allthings.how/gta-6-retrieve-the-cellerica-van/"
+   ]
   },
   {
    "id": "optional-puff-puff-pass",
    "title": "Puff Puff Pass",
-   "group": "Andy (Cellerica)",
+   "group": "Andy",
+   "character": "Lucia",
+   "region": "Belville",
+   "location": "Paper Boys warehouse, Belville",
    "chapter": 3,
-   "chapterNote": "Ch. 3, Lucia only; last Andy mission",
+   "chapterNote": "Opens after “Read the Label”, when Cecilia asks Lucia to come to the warehouse.",
+   "unlockedBy": "m42-car-service",
    "after": "optional-read-the-label",
+   "trigger": "Wait for Cecilia's text as Lucia, then meet her at the Paper Boys warehouse.",
+   "goal": "Follow Felix through the warehouse and help Cecilia clean up a problem.",
+   "reward": "$10,000, your $5,000 fee back and the Road to Rehabilitation trophy.",
+   "tip": "This is Andy's last mission.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Puff+Puff+Pass",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed",
-   "unlockedBy": "m42-car-service"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/puff-puff-pass",
+    "https://allthings.how/gta-6-deliver-cellerica-products/"
+   ]
   },
   {
    "id": "optional-steal-the-gold-blammer",
    "title": "Steal the Gold Blammer",
    "group": "Yasmani",
+   "region": "Little Cuba",
+   "location": "Yasmani's shop, Little Cuba",
    "chapter": 3,
-   "chapterNote": "Ch. 3, after Yasmani's jewelry jobs (Yasmani starts after 'Boobie Time')",
+   "chapterNote": "Opens in Chapter 3 after you finish Yasmani's payday loan jobs once.",
    "unlockedBy": "m44-boobie-time",
-   "tip": "His repeatable jewelry/ATM/Payday job boards belong to other checklist categories.",
+   "trigger": "Ask Yasmani for a new tip at his shop after the payday loan jobs.",
+   "goal": "Find the Gold Blammer necklace in one of four Rockridge stores and sell it to Yasmani.",
+   "reward": "$15,000.",
+   "tip": "Yasmani does not know which store holds it, so check each one. His repeatable jewelry, ATM and payday jobs are tracked elsewhere.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+the+Gold+Blammer",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+   ]
   },
   {
    "id": "optional-tail-the-security-van",
    "title": "Tail the Security Van",
    "group": "Yasmani",
-   "chapter": 3,
-   "chapterNote": "Ch. 3-4, in Yasmani's chain",
-   "after": "optional-steal-the-gold-blammer",
+   "region": "Vice City",
+   "location": "Yasmani's shop, Little Cuba",
+   "chapter": 4,
+   "chapterNote": "Opens after “That's Where The Money Is...”, once you buy a tip from Yasmani.",
+   "after": "optional-that-s-where-the-money-is",
+   "trigger": "Pay Yasmani $10,000 for a security van tip at his shop or by phone.",
+   "goal": "Follow a security van to a bank, tail the guard inside and rob the vault.",
+   "reward": "Marked bills from the vault, usually about $100,000.",
+   "tip": "This is how you repeat bank vault jobs.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tail+the+Security+Van",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/tail-the-security-van"
+   ]
   },
   {
    "id": "optional-randy-s-wish-list",
    "title": "Randy's Wish List",
    "group": "Randy",
-   "location": "Showroom wish-list board",
+   "region": "Balsero",
+   "location": "Randy's showroom, Balsero",
    "chapter": 3,
-   "chapterNote": "Ch. 3, after 'Clonin' Keys, Makin' Gs'",
+   "chapterNote": "Opens in Chapter 3 after you deliver the Zorrusso in “Clonin' Keys, Makin' Gs”.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
-   "trigger": "Check Randy's board",
-   "tip": "Steal cars from the Y Hotel driveway before Ch. 4 (missables list).",
+   "trigger": "Deliver the Zorrusso to Randy, then read the wish-list board in his showroom.",
+   "goal": "Steal the rare cars on Randy's wish list and deliver them to his showroom.",
+   "reward": "Cash for each car, more than ordinary sales.",
+   "tip": "Take the cars parked in the Y Hotel driveway before Chapter 4, since you cannot steal them once the hotel is your home.",
+   "status": "confirmed",
+   "layers": [
+    "randy_vehicles"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Randy%27s+Wish+List",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/strangers/randys-wish-list"
+   ]
   },
   {
    "id": "optional-steal-the-coquette-d10",
    "title": "Steal the Coquette D10",
    "group": "Randy",
+   "region": "Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, in Randy's wish-list chain",
-   "after": "optional-randy-s-wish-list",
+   "chapterNote": "Opens in Chapter 3, as a separate car theft job for Randy.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "after": "optional-randy-s-wish-list",
+   "goal": "Steal an Invetero Coquette D10 for Randy.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+the+Coquette+D10",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/randys-wish-list"
+   ]
   },
   {
    "id": "optional-dale-mamba",
    "title": "Dale Mamba",
    "group": "Randy",
+   "region": "Leaf Links",
+   "location": "Mansion on Leaf Links, northeast of Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, in Randy's wish-list chain",
-   "after": "optional-steal-the-coquette-d10",
+   "chapterNote": "Opens after you deliver about five cars from Randy's list.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
-   "tip": "Mission name 'Dale Mamba' is written with an inverted exclamation mark on games.gg.",
+   "after": "optional-steal-the-coquette-d10",
+   "trigger": "Deliver about five wish-list cars, then wait for Randy's call.",
+   "goal": "Find the key to a Declasse Mamba GT at a Leaf Links mansion and deliver the car.",
+   "reward": "$12,110, plus a bonus for the car's condition.",
+   "tip": "Call Randy when you reach the island.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dale+Mamba",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/dale-mamba"
+   ]
   },
   {
    "id": "optional-mansion-thrax",
    "title": "Mansion Thrax",
    "group": "Randy",
+   "region": "Dalton Island",
+   "location": "Spa on Dalton Island",
    "chapter": 3,
-   "chapterNote": "Ch. 3, in Randy's wish-list chain",
-   "after": "optional-dale-mamba",
+   "chapterNote": "Opens after you deliver every wish-list car and finish “Dale Mamba”.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "after": "optional-dale-mamba",
+   "trigger": "Wait about a day after “Dale Mamba” for Randy's call.",
+   "goal": "Steal a Truffade Thrax from Dalton Island and deliver it to Randy.",
+   "reward": "$31,510.",
+   "tip": "Dalton Island has no road, so reach it by ferry, boat or helicopter. Call Randy once you are there.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mansion+Thrax",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/mansion-thrax"
+   ]
   },
   {
    "id": "optional-delivery-day",
    "title": "Delivery Day",
    "group": "Randy",
+   "region": "Balsero",
+   "location": "Randy's showroom, Balsero",
    "chapter": 3,
-   "chapterNote": "Ch. 3, in Randy's wish-list chain",
-   "after": "optional-mansion-thrax",
+   "chapterNote": "Opens after “Mansion Thrax”, once Randy gets in touch.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "after": "optional-mansion-thrax",
+   "trigger": "Wait for Randy's call after “Mansion Thrax”, then go to his showroom.",
+   "goal": "Drive Randy's stolen cars to the port and defend them on the way.",
+   "reward": "$25,000 and the Supply & Demand trophy.",
+   "tip": "Choose whether to drive the Mamba GT or the Thrax. Your partner rides along.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Delivery+Day",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/delivery-day"
+   ]
   },
   {
    "id": "optional-collect-the-tempesta",
    "title": "Collect the Tempesta",
    "group": "Randy",
+   "region": "Balsero",
+   "location": "Garage in Balsero, Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, in Randy's wish-list chain",
-   "after": "optional-delivery-day",
+   "chapterNote": "Opens after “Delivery Day”, when Randy calls about a reward.",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "after": "optional-delivery-day",
+   "trigger": "Wait for Randy's call after “Delivery Day”, then go to the marked garage.",
+   "goal": "Walk into the garage and take the car.",
+   "reward": "Raul's Tempesta, a Pegassi sports car.",
+   "tip": "There are no enemies, only one objective.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+the+Tempesta",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/collect-the-tempesta"
+   ]
   },
   {
    "id": "optional-take-out-kitty-litter",
    "title": "Take Out Kitty Litter",
    "group": "Tyrone",
-   "location": "Synthetic Lab markers",
+   "character": "Jason",
+   "region": "Vice City",
+   "location": "Purple lab search areas around Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3, starts during 'Here, Kitty Kitty' (Jason only)",
+   "chapterNote": "Opens in Chapter 3 after “Here, Kitty Kitty”, with the first lab assigned right away.",
    "unlockedBy": "m41-here-kitty-kitty",
+   "trigger": "Finish “Here, Kitty Kitty”, then follow the purple lab markers.",
+   "goal": "Destroy the equipment in every Kitty Litter lab Tyrone marks.",
+   "reward": "$2,000 or $2,500 for each lab destroyed.",
+   "tip": "Look for the building leaking pink smoke. Tyrone keeps sending new labs, and enough kills unlock the next mission.",
+   "status": "confirmed",
+   "layers": [
+    "kitty_litter_labs"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Take+Out+Kitty+Litter",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://finalboss.io/gta-6-strangers-and-freaks"
-   ],
-   "status": "confirmed"
+    "https://finalboss.io/gta-6-strangers-and-freaks",
+    "https://gtabase.com/gta-6/strangers/take-out-kitty-litter"
+   ]
   },
   {
    "id": "optional-spin-on-this",
    "title": "Spin On This",
    "group": "Tyrone",
+   "character": "Jason",
+   "region": "Lummox County",
+   "location": "Diner outside Grayson, Lummox County",
    "chapter": 3,
-   "chapterNote": "Ch. 3, after Kitty Litter (Jason only)",
-   "after": "optional-take-out-kitty-litter",
+   "chapterNote": "Opens after you destroy enough Kitty Litter labs.",
    "unlockedBy": "m41-here-kitty-kitty",
+   "after": "optional-take-out-kitty-litter",
+   "trigger": "Destroy enough labs, then go to the diner outside Grayson.",
+   "goal": "Find the synthetics lab, break in and plant explosives.",
+   "reward": "$10,000 and the Spin On This! trophy.",
+   "tip": "You are put in a car with Tyrone as soon as you near the diner, so equip body armor and a long gun beforehand.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Spin+On+This",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/spin-on-this"
+   ]
   },
   {
    "id": "optional-dunk-s-robbery-tips",
    "title": "Dunk's Robbery Tips",
    "group": "Dunk",
+   "region": "Port Gellhorn",
+   "location": "Dunk's trailer, Port Gellhorn",
    "chapter": 3,
-   "chapterNote": "Ch. 3, unlocks during 'Slam Dunk'",
+   "chapterNote": "Opens after “Slam Dunk” in Chapter 2, though guides file it under Chapter 3.",
    "unlockedBy": "m29-slam-dunk",
-   "tip": "Chapter given as 3 by sources although Slam Dunk is a Ch. 2 story mission; treat unlock point as unclear.",
+   "trigger": "Check Dunk's tips on the map, each with a short hint.",
+   "goal": "Follow Dunk's hints to three hidden drug stashes in Kelly County and sell the haul to him.",
+   "reward": "Free narcotics to sell at Dunk's trailer.",
+   "tip": "There are three stashes to find.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dunk%27s+Robbery+Tips",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "disputed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/dunks-robbery-tips"
+   ]
   },
   {
    "id": "optional-the-unknown-stuntman",
    "title": "The Unknown Stuntman",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "region": "Ocean Beach",
    "location": "AudaCity promo stand, south tip of Ocean Beach",
    "chapter": 3,
-   "chapterNote": "Ch. 3 per list guides; allthings.how shows it in Ch. 4",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "chapterNote": "Opens after you read the stunt show poster in your apartment; guides place it in Chapter 3 or 4.",
+   "trigger": "Read the stunt show poster in the apartment lobby, then pick it from the map's Exploration list.",
+   "goal": "Fix the gas canister under the stunt ramp and light the fuse on the stuntman's bike.",
+   "tip": "The canister is the small white one inside the ramp's steel frame, not the huge statue on the hill. Do each part of this strand as soon as it appears.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Unknown+Stuntman",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/the-unknown-stuntman",
+    "https://allthings.how/gta-6-unknown-stuntman-walkthrough/",
+    "https://allthings.how/gta-6-exploration-list/"
+   ]
   },
   {
    "id": "optional-trial-by-tire",
    "title": "Trial by Tire",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "La Perle",
+   "location": "Parking deck by the river, La Perle",
    "chapter": 3,
-   "chapterNote": "Ch. 3 chain; allthings.how shows Ch. 5",
+   "chapterNote": "Opens after “The Unknown Stuntman”; the pause menu files it under Chapter 5.",
    "after": "optional-the-unknown-stuntman",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "trigger": "Pick “Meet the AudaCity Engineer” in the map's Activities list.",
+   "goal": "Complete three dirt-bike trials: a gate course, roof ramps and a leap into the river.",
+   "tip": "Avoid the branded boxes on the gate course. Swim back after the jump.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Trial+by+Tire",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/trial-by-tire",
+    "https://allthings.how/gta-6-trial-by-tire-walkthrough/"
+   ]
   },
   {
    "id": "optional-quit-your-job-sell-your-house",
    "title": "Quit Your Job, Sell Your House",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "character": "Jason & Lucia",
+   "region": "Peacock Bay",
+   "location": "Peacock Bay Condominiums, south tower roof",
    "chapter": 3,
-   "chapterNote": "Ch. 3 chain; allthings.how shows Ch. 5",
+   "chapterNote": "Opens after “Trial by Tire”, when Papa Audacity texts you.",
    "after": "optional-trial-by-tire",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "trigger": "Pick “Help Papa Audacity” in the Activities list, invite Lucia and meet at the rooftop.",
+   "goal": "Fly Jason's helicopter to the jump spot while Lucia parachutes in, then drive to the hospital.",
+   "tip": "Invite Lucia from the Activities card. Steer into the pink ring above the tennis stadium, then land her inside.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Quit+Your+Job%2C+Sell+Your+House",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
+    "https://allthings.how/gta-6-quit-your-job-sell-your-house-walkthrough/"
+   ]
   },
   {
    "id": "optional-audacity-stunts",
    "title": "AudaCity Stunts",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "region": "Vice City",
+   "location": "Stunt jump markers sent to your phone",
    "chapter": 3,
-   "chapterNote": "Ch. 3 chain",
+   "chapterNote": "Opens after “Quit Your Job, Sell Your House”, once the AudaCity team sends the stunt locations.",
    "after": "optional-quit-your-job-sell-your-house",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "trigger": "Wait for the AudaCity team to send the stunt locations to your phone.",
+   "goal": "Complete seven stunt jumps around Vice City.",
+   "tip": "Five stunts unlock first, then two more. Either character can do them.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+AudaCity+Stunts",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/audacity-stunts"
+   ]
   },
   {
    "id": "optional-catching-a-whale",
    "title": "Catching a Whale",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "region": "Waning Sands",
+   "location": "Sundown Airfield, Waning Sands",
    "chapter": 3,
-   "chapterNote": "Ch. 3 chain",
+   "chapterNote": "Opens after you finish all seven AudaCity stunts.",
    "after": "optional-audacity-stunts",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "trigger": "Finish all seven stunts, then go to Sundown Airfield when Papa Audacity calls.",
+   "goal": "Fly a plane around landmarks, keep it level along the beach and parachute onto a yacht.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Catching+a+Whale",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/catching-a-whale"
+   ]
   },
   {
    "id": "optional-the-audacity",
    "title": "The Audacity",
-   "group": "Strangers & Freaks: Papa Audacity",
+   "group": "Papa Audacity",
+   "strand": "Strangers & Freaks",
+   "region": "Tequesta",
+   "location": "Neo Paloma Apartments, Tequesta",
    "chapter": 3,
-   "chapterNote": "Ch. 3 chain, final",
+   "chapterNote": "Opens about a day after “Catching a Whale”, with a launch party invitation.",
    "after": "optional-catching-a-whale",
-   "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
+   "trigger": "Wait about a day for the launch party invite, then go to Neo Paloma Apartments.",
+   "goal": "Attend the AudaCity launch party, sell your DacityCoin at the top of the ramp and escape.",
+   "reward": "About $25,000 from selling your DacityCoin before the final jump.",
+   "tip": "This is the last mission of Papa Audacity's strand.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Audacity",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/the-audacity"
+   ]
   },
   {
    "id": "optional-bring-out-the-chimp",
    "title": "Bring Out the Chimp",
    "group": "Dodos Rising",
+   "character": "Jason",
+   "region": "Vice City",
+   "location": "Protest on the freeway, south of the airport",
    "chapter": 3,
-   "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
-   "trigger": "Protesters by the freeway south of the airport, then Noah's message",
-   "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
+   "chapterNote": "Opens in Chapter 3 after you meet the protesters; some guides place it in Chapter 5.",
+   "trigger": "Talk to the protesters by the freeway south of the airport, then wait for Noah's message.",
+   "goal": "Photograph a monkey and a chimp at a sanctuary, then free the chimp with a forklift.",
+   "tip": "You can play this before or after “Sisters of the Sea”. Noah waits by a yellow boat under the river bridges. The Story list calls it “Help Save the Chimps”.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bring+Out+the+Chimp",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/bring-out-the-chimp",
+    "https://allthings.how/gta-6-help-save-the-chimps-walkthrough/"
+   ]
   },
   {
    "id": "optional-sisters-of-the-sea",
    "title": "Sisters of the Sea",
    "group": "Dodos Rising",
+   "region": "Catalan Key",
+   "location": "Vice City Oceanarium, Catalan Key",
    "chapter": 3,
-   "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "chapterNote": "Opens in Chapter 3 after you meet the protesters; some guides place it in Chapter 5.",
    "after": "optional-bring-out-the-chimp",
-   "trigger": "Vice City Oceanarium, Catalan Key",
-   "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
+   "trigger": "Meet the protesters outside the Oceanarium, then wait for Rosebud's message.",
+   "goal": "Break into the Oceanarium at night with Rosebud and drive the orca truck to the sea.",
+   "tip": "At night only. If the workers see you at the truck, the mission fails, so hide behind the blue barriers. The Story list calls it “Help Free the Orca”.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sisters+of+the+Sea",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/sisters-of-the-sea",
+    "https://allthings.how/gta-6-help-free-the-orca-walkthrough/"
+   ]
   },
   {
    "id": "optional-twin-flames",
    "title": "Twin Flames",
    "group": "Dodos Rising",
+   "character": "Jason",
+   "region": "Watson Bay",
+   "location": "Globe Oil station, Watson Bay",
    "chapter": 3,
-   "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "chapterNote": "Opens after “Sisters of the Sea” and “Bring Out the Chimp”, once Tyler texts you.",
    "after": "optional-sisters-of-the-sea",
-   "trigger": "Watson Bay fracking site, daytime only",
-   "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
+   "trigger": "Wait for Tyler's message, then meet him at the gas station in daytime, as Jason on his own.",
+   "goal": "Help Tyler and Steve break into the fracking site, set off the alarm and shut it down.",
+   "tip": "Split from Lucia first, or the game blocks it. It will not start at night. The Story list calls it “Shut Down the Fracking Site”.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Twin+Flames",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/twin-flames",
+    "https://allthings.how/gta-6-twin-flames-walkthrough/"
+   ]
   },
   {
    "id": "optional-dodo-rise",
    "title": "Dodo, Rise!",
    "group": "Dodos Rising",
+   "region": "Emerald Springs",
+   "location": "Emerald Springs entrance",
    "chapter": 3,
-   "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "chapterNote": "Opens after “Twin Flames”, when a new message arrives.",
    "after": "optional-twin-flames",
-   "trigger": "Emerald Springs; after Twin Flames",
-   "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
+   "trigger": "Wait for the message after “Twin Flames”, then talk to the security guard at the Emerald Springs entrance by day.",
+   "goal": "Steal a special egg from the park, then hatch the dodo and get it to safety.",
+   "reward": "$5,000, paid some time after the mission.",
+   "tip": "Guides disagree on whether Jason or Lucia plays this, so check the role line on the card. Hold the talk button for about two seconds to start.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dodo%2C+Rise%21",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/dodo-rise",
+    "https://allthings.how/gta-6-dodo-rise-walkthrough/"
+   ]
   },
   {
    "id": "optional-president-russo-s-bunkers",
    "title": "President Russo's Bunkers",
    "group": "Jose Bermudez",
+   "region": "Vice City",
+   "location": "Friends of Freedom memorial, Downtown Vice City",
    "chapter": 3,
-   "chapterNote": "Ch. 3 (per KeenGamer list)",
+   "chapterNote": "Opens in Chapter 3 once you talk to Jose at the memorial.",
+   "trigger": "Talk to Jose Bermudez at the memorial and ask what really happened.",
+   "goal": "Follow Jose's clues through a hidden bunker network and explore it.",
+   "reward": "A tank and a rifle.",
+   "tip": "There is no map marker. Watch the Snapmatic video of the shooting first if you want the background.",
+   "status": "unverified",
+   "layers": [
+    "native_presidential_bunkers"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+President+Russo%27s+Bunkers",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/president-russos-bunkers"
+   ]
   },
   {
    "id": "optional-project-rumba-brainwashing",
-   "title": "Project Rumba (Brainwashing)",
+   "title": "Project Rumba",
    "group": "Jose Bermudez",
+   "region": "Big Pine",
+   "location": "Big Pine bunker control room",
    "chapter": 3,
-   "chapterNote": "Ch. 3 (per KeenGamer list)",
+   "chapterNote": "Opens after “President Russo's Bunkers”.",
+   "trigger": "Press the new button in the control room of the Big Pine bunker.",
+   "goal": "Run through the bunker's program loop by loop until you break the cycle.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Project+Rumba+%28Brainwashing%29",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+   ]
   },
   {
    "id": "optional-dubious-provenance-parts-2-and-3-halifax",
-   "title": "Dubious Provenance: Parts 2 and 3 (Halifax)",
+   "title": "Dubious Provenance: Parts 2 and 3",
    "group": "Halifax",
+   "region": "Capri",
+   "location": "Evelyn Andrews Antiques, Capri",
    "chapter": 3,
-   "chapterNote": "Ch. 3, call Halifax back before the chapter ends",
-   "tip": "Missables data: parts 2 and 3 plus the Crowex watch are lost if skipped. Deadline is end of Ch. 3, no single story mission named.",
+   "chapterNote": "Open in Chapter 3 and lost if you skip the call before the chapter ends.",
+   "trigger": "Make the optional call to Halifax after the first part of “Dubious Provenance”.",
+   "goal": "Call Halifax back, track him down and see his statue deal through.",
+   "reward": "Cash, jewelry and a '32 Hustler.",
+   "tip": "Call him back before Chapter 3 ends, or parts 2 and 3 are lost. Trust him at the motel when asked.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dubious+Provenance%3A+Parts+2+and+3+%28Halifax%29",
    "sources": [
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "unverified"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/dubious-provenance"
+   ]
   },
   {
    "id": "optional-bad-driver",
    "title": "Bad Driver!",
    "group": "Felipe",
-   "location": "Find Felipe marker",
+   "region": "Millport",
+   "location": "Marked bar in Millport",
    "chapter": 4,
-   "chapterNote": "Ch. 4; gone when 'Power Play' starts (timing of when it appears is disputed)",
+   "chapterNote": "Opens in Chapter 4 around “Party Hard” and closes when “Power Play” starts.",
    "availableUntil": "m75-power-play",
-   "trigger": "Marker",
-   "tip": "Kill him for $20,000 or spare him to unlock 'Collect Felipe's Gift'. One source places it before 'Party Hard', others after.",
+   "trigger": "Answer Andrea's call around “Party Hard” and drive to the marked bar.",
+   "goal": "Find Felipe at the bar, chase him down and decide what to do with him.",
+   "reward": "$20,000 if you kill him, or a gift if you spare him.",
+   "tip": "Guides disagree on exactly when it appears, so check the map around “Party Hard”. Sparing Felipe unlocks “Collect Felipe's Gift”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bad+Driver%21",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "confirmed"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/bad-driver"
+   ]
   },
   {
    "id": "optional-collect-felipe-s-gift",
    "title": "Collect Felipe's Gift",
    "group": "Felipe",
+   "region": "Millport",
+   "location": "Near a chapel in Millport",
    "chapter": 4,
-   "chapterNote": "Ch. 4, only if you spared Felipe in 'Bad Driver!'",
+   "chapterNote": "Opens in Chapter 4, some time after you spare Felipe in “Bad Driver!”.",
    "after": "optional-bad-driver",
-   "tip": "Vehicle pickup after his message.",
+   "trigger": "Spare Felipe in “Bad Driver!”, then wait for his text.",
+   "goal": "Pick up the car Felipe left for you.",
+   "reward": "Felipe's '80 Declasse Impaler.",
+   "tip": "Only available if you spared him.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Felipe%27s+Gift",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/bad-driver"
+   ]
   },
   {
    "id": "optional-it-s-a-date",
    "title": "It's a Date!",
    "group": "Chapter 4 optional jobs",
+   "character": "Jason & Lucia",
+   "region": "Stockyard",
    "location": "Courtyard Bar, Stockyard, Vice City",
    "chapter": 4,
-   "chapterNote": "Ch. 4",
+   "chapterNote": "Opens in Chapter 4 right after “Heavy Lifting”.",
+   "trigger": "Follow the date marker to the Courtyard Bar with both characters.",
+   "goal": "Buy a drink at the bar and enjoy the evening together.",
+   "reward": "Your relationship improves.",
+   "tip": "It is one of the shortest missions. Skipping it has no consequences, and the date ends when you leave the bar.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+It%27s+a+Date%21",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://gtabase.com/gta-6/missions/its-a-date"
+   ]
   },
   {
    "id": "optional-attend-eddie-acosta-s-party",
    "title": "Attend Eddie Acosta's Party",
-   "group": "Strangers & Freaks: Eddie Acosta",
+   "group": "Eddie Acosta",
+   "strand": "Strangers & Freaks",
+   "region": "Catalan Island",
    "location": "Heathcliff Heights, Catalan Island",
    "chapter": 4,
-   "chapterNote": "Ch. 4, invitation via the WhatUp group chat; time-limited",
-   "trigger": "Group chat invite with map pin",
-   "tip": "Solo only. Costs $50,000 as Jason / $20,000 as Lucia (allthings.how); missables lists it as time-sensitive.",
+   "chapterNote": "Opens in Chapter 4, a few days after “Pool Day”, and is time-limited.",
+   "trigger": "Wait for Eddie's party invite in the group chat, then follow the pin and go in alone.",
+   "goal": "Go to the rooftop party at Heathcliff Heights and deal with Eddie's pitch.",
+   "tip": "Go as either character, but alone. Paying costs $50,000 as Jason or $20,000 as Lucia. It does not count toward the trophy.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Attend+Eddie+Acosta%27s+Party",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/missions/attend-eddie-acostas-party"
+   ]
   },
   {
    "id": "optional-the-last-mile-passing-the-torch",
    "title": "The Last Mile: Passing the Torch",
-   "group": "Strangers & Freaks: Pilot Pete",
+   "group": "Pilot Pete",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Leonard County",
    "location": "Sundown Private Airfield, Leonard County",
    "chapter": 4,
-   "chapterNote": "Ch. 4, as Jason after 'Pool Day' (one source shows Pete's jobs already in Ch. 3)",
-   "trigger": "Visit Pete",
-   "tip": "Take the KZ-59 from the red-door hangar during the job. Counts toward the trophy.",
+   "chapterNote": "Opens early in Chapter 4, shortly after “Pool Day”.",
+   "trigger": "As Jason, take Pete's call and pick “Recover Pete's Plane” in the Story list.",
+   "goal": "Crack the safe in hangar 3, escape the police by plane and make three drops.",
+   "reward": "$12,000 and Pete's unique KZ-59 assault rifle.",
+   "tip": "Take the KZ-59 from the red-door office in the hangar. The safe code is 3718.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Passing+the+Torch",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "disputed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
+    "https://allthings.how/gta-6-last-mile-passing-the-torch-walkthrough/"
+   ]
   },
   {
    "id": "optional-the-last-mile-backseat-pilot",
    "title": "The Last Mile: Backseat Pilot",
-   "group": "Strangers & Freaks: Pilot Pete",
+   "group": "Pilot Pete",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Port Gellhorn",
+   "location": "Pete's seaplane, Port Gellhorn airstrip",
    "chapter": 4,
-   "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "chapterNote": "Opens about half an in-game day after “Passing the Torch”.",
    "after": "optional-the-last-mile-passing-the-torch",
-   "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
+   "trigger": "Wait for Pete's text after “Passing the Torch”.",
+   "goal": "Fly Pete's seaplane and make seven drops within about two in-game hours.",
+   "reward": "$20,000 if every package arrives in time.",
+   "tip": "Stay out of the large red circles on the map, because flying through them gives you a wanted level and costs time.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Backseat+Pilot",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
+   ]
   },
   {
    "id": "optional-the-last-mile-hostile-takeover",
    "title": "The Last Mile: Hostile Takeover",
-   "group": "Strangers & Freaks: Pilot Pete",
-   "location": "Southpoint Airfield",
+   "group": "Pilot Pete",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Mariana County",
+   "location": "Southpoint Airfield, Mariana County",
    "chapter": 4,
-   "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "chapterNote": "Opens after “Backseat Pilot”, at the same time as the Avery Allen delivery run.",
    "after": "optional-the-last-mile-backseat-pilot",
-   "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
+   "trigger": "Wait for Pete to get in touch after “Backseat Pilot”.",
+   "goal": "Land at the supplier's field, grab the bag and drop seven packages before 8 PM.",
+   "reward": "$20,000 if every package arrives in time.",
+   "tip": "You can do this and the Avery Allen run in either order. The pause menu calls it “Pete's Deliveries: Southpoint Airfield”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Hostile+Takeover",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield"
+   ]
   },
   {
    "id": "optional-the-last-mile-stormy-weather",
    "title": "The Last Mile: Stormy Weather",
-   "group": "Strangers & Freaks: Pilot Pete",
-   "location": "Avery Allen & Co.",
+   "group": "Pilot Pete",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Kelly County",
+   "location": "Airstrip in Kelly County",
    "chapter": 4,
-   "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "chapterNote": "Opens after “Backseat Pilot”, at the same time as the Southpoint Airfield run.",
    "after": "optional-the-last-mile-hostile-takeover",
-   "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
+   "trigger": "Wait for Pete to get in touch after “Backseat Pilot”.",
+   "goal": "Land the seaplane near the supplier and drop seven packages before 2 PM.",
+   "reward": "$20,000 if every package arrives in time.",
+   "tip": "You can do this and the Southpoint run in either order. The pause menu calls it “Pete's Deliveries: Avery Allen & Co.”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Stormy+Weather",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co"
+   ]
   },
   {
    "id": "optional-the-last-mile-over-and-out",
    "title": "The Last Mile: Over and Out",
-   "group": "Strangers & Freaks: Pilot Pete",
-   "location": "Delivery stops (Deliver Packages)",
+   "group": "Pilot Pete",
+   "strand": "Strangers & Freaks",
+   "character": "Jason",
+   "region": "Leonard County",
+   "location": "Plane outside the hangar, Leonard County",
    "chapter": 4,
-   "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "chapterNote": "Opens a couple of in-game days after both delivery runs.",
    "after": "optional-the-last-mile-stormy-weather",
-   "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
+   "trigger": "Finish both delivery runs, then follow Pete's message to Leonard County.",
+   "goal": "Land near the supplier and drop seven packages before 8 AM.",
+   "reward": "$20,000 if every package arrives in time.",
+   "tip": "This finishes Pete's strand and counts toward the trophy. The Story list calls it “Deliver Packages”.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Over+and+Out",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/deliver-packages-pilot-pete"
+   ]
   },
   {
    "id": "optional-this-is-a-free-call-from",
    "title": "This Is a Free Call From...",
    "group": "Shayna",
+   "character": "Lucia",
+   "region": "Hamlet",
    "location": "Near Hamlet",
    "chapter": 4,
-   "chapterNote": "Ch. 4, as Lucia, after the call from Shayna; timed",
-   "trigger": "Call/text from Shayna",
-   "tip": "Unlock point disputed: after 'Lawyer Up' (The Click, Showgamer), after 'Child's Play' (PowerPyx), late Ch. 3 (GTA Base). Drive over as soon as the call comes.",
+   "chapterNote": "Opens when Shayna texts Lucia near Hamlet, late in Chapter 3 or in Chapter 4.",
+   "unlockedBy": "m63-lawyer-up",
+   "trigger": "Drive near Hamlet as Lucia and answer Shayna's call or text.",
+   "goal": "Pick Shayna up and drive her to her boyfriend's house in Southside.",
+   "reward": "Up to about $6,500 in valuables and drugs to sell.",
+   "tip": "Guides disagree on when the call comes, so drive over the moment the hourglass appears. It is lost for good if you wait.",
+   "status": "disputed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+This+Is+a+Free+Call+From...",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ],
-   "status": "disputed",
-   "unlockedBy": "m63-lawyer-up"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/this-is-a-free-call-from"
+   ]
   },
   {
    "id": "optional-that-s-where-the-money-is",
    "title": "That's Where The Money Is...",
    "group": "Yasmani",
-   "location": "Cafe Orquidea",
+   "region": "Ocean Beach",
+   "location": "Cafe Orquidea, Ocean Beach",
    "chapter": 4,
-   "chapterNote": "Ch. 4, after 'VCIA Takedown'",
-   "after": "optional-tail-the-security-van",
+   "chapterNote": "Opens in Chapter 4 after “VCIA Takedown”.",
    "unlockedBy": "m82-vcia-takedown",
-   "trigger": "Dialogue in the VCIA Takedown pool scene; wait at the cafe",
-   "tip": "Leads to the vault/bank robbery content (see vaults).",
+   "after": "optional-steal-the-gold-blammer",
+   "trigger": "Pick “Wait at the Cafe” in the Story list after “VCIA Takedown” and sit at the window table.",
+   "goal": "Tail a security van from the cafe to a bank and rob its vault.",
+   "reward": "About $80,000 in marked bills if you grab them all.",
+   "tip": "The cafe is open 12 PM to 10 PM on weekdays and 11 AM to 11 PM on weekends. It unlocks more bank vault jobs.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+That%27s+Where+The+Money+Is...",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "confirmed"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gtabase.com/gta-6/missions/thats-where-the-money-is"
+   ]
   },
   {
    "id": "optional-explore-capri-together",
    "title": "Explore Capri Together",
    "group": "Partner activities",
+   "character": "Jason & Lucia",
+   "region": "Capri",
    "location": "Capri",
-   "chapter": 5,
-   "chapterNote": "Ch. 5, needs your partner",
+   "chapter": 3,
+   "chapterNote": "Opens in Chapter 3 after “Dubious Provenance” and stays on your list into Chapter 5.",
+   "trigger": "Pick it from the Story list while Jason and Lucia are together.",
+   "goal": "Explore Capri and visit a few stores together.",
+   "tip": "It needs both characters, so do not split up first.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Explore+Capri+Together",
    "sources": [
-    "https://allthings.how/gta-6-optional-missions/"
-   ],
-   "status": "unverified"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://allthings.how/gta-6-chapter-3-missions-list/"
+   ]
   },
   {
    "id": "optional-the-final-flush",
    "title": "The Final Flush",
-   "group": "Strangers & Freaks: Dr. Merle",
+   "group": "Dr. Merle",
+   "strand": "Strangers & Freaks",
+   "region": "Tequesta",
    "location": "Frank's Waffles, Tequesta",
    "chapter": null,
-   "chapterNote": "Any chapter (free roam)",
-   "trigger": "Scan a No Flushers poster and reply TRUTH",
-   "tip": "Counts toward the trophy.",
+   "chapterNote": "Available in any chapter once you find a No Flushers poster.",
+   "trigger": "Scan a “Stop, Don't Flush!” poster with the WAiNK app and reply with the word “truth”.",
+   "goal": "Meet Dr. Merle and follow him through the sewage plant to the chamber below.",
+   "reward": "A permanent Stamina increase.",
+   "tip": "Posters hang in public restrooms. It counts toward the trophy.",
+   "status": "confirmed",
+   "points": [
+    "map-native_region_fast_food-native_shop_region_f8821000_2955938443"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Final+Flush",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/the-final-flush"
+   ]
   },
   {
    "id": "optional-retest-freddie-s-defenses",
    "title": "Retest Freddie's Defenses",
-   "group": "Strangers & Freaks: Freddie",
-   "location": "Freddie's compound north of Lake Leonida, hidden bunker",
+   "group": "Freddie",
+   "strand": "Strangers & Freaks",
+   "region": "Lake Leonida",
+   "location": "Freddie's compound, north of Lake Leonida",
    "chapter": null,
-   "chapterNote": "Any chapter (free roam)",
-   "trigger": "Find the compound",
-   "tip": "Pays $10,000. Counts toward the trophy.",
+   "chapterNote": "Available in any chapter after you break into the compound once.",
+   "trigger": "Break into the compound once, then wait a few in-game days for Freddie's text.",
+   "goal": "Get past the bunker's upgraded defenses by the water tower route.",
+   "reward": "Cash from Freddie ($5,000 to $10,000) and hurricane weather.",
+   "tip": "Avoid the mines and explosive drones. It counts toward the trophy.",
+   "status": "confirmed",
+   "points": [
+    "map-easter_eggs_bunkers-native_freddie_bunker_door"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Retest+Freddie%27s+Defenses",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/retest-freddies-defenses"
+   ]
   },
   {
    "id": "optional-scarlet-sun",
    "title": "Scarlet Sun",
    "group": "Scarlet",
+   "region": "Lummox County",
+   "location": "Scarlet's roadside stand, usually in Grayson",
    "chapter": null,
-   "chapterNote": "Free roam; chapter not stated",
-   "tip": "Pause menu: 'Return to Scarlet (Aura Reading)'.",
+   "chapterNote": "Available in free roam once you have had a first aura reading.",
+   "trigger": "Get an aura reading from Scarlet Sun, then wait a few in-game days for her text.",
+   "goal": "Return for a second aura reading and sit in the chair.",
+   "tip": "The pause menu calls it “Return to Scarlet (Aura Reading)”. It does not count toward the trophy.",
+   "status": "confirmed",
+   "layers": [
+    "random_encounter_scarlet_sun"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Scarlet+Sun",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
-   ],
-   "status": "confirmed"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
+    "https://gtabase.com/gta-6/strangers/scarlet-sun"
+   ]
   },
   {
    "id": "optional-alan-s-request-find-janet",
-   "title": "Alan's Request (Find Janet)",
+   "title": "Alan's Request",
    "group": "Hidden encounters",
-   "location": "Key Lento",
+   "region": "Key Lento",
+   "location": "Sunbelt Highway by Billie's Key Lento Gift Shop",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
+   "chapterNote": "A random street event you can find at any time.",
+   "trigger": "Stop for the man on the phone blocking traffic on the Sunbelt Highway.",
+   "goal": "Drive Alan to La Medusa and follow the trail to his missing wife Janet.",
+   "reward": "About $300, plus a bag of cocaine at the house worth about $200.",
+   "tip": "Listen for his voice and use Focus to find him. It is found by chance, not on the map.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alan%27s+Request+%28Find+Janet%29",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://www.giga.de/games/gta-6-alans-frau-janet-roten-truck-finden-loesung--01M822JRGP04FVBGBS0X89J8NJ"
+   ]
   },
   {
    "id": "optional-defeat-satan",
    "title": "Defeat Satan",
    "group": "Hidden encounters",
-   "location": "Circles of Hell house, Port Gellhorn",
+   "region": "Port Gellhorn",
+   "location": "Circles of Hell house, north Port Gellhorn",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
+   "chapterNote": "Available from Chapter 2, late at night.",
+   "trigger": "Visit the Circles of Hell house late at night, when its garage is open.",
+   "goal": "Join the party, take part in the ritual and fight through to Satan.",
+   "tip": "The house is one block south of the water tower, marked “Welcome to the Hellhole!”.",
+   "status": "unverified",
+   "layers": [
+    "easter_eggs_circles_of_hell"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Defeat+Satan",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/defeat-satan"
+   ]
   },
   {
    "id": "optional-manhunt",
    "title": "Manhunt",
    "group": "Hidden encounters",
-   "location": "Hyde Island",
+   "region": "Lummox County",
+   "location": "Hyde Island, north Lummox County",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
+   "chapterNote": "Available from Chapter 2.",
+   "trigger": "Go to Hyde Island, or help a woman load a couch into her truck in Vice City.",
+   "goal": "Survive a masked hunter's deadly game on the island and escape the boathouse.",
+   "reward": "About $15,000 in the boathouse bag.",
+   "tip": "Either character can play it.",
+   "status": "unverified",
+   "points": [
+    "map-easter_eggs_misc-easter_egg_hyde_island_manhunt"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Manhunt",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/manhunt-hyde-island"
+   ]
   },
   {
    "id": "optional-mushroom-trip",
    "title": "Mushroom Trip",
    "group": "Hidden encounters",
-   "location": "Near Lake Tallaloko, Millport",
+   "region": "Millport",
+   "location": "Southeast shore of Lake Tallaloko",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
+   "chapterNote": "Available from Chapter 2.",
+   "trigger": "Eat the mysterious package in the orange shipping container by the lake.",
+   "goal": "Run the strange obstacle course that follows.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mushroom+Trip",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/mushroom-trip"
+   ]
   },
   {
    "id": "optional-by-invitation-only-corrupt-capri-police",
-   "title": "By Invitation Only (Corrupt Capri Police)",
+   "title": "By Invitation Only",
    "group": "Hidden encounters",
-   "location": "Capri",
+   "region": "Capri",
+   "location": "Beacon Circle pavilion, Capri",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
-   "tip": "Optional trophy progress per KeenGamer.",
+   "chapterNote": "Available from Chapter 3.",
+   "trigger": "Get arrested by the Capri police at the pavilion, or surrender to them at 1 or 2 stars.",
+   "goal": "Break out of the cage, take out the crooked cops and free the other prisoners.",
+   "tip": "It has no marker and no giver.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+By+Invitation+Only+%28Corrupt+Capri+Police%29",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/by-invitation-only"
+   ]
   },
   {
    "id": "optional-no-paws-clause",
    "title": "No Paws Clause",
    "group": "Hidden encounters",
-   "location": "Balsero, Vice City",
+   "region": "Crosstown",
+   "location": "Miramar Drive, Crosstown, Vice City",
    "chapter": null,
-   "chapterNote": "Chapter not stated",
+   "chapterNote": "Available from Chapter 3, at night.",
+   "trigger": "Find the man in a fox costume cornered by police on Miramar Drive at night and offer him a ride.",
+   "goal": "Give him a ride, shake the police and drive him home.",
+   "reward": "A choice between $15,000 and another reward.",
+   "tip": "Random night encounter, so drive around the area until it appears.",
+   "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Paws+Clause",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/"
-   ],
-   "status": "unverified"
+    "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
+    "https://gtabase.com/gta-6/strangers/no-paws-clause"
+   ]
   }
  ]
 }

@@ -1,28 +1,30 @@
 {
  "category": "videogames",
  "found": 4,
- "notes": null,
  "items": [
   {
    "id": "videogames-tenebrae-lux",
    "title": "Tenebrae Lux",
-   "region": "Home console",
-   "location": "TV in your own safehouse (JoySystem)",
+   "group": "Home console",
+   "location": "TV in your safehouse, JoySystem",
    "chapter": 1,
-   "chapterNote": "Ch. 1 (Feng Shui), not Ch. 2, from Ch. 3",
-   "tip": "Starts automatically in 'Feng Shui (Meet Cal)'",
+   "chapterNote": "Available in Chapter 1 and again from Chapter 3, not in Chapter 2.",
+   "unlockedBy": "m10-feng-shui",
+   "trigger": "It first comes up during “Feng Shui”.",
+   "goal": "Start the game once.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tenebrae+Lux+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-video-game-locations"
-   ],
-   "unlockedBy": "m10-feng-shui"
+   ]
   },
   {
    "id": "videogames-street-trash-iii-dezombifier",
    "title": "Street Trash III (Dezombifier)",
-   "region": "Home console",
-   "location": "TV (JoySystem)",
-   "tip": "Starts automatically in 'Feng Shui'. Sources disagree on whether it is also playable at arcade machines",
+   "group": "Home console",
+   "location": "TV in your safehouse, JoySystem",
+   "chapterNote": "Available in Chapter 1 and again from Chapter 3, not in Chapter 2.",
+   "trigger": "It first comes up during “Feng Shui”.",
+   "goal": "Start the game once.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Street+Trash+III+%28Dezombifier%29+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/"
@@ -31,9 +33,11 @@
   {
    "id": "videogames-time-jackers-rewind",
    "title": "Time Jackers Rewind",
-   "region": "Home console",
-   "location": "TV (JoySystem)",
-   "tip": "Select manually in the JoySystem menu",
+   "group": "Home console",
+   "location": "TV in your safehouse, JoySystem",
+   "chapterNote": "Available in Chapter 1 and again from Chapter 3, not in Chapter 2.",
+   "trigger": "Pick it yourself in the JoySystem menu.",
+   "goal": "Start the game once.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Time+Jackers+Rewind+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-video-game-locations"
@@ -42,9 +46,14 @@
   {
    "id": "videogames-bang-for-your-buck",
    "title": "Bang For Your Buck",
-   "region": "Arcade Machines",
-   "location": "One machine in front of the 'Bargain World' clothing store in Port Gellhorn (Kelly County)",
-   "tip": "Only game not played on the home console. More machines 'scattered around'; no list found (another source mentions 31 arcade machines in total)",
+   "group": "Arcade",
+   "region": "Kelly County",
+   "location": "In front of Bargain World, Port Gellhorn",
+   "goal": "Start the game once at an arcade machine.",
+   "tip": "The only game not played on the home console. More machines are scattered around, so any one will do.",
+   "points": [
+    "map-native_world_arcade_machines-native_world_entity_c8f418d5cc30c1cb"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bang+For+Your+Buck+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/"

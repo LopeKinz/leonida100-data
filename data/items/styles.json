@@ -1,14 +1,12 @@
 {
  "category": "styles",
  "found": 79,
- "notes": null,
  "items": [
   {
    "id": "styles-square-goatee",
    "title": "Square Goatee",
-   "region": "Mariana",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Square+Goatee+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -17,9 +15,12 @@
   {
    "id": "styles-red-braided-cornrows-top-knot",
    "title": "Red Braided Cornrows Top Knot",
-   "region": "Mariana",
-   "location": "on the roof",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Mariana County",
+   "location": "On the roof.",
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_02"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Braided+Cornrows+Top+Knot+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -28,9 +29,8 @@
   {
    "id": "styles-cowboy-horseshoe-moustache",
    "title": "Cowboy Horseshoe Moustache",
-   "region": "Mariana",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cowboy+Horseshoe+Moustache+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -39,9 +39,8 @@
   {
    "id": "styles-mutton-chops",
    "title": "Mutton Chops",
-   "region": "Mariana",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mutton+Chops+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -50,9 +49,8 @@
   {
    "id": "styles-green-red-shards-buzz-cut",
    "title": "Green & Red Shards Buzz Cut",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Green+%26+Red+Shards+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -61,9 +59,8 @@
   {
    "id": "styles-rainbow-leopard-buzz-cut",
    "title": "Rainbow Leopard Buzz Cut",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rainbow+Leopard+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -72,9 +69,9 @@
   {
    "id": "styles-hipster-mustache",
    "title": "Hipster Mustache",
-   "region": "Vice-Dale",
-   "location": "Hotelterrasse",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
+   "location": "Hotel terrace.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hipster+Mustache+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -83,9 +80,8 @@
   {
    "id": "styles-light-blonde-wave-spikes",
    "title": "Light Blonde Wave Spikes",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Light+Blonde+Wave+Spikes+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -94,9 +90,8 @@
   {
    "id": "styles-lumberjack",
    "title": "Lumberjack",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lumberjack+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -105,9 +100,8 @@
   {
    "id": "styles-rose-buzz-cut",
    "title": "Rose Buzz Cut",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rose+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -116,9 +110,8 @@
   {
    "id": "styles-van-dyke",
    "title": "Van Dyke",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Van+Dyke+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -127,9 +120,9 @@
   {
    "id": "styles-blonde-brown-side-part-curtains",
    "title": "Blonde-Brown Side Part Curtains",
-   "region": "Vice-Dale",
-   "location": "Emerald Hotel, elevator to the pool",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Vice-Dale County",
+   "location": "Emerald Hotel, elevator to the pool.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blonde-Brown+Side+Part+Curtains+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -138,9 +131,11 @@
   {
    "id": "styles-platinum-undercut-mullet",
    "title": "Platinum Undercut Mullet",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Jason's magazine styles",
+   "group": "Jason's styles",
+   "region": "Kelly County",
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_01"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Platinum+Undercut+Mullet+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
@@ -149,9 +144,8 @@
   {
    "id": "styles-pop-star",
    "title": "Pop Star",
-   "region": "Mariana",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pop+Star+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -160,9 +154,8 @@
   {
    "id": "styles-sunset-beach",
    "title": "Sunset Beach",
-   "region": "Mariana",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunset+Beach+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -171,9 +164,11 @@
   {
    "id": "styles-high-bun-mymy-clip",
    "title": "High Bun & Mymy Clip",
-   "region": "Mariana",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Mariana County",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_01"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+High+Bun+%26+Mymy+Clip+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -182,9 +177,8 @@
   {
    "id": "styles-gothic-garnet",
    "title": "Gothic Garnet",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gothic+Garnet+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -193,9 +187,8 @@
   {
    "id": "styles-ear-web-buzz-cut",
    "title": "Ear Web Buzz Cut",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ear+Web+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -204,9 +197,8 @@
   {
    "id": "styles-80-s-pop-shimmer",
    "title": "80's Pop Shimmer",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+80%27s+Pop+Shimmer+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -215,9 +207,8 @@
   {
    "id": "styles-rose-high-twin-buns-room-05",
    "title": "Rose High Twin Buns - Room 05",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rose+High+Twin+Buns+-+Room+05+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -226,9 +217,8 @@
   {
    "id": "styles-floral-bun-wavy-framing",
    "title": "Floral Bun & Wavy Framing",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Floral+Bun+%26+Wavy+Framing+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -237,9 +227,8 @@
   {
    "id": "styles-tiger-eyes",
    "title": "Tiger Eyes",
-   "region": "Vice-Dale",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tiger+Eyes+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -248,9 +237,12 @@
   {
    "id": "styles-pixie-cut",
    "title": "Pixie Cut",
-   "region": "Vice-Dale",
-   "location": "Albany Hotel roof: SW side entrance, elevator and stairs, two ladders, drop onto the spa terrace",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
+   "location": "Albany Hotel roof: southwest side entrance, elevator and stairs, two ladders, drop onto the spa terrace.",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_04"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pixie+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -259,9 +251,9 @@
   {
    "id": "styles-orange-purple-neon-cat-eye",
    "title": "Orange-Purple Neon Cat Eye",
-   "region": "Vice-Dale",
-   "location": "Hotel penthouse via the east elevator",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
+   "location": "Hotel penthouse via the east elevator.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Orange-Purple+Neon+Cat+Eye+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -270,9 +262,12 @@
   {
    "id": "styles-spiky-bun-framing",
    "title": "Spiky Bun & Framing",
-   "region": "Vice-Dale",
-   "location": "Annabelle Hotel, Thompson Avenue service entrance, elevator to the roof",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Vice-Dale County",
+   "location": "Annabelle Hotel, Thompson Avenue service entrance, elevator to the roof.",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_02"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Spiky+Bun+%26+Framing+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -281,9 +276,11 @@
   {
    "id": "styles-diamond-adorned-pink-cat-eye",
    "title": "Diamond Adorned Pink Cat Eye",
-   "region": "Leonard",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Leonard County",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_10"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Diamond+Adorned+Pink+Cat+Eye+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -292,9 +289,11 @@
   {
    "id": "styles-smokey-blue",
    "title": "Smokey Blue",
-   "region": "Kelly",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Kelly County",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_09"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Smokey+Blue+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -303,9 +302,11 @@
   {
    "id": "styles-lila-brown-90s-beachy-wave",
    "title": "Lila-Brown 90s Beachy Wave",
-   "region": "Kelly",
-   "location": "screenshots only",
-   "tip": "Category: Lucia's magazine styles",
+   "group": "Lucia's styles",
+   "region": "Kelly County",
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_07"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lila-Brown+90s+Beachy+Wave+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
@@ -314,9 +315,8 @@
   {
    "id": "styles-the-freedom-raft",
    "title": "The Freedom Raft",
-   "region": "Mariana",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Freedom+Raft+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -325,9 +325,11 @@
   {
    "id": "styles-backyard-wrestler-belt-luchadora",
    "title": "Backyard Wrestler Belt & Luchadora",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Vice-Dale County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_backyard_wrestler_belt_luchadora"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Backyard+Wrestler+Belt+%26+Luchadora+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -336,9 +338,11 @@
   {
    "id": "styles-humanatee-and-seductive-mermaid",
    "title": "Humanatee and Seductive Mermaid",
-   "region": "Vice-Dale",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Vice-Dale County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_humanatee_seductive_mermaid"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Humanatee+and+Seductive+Mermaid+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -347,9 +351,12 @@
   {
    "id": "styles-vice-city-monster-sculpture",
    "title": "Vice City Monster Sculpture",
-   "region": "Vice-Dale",
-   "location": "Under a bridge, at the base of the Neptune statue",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Vice-Dale County",
+   "location": "Under a bridge, at the base of the Neptune statue.",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_washington_beach"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+City+Monster+Sculpture+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -358,9 +365,11 @@
   {
    "id": "styles-the-tower-tarot-the-high-priestess",
    "title": "The Tower Tarot & the High Priestess",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_the_tower_tarot_the_high_priestess_tarot"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Tower+Tarot+%26+the+High+Priestess+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -369,9 +378,11 @@
   {
    "id": "styles-men-are-from-mars-women-are-from-venus",
    "title": "Men Are From Mars & Women Are From Venus",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_men_from_mars_women_from_venus"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Men+Are+From+Mars+%26+Women+Are+From+Venus+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -380,9 +391,8 @@
   {
    "id": "styles-tee-d-off-dino",
    "title": "Tee'd Off Dino",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tee%27d+Off+Dino+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -391,9 +401,8 @@
   {
    "id": "styles-bridge-to-enlightenment",
    "title": "Bridge to Enlightenment",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bridge+to+Enlightenment+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -402,9 +411,8 @@
   {
    "id": "styles-circle-of-hell-skull",
    "title": "Circle of Hell Skull",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Circle+of+Hell+Skull+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -413,9 +421,8 @@
   {
    "id": "styles-home-sweet-home",
    "title": "Home Sweet Home",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Home+Sweet+Home+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -424,9 +431,8 @@
   {
    "id": "styles-glide-or-die-hovercraft",
    "title": "Glide or Die Hovercraft",
-   "region": "Kelly",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Glide+or+Die+Hovercraft+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -435,9 +441,8 @@
   {
    "id": "styles-beached-cargo",
    "title": "Beached Cargo",
-   "region": "Lummox",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Beached+Cargo+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -446,9 +451,11 @@
   {
    "id": "styles-wandering-cowboy-wandering-cowgirl",
    "title": "Wandering Cowboy & Wandering Cowgirl",
-   "region": "Lummox",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Lummox County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_wandering_cowboy_wandering_cowgirl"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wandering+Cowboy+%26+Wandering+Cowgirl+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -457,9 +464,10 @@
   {
    "id": "styles-zombie-deer",
    "title": "Zombie Deer",
-   "region": "Lummox",
-   "location": "Inside a building",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio). Building is unlocked by the Pet Semetary Easter egg",
+   "group": "Tattoos",
+   "region": "Lummox County",
+   "location": "Inside a building.",
+   "tip": "The building opens through the Pet Cemetery easter egg.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Deer+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -468,9 +476,8 @@
   {
    "id": "styles-fairyland-forest-gnome",
    "title": "Fairyland Forest Gnome",
-   "region": "Lummox",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairyland+Forest+Gnome+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -479,9 +486,8 @@
   {
    "id": "styles-graffiti-point",
    "title": "Graffiti Point",
-   "region": "Lummox",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Graffiti+Point+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -490,9 +496,11 @@
   {
    "id": "styles-even-death-can-t-part-us-one-life-one-love",
    "title": "Even Death Can't Part Us & One Life, One Love",
-   "region": "Lummox",
-   "location": "not found",
-   "tip": "Category: Magazine tattoos (apply at the Tattoo Studio)",
+   "group": "Tattoos",
+   "region": "Lummox County",
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_even_death_cant_part_us_one_life_one_love"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Even+Death+Can%27t+Part+Us+%26+One+Life%2C+One+Love+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
@@ -501,9 +509,13 @@
   {
    "id": "styles-novak-laurent-alcazar-steel-opaline-salmon",
    "title": "Novak Laurent Alcazar (Steel & Opaline Salmon)",
-   "region": "Mariana",
-   "location": "Upper floor of a house",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Break open the door: Ch. 3 required",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Upper floor of a house.",
+   "tip": "The locked door can only be forced from Chapter 3 on.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_alcazar"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Alcazar+%28Steel+%26+Opaline+Salmon%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -512,9 +524,9 @@
   {
    "id": "styles-b-g-ark-royal-quantum-black",
    "title": "B&G Ark Royal Quantum (Black)",
-   "region": "Mariana",
-   "location": "Gang hideout, upstairs",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Gang hideout, upstairs.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Quantum+%28Black%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -523,9 +535,9 @@
   {
    "id": "styles-crowex-octane-elite-bobby-ambrose-gold",
    "title": "Crowex Octane 'Elite' (Bobby Ambrose Gold)",
-   "region": "Mariana",
-   "location": "Gang hideout, upstairs, small table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Gang hideout, upstairs, small table.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+%27Elite%27+%28Bobby+Ambrose+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -534,9 +546,12 @@
   {
    "id": "styles-b-g-royal-ashore-chrono-navy",
    "title": "B&G Royal Ashore Chrono (Navy)",
-   "region": "Mariana",
-   "location": "Villa upper floor, small white table between two black chairs",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Villa upper floor, small white table between two black chairs.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_chrono_navy"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Royal+Ashore+Chrono+%28Navy%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -545,9 +560,12 @@
   {
    "id": "styles-novak-laurent-argonaut-steel",
    "title": "Novak Laurent Argonaut (Steel)",
-   "region": "Mariana",
-   "location": "Bedroom of a house",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Bedroom of a house.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_argonaut_steel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Steel%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -556,9 +574,12 @@
   {
    "id": "styles-b-g-royal-ashore-croc-o-dial-seafoam",
    "title": "B&G Royal Ashore (Croc-O-Dial Seafoam)",
-   "region": "Mariana",
-   "location": "Villa upper floor, next to the bed",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Villa upper floor, next to the bed.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_croc_o_dial"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Royal+Ashore+%28Croc-O-Dial+Seafoam%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -567,9 +588,12 @@
   {
    "id": "styles-crowex-ambassador-diamonds-platinum",
    "title": "Crowex Ambassador (Diamonds & Platinum)",
-   "region": "Mariana",
-   "location": "Villa upper floor, under the TV",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Villa upper floor, under the TV.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador_diamonds_platinum"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+%28Diamonds+%26+Platinum%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -578,9 +602,10 @@
   {
    "id": "styles-b-g-ark-royal-ashore-lucia",
    "title": "B&G Ark Royal Ashore (Lucia)",
-   "region": "Mariana",
-   "location": "Floor safe in a stranded yacht",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Safe code 731997 (behind painting); code from source, may differ per game - verify",
+   "group": "Luxury watches",
+   "region": "Mariana County",
+   "location": "Floor safe in a stranded yacht.",
+   "tip": "Safe code 731997, behind a painting. The code may differ in your game.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Lucia%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -589,9 +614,9 @@
   {
    "id": "styles-b-g-ark-royal-ashore-rose",
    "title": "B&G Ark Royal Ashore (Rose)",
-   "region": "Vice-Dale",
-   "location": "Gang hideout, kitchen",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Gang hideout, kitchen.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Rose%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -600,9 +625,9 @@
   {
    "id": "styles-novak-laurent-argonaut-bijoux-fantaisie",
    "title": "Novak Laurent Argonaut (Bijoux Fantaisie)",
-   "region": "Vice-Dale",
-   "location": "Gang hideout, table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Gang hideout, table.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Bijoux+Fantaisie%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -611,9 +636,9 @@
   {
    "id": "styles-b-g-ark-royal-ashore-black-ceramic",
    "title": "B&G Ark Royal Ashore (Black Ceramic)",
-   "region": "Vice-Dale",
-   "location": "Airport, Lost & Found room",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Airport, Lost & Found room.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Black+Ceramic%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -622,9 +647,12 @@
   {
    "id": "styles-crowex-octane-plutus",
    "title": "Crowex Octane Plutus",
-   "region": "Vice-Dale",
-   "location": "Top floor, bedroom",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Top floor, bedroom.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_octane_plutus"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+Plutus+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -633,9 +661,13 @@
   {
    "id": "styles-novak-laurent-argonaut-haute-fantaisie",
    "title": "Novak Laurent Argonaut (Haute Fantaisie)",
-   "region": "Vice-Dale",
-   "location": "Balcony",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Climb onto the roof, drop onto the balcony",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Balcony.",
+   "tip": "Climb onto the roof and drop onto the balcony.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_argonaut_haute_fantaisie"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Haute+Fantaisie%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -644,9 +676,12 @@
   {
    "id": "styles-crowex-ambassador-rose-gold",
    "title": "Crowex Ambassador (Rose Gold)",
-   "region": "Vice-Dale",
-   "location": "Port Terminal E, shelf with gift bags",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Port Terminal E, shelf with gift bags.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador_rose_gold"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+%28Rose+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -655,9 +690,9 @@
   {
    "id": "styles-novak-laurent-haute-grandeur-yellow-gold-opaline",
    "title": "Novak Laurent Haute Grandeur (Yellow Gold & Opaline White)",
-   "region": "Vice-Dale",
-   "location": "2nd floor, in the safe",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Second floor, in the safe.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Yellow+Gold+%26+Opaline+White%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -666,9 +701,13 @@
   {
    "id": "styles-crowex-ambassador-gold",
    "title": "Crowex Ambassador (Gold)",
-   "region": "Vice-Dale",
-   "location": "Casa Guardia gang operation, top floor",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Stairs in the building",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Casa Guardia gang operation, top floor.",
+   "tip": "Take the stairs inside the building.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+%28Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -677,9 +716,9 @@
   {
    "id": "styles-b-g-ark-royal-ashore-white-gold-sapphire-pave",
    "title": "B&G Ark Royal Ashore (White Gold & Sapphire Pave)",
-   "region": "Vice-Dale",
-   "location": "Gang hideout, upstairs office",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Gang hideout, upstairs office.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28White+Gold+%26+Sapphire+Pave%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -688,9 +727,13 @@
   {
    "id": "styles-crowex-submerge-yellow-gold-green",
    "title": "Crowex Submerge (Yellow Gold & Green)",
-   "region": "Vice-Dale",
-   "location": "White building, robot room",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Break open the SE door, two white doors, robot combo L2+R1/LT+RB",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "White building, robot room.",
+   "tip": "Force the southeast door, go through two white doors and use the robot combo L2+R1 (LT+RB on Xbox).",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_submerge_domestobot"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Submerge+%28Yellow+Gold+%26+Green%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -699,9 +742,12 @@
   {
    "id": "styles-crowex-octane-midas-diamonds-gold",
    "title": "Crowex Octane Midas (Diamonds & Gold)",
-   "region": "Vice-Dale",
-   "location": "Gang hideout, desk",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Gang hideout, desk.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_octane_midas"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+Midas+%28Diamonds+%26+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -710,9 +756,9 @@
   {
    "id": "styles-novak-laurent-argonaut-rose-gold",
    "title": "Novak Laurent Argonaut (Rose Gold)",
-   "region": "Vice-Dale",
-   "location": "In a building, in the safe",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "In a building, in the safe.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Rose+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -721,9 +767,13 @@
   {
    "id": "styles-crowex-ambassador-breakfast-platinum",
    "title": "Crowex Ambassador Breakfast (Platinum)",
-   "region": "Vice-Dale",
-   "location": "Building, ground floor",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Safe code 955214, found on the roof (code may differ per game)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Building, ground floor.",
+   "tip": "Safe code 955214, written on the roof. The code may differ in your game.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador_breakfast"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+Breakfast+%28Platinum%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -732,9 +782,12 @@
   {
    "id": "styles-crowex-ambassador-diamonds-gold",
    "title": "Crowex Ambassador (Diamonds & Gold)",
-   "region": "Vice-Dale",
-   "location": "Upper floor, in front of the TV",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Upper floor, in front of the TV.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador_diamonds_gold"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+%28Diamonds+%26+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -743,9 +796,12 @@
   {
    "id": "styles-b-g-ark-royal-ashore-chrono-rose",
    "title": "B&G Ark Royal Ashore Chrono (Rose)",
-   "region": "Vice-Dale",
-   "location": "Villa upper floor, small table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Villa upper floor, small table.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_chrono_rose"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+Chrono+%28Rose%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -754,9 +810,12 @@
   {
    "id": "styles-crowex-octane-kaleidoscope-gold-sapphire",
    "title": "Crowex Octane Kaleidoscope (Gold & Sapphire)",
-   "region": "Vice-Dale",
-   "location": "Villa upper floor, table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Villa upper floor, table.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_octane_kaleidoscope"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+Kaleidoscope+%28Gold+%26+Sapphire%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -765,9 +824,12 @@
   {
    "id": "styles-b-g-ark-royal-quantum-navy",
    "title": "B&G Ark Royal Quantum (Navy)",
-   "region": "Vice-Dale",
-   "location": "Garage",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Garage.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_quantum_navy"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Quantum+%28Navy%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -776,9 +838,13 @@
   {
    "id": "styles-crowex-submerge-ratface",
    "title": "Crowex Submerge Ratface",
-   "region": "Vice-Dale",
-   "location": "Hotel roof",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). West elevator to the penthouse, SW door",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Hotel roof.",
+   "tip": "Take the west elevator to the penthouse, then the southwest door.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_submerge_ratface"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Submerge+Ratface+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -787,9 +853,13 @@
   {
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered-",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Green)",
-   "region": "Vice-Dale",
-   "location": "Roof south of Ocean Beach",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Land a helicopter; couch at the Flamingo pool",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Roof south of Ocean Beach.",
+   "tip": "Land a helicopter. It lies on the couch by the flamingo pool.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_haute_grandeur_green"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Platinum+%26+Lacquered+Green%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -798,9 +868,13 @@
   {
    "id": "styles-b-g-ark-royal-ashore-silver",
    "title": "B&G Ark Royal Ashore (Silver)",
-   "region": "Vice-Dale",
-   "location": "Beach",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Solo random event, mornings only; follow the barking dog",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Beach.",
+   "tip": "A random event that only appears in the morning when you are alone. Follow the barking dog.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_silver_beach"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Silver%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -809,9 +883,13 @@
   {
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered--2",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red)",
-   "region": "Vice-Dale",
-   "location": "Ocean Beach / Rialto Island",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Reward for the Gene random encounter (drive him home, alibi for his wife)",
+   "group": "Luxury watches",
+   "region": "Vice-Dale County",
+   "location": "Ocean Beach / Rialto Island.",
+   "tip": "Reward for the random encounter with Gene: drive him home and give his wife an alibi.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_haute_grandeur_gene"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Platinum+%26+Lacquered+Red%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -820,9 +898,12 @@
   {
    "id": "styles-b-g-ark-royal-ashore-titanic-black-rose",
    "title": "B&G Ark Royal Ashore Titanic (Black Rose)",
-   "region": "Leonard",
-   "location": "Villa bedroom",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Leonard County",
+   "location": "Villa bedroom.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_titanic"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+Titanic+%28Black+Rose%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -831,9 +912,12 @@
   {
    "id": "styles-crowex-octane-orca-platinum",
    "title": "Crowex Octane Orca (Platinum)",
-   "region": "Kelly",
-   "location": "Bowling alley gang hideout, back office, table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Kelly County",
+   "location": "Bowling alley gang hideout, back office, table.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_octane_orca"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+Orca+%28Platinum%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -842,9 +926,12 @@
   {
    "id": "styles-crowex-ambassador-sprunk-platinum",
    "title": "Crowex Ambassador Sprunk (Platinum)",
-   "region": "Lummox",
-   "location": "House upper floor, next to a table",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "group": "Luxury watches",
+   "region": "Lummox County",
+   "location": "House upper floor, next to a table.",
+   "points": [
+    "map-native_luxury_watches-watch_crowex_ambassador_sprunk"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Ambassador+Sprunk+%28Platinum%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -853,9 +940,13 @@
   {
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered--3",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)",
-   "region": "Lummox",
-   "location": "Yellow container on top of the container stack",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories). Helicopter; Cut-Off Tool (Ch. 3 Meet the Heders) required",
+   "group": "Luxury watches",
+   "region": "Lummox County",
+   "location": "Yellow container on top of the container stack.",
+   "tip": "You need a helicopter and the cut-off tool from the Chapter 3 mission “Meet the Heders”.",
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_haute_grandeur_blue"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Platinum+%26+Lacquered+Blue%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
@@ -863,10 +954,8 @@
   },
   {
    "id": "styles-uhr-34-unbekannt",
-   "title": "Watch #34 (unknown)",
-   "region": "unknown",
-   "location": "not documented in source",
-   "tip": "Category: Luxury watches (collect, Wardrobe > Accessories)",
+   "title": "Watch 34 (not identified yet)",
+   "group": "Luxury watches",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Uhr+%2334+%28unbekannt%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"

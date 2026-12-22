@@ -1,1256 +1,1626 @@
 {
  "category": "flamingos",
  "found": 125,
- "notes": null,
  "items": [
   {
    "id": "flamingos-flamingo-1",
-   "title": "Flamingo #1",
-   "region": "Mariana County > Riquezas Keys",
-   "location": "Larger island directly west of Mile Zero Air Station; building east of the round radar structure",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%231+location",
+   "title": "Flamingo 1",
+   "region": "Buckskin Swamp, Kelly County",
+   "location": "About 500 m north of Vice City Sign.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_001"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-2",
-   "title": "Flamingo #2",
-   "region": "Mariana County > Permit Keys",
-   "location": "In front of a hut at Beach Party Site (WAiNK scan)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%232+location",
+   "title": "Flamingo 2",
+   "region": "Downtown, Vice City",
+   "location": "About 70 m south of Dock Ring.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_002"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-3",
-   "title": "Flamingo #3",
-   "region": "Mariana County > Mile Zero Air Station",
-   "location": "SW of the military base near broken bridge; small hut",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%233+location",
+   "title": "Flamingo 3",
+   "region": "Tequesta, Vice City",
+   "location": "About 110 m south of Vesper Rooftop Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_003"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-4",
-   "title": "Flamingo #4",
-   "region": "Mariana County > Mile Zero Air Station",
-   "location": "Beach south of the hut",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%234+location",
+   "title": "Flamingo 4",
+   "region": "Peacock Bay, Vice City",
+   "location": "About 30 m east of Colossus.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_004"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-5",
-   "title": "Flamingo #5",
-   "region": "Mariana County > Abismo Key",
-   "location": "South of the coastal road among many plastic flamingos",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%235+location",
+   "title": "Flamingo 5",
+   "region": "Peacock Bay, Vice City",
+   "location": "About 300 m east of Peewees in Southside.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_005"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-6",
-   "title": "Flamingo #6",
-   "region": "Mariana County > Key Lento",
-   "location": "South of The Wonder Whale; in front of house with animal decorations",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%236+location",
+   "title": "Flamingo 6",
+   "region": "Bonanza, Lummox County",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_006"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-7",
-   "title": "Flamingo #7",
-   "region": "Mariana County > Key Lento",
-   "location": "NW of The Wonder Whale; shore rocks",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%237+location",
+   "title": "Flamingo 7",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 180 m northwest of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_007"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-8",
-   "title": "Flamingo #8",
-   "region": "Mariana County > Key Lento",
-   "location": "West of Nifty Threads; front yard at the bird bath",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%238+location",
+   "title": "Flamingo 8",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 90 m west of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_008"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-9",
-   "title": "Flamingo #9",
-   "region": "Mariana County > Key Lento",
-   "location": "South of Key Lento Kahuna; in front of a house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%239+location",
+   "title": "Flamingo 9",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 30 m southwest of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_009"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-10",
-   "title": "Flamingo #10",
-   "region": "Mariana County > Key Lento",
-   "location": "East of The Rusty Anchor; next to the road",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2310+location",
+   "title": "Flamingo 10",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "Right by Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_010"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-11",
-   "title": "Flamingo #11",
-   "region": "Mariana County > Corsair Key",
-   "location": "Southern tip in the swamp, where real flamingos stand",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2311+location",
+   "title": "Flamingo 11",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 250 m northwest of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_011"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-12",
-   "title": "Flamingo #12",
-   "region": "Mariana County > Grassrivers",
-   "location": "SW Cottonmouth Lake; west of burned-out buildings",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2312+location",
+   "title": "Flamingo 12",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 70 m southwest of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_012"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-13",
-   "title": "Flamingo #13",
-   "region": "Mariana County > Grassrivers",
-   "location": "N Gullet Marsh, middle of the swamp; in the water by plastic flamingos",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2313+location",
+   "title": "Flamingo 13",
+   "region": "Featherstone Islands, Lummox County",
+   "location": "About 50 m southwest of Wreck of the Meerwunder.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_013"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-14",
-   "title": "Flamingo #14",
-   "region": "Mariana County > Grassrivers",
-   "location": "N Gullet Marsh; in a crate by plastic flamingos",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2314+location",
+   "title": "Flamingo 14",
+   "region": "Bonanza, Lummox County",
+   "location": "About 550 m west of C0-B8 Engine.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_014"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-15",
-   "title": "Flamingo #15",
-   "region": "Mariana County > Watson Bay",
-   "location": "Eastern edge; SW corner of the motel, trash",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2315+location",
+   "title": "Flamingo 15",
+   "region": "Moreau, Lummox County",
+   "location": "About 450 m northeast of Buck Creek Country Store.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_015"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-16",
-   "title": "Flamingo #16",
-   "region": "Mariana County > Watson Bay",
-   "location": "SE Globe Oil Gas; behind boarded-up house, in a pit",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2316+location",
+   "title": "Flamingo 16",
+   "region": "Moreau, Lummox County",
+   "location": "About 450 m northeast of Buck Creek Country Store.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_016"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-17",
-   "title": "Flamingo #17",
-   "region": "Mariana County > Watson Bay",
-   "location": "West of Pay'n'Spray; small terrace between two buildings",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2317+location",
+   "title": "Flamingo 17",
+   "region": "Grayson, Lummox County",
+   "location": "About 30 m northeast of Ledford Motorcycles.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_017"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-18",
-   "title": "Flamingo #18",
-   "region": "Mariana County > Watson Bay",
-   "location": "North of Jim's Mini Mart; in front of house with flags on the balcony",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2318+location",
+   "title": "Flamingo 18",
+   "region": "Mount Kalaga, Lummox County",
+   "location": "About 550 m southwest of Rustywillis Hunting.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_018"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-19",
-   "title": "Flamingo #19",
-   "region": "Mariana County > Watson Bay",
-   "location": "North side; east corner of a run-down house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2319+location",
+   "title": "Flamingo 19",
+   "region": "Moreau, Lummox County",
+   "location": "About 250 m east of Lawton Co. Paper Mill.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_019"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-20",
-   "title": "Flamingo #20",
-   "region": "Mariana County > Watson Bay",
-   "location": "North side; terrace of a small white house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2320+location",
+   "title": "Flamingo 20",
+   "region": "Moreau, Lummox County",
+   "location": "About 250 m east of Lawton Co. Paper Mill.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_020"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-21",
-   "title": "Flamingo #21",
-   "region": "Mariana County > Grassrivers",
-   "location": "NW Animal Crackers (Big Pine racing area); cave between two ponds",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2321+location",
+   "title": "Flamingo 21",
+   "region": "Moreau, Lummox County",
+   "location": "About 550 m north of Junkyard T-Rex.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_021"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-22",
-   "title": "Flamingo #22",
-   "region": "Mariana County > Capri",
-   "location": "N Capri Classic; front yard of Halloween House (WAiNK)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2322+location",
+   "title": "Flamingo 22",
+   "region": "Bonanza, Lummox County",
+   "location": "About 400 m north of Bonanza Giant.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_022"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-23",
-   "title": "Flamingo #23",
-   "region": "Mariana County > Capri",
-   "location": "SW Hair by Clair; lawn of hotel building",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2323+location",
+   "title": "Flamingo 23",
+   "region": "Balsero, Vice City",
+   "location": "About 50 m south of Aletha's Panaderia Y Cafeteria.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_023"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-24",
-   "title": "Flamingo #24",
-   "region": "Mariana County > Capri",
-   "location": "W Volcano Coffee Co.; garden with many plastic flamingos",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2324+location",
+   "title": "Flamingo 24",
+   "region": "Balsero, Vice City",
+   "location": "Right by Zotico's.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_024"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-25",
-   "title": "Flamingo #25",
-   "region": "Mariana County > Capri",
-   "location": "W LTD Gas; in front of closed stores",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2325+location",
+   "title": "Flamingo 25",
+   "region": "Balsero, Vice City",
+   "location": "About 60 m southwest of Aletha's Panaderia Y Cafeteria.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_025"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-26",
-   "title": "Flamingo #26",
-   "region": "Mariana County > Capri",
-   "location": "W LTD Gas; under NE corner of the bridge",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2326+location",
+   "title": "Flamingo 26",
+   "region": "Balsero, Vice City",
+   "location": "About 90 m south of Vice City Wireless.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_026"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-27",
-   "title": "Flamingo #27",
-   "region": "Mariana County > Capri",
-   "location": "W LTD Gas; west side of the brightly painted house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2327+location",
+   "title": "Flamingo 27",
+   "region": "Key Lento, Mariana County",
+   "location": "About 140 m northeast of The Rusty Anchor.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_027"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-28",
-   "title": "Flamingo #28",
-   "region": "Mariana County > Belpoint",
-   "location": "Dock at the SE end of the island",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2328+location",
+   "title": "Flamingo 28",
+   "region": "Key Lento, Mariana County",
+   "location": "About 200 m southwest of Islanddreams Boatcharter.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_028"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-29",
-   "title": "Flamingo #29",
-   "region": "Mariana County > Belpoint",
-   "location": "SE end; in front of large white house (SE)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2329+location",
+   "title": "Flamingo 29",
+   "region": "Key Lento, Mariana County",
+   "location": "About 40 m northeast of Christmas House.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_029"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-30",
-   "title": "Flamingo #30",
-   "region": "Mariana County > Belpoint",
-   "location": "Same area; corner of the small white house (SW)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2330+location",
+   "title": "Flamingo 30",
+   "region": "Key Lento, Mariana County",
+   "location": "About 120 m south of The Wonder Whale.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_030"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-31",
-   "title": "Flamingo #31",
-   "region": "Mariana County > Belpoint",
-   "location": "Top of Belpoint Lighthouse (WAiNK)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2331+location",
+   "title": "Flamingo 31",
+   "region": "Key Lento, Mariana County",
+   "location": "About 80 m west of Plunge Masters Deep Sea Chalet.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_031"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-32",
-   "title": "Flamingo #32",
-   "region": "Mariana County > Belpoint",
-   "location": "Bay NW of the houses; next to overturned boat",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2332+location",
+   "title": "Flamingo 32",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 300 m northeast of Alien Range.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_032"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-33",
-   "title": "Flamingo #33",
-   "region": "Mariana County > Belpoint",
-   "location": "West beach with containers; next to the burning pile",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2333+location",
+   "title": "Flamingo 33",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 600 m south of One Eyed Willie's.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_033"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-34",
-   "title": "Flamingo #34",
-   "region": "Mariana County > Belpoint",
-   "location": "West beach; inside the open container",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2334+location",
+   "title": "Flamingo 34",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 500 m east of 247 Gas in Emerald Springs.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_034"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-35",
-   "title": "Flamingo #35",
-   "region": "Mariana County > Belpoint",
-   "location": "West beach; on yellow container partly in the water",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2335+location",
+   "title": "Flamingo 35",
+   "region": "Draper Island, Kelly County",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_035"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-36",
-   "title": "Flamingo #36",
-   "region": "Mariana County > Belpoint",
-   "location": "North end; at the dock by the house in the water",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2336+location",
+   "title": "Flamingo 36",
+   "region": "La Perle, Vice City",
+   "location": "About 180 m west of Calypso's Crab House.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_036"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-37",
-   "title": "Flamingo #37",
-   "region": "Mariana County > Belpoint",
-   "location": "Same description as #36; possibly a duplicate entry in the source",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2337+location",
+   "title": "Flamingo 37",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 400 m south of Ambrosia train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_037"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-38",
-   "title": "Flamingo #38",
-   "region": "Vice-Dale County > South Vice-Dale",
-   "location": "W T.H. Power Station in the swamp; 6th lower row from the right, north tip by two islands (alligators)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2338+location",
+   "title": "Flamingo 38",
+   "region": "Buckskin Swamp, Kelly County",
+   "location": "About 350 m west of 247 Gas in West Vice-Dale County.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_038"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-39",
-   "title": "Flamingo #39",
-   "region": "Vice-Dale County > Hamlet",
-   "location": "W Hamlet Thrift; in front of green house west of Hamlet Police Dept",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2339+location",
+   "title": "Flamingo 39",
+   "region": "Hamlet, Vice-Dale County",
+   "location": "About 550 m southeast of Arrow Gas in Hamlet.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_039"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-40",
-   "title": "Flamingo #40",
-   "region": "Vice-Dale County > Hamlet",
-   "location": "W Ramon's Groceries; SE corner of the eastern L-shaped house of three",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2340+location",
+   "title": "Flamingo 40",
+   "region": "Grassrivers, Mariana County",
+   "location": "About 500 m southwest of Leonida Truck Stop.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_040"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-41",
-   "title": "Flamingo #41",
-   "region": "Vice-Dale County > Hamlet",
-   "location": "W Hamlet; BMX Stunt Run start point, yard full of trash",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2341+location",
+   "title": "Flamingo 41",
+   "region": "Grassrivers, Mariana County",
+   "location": "About 450 m southwest of Leonida Truck Stop.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_041"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-42",
-   "title": "Flamingo #42",
-   "region": "Vice-Dale County > Bluegrass",
-   "location": "W Phil's Ammu-Nation; in cargo container by white pavilions",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2342+location",
+   "title": "Flamingo 42",
+   "region": "Shoeless Keys, Mariana County",
+   "location": "About 300 m southeast of Dead Sharks.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_042"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-43",
-   "title": "Flamingo #43",
-   "region": "Vice-Dale County > Peacock Bay",
-   "location": "N Peacock Estates island; yard of a stone church by the pond",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2343+location",
+   "title": "Flamingo 43",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 100 m east of Paradise RV Park Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_043"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-44",
-   "title": "Flamingo #44",
-   "region": "Vice-Dale County > Southside",
-   "location": "NW Joyeria Empenos; in front of house on east side of the street",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2344+location",
+   "title": "Flamingo 44",
+   "region": "Southside, Vice City",
+   "location": "About 350 m southwest of Two Wheel Fury Motorsports.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_044"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-45",
-   "title": "Flamingo #45",
-   "region": "Vice-Dale County > Southside",
-   "location": "N Reggie's Family Soul Food; empty corner lot",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2345+location",
+   "title": "Flamingo 45",
+   "region": "Buckskin Swamp, Kelly County",
+   "location": "About 350 m northeast of Buckskin Swamp Totem.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_045"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-46",
-   "title": "Flamingo #46",
-   "region": "Vice-Dale County > Southside",
-   "location": "N Kamar Devon Community Center (robbery); in front of house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2346+location",
+   "title": "Flamingo 46",
+   "region": "Buckskin Swamp, Kelly County",
+   "location": "About 350 m northeast of Buckskin Swamp Totem.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_046"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-47",
-   "title": "Flamingo #47",
-   "region": "Vice-Dale County > Peacock Bay",
-   "location": "SE Los Bollos; in front of house opposite Colossus (WAiNK)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2347+location",
+   "title": "Flamingo 47",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 550 m southeast of Pay 'n' Spray in Waning Sands.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_047"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-48",
-   "title": "Flamingo #48",
-   "region": "Vice-Dale County > Catalan Key",
-   "location": "Aquarium area; north side of the long flamingo pond, next to green wagon",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2348+location",
+   "title": "Flamingo 48",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 600 m east of Pay 'n' Spray in Waning Sands.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_048"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-49",
-   "title": "Flamingo #49",
-   "region": "Vice-Dale County > Catalan Key",
-   "location": "Same description as #48",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2349+location",
+   "title": "Flamingo 49",
+   "region": "Washington Beach, Vice City",
+   "location": "About 170 m southeast of Pay 'n' Spray in Washington Beach.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_049"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-50",
-   "title": "Flamingo #50",
-   "region": "Vice-Dale County > Gloriana Key",
-   "location": "Beach in bay S of the sewage treatment plant",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2350+location",
+   "title": "Flamingo 50",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 450 m southwest of Pay 'n' Spray in Waning Sands.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_050"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-51",
-   "title": "Flamingo #51",
-   "region": "Vice-Dale County > Tequesta",
-   "location": "E Fleeca; on rock water feature in front of square building",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2351+location",
+   "title": "Flamingo 51",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 190 m southeast of Waning Sands train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_051"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-52",
-   "title": "Flamingo #52",
-   "region": "Vice-Dale County > Salton",
-   "location": "W of Marbles; in front of the yellow house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2352+location",
+   "title": "Flamingo 52",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 450 m southwest of Pay 'n' Spray in Waning Sands.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_052"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-53",
-   "title": "Flamingo #53",
-   "region": "Vice-Dale County > Salton",
-   "location": "E Vice City Firearms; angular building by the river, break open the rear garage door",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2353+location",
+   "title": "Flamingo 53",
+   "region": "Waning Sands, Leonard County",
+   "location": "About 500 m southwest of Pay 'n' Spray in Waning Sands.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_053"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-54",
-   "title": "Flamingo #54",
-   "region": "Vice-Dale County > West Vice-Dale",
-   "location": "W 247; corner of the green restroom building",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2354+location",
+   "title": "Flamingo 54",
+   "region": "Little Hardin Island, Leonard County",
+   "location": "About 850 m southeast of Millport train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_054"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-55",
-   "title": "Flamingo #55",
-   "region": "Vice-Dale County > West Vice-Dale",
-   "location": "NE of Pay'n'Spray; NE corner of the construction site",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2355+location",
+   "title": "Flamingo 55",
+   "region": "Little Hardin Island, Leonard County",
+   "location": "About 800 m southeast of Millport train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_055"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-56",
-   "title": "Flamingo #56",
-   "region": "Vice-Dale County > Little Cuba",
-   "location": "SW Little Cuba Souvenir Store; front yard of beige house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2356+location",
+   "title": "Flamingo 56",
+   "region": "Little Hardin Island, Leonard County",
+   "location": "About 200 m south of St. Lucia Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_056"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-57",
-   "title": "Flamingo #57",
-   "region": "Vice-Dale County > Downtown",
-   "location": "S Top Fun Drones; Downtown start point, east side of orange tents",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2357+location",
+   "title": "Flamingo 57",
+   "region": "Little Hardin Island, Leonard County",
+   "location": "About 200 m south of St. Lucia Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_057"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-58",
-   "title": "Flamingo #58",
-   "region": "Vice-Dale County > Balsero",
-   "location": "S Cuban Food Counter (flea market); flower bed by the electrical box",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2358+location",
+   "title": "Flamingo 58",
+   "region": "Decor District, Vice City",
+   "location": "About 100 m northeast of Mezzasega Espresso in Decor District.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_058"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-59",
-   "title": "Flamingo #59",
-   "region": "Vice-Dale County > Balsero",
-   "location": "W Crown Jewels (flea market); path between stalls",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2359+location",
+   "title": "Flamingo 59",
+   "region": "Crosstown, Vice City",
+   "location": "About 100 m east of Crosstown train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_059"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-60",
-   "title": "Flamingo #60",
-   "region": "Vice-Dale County > Balsero",
-   "location": "W Crown Jewels; on shelf in the hallway to the outer wall",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2360+location",
+   "title": "Flamingo 60",
+   "region": "Crosstown, Vice City",
+   "location": "About 70 m north of Cell Phone Zone.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_060"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-61",
-   "title": "Flamingo #61",
-   "region": "Vice-Dale County > Balsero",
-   "location": "S Zotico's Bar (flea market); concrete barrier by the street",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2361+location",
+   "title": "Flamingo 61",
+   "region": "Bayside, Vice City",
+   "location": "About 70 m south of Alderney Joe's in Bayside.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_061"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-62",
-   "title": "Flamingo #62",
-   "region": "Vice-Dale County > Rockridge",
-   "location": "W Salon Belle; riverbank by plastic flamingos",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2362+location",
+   "title": "Flamingo 62",
+   "region": "Ocean Beach, Vice City",
+   "location": "About 130 m southwest of Yuma Taco.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_062"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-63",
-   "title": "Flamingo #63",
-   "region": "Vice-Dale County > Rockridge",
-   "location": "In Dorado Pawn Shop; back hallway on the wall",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2363+location",
+   "title": "Flamingo 63",
+   "region": "Ocean Beach, Vice City",
+   "location": "About 60 m southeast of LTD Gas in Ocean Beach.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_063"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-64",
-   "title": "Flamingo #64",
-   "region": "Vice-Dale County > Bayside",
-   "location": "SE Aldernaey Joe's; Sumerian Hotel, lobby elevator 5th floor, S of the chessboard",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2364+location",
+   "title": "Flamingo 64",
+   "region": "Ocean Beach, Vice City",
+   "location": "About 140 m south of Lickety Split.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_064"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-65",
-   "title": "Flamingo #65",
-   "region": "Vice-Dale County > Crosstown",
-   "location": "E Cross My Heart Tattoos; empty lot behind the building",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2365+location",
+   "title": "Flamingo 65",
+   "region": "La Perle, Vice City",
+   "location": "About 80 m northeast of Zak's Liquor.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_065"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-66",
-   "title": "Flamingo #66",
-   "region": "Vice-Dale County > Crosstown",
-   "location": "SE Jack of Hearts; empty corner by 'For Sale' sign",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2366+location",
+   "title": "Flamingo 66",
+   "region": "La Perle, Vice City",
+   "location": "About 130 m southeast of Conch King Outdoor Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_066"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-67",
-   "title": "Flamingo #67",
-   "region": "Vice-Dale County > La Perle",
-   "location": "SE Aunt Zola's Soul Food; front yard of house with decorations",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2367+location",
+   "title": "Flamingo 67",
+   "region": "Crosstown, Vice City",
+   "location": "About 80 m south of Aunt Zola's Soul Food.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_067"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-68",
-   "title": "Flamingo #68",
-   "region": "Vice-Dale County > La Perle",
-   "location": "NW Tyrone's Apartment; middle of the C-shaped building, ground floor",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2368+location",
+   "title": "Flamingo 68",
+   "region": "Balsero, Vice City",
+   "location": "About 300 m southwest of Fleeca Field.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_068"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-69",
-   "title": "Flamingo #69",
-   "region": "Vice-Dale County > Balsero",
-   "location": "W Drip Drops, Balsero/La Perle bridge; wooden walkway under the bridge",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2369+location",
+   "title": "Flamingo 69",
+   "region": "Rockridge, Vice City",
+   "location": "Right by Dorado Pawn Shop.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_069"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-70",
-   "title": "Flamingo #70",
-   "region": "Vice-Dale County > La Perle",
-   "location": "NO Zak's Liquor; Lagerhof, Nordwand",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2370+location",
+   "title": "Flamingo 70",
+   "region": "Little Cuba, Vice City",
+   "location": "About 80 m southwest of La Vaca Sabrosa.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_070"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-71",
-   "title": "Flamingo #71",
-   "region": "Vice-Dale County > Decor District",
-   "location": "SW Nola; rooftop grass area, access via escalator/stairwell to the east",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2371+location",
+   "title": "Flamingo 71",
+   "region": "Salton, Vice City",
+   "location": "About 200 m east of Vice City Firearms.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_071"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-72",
-   "title": "Flamingo #72",
-   "region": "Vice-Dale County > Ocean Beach",
-   "location": "E LTD Gas; SW corner of the narrow apartment building",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2372+location",
+   "title": "Flamingo 72",
+   "region": "Salton, Vice City",
+   "location": "About 80 m west of Marbles in Salton.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_072"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-73",
-   "title": "Flamingo #73",
-   "region": "Vice-Dale County > Ocean Beach",
-   "location": "W Callus shoe store; balcony, stairs on east side",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2373+location",
+   "title": "Flamingo 73",
+   "region": "Southside, Vice City",
+   "location": "About 140 m northwest of Payday Loans Store in Southside.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_073"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-74",
-   "title": "Flamingo #74",
-   "region": "Vice-Dale County > Ocean Beach",
-   "location": "S of WHS; in front of the house by the park",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2374+location",
+   "title": "Flamingo 74",
+   "region": "Southside, Vice City",
+   "location": "About 40 m northeast of Reggie's Family Soul Food.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_074"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-75",
-   "title": "Flamingo #75",
-   "region": "Vice-Dale County > Rialto Islands",
-   "location": "South end of Vespucci Island, construction site; rock at the island's edge (workers call the police)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2375+location",
+   "title": "Flamingo 75",
+   "region": "Southside, Vice City",
+   "location": "About 110 m northwest of Joyeria Empeños.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_075"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-76",
-   "title": "Flamingo #76",
-   "region": "Vice-Dale County > Washington Beach",
-   "location": "Washington Island SE Pay'n'Spray; in front of long building behind a bush",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2376+location",
+   "title": "Flamingo 76",
+   "region": "Riquezas Keys, Mariana County",
+   "location": "About 450 m south of Chicky's Tiki Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_076"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-77",
-   "title": "Flamingo #77",
-   "region": "Kelly County > Buckskin Swamp",
-   "location": "NE Kowaachobee Cafe; swamp north of the road, destroyed camp",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2377+location",
+   "title": "Flamingo 77",
+   "region": "Riquezas Keys, Mariana County",
+   "location": "About 500 m south of Chicky's Tiki Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_077"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-78",
-   "title": "Flamingo #78",
-   "region": "Kelly County > Buckskin Swamp",
-   "location": "Same area; by a destroyed tree",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2378+location",
+   "title": "Flamingo 78",
+   "region": "Riquezas Keys, Mariana County",
+   "location": "About 40 m east of Riquezas Keys Radome.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_078"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-79",
-   "title": "Flamingo #79",
-   "region": "Kelly County > Draper Island",
-   "location": "Small trash island SW Draper Island; under an overturned refrigerator",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2379+location",
+   "title": "Flamingo 79",
+   "region": "Belpoint, Mariana County",
+   "location": "Right by Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_079"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-80",
-   "title": "Flamingo #80",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "NW of Dirt Merchants; in front of the pink house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2380+location",
+   "title": "Flamingo 80",
+   "region": "Belpoint, Mariana County",
+   "location": "About 700 m west of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_080"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-81",
-   "title": "Flamingo #81",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "N Moses' Shop; corner of the green house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2381+location",
+   "title": "Flamingo 81",
+   "region": "Belpoint, Mariana County",
+   "location": "About 700 m west of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_081"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-82",
-   "title": "Flamingo #82",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "NE Delights Cabaret; in front of office The Avery Inn",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2382+location",
+   "title": "Flamingo 82",
+   "region": "Belpoint, Mariana County",
+   "location": "About 30 m southwest of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_082"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-83",
-   "title": "Flamingo #83",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "W of Dunk's Trailer; in front of the purple trailer",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2383+location",
+   "title": "Flamingo 83",
+   "region": "Belpoint, Mariana County",
+   "location": "About 90 m east of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_083"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-84",
-   "title": "Flamingo #84",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "Westernmost houses; in the pool opposite house with balloons",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2384+location",
+   "title": "Flamingo 84",
+   "region": "Belpoint, Mariana County",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_084"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-85",
-   "title": "Flamingo #85",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "E La Cascara Motel; trailer park, white hut near railway bridge",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2385+location",
+   "title": "Flamingo 85",
+   "region": "Belpoint, Mariana County",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_085"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-86",
-   "title": "Flamingo #86",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "N Cash Flow Payday Loans; middle long building at the drive-in",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2386+location",
+   "title": "Flamingo 86",
+   "region": "Belpoint, Mariana County",
+   "location": "About 400 m northwest of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_086"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-87",
-   "title": "Flamingo #87",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "SW Wasteland Off-Road; yard of blue house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2387+location",
+   "title": "Flamingo 87",
+   "region": "Belpoint, Mariana County",
+   "location": "About 700 m west of Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_087"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-88",
-   "title": "Flamingo #88",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "N Wasteland Off-Road; roof of yellow house next to couch",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2388+location",
+   "title": "Flamingo 88",
+   "region": "Belpoint, Mariana County",
+   "location": "Right by Belpoint Lighthouse.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_088"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-89",
-   "title": "Flamingo #89",
-   "region": "Kelly County > Port Gellhorn",
-   "location": "NE tip at Manifest Canyon border; mud in the river",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2389+location",
+   "title": "Flamingo 89",
+   "region": "Corsair Key, Mariana County",
+   "location": "About 250 m southwest of TriAngler Sculpture.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_089"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-90",
-   "title": "Flamingo #90",
-   "region": "Kelly County > Ambrosia",
-   "location": "Far south behind the rail yard; concrete slab under bridge",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2390+location",
+   "title": "Flamingo 90",
+   "region": "Permit Keys, Mariana County",
+   "location": "About 30 m west of Beach Party Site.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_090"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-91",
-   "title": "Flamingo #91",
-   "region": "Kelly County > Ambrosia",
-   "location": "E Top Fun Drones; corner of blue house, north side of the farm",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2391+location",
+   "title": "Flamingo 91",
+   "region": "Abismo Key, Mariana County",
+   "location": "About 350 m east of Abismo Key Carcass.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_091"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-92",
-   "title": "Flamingo #92",
-   "region": "Kelly County > Ambrosia",
-   "location": "W The Thirsty Wolf; in the flag-covered building with stalls",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2392+location",
+   "title": "Flamingo 92",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 60 m northwest of Dirt Merchants.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_092"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-93",
-   "title": "Flamingo #93",
-   "region": "Kelly County > Ambrosia",
-   "location": "SE Captain Starling's Barber; corner of house next to 'Buddy Krever' flag",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2393+location",
+   "title": "Flamingo 93",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 130 m west of Pawn & Gun in Port Gellhorn.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_093"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-94",
-   "title": "Flamingo #94",
-   "region": "Kelly County > Ambrosia",
-   "location": "S Biff's Gun Supply; front yard opposite building with Final Chapter bikers",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2394+location",
+   "title": "Flamingo 94",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 120 m north of Sarena's Bargain Store.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_094"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-95",
-   "title": "Flamingo #95",
-   "region": "Kelly County > Ambrosia",
-   "location": "SW Biff's Gun Supply; in front of green townhouse",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2395+location",
+   "title": "Flamingo 95",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 160 m west of Wasteland Off-Road.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_095"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-96",
-   "title": "Flamingo #96",
-   "region": "Leonard County > Belville",
-   "location": "S Druthers State Bank; backyard next to another flamingo",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2396+location",
+   "title": "Flamingo 96",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 130 m north of Cash Flow.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_096"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-97",
-   "title": "Flamingo #97",
-   "region": "Leonard County > Belville",
-   "location": "N Empowered Electronics; lawn of large house",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2397+location",
+   "title": "Flamingo 97",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 150 m southwest of Hank's Waffles.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_097"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-98",
-   "title": "Flamingo #98",
-   "region": "Leonard County > Waning Sands",
-   "location": "South end; mud in the river S of the large settlement",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2398+location",
+   "title": "Flamingo 98",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 110 m south of Gellhorn Outfitters.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_098"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-99",
-   "title": "Flamingo #99",
-   "region": "Leonard County > Waning Sands",
-   "location": "Large settlement; backyard of house SW of the pond with pool",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%2399+location",
+   "title": "Flamingo 99",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 400 m southwest of Gellhorn Outfitters.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_099"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-100",
-   "title": "Flamingo #100",
-   "region": "Leonard County > Waning Sands",
-   "location": "Same description as #99",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23100+location",
+   "title": "Flamingo 100",
+   "region": "Port Gellhorn, Kelly County",
+   "location": "About 80 m northeast of Delights Cabaret.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_100"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-101",
-   "title": "Flamingo #101",
-   "region": "Leonard County > Waning Sands",
-   "location": "SE Alpha Sports; townhouses east side middle",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23101+location",
+   "title": "Flamingo 101",
+   "region": "Hamlet, Vice-Dale County",
+   "location": "About 150 m west of LTD Food Mart in Hamlet.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_101"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-102",
-   "title": "Flamingo #102",
-   "region": "Leonard County > Waning Sands",
-   "location": "SE tip; pink house, garage side door, back wall (with map)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23102+location",
+   "title": "Flamingo 102",
+   "region": "Hamlet, Vice-Dale County",
+   "location": "About 100 m northeast of Righto Cash & Carry.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_102"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-103",
-   "title": "Flamingo #103",
-   "region": "Leonard County > Waning Sands",
-   "location": "Same pink house; in pink flower bushes at the back",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23103+location",
+   "title": "Flamingo 103",
+   "region": "Hamlet, Vice-Dale County",
+   "location": "About 90 m west of Hamlet Thrift.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_103"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-104",
-   "title": "Flamingo #104",
-   "region": "Leonard County > North Leonard",
-   "location": "Lake Leonida; small island on the north shore by overturned boat",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23104+location",
+   "title": "Flamingo 104",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 100 m southwest of Old Goliath.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_104"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-105",
-   "title": "Flamingo #105",
-   "region": "Leonard County > Richard Barebone State Park",
-   "location": "East shore at the wreck; slightly north on rock",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23105+location",
+   "title": "Flamingo 105",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 120 m southwest of Spaceship House.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_105"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-106",
-   "title": "Flamingo #106",
-   "region": "Leonard County > Richard Barebone State Park",
-   "location": "Inside the wreck, on the floor",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23106+location",
+   "title": "Flamingo 106",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 120 m north of Xero Food Mart in Ambrosia.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_106"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-107",
-   "title": "Flamingo #107",
-   "region": "Leonard County > Little Hardin Island",
-   "location": "S of the lighthouse north tip; small rock hole at the water",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23107+location",
+   "title": "Flamingo 107",
+   "region": "Ambrosia, Kelly County",
+   "location": "About 90 m northwest of Ambrosia train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_107"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-108",
-   "title": "Flamingo #108",
-   "region": "Leonard County > Little Hardin Island",
-   "location": "Hole slightly north of #107",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23108+location",
+   "title": "Flamingo 108",
+   "region": "Capri, Mariana County",
+   "location": "About 300 m northwest of Volcano Coffee Co. in Capri.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_108"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-109",
-   "title": "Flamingo #109",
-   "region": "Lummox County > Mount Kalaga NP",
-   "location": "NW Mount Kalaga; Cycling Trail start, jump from the south side of the bridge, in cave NE corner",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23109+location",
+   "title": "Flamingo 109",
+   "region": "Capri, Mariana County",
+   "location": "About 50 m northeast of La Costa Poolside Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_109"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-110",
-   "title": "Flamingo #110",
-   "region": "Lummox County > Grayson",
-   "location": "NE Ledford Motorcycle Workshop; front yard",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23110+location",
+   "title": "Flamingo 110",
+   "region": "Capri, Mariana County",
+   "location": "About 200 m northwest of Volcano Coffee Co. in Capri.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_110"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-111",
-   "title": "Flamingo #111",
-   "region": "Lummox County > Moreau",
-   "location": "NE 247 Gas (West Kalaga); north side of river, scrap area on rock",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23111+location",
+   "title": "Flamingo 111",
+   "region": "Capri, Mariana County",
+   "location": "About 140 m north of Volcano Coffee Co. in Capri.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_111"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-112",
-   "title": "Flamingo #112",
-   "region": "Lummox County > Moreau",
-   "location": "Same scrap area; above train cars NW of #111, fire pit",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23112+location",
+   "title": "Flamingo 112",
+   "region": "Capri, Mariana County",
+   "location": "About 170 m west of Volcano Coffee Co. in Capri.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_112"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-113",
-   "title": "Flamingo #113",
-   "region": "Lummox County > Moreau",
-   "location": "E Buck Creek Country Store; shore east of ranger station",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23113+location",
+   "title": "Flamingo 113",
+   "region": "Capri, Mariana County",
+   "location": "Right by Halloween House.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_113"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-114",
-   "title": "Flamingo #114",
-   "region": "Lummox County > Saint Attaway Islands",
-   "location": "NE Buck Creek; southern island west side, cave (Focus L3+R3 helps)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23114+location",
+   "title": "Flamingo 114",
+   "region": "Belville, Leonard County",
+   "location": "About 90 m north of Health, Self & Happiness.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_114"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-115",
-   "title": "Flamingo #115",
-   "region": "Lummox County > Saint Attaway Islands",
-   "location": "A bit deeper in the same cave",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23115+location",
+   "title": "Flamingo 115",
+   "region": "Belville, Leonard County",
+   "location": "About 100 m south of Druthers State Bank.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_115"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-116",
-   "title": "Flamingo #116",
-   "region": "Lummox County > Bonanza",
-   "location": "NW of the town; opposite pier, rocks",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23116+location",
+   "title": "Flamingo 116",
+   "region": "Grassrivers, Mariana County",
+   "location": "About 650 m southwest of SND Data Center train station.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_116"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-117",
-   "title": "Flamingo #117",
-   "region": "Lummox County > Bonanza",
-   "location": "SW; small island at region border, west tip",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23117+location",
+   "title": "Flamingo 117",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 170 m north of Jim's Mini Mart.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_117"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-118",
-   "title": "Flamingo #118",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Wreck of the Meerwunder; east side on the metal arm",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23118+location",
+   "title": "Flamingo 118",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 190 m west of Pay 'n' Spray in Watson Bay.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_118"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-119",
-   "title": "Flamingo #119",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Meerwunder wreck; on a container",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23119+location",
+   "title": "Flamingo 119",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 60 m southeast of Globe Oil Gas in Watson Bay.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_119"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-120",
-   "title": "Flamingo #120",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Wreck Meerwunder; between two containers",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23120+location",
+   "title": "Flamingo 120",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 300 m northeast of Jim's Mini Mart.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_120"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-121",
-   "title": "Flamingo #121",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Wreck; west of the containers on the beach",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23121+location",
+   "title": "Flamingo 121",
+   "region": "Watson Bay, Mariana County",
+   "location": "About 400 m north of Guns Aplenty!.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_121"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-122",
-   "title": "Flamingo #122",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Like #121 (same description)",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23122+location",
+   "title": "Flamingo 122",
+   "region": "Salton Memorial Island, Vice City",
+   "location": "About 180 m northwest of Blanco Memorial.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_122"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-123",
-   "title": "Flamingo #123",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "NW of the wreck, next island; beach",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23123+location",
+   "title": "Flamingo 123",
+   "region": "Gloriana Key, Vice-Dale County",
+   "location": "About 300 m north of Vice Rowing Club Bar.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_123"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-124",
-   "title": "Flamingo #124",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Bay north of #123; on the ground",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23124+location",
+   "title": "Flamingo 124",
+   "region": "Catalan Key, Vice-Dale County",
+   "location": "About 170 m west of Mermaid Display.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_124"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   },
   {
    "id": "flamingos-flamingo-125",
-   "title": "Flamingo #125",
-   "region": "Lummox County > Featherstone Islands",
-   "location": "Northeast tip of the large island; in the water",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Flamingo+%23125+location",
+   "title": "Flamingo 125",
+   "region": "Catalan Key, Vice-Dale County",
+   "location": "About 170 m west of Mermaid Display.",
+   "points": [
+    "map-native_cocaine_flamingos-flamingo_125"
+   ],
+   "video": "https://www.youtube.com/results?search_query=GTA+6+all+cocaine+flamingo+locations",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
+    "https://jeanropke.github.io/GTAVIMap/"
    ]
   }
  ]

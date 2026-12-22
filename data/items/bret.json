@@ -1,217 +1,301 @@
 {
  "category": "bret",
  "found": 15,
- "notes": "Unlock: Coffee Break (Ch. 2), then Veteran Hunted; Bret sends the decks one by one via text. No chapter given per deck (chapter '2' = starting chapter). Sources: KeenGamer (locations/weapons) + PowerPyx (animals). Deck 15 discrepancy: PowerPyx field between highway and Emerald Springs amusement park, KeenGamer Howe Dairy/N Emerald Springs (compatible). PowerPyx lists only 3 locations for Deck 1, like KeenGamer; locations for Decks 2-12 only from KeenGamer. Search snippet: Push Square contradicts itself on who collects the wild boar in Deck 2 (not read).",
  "items": [
   {
    "id": "bret-target-deck-1-whitetail-buck-whitetail-doe",
-   "title": "Target Deck 1: Whitetail Buck, Whitetail Doe",
-   "region": "Abandoned Concrete Plant, Kalaga River, Mount Kalaga National Park",
+   "title": "Target Deck 1",
+   "group": "Regular decks",
+   "region": "Mount Kalaga National Park",
+   "location": "Abandoned concrete plant, Kalaga River",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: SM-69; bring the pickup.",
-   "tip": "Hunt during the day; truck to carry both deer in one trip.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Whitetail Buck and a Whitetail Doe.",
+   "tip": "Use the SM-69. Hunt by day and bring the pickup so both deer fit in one trip.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+1%3A+Whitetail+Buck%2C+Whitetail+Doe+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-2-leonida-wild-white-tom-eastern-spo",
-   "title": "Target Deck 2: Leonida Wild White Tom, Eastern Spotted Skunk, Wild Boar",
-   "region": "Adler Creek, Bonanza, Mount Kalaga National Park",
+   "title": "Target Deck 2",
+   "group": "Regular decks",
+   "region": "Mount Kalaga National Park",
+   "location": "Adler Creek and Bonanza",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22 (turkey, skunk); SM-69 (boar).",
-   "tip": "Turkey in the grass during the day, skunk in the woods after 8 pm; boar via photo prompt.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Leonida Wild White Tom, an Eastern Spotted Skunk and a Wild Boar.",
+   "tip": "Use the W-22 for the turkey and skunk, the SM-69 for the boar. Turkey in the grass by day, skunk in the woods after 8 PM. The boar shows a photo prompt.",
+   "layers": [
+    "wildlife_turkey_wild_male_rare_white",
+    "wildlife_skunk_easternspotted",
+    "wildlife_boar_wild"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+2%3A+Leonida+Wild+White+Tom%2C+Eastern+Spotted+Skunk%2C+Wild+Boar+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-3-cane-toad-nutria-nile-monitor",
-   "title": "Target Deck 3: Cane Toad, Nutria, Nile Monitor",
-   "region": "East/West Buckskin Swamp, Pelican Valley",
+   "title": "Target Deck 3",
+   "group": "Regular decks",
+   "region": "Buckskin Swamp",
+   "location": "East and west Buckskin Swamp, Pelican Valley",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22.",
-   "tip": "Toads on mud during the day, nutria via Focus tracks; watch out for alligators.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Cane Toad, a Nutria and a Nile Monitor.",
+   "tip": "Use the W-22. Toads sit on mud by day, and Focus shows nutria tracks. Watch out for alligators.",
+   "layers": [
+    "wildlife_toad_cane",
+    "wildlife_nutria",
+    "wildlife_monitor_nile"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+3%3A+Cane+Toad%2C+Nutria%2C+Nile+Monitor+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-4-golden-fox-eastern-diamondback-rat",
-   "title": "Target Deck 4: Golden Fox, Eastern Diamondback Rattlesnake, Nine-Banded Armadillo",
-   "region": "Central West, East Kelly County, Kelly River",
+   "title": "Target Deck 4",
+   "group": "Regular decks",
+   "region": "Kelly County",
+   "location": "Kelly River, central and east Kelly County",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: Mediator (fox); W-22 (snake, armadillo).",
-   "tip": "Find the rattlesnake by sound. Reward: Camo Hunting Outfit.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Golden Fox, an Eastern Diamondback Rattlesnake and a Nine-Banded Armadillo.",
+   "reward": "Camo Hunting Outfit",
+   "tip": "Use the Mediator for the fox, the W-22 for the snake and armadillo. Listen for the rattlesnake.",
+   "layers": [
+    "wildlife_fox_americanred_rare_golden",
+    "wildlife_snake_easterndiamondbackrattle",
+    "wildlife_armadillo_ninebanded"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+4%3A+Golden+Fox%2C+Eastern+Diamondback+Rattlesnake%2C+Nine-Banded+Armadillo+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-5-northern-black-coyote-black-fox-le",
-   "title": "Target Deck 5: Northern Black Coyote, Black Fox, Leonida Black Panther",
-   "region": "Big Pine, North Kelly County, Gullet Marsh",
+   "title": "Target Deck 5",
+   "group": "Regular decks",
+   "region": "North Kelly County",
+   "location": "Big Pine and Gullet Marsh",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: Mediator (coyote, fox); SM-69 (panther).",
-   "tip": "Normal animals do not count, check the names; keep your distance from the panther.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Northern Black Coyote, a Black Fox and a Leonida Black Panther.",
+   "tip": "Use the Mediator for the coyote and fox, the SM-69 for the panther. Normal animals do not count, so check names. Keep your distance from the panther.",
+   "layers": [
+    "wildlife_coyote_rare_black",
+    "wildlife_fox_gray_rare_black",
+    "wildlife_panther_florida_rare_black"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+5%3A+Northern+Black+Coyote%2C+Black+Fox%2C+Leonida+Black+Panther+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-6-american-crocodile-leonida-cottonm",
-   "title": "Target Deck 6: American Crocodile, Leonida Cottonmouth Snake, Marsh Rabbit",
-   "region": "East/South Pelican Valley, Abismo Key",
+   "title": "Target Deck 6",
+   "group": "Regular decks",
+   "region": "Pelican Valley",
+   "location": "East and south Pelican Valley, Abismo Key",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: SM-69 (crocodile); W-22 (snake, rabbit).",
-   "tip": "Photograph the crocodile for pickup; carry the snake and rabbit yourself.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt an American Crocodile, a Leonida Cottonmouth Snake and a Marsh Rabbit.",
+   "tip": "Use the SM-69 for the crocodile, the W-22 for the snake and rabbit. Photograph the crocodile for pickup. Carry the snake and rabbit yourself.",
+   "layers": [
+    "wildlife_crocodile_american",
+    "wildlife_snake_cottonmouth",
+    "wildlife_rabbit_marsh"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+6%3A+American+Crocodile%2C+Leonida+Cottonmouth+Snake%2C+Marsh+Rabbit+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-7-northern-albino-raccoon-canada-goo",
-   "title": "Target Deck 7: Northern Albino Raccoon, Canada Goose, North American White River Otter",
-   "region": "Foothills, Kelly River, North Kelly County",
+   "title": "Target Deck 7",
+   "group": "Regular decks",
+   "region": "North Kelly County",
+   "location": "Foothills along the Kelly River",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22.",
-   "tip": "Albino raccoon at night only.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Northern Albino Raccoon, a Canada Goose and a North American White River Otter.",
+   "tip": "Use the W-22. The albino raccoon only appears at night.",
+   "layers": [
+    "wildlife_raccoon_northern_rare_albino",
+    "wildlife_goose_canada",
+    "wildlife_otter_river_rare_white"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+7%3A+Northern+Albino+Raccoon%2C+Canada+Goose%2C+North+American+White+River+Otter+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-8-gloriana-opossum-spotted-wild-boar",
-   "title": "Target Deck 8: Gloriana Opossum, Spotted Wild Boar, American Black Bear",
-   "region": "Millport, Gellhorn, Grayson",
+   "title": "Target Deck 8",
+   "group": "Regular decks",
+   "region": "Millport, Gellhorn and Grayson",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22 (opossum); SM-69 (boar, bear).",
-   "tip": "Hunt at night; look for the spotted boar among normal ones; photo prompt for boar/bear.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Gloriana Opossum, a Spotted Wild Boar and an American Black Bear.",
+   "tip": "Hunt at night. Use the W-22 for the opossum, the SM-69 for the boar and bear. Look for the spotted boar among normal ones. Boar and bear show a photo prompt.",
+   "layers": [
+    "wildlife_opossum_virginia",
+    "wildlife_boar_rare_spotted",
+    "wildlife_bear_americanblack"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+8%3A+Gloriana+Opossum%2C+Spotted+Wild+Boar%2C+American+Black+Bear+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-9-gulf-coast-box-turtle-blue-axanthi",
-   "title": "Target Deck 9: Gulf Coast Box Turtle, Blue Axanthic Iguana, Leonida Black Bobcat",
-   "region": "Tola Bay, North Bobcat Key, Bobcat Creek",
+   "title": "Target Deck 9",
+   "group": "Regular decks",
+   "region": "Bobcat Key",
+   "location": "Tola Bay, North Bobcat Key and Bobcat Creek",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22 (turtle, iguana); Mediator (bobcat).",
-   "tip": "Bobcat is the hardest to find. Reward: SMS-01 and Killtelligence Provisions Shirt.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Gulf Coast Box Turtle, a Blue Axanthic Iguana and a Leonida Black Bobcat.",
+   "reward": "SMS-01 and Killtelligence Provisions Shirt",
+   "tip": "Use the W-22 for the turtle and iguana, the Mediator for the bobcat. The bobcat is the hardest to find.",
+   "layers": [
+    "wildlife_turtle_rare_gulfcoast",
+    "wildlife_iguana_green_rare_blue",
+    "wildlife_bobcat_florida_rare_black"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+9%3A+Gulf+Coast+Box+Turtle%2C+Blue+Axanthic+Iguana%2C+Leonida+Black+Bobcat+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-10-round-tailed-muskrat-albino-ameri",
-   "title": "Target Deck 10: Round-Tailed Muskrat, Albino American Alligator, Mosaic Mottled Duck",
-   "region": "Buckskin Swamp, Lake Leonida, Kelly River",
+   "title": "Target Deck 10",
+   "group": "Regular decks",
+   "region": "Kelly County",
+   "location": "Buckskin Swamp, Lake Leonida and Kelly River",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22 (muskrat, duck); SM-69 (alligator).",
-   "tip": "Look for the alligator half-submerged in shallow water.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Round-Tailed Muskrat, an Albino American Alligator and a Mosaic Mottled Duck.",
+   "tip": "Use the W-22 for the muskrat and duck, the SM-69 for the alligator. Look for the alligator half-submerged in shallow water.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+10%3A+Round-Tailed+Muskrat%2C+Albino+American+Alligator%2C+Mosaic+Mottled+Duck+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-11-super-red-iguana-softshell-turtle",
-   "title": "Target Deck 11: Super Red Iguana, Softshell Turtle, Piebald Whitetail Buck",
-   "region": "Hamlet, Corsair Key, Abismo Key",
+   "title": "Target Deck 11",
+   "group": "Regular decks",
+   "region": "Hamlet, Corsair Key and Abismo Key",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: W-22 (iguana, turtle); SM-69 (deer).",
-   "tip": "Shoreline for reptiles first, then inland for the deer.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Super Red Iguana, a Softshell Turtle and a Piebald Whitetail Buck.",
+   "tip": "Use the W-22 for the iguana and turtle, the SM-69 for the deer. Check the shoreline for the reptiles first, then go inland for the deer.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+11%3A+Super+Red+Iguana%2C+Softshell+Turtle%2C+Piebald+Whitetail+Buck+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-12-northern-silver-coyote-soot-spott",
-   "title": "Target Deck 12: Northern Silver Coyote, Soot-Spotted Cottontail Rabbit, Albino Spectacled Caiman",
-   "region": "Emerald River, Pelican River, Gullet Marsh",
+   "title": "Target Deck 12",
+   "group": "Regular decks",
+   "region": "Gullet Marsh",
+   "location": "Emerald River, Pelican River and Gullet Marsh",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: Mediator (coyote); W-22 (rabbit); SM-69 (caiman).",
-   "tip": "Rabbit at night in the Gullet Marsh woods or along Pelican River roads.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt a Northern Silver Coyote, a Soot-Spotted Cottontail Rabbit and an Albino Spectacled Caiman.",
+   "tip": "Use the Mediator for the coyote, the W-22 for the rabbit, the SM-69 for the caiman. The rabbit comes out at night in the Gullet Marsh woods or along Pelican River roads.",
+   "layers": [
+    "wildlife_coyote_rare_northernsilver",
+    "wildlife_rabbit_rare_whiteblack",
+    "wildlife_caiman_spectacled_rare_albino"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+12%3A+Northern+Silver+Coyote%2C+Soot-Spotted+Cottontail+Rabbit%2C+Albino+Spectacled+Caiman+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-13-unique-panther",
-   "title": "Target Deck 13: Unique Panther",
-   "region": "Belpoint Island, west of Capri",
+   "title": "Target Deck 13",
+   "group": "Unique animals",
+   "region": "Mariana County",
+   "location": "Belpoint Island, west of Capri",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: SM-69; boat or helicopter to the island.",
-   "tip": "Follow the central road, Focus for tracks; photograph the carcass. Possibly the Fair Game trophy (first unique animal).",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt the unique panther.",
+   "tip": "Use the SM-69. Take a boat or helicopter to the island, follow the central road, and use Focus for tracks. Photograph the carcass. It may be the unique animal for the Fair Game trophy.",
+   "layers": [
+    "wildlife_panther_legendary"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+13%3A+Unique+Panther+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-14-unique-coyote-goldbraun",
-   "title": "Target Deck 14: Unique Coyote (golden brown)",
-   "region": "Fields north of Belville, eastern ditch",
+   "title": "Target Deck 14",
+   "group": "Unique animals",
+   "region": "Leonard County",
+   "location": "Fields north of Belville, east ditch",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: Hawk & Little Mediator.",
-   "tip": "Bring the carcass to the cabin yourself.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt the unique golden-brown coyote.",
+   "tip": "Use the Hawk & Little Mediator. Bring the carcass to the cabin yourself.",
+   "layers": [
+    "wildlife_coyote_legendary"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+14%3A+Unique+Coyote+%28goldbraun%29+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "bret-target-deck-15-unique-white-fox",
-   "title": "Target Deck 15: Unique White Fox",
-   "region": "Howe Dairy, north of Emerald Springs (fields between highway and amusement park)",
+   "title": "Target Deck 15",
+   "group": "Unique animals",
+   "region": "Emerald Springs",
+   "location": "Fields by Howe Dairy, north of Emerald Springs",
    "chapter": 2,
-   "trigger": "After Coffee Break and Veteran Hunted (Ch. 2), Bret sends the decks one by one via text; Map > Activities > Target Deck. Gear: Hawk & Little Mediator.",
-   "tip": "Use Focus to locate it. Reward: Bret's Rebel Truck.",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Hunt the unique white fox.",
+   "reward": "Bret's Rebel Truck",
+   "tip": "Use the Hawk & Little Mediator and Focus to locate it.",
+   "layers": [
+    "wildlife_fox_legendary"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+15%3A+Unique+White+Fox+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   }
  ]
 }

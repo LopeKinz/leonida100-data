@@ -7,6 +7,10 @@ loaded by the app on demand.
 Coordinates are converted to the unit square of the map: the whole world is one zoom-8 tile
 (127, 127) of the PMTiles pyramid, covering game x -15872..8704 and y 13312..-11264.
 
+Only data/map/ and the file list in manifest.json are written. If the source drops or moves a marker that
+an entry or a mission points to, check_data.py names it and the workflow publishes nothing until the
+link is corrected by hand.
+
 Run: python tools/sync_gtavimap.py   (stdlib only; used by .github/workflows/sync-map.yml)
 """
 import datetime
@@ -14,6 +18,8 @@ import json
 import pathlib
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 SITE = "https://jeanropke.github.io/GTAVIMap/"
@@ -62,21 +68,33 @@ PREFIX_CATEGORY = {
 }
 
 
+def request(url, method="GET"):
+    """The host answers 503 now and then, so server errors and dropped connections get two more tries."""
+    req = urllib.request.Request(url, method=method, headers={"User-Agent": "leonida100-data-sync"})
+    for wait in (5, 20, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.headers.get("Content-Type", ""), r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or wait is None:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if wait is None:
+                raise
+        time.sleep(wait)
+
+
 def fetch(path):
-    url = path if path.startswith("http") else SITE + path
-    req = urllib.request.Request(url, headers={"User-Agent": "leonida100-data-sync"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    return request(path if path.startswith("http") else SITE + path)[1]
 
 
 def icon_exists(name):
-    req = urllib.request.Request(SITE + f"images/icons/{name}.png", method="HEAD",
-                                 headers={"User-Agent": "leonida100-data-sync"})
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status == 200 and r.headers.get("Content-Type", "").startswith("image/")
-    except Exception:
-        return False
+        return request(SITE + f"images/icons/{name}.png", "HEAD")[0].startswith("image/")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return False
+        raise
 
 
 def fetch_json(path):
@@ -110,24 +128,15 @@ def media_urls(value):
     return [MEDIA + s for s in shots if isinstance(s, str)]
 
 
-def title_key(t):
-    t = re.sub(r"[^a-z0-9]", "", t.lower())
-    return re.sub(r"\d+", lambda m: str(int(m.group())), t)
-
-
-def item_index():
-    """category -> {normalized title: item id}, only for titles that are unique in their list."""
-    index = {}
-    for f in (DATA / "items").glob("*.json"):
-        d = json.loads(f.read_text(encoding="utf-8"))
-        seen, dupes = {}, set()
-        for it in d["items"]:
-            k = title_key(it["title"])
-            if k in seen:
-                dupes.add(k)
-            seen[k] = it["id"]
-        index[d["category"]] = {k: v for k, v in seen.items() if k not in dupes}
-    return index
+def item_links():
+    """Map id -> checklist entry. The links are kept by hand in data/items ("points"), never guessed
+    from titles. A marker that belongs to several entries (a shooting range) gets none."""
+    owners = {}
+    for f in sorted((DATA / "items").glob("*.json")):
+        for it in json.loads(f.read_text(encoding="utf-8"))["items"]:
+            for pid in it.get("points") or []:
+                owners.setdefault(pid, []).append(it["id"])
+    return owners
 
 
 def main():
@@ -140,7 +149,7 @@ def main():
     tiles = fetch_json("data/tile-versions.json")
     latest = tiles["versions"][tiles["latest"]]
 
-    items = item_index()
+    owners = item_links()
     linked = 0
     layers, seen = [], set()
     for ds in datasets:
@@ -166,10 +175,9 @@ def main():
                     p["desc"] = desc
                 if m.get("doorCode"):
                     p["code"] = str(m["doorCode"])
-                # Same object as an entry of our checklist list: share one tick.
-                item = items.get(category_for(key) or "", {}).get(title_key(p["title"]))
-                if item:
-                    p["item"] = item
+                # Only app versions before the redesign read this; newer ones use the entry's "points".
+                if len(owners.get(pid, [])) == 1:
+                    p["item"] = owners[pid][0]
                     linked += 1
                 imgs = media_urls(m.get("screenshot"))
                 if imgs:
@@ -227,6 +235,9 @@ def main():
     icons = {l["icon"] for l in layers if l["icon"]}
     ok = {i for i in icons if icon_exists(i)}
     print(f"icons: {len(ok)}/{len(icons)} resolve")
+    gone = sorted(owners.keys() - seen)
+    if gone:
+        print("WARN linked markers no longer in the source:", ", ".join(f"{p} ({owners[p][0]})" for p in gone))
     index = {
         "source": "GTAVIMap by Jean Ropke",
         "iconBase": SITE + "images/icons/",

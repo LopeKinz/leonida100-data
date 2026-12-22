@@ -1,14 +1,15 @@
 {
  "category": "waink-loc",
  "found": 108,
- "notes": null,
  "items": [
   {
    "id": "waink-loc-old-goliath",
    "title": "Old Goliath",
-   "region": "Kelly > Ambrosia",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Ambrosia, Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_old_goliath"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Old+Goliath+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -17,9 +18,11 @@
   {
    "id": "waink-loc-vice-city-sign",
    "title": "Vice City Sign",
-   "region": "West Vice-Dale > Three Toe Lake",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Three Toe Lake, West Vice-Dale County",
+   "points": [
+    "map-native_waink_landmarks-waink_vice_city_sign"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+City+Sign+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -28,9 +31,11 @@
   {
    "id": "waink-loc-bonanza-giant",
    "title": "Bonanza Giant",
-   "region": "Lummox > Bonanza",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Bonanza, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_bonanza_giant"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bonanza+Giant+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -39,9 +44,11 @@
   {
    "id": "waink-loc-bobcat-key-experimental-home",
    "title": "Bobcat Key Experimental Home",
-   "region": "Mariana > Bobcat Key",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Bobcat Key, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_bobcat_key_experimental_home"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Key+Experimental+Home+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -50,9 +57,11 @@
   {
    "id": "waink-loc-lawton-co-paper-mill",
    "title": "Lawton Co. Paper Mill",
-   "region": "Lummox > Moreau",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Moreau, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_lawton_co_paper_mill"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lawton+Co.+Paper+Mill+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -61,9 +70,11 @@
   {
    "id": "waink-loc-farmer-scrumpy-s-apple-orchard",
    "title": "Farmer Scrumpy's Apple Orchard",
-   "region": "Kelly > Manifest Canyon",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Manifest Canyon, Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_farmer_scrumpys_apple_orchard"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Farmer+Scrumpy%27s+Apple+Orchard+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -72,9 +83,11 @@
   {
    "id": "waink-loc-iaa-s-friends-of-freedom",
    "title": "IAA's Friends of Freedom",
-   "region": "Vice City > Downtown",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Downtown, Vice City",
+   "points": [
+    "map-native_waink_landmarks-waink_iaas_friends_of_freedom"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+IAA%27s+Friends+of+Freedom+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -83,9 +96,11 @@
   {
    "id": "waink-loc-unidentified-building",
    "title": "Unidentified Building",
-   "region": "Leonard > Little Hardin Island",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Little Hardin Island, Leonard County",
+   "points": [
+    "map-native_waink_landmarks-waink_unidentified_building"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Unidentified+Building+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -94,9 +109,11 @@
   {
    "id": "waink-loc-thicc-herbie",
    "title": "Thicc Herbie",
-   "region": "Mariana > Abismo Key",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Abismo Key, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_thicc_herbie"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Thicc+Herbie+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -105,9 +122,11 @@
   {
    "id": "waink-loc-riquezas-keys-radome",
    "title": "Riquezas Keys Radome",
-   "region": "Mariana > Riquezas Keys",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Riquezas Keys, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_riquezas_keys_radome"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Riquezas+Keys+Radome+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -116,9 +135,11 @@
   {
    "id": "waink-loc-gellhorn-fun-fair",
    "title": "Gellhorn Fun Fair",
-   "region": "Kelly > Port Gellhorn",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Port Gellhorn, Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_gellhorn_fun_fair"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn+Fun+Fair+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -127,9 +148,11 @@
   {
    "id": "waink-loc-downtown-periscope",
    "title": "Downtown Periscope",
-   "region": "Vice City > Downtown",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Downtown, Vice City",
+   "points": [
+    "map-native_waink_landmarks-waink_downtown_periscope"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown+Periscope+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -138,9 +161,11 @@
   {
    "id": "waink-loc-st-lucia-lighthouse",
    "title": "St. Lucia Lighthouse",
-   "region": "Leonard > Little Hardin Island",
-   "location": "Leuchtturm",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Little Hardin Island, Leonard County",
+   "points": [
+    "map-native_waink_landmarks-waink_st_lucia_lighthouse"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+St.+Lucia+Lighthouse+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -149,9 +174,11 @@
   {
    "id": "waink-loc-sky-ride",
    "title": "Sky Ride",
-   "region": "South Kelly > Emerald Springs",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Emerald Springs, South Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_sky_ride"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sky+Ride+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -160,9 +187,11 @@
   {
    "id": "waink-loc-pelican-valley-observation-tower",
    "title": "Pelican Valley Observation Tower",
-   "region": "Mariana > Grassrivers",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Grassrivers, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_pelican_valley_observation_tower"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pelican+Valley+Observation+Tower+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -171,9 +200,11 @@
   {
    "id": "waink-loc-outlaw-s-cabin",
    "title": "Outlaw's Cabin",
-   "region": "Lummox > Moreau",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Moreau, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_outlaws_cabin"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Outlaw%27s+Cabin+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -182,9 +213,11 @@
   {
    "id": "waink-loc-belpoint-lighthouse",
    "title": "Belpoint Lighthouse",
-   "region": "Mariana > Belpoint",
-   "location": "Leuchtturm",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Belpoint, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_belpoint_lighthouse"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Belpoint+Lighthouse+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -193,9 +226,11 @@
   {
    "id": "waink-loc-kalaga-lookout",
    "title": "Kalaga Lookout",
-   "region": "Lummox > Mount Kalaga NP",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Mount Kalaga National Park, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_kalaga_lookout"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kalaga+Lookout+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -204,9 +239,11 @@
   {
    "id": "waink-loc-grayson-cairns",
    "title": "Grayson Cairns",
-   "region": "Lummox > Mount Kalaga NP",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Mount Kalaga National Park, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_grayson_cairns"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grayson+Cairns+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -215,9 +252,11 @@
   {
    "id": "waink-loc-hoffman-observatory",
    "title": "Hoffman Observatory",
-   "region": "Lummox > North Kelly",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "North Kelly County, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_hoffman_observatory"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoffman+Observatory+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -226,9 +265,11 @@
   {
    "id": "waink-loc-dock-ring",
    "title": "Dock Ring",
-   "region": "Vice City > Downtown",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Downtown, Vice City",
+   "points": [
+    "map-native_waink_landmarks-waink_dock_ring"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dock+Ring+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -237,9 +278,11 @@
   {
    "id": "waink-loc-grayson-assembly",
    "title": "Grayson Assembly",
-   "region": "Lummox > Grayson",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Grayson, Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_grayson_assembly"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grayson+Assembly+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -248,9 +291,11 @@
   {
    "id": "waink-loc-wild-hog-point-radar-base",
    "title": "Wild Hog Point Radar Base",
-   "region": "Port Gellhorn > Wild Hog Point",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Wild Hog Point, Port Gellhorn",
+   "points": [
+    "map-native_waink_landmarks-waink_wild_hog_point_radar_base"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wild+Hog+Point+Radar+Base+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -259,9 +304,11 @@
   {
    "id": "waink-loc-howe-dairy-farm-s-big-udder",
    "title": "Howe Dairy Farm's Big Udder",
-   "region": "Kelly > Emerald Springs",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Emerald Springs, Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_howe_dairy_farms_big_udder"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Howe+Dairy+Farm%27s+Big+Udder+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -270,9 +317,11 @@
   {
    "id": "waink-loc-badger-r-d-tower",
    "title": "Badger R&D Tower",
-   "region": "Mariana > Key Lento",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Key Lento, Mariana County",
+   "points": [
+    "map-native_waink_landmarks-waink_badger_r_d_tower"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Badger+R%26D+Tower+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -281,9 +330,11 @@
   {
    "id": "waink-loc-aqua-stadium",
    "title": "Aqua Stadium",
-   "region": "Vice-Dale > Gloriana Key",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Gloriana Key, Vice-Dale County",
+   "points": [
+    "map-native_waink_landmarks-waink_aqua_stadium"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Aqua+Stadium+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -292,9 +343,11 @@
   {
    "id": "waink-loc-tucker-s-citrus-farms-water-tower",
    "title": "Tucker's Citrus Farms Water Tower",
-   "region": "South Kelly > Emerald Springs",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Emerald Springs, South Kelly County",
+   "points": [
+    "map-native_waink_landmarks-waink_tuckers_citrus_farms_water_tower"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tucker%27s+Citrus+Farms+Water+Tower+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -303,9 +356,11 @@
   {
    "id": "waink-loc-sahara-arena",
    "title": "Sahara Arena",
-   "region": "Vice City > Downtown",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Downtown, Vice City",
+   "points": [
+    "map-native_waink_landmarks-waink_sahara_arena"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sahara+Arena+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -314,9 +369,11 @@
   {
    "id": "waink-loc-fleeca-field",
    "title": "Fleeca Field",
-   "region": "Vice City > Rock Rudge (sic)",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Rockridge, Vice City",
+   "points": [
+    "map-native_waink_landmarks-waink_fleeca_field"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca+Field+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -325,9 +382,11 @@
   {
    "id": "waink-loc-tallaloko-amphitheater",
    "title": "Tallaloko Amphitheater",
-   "region": "East Lummox > Lake Tallaloko",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Lake Tallaloko, East Lummox County",
+   "points": [
+    "map-native_waink_landmarks-waink_tallaloko_amphitheater"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tallaloko+Amphitheater+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -336,9 +395,11 @@
   {
    "id": "waink-loc-courtland-park-stadium",
    "title": "Courtland Park Stadium",
-   "region": "Vice-Dale > Catalan Key",
-   "location": "area only",
-   "tip": "Kategorie: Landmarks",
+   "group": "Landmarks",
+   "region": "Catalan Key, Vice-Dale County",
+   "points": [
+    "map-native_waink_landmarks-waink_courtland_park_stadium"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Courtland+Park+Stadium+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/"
@@ -347,9 +408,11 @@
   {
    "id": "waink-loc-hovercraft-crash",
    "title": "Hovercraft Crash",
-   "region": "Kelly",
-   "location": "Sandbars",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Sandbars, Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_hovercraft_crash"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hovercraft+Crash+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -358,9 +421,11 @@
   {
    "id": "waink-loc-wreck-of-the-meerwunder",
    "title": "Wreck of the Meerwunder",
-   "region": "Lummox",
-   "location": "Featherstone Islands",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Featherstone Islands, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_wreck_of_the_meerwunder"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wreck+of+the+Meerwunder+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -369,9 +434,11 @@
   {
    "id": "waink-loc-anti-sugar-residence",
    "title": "Anti Sugar Residence",
-   "region": "Kelly",
-   "location": "Ambrosia",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Ambrosia, Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_anti_sugar_residence"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Anti+Sugar+Residence+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -380,9 +447,11 @@
   {
    "id": "waink-loc-derelict-spy-vessel",
    "title": "Derelict Spy Vessel",
-   "region": "Mariana",
-   "location": "Permit Keys",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Permit Keys, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_derelict_spy_vessel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Derelict+Spy+Vessel+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -391,9 +460,11 @@
   {
    "id": "waink-loc-camp-moonflower",
    "title": "Camp Moonflower",
-   "region": "South Kelly",
-   "location": "Emerald River",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Emerald River, South Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_camp_moonflower"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Camp+Moonflower+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -402,9 +473,11 @@
   {
    "id": "waink-loc-dead-sharks",
    "title": "Dead Sharks",
-   "region": "Mariana",
-   "location": "Wetman Bay",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Wetman Bay, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_dead_sharks"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dead+Sharks+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -413,9 +486,11 @@
   {
    "id": "waink-loc-fossilized-prints",
    "title": "Fossilized Prints",
-   "region": "Lummox",
-   "location": "Moreau",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Moreau, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_fossilized_prints"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fossilized+Prints+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -424,9 +499,11 @@
   {
    "id": "waink-loc-beach-party-site",
    "title": "Beach Party Site",
-   "region": "Mariana",
-   "location": "Permit Keys",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Permit Keys, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_beach_party_site"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Beach+Party+Site+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -435,9 +512,11 @@
   {
    "id": "waink-loc-fairy-lane",
    "title": "Fairy Lane",
-   "region": "Lummox",
-   "location": "South West Lummox",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Southwest Lummox County, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_fairy_lane"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairy+Lane+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -446,9 +525,11 @@
   {
    "id": "waink-loc-mermaid-display",
    "title": "Mermaid Display",
-   "region": "Vice-Dale",
-   "location": "Catalan Key",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Catalan Key, Vice-Dale County",
+   "points": [
+    "map-native_waink_curiosities-waink_mermaid_display"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mermaid+Display+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -457,9 +538,11 @@
   {
    "id": "waink-loc-imperial-spanish-ruins",
    "title": "Imperial Spanish Ruins",
-   "region": "Lummox",
-   "location": "Moreau",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Moreau, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_imperial_spanish_ruins"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Imperial+Spanish+Ruins+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -468,9 +551,11 @@
   {
    "id": "waink-loc-intriguing-substance",
    "title": "Intriguing Substance",
-   "region": "East Lummox",
-   "location": "Lake Tallaloko",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Lake Tallaloko, East Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_intriguing_substance"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Intriguing+Substance+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -479,9 +564,11 @@
   {
    "id": "waink-loc-halloween-house",
    "title": "Halloween House",
-   "region": "Mariana",
-   "location": "Capri",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Capri, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_halloween_house"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Halloween+House+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -490,9 +577,11 @@
   {
    "id": "waink-loc-christmas-house",
    "title": "Christmas House",
-   "region": "Mariana",
-   "location": "Key Lento",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Key Lento, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_christmas_house"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Christmas+House+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -501,9 +590,11 @@
   {
    "id": "waink-loc-dino-golf",
    "title": "Dino Golf",
-   "region": "Kelly",
-   "location": "Frogswater",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Frogswater, Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_dino_golf"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dino+Golf+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -512,9 +603,11 @@
   {
    "id": "waink-loc-noflusher-homestead",
    "title": "Noflusher Homestead",
-   "region": "Mariana",
-   "location": "Wetman Bay",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Wetman Bay, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_noflusher_homestead"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Noflusher+Homestead+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -523,9 +616,11 @@
   {
    "id": "waink-loc-deserted-home",
    "title": "Deserted Home",
-   "region": "South Kelly",
-   "location": "Emerald River",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Emerald River, South Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_deserted_home"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Deserted+Home+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -534,9 +629,11 @@
   {
    "id": "waink-loc-lovers-lookout",
    "title": "Lovers Lookout",
-   "region": "Lummox",
-   "location": "Mount Kalaga NP",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Mount Kalaga National Park, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_lovers_lookout"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lovers+Lookout+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -545,9 +642,11 @@
   {
    "id": "waink-loc-pet-cemetery",
    "title": "Pet Cemetery",
-   "region": "Lummox",
-   "location": "Grayson",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Grayson, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_pet_cemetery"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pet+Cemetery+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -556,9 +655,11 @@
   {
    "id": "waink-loc-desert-island-piano",
    "title": "Desert Island Piano",
-   "region": "Mariana",
-   "location": "Shoeless Keys",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Shoeless Keys, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_desert_island_piano"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Desert+Island+Piano+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -567,9 +668,11 @@
   {
    "id": "waink-loc-promotional-sand-vehicles",
    "title": "Promotional Sand Vehicles",
-   "region": "Vice Beach",
-   "location": "Ocean Beach",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Ocean Beach, Vice Beach",
+   "points": [
+    "map-native_waink_curiosities-waink_promotional_sand_vehicles"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Promotional+Sand+Vehicles+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -578,9 +681,11 @@
   {
    "id": "waink-loc-belville-topiary",
    "title": "Belville Topiary",
-   "region": "South Leonard",
-   "location": "Belville",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Belville, South Leonard County",
+   "points": [
+    "map-native_waink_curiosities-waink_belville_topiary"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Belville+Topiary+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -589,9 +694,11 @@
   {
    "id": "waink-loc-abismo-key-carcass",
    "title": "Abismo Key Carcass",
-   "region": "Mariana",
-   "location": "Abismo Key",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Abismo Key, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_abismo_key_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Abismo+Key+Carcass+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -600,9 +707,11 @@
   {
    "id": "waink-loc-wetman-bay-carcass",
    "title": "Wetman Bay Carcass",
-   "region": "Mariana",
-   "location": "Wetman Bay",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Wetman Bay, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_wetman_bay_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wetman+Bay+Carcass+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -611,9 +720,11 @@
   {
    "id": "waink-loc-goose-key-carcass",
    "title": "Goose Key Carcass",
-   "region": "Mariana",
-   "location": "Mile Zero Air Station",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Mile Zero Air Station, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_goose_key_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Goose+Key+Carcass+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -622,9 +733,11 @@
   {
    "id": "waink-loc-c0-b8-engine",
    "title": "C0-B8 Engine",
-   "region": "Lummox",
-   "location": "Mac Alister Gold Mine",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Mac Alister Gold Mine, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_c0_b8_engine"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+C0-B8+Engine+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -633,9 +746,11 @@
   {
    "id": "waink-loc-c0-b8-debris",
    "title": "C0-B8 Debris",
-   "region": "Lummox",
-   "location": "Featherstone Islands",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Featherstone Islands, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_c0_b8_debris"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+C0-B8+Debris+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -644,9 +759,11 @@
   {
    "id": "waink-loc-c0-b8-fairing",
    "title": "C0-B8 Fairing",
-   "region": "Lummox",
-   "location": "Featherstone Islands",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Featherstone Islands, Lummox County",
+   "points": [
+    "map-native_waink_curiosities-waink_c0_b8_fairing"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+C0-B8+Fairing+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -655,9 +772,11 @@
   {
    "id": "waink-loc-big-entrance",
    "title": "Big Entrance",
-   "region": "Vice Beach",
-   "location": "Dalton Island",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Dalton Island, Vice Beach",
+   "points": [
+    "map-native_waink_curiosities-waink_big_entrance"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Big+Entrance+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -666,9 +785,11 @@
   {
    "id": "waink-loc-fingerpost",
    "title": "Fingerpost",
-   "region": "Mariana",
-   "location": "Permit Keys",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Permit Keys, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_fingerpost"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fingerpost+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -677,9 +798,11 @@
   {
    "id": "waink-loc-spaceship-house",
    "title": "Spaceship House",
-   "region": "Kelly",
-   "location": "Ambrosia",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Ambrosia, Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_spaceship_house"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Spaceship+House+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -688,9 +811,11 @@
   {
    "id": "waink-loc-vibrant-pond",
    "title": "Vibrant Pond",
-   "region": "Mariana",
-   "location": "Cottonmouth Lake",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Cottonmouth Lake, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_vibrant_pond"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vibrant+Pond+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -699,9 +824,11 @@
   {
    "id": "waink-loc-unidentified-animal-pen-uap",
    "title": "Unidentified Animal Pen (UAP)",
-   "region": "Mariana",
-   "location": "Watson Bay",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Watson Bay, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_unidentified_animal_pen_uap"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Unidentified+Animal+Pen+%28UAP%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -710,9 +837,11 @@
   {
    "id": "waink-loc-selkie-hole",
    "title": "Selkie Hole",
-   "region": "South Kelly",
-   "location": "Emerald Springs",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Emerald Springs, South Kelly County",
+   "points": [
+    "map-native_waink_curiosities-waink_selkie_hole"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Selkie+Hole+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -721,9 +850,11 @@
   {
    "id": "waink-loc-plunge-masters-deep-sea-chalet",
    "title": "Plunge Masters Deep Sea Chalet",
-   "region": "Mariana",
-   "location": "Key Lento",
-   "tip": "Kategorie: Curiosities",
+   "group": "Curiosities",
+   "region": "Key Lento, Mariana County",
+   "points": [
+    "map-native_waink_curiosities-waink_plunge_masters_deep_sea_chalet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Plunge+Masters+Deep+Sea+Chalet+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/"
@@ -732,9 +863,11 @@
   {
    "id": "waink-loc-leonida-snow",
    "title": "Leonida Snow",
-   "region": "Vice City",
-   "location": "Downtown",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Downtown, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_leonida_snow"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Snow+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -743,9 +876,11 @@
   {
    "id": "waink-loc-gimme-all-your-oil",
    "title": "Gimme All Your Oil",
-   "region": "Vice City",
-   "location": "Decor District",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Decor District, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_gimme_all_your_oil"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gimme+All+Your+Oil+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -754,9 +889,11 @@
   {
    "id": "waink-loc-flam-gummies",
    "title": "Flam Gummies",
-   "region": "Vice City",
-   "location": "Panos Plaza",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Panos Plaza, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_flam_gummies"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Flam+Gummies+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -765,9 +902,11 @@
   {
    "id": "waink-loc-grassrivers-visitor-center-statue",
    "title": "Grassrivers Visitor Center Statue",
-   "region": "Mariana",
-   "location": "Shoeless Keys",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Shoeless Keys, Mariana County",
+   "points": [
+    "map-native_waink_sculptures-waink_grassrivers_visitor_center_statue"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grassrivers+Visitor+Center+Statue+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -776,9 +915,11 @@
   {
    "id": "waink-loc-junkyard-t-rex",
    "title": "Junkyard T-Rex",
-   "region": "Lummox",
-   "location": "Tallaloko",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Tallaloko, Lummox County",
+   "points": [
+    "map-native_waink_sculptures-waink_junkyard_t_rex"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Junkyard+T-Rex+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -787,9 +928,11 @@
   {
    "id": "waink-loc-fatal-incursion-plaque",
    "title": "Fatal Incursion Plaque",
-   "region": "Mariana",
-   "location": "Key Lento",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Key Lento, Mariana County",
+   "points": [
+    "map-native_waink_sculptures-waink_fatal_incursion_plaque"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fatal+Incursion+Plaque+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -798,9 +941,11 @@
   {
    "id": "waink-loc-triangler-sculpture",
    "title": "Triangler Sculpture",
-   "region": "Mariana",
-   "location": "Corsair Key",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Corsair Key, Mariana County",
+   "points": [
+    "map-native_waink_sculptures-waink_triangler_sculpture"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Triangler+Sculpture+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -809,9 +954,11 @@
   {
    "id": "waink-loc-chariot-to-valhalla",
    "title": "Chariot to Valhalla",
-   "region": "Lummox",
-   "location": "Southwest Lummox",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Southwest Lummox County, Lummox County",
+   "points": [
+    "map-native_waink_sculptures-waink_chariot_to_valhalla"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Chariot+to+Valhalla+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -820,9 +967,11 @@
   {
    "id": "waink-loc-monument-of-leonida",
    "title": "Monument of Leonida",
-   "region": "Kelly",
-   "location": "Port Gellhorn",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Port Gellhorn, Kelly County",
+   "points": [
+    "map-native_waink_sculptures-waink_monument_of_leonida"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Monument+of+Leonida+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -831,9 +980,11 @@
   {
    "id": "waink-loc-mother-rushwood",
    "title": "Mother Rushwood",
-   "region": "Lummox",
-   "location": "Millport",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Millport, Lummox County",
+   "points": [
+    "map-native_waink_sculptures-waink_mother_rushwood"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mother+Rushwood+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -842,9 +993,11 @@
   {
    "id": "waink-loc-large-lure",
    "title": "Large Lure",
-   "region": "Vice Beach",
-   "location": "Ocean Beach",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Ocean Beach, Vice Beach",
+   "points": [
+    "map-native_waink_sculptures-waink_large_lure"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Large+Lure+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -853,9 +1006,11 @@
   {
    "id": "waink-loc-catalan-blvd-garden",
    "title": "Catalan Blvd Garden",
-   "region": "Vice City",
-   "location": "Bayside",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Bayside, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_catalan_blvd_garden"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Catalan+Blvd+Garden+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -864,9 +1019,11 @@
   {
    "id": "waink-loc-colossus",
    "title": "Colossus",
-   "region": "Vice City",
-   "location": "Peacock Bay",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Peacock Bay, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_colossus"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Colossus+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -875,9 +1032,11 @@
   {
    "id": "waink-loc-blanco-memorial",
    "title": "Blanco Memorial",
-   "region": "Vice Beach",
-   "location": "Salton Memorial Island",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Salton Memorial Island, Vice Beach",
+   "points": [
+    "map-native_waink_sculptures-waink_blanco_memorial"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blanco+Memorial+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -886,9 +1045,11 @@
   {
    "id": "waink-loc-buckskin-swamp-totem",
    "title": "Buckskin Swamp Totem",
-   "region": "South Kelly",
-   "location": "Buckskin Swamp",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Buckskin Swamp, South Kelly County",
+   "points": [
+    "map-native_waink_sculptures-waink_buckskin_swamp_totem"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp+Totem+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -897,9 +1058,11 @@
   {
    "id": "waink-loc-pixel-fountain",
    "title": "Pixel Fountain",
-   "region": "Vice City",
-   "location": "Tequesta",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Tequesta, Vice City",
+   "points": [
+    "map-native_waink_sculptures-waink_pixel_fountain"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pixel+Fountain+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -908,9 +1071,11 @@
   {
    "id": "waink-loc-thrillbilly-mascot",
    "title": "Thrillbilly Mascot",
-   "region": "Kelly",
-   "location": "Frogswater",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Frogswater, Kelly County",
+   "points": [
+    "map-native_waink_sculptures-waink_thrillbilly_mascot"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Thrillbilly+Mascot+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -919,9 +1084,11 @@
   {
    "id": "waink-loc-the-grand-turkey-of-capri",
    "title": "The Grand Turkey of Capri",
-   "region": "Mariana",
-   "location": "Capri",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Capri, Mariana County",
+   "points": [
+    "map-native_waink_sculptures-waink_the_grand_turkey_of_capri"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Grand+Turkey+of+Capri+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -930,9 +1097,11 @@
   {
    "id": "waink-loc-neptune-rises",
    "title": "Neptune Rises",
-   "region": "Vice Beach",
-   "location": "Washington Beach",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Washington Beach, Vice Beach",
+   "points": [
+    "map-native_waink_sculptures-waink_neptune_rises"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Neptune+Rises+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -941,9 +1110,11 @@
   {
    "id": "waink-loc-vice-museum-of-art-sculpture",
    "title": "Vice Museum of Art Sculpture",
-   "region": "Vice Beach",
-   "location": "Washington Beach",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Washington Beach, Vice Beach",
+   "points": [
+    "map-native_waink_sculptures-waink_vice_museum_of_art_sculpture"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+Museum+of+Art+Sculpture+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -952,9 +1123,11 @@
   {
    "id": "waink-loc-the-wonder-whale",
    "title": "The Wonder Whale",
-   "region": "Mariana",
-   "location": "Key Lento",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Key Lento, Mariana County",
+   "points": [
+    "map-native_waink_sculptures-waink_the_wonder_whale"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Wonder+Whale+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -963,9 +1136,11 @@
   {
    "id": "waink-loc-princes-robot-bubblegum-statue",
    "title": "Princes Robot Bubblegum Statue",
-   "region": "Vice Beach",
-   "location": "Washington Beach",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Washington Beach, Vice Beach",
+   "points": [
+    "map-native_waink_sculptures-waink_princess_robot_bubblegum_statue"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Princes+Robot+Bubblegum+Statue+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -974,9 +1149,11 @@
   {
    "id": "waink-loc-monument-of-leonidan-supremacy",
    "title": "Monument of Leonidan Supremacy",
-   "region": "Kelly",
-   "location": "Manifest Canyon",
-   "tip": "Kategorie: Sculptures",
+   "group": "Sculptures",
+   "region": "Manifest Canyon, Kelly County",
+   "points": [
+    "map-native_waink_sculptures-waink_monument_of_leonidan_supremacy"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Monument+of+Leonidan+Supremacy+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/"
@@ -985,9 +1162,13 @@
   {
    "id": "waink-loc-mariana-county-billboard",
    "title": "Mariana County Billboard",
-   "region": "Mariana > Grassrivers/North Mariana",
-   "location": "E Richardson Hunting Supplies; west side of the billboard between highway lanes",
-   "tip": "Category: Peewees Billboards (reward: after 4 scans, talk to the manager at Peewees in Belville -> Mr Enigma x Peewees Cap + T-Shirt)",
+   "group": "Peewees Billboards",
+   "region": "Grassrivers, Mariana County",
+   "location": "East of Richardson Hunting Supplies. West side of the billboard between highway lanes.",
+   "tip": "Scan all four billboards, then talk to the manager at Peewees in Belville for a cap and a T-shirt.",
+   "points": [
+    "map-native_waink_peewees_billboards-waink_peewees_billboard_mariana_county"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mariana+County+Billboard+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
@@ -996,9 +1177,13 @@
   {
    "id": "waink-loc-vice-dale-billboard",
    "title": "Vice-Dale Billboard",
-   "region": "Vice City > Balsero",
-   "location": "NW Ron Stop'n'Snack; west side, S of the highway on-ramp",
-   "tip": "Category: Peewees Billboards (reward: after 4 scans, talk to the manager at Peewees in Belville -> Mr Enigma x Peewees Cap + T-Shirt)",
+   "group": "Peewees Billboards",
+   "region": "Balsero, Vice City",
+   "location": "Northwest of Ron Stop'n'Snack. West side, south of the highway on-ramp.",
+   "tip": "Scan all four billboards, then talk to the manager at Peewees in Belville for a cap and a T-shirt.",
+   "points": [
+    "map-native_waink_peewees_billboards-waink_peewees_billboard_vice_dale_county"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice-Dale+Billboard+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
@@ -1007,9 +1192,13 @@
   {
    "id": "waink-loc-leonard-county-billboard",
    "title": "Leonard County Billboard",
-   "region": "Leonard > Waning Sands",
-   "location": "East shore of Lake Leonida near Mount Hailes Club; north side, east side of the highway",
-   "tip": "Category: Peewees Billboards (reward: after 4 scans, talk to the manager at Peewees in Belville -> Mr Enigma x Peewees Cap + T-Shirt)",
+   "group": "Peewees Billboards",
+   "region": "Waning Sands, Leonard County",
+   "location": "East shore of Lake Leonida near Mount Hailes Club. North side, east side of the highway.",
+   "tip": "Scan all four billboards, then talk to the manager at Peewees in Belville for a cap and a T-shirt.",
+   "points": [
+    "map-native_waink_peewees_billboards-waink_peewees_billboard_leonard_county"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonard+County+Billboard+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
@@ -1018,9 +1207,13 @@
   {
    "id": "waink-loc-lummox-county-billboard",
    "title": "Lummox County Billboard",
-   "region": "Lummox > Mount Kalaga NP",
-   "location": "SE Grayson on the highway; north side, west side of the highway",
-   "tip": "Category: Peewees Billboards (reward: after 4 scans, talk to the manager at Peewees in Belville -> Mr Enigma x Peewees Cap + T-Shirt)",
+   "group": "Peewees Billboards",
+   "region": "Mount Kalaga National Park, Lummox County",
+   "location": "Southeast of Grayson on the highway. North side, west side of the highway.",
+   "tip": "Scan all four billboards, then talk to the manager at Peewees in Belville for a cap and a T-shirt.",
+   "points": [
+    "map-native_waink_peewees_billboards-waink_peewees_billboard_lummox_county"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lummox+County+Billboard+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/"
@@ -1029,9 +1222,9 @@
   {
    "id": "waink-loc-no-flusher-tag-1",
    "title": "No Flusher Tag #1",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%231+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1040,9 +1233,9 @@
   {
    "id": "waink-loc-no-flusher-tag-2",
    "title": "No Flusher Tag #2",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%232+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1051,9 +1244,9 @@
   {
    "id": "waink-loc-no-flusher-tag-3",
    "title": "No Flusher Tag #3",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%233+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1062,9 +1255,9 @@
   {
    "id": "waink-loc-no-flusher-tag-4",
    "title": "No Flusher Tag #4",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%234+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1073,9 +1266,9 @@
   {
    "id": "waink-loc-no-flusher-tag-5",
    "title": "No Flusher Tag #5",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%235+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1084,9 +1277,9 @@
   {
    "id": "waink-loc-no-flusher-tag-6",
    "title": "No Flusher Tag #6",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%236+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1095,9 +1288,9 @@
   {
    "id": "waink-loc-no-flusher-tag-7",
    "title": "No Flusher Tag #7",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%237+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1106,9 +1299,9 @@
   {
    "id": "waink-loc-no-flusher-tag-8",
    "title": "No Flusher Tag #8",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%238+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1117,9 +1310,9 @@
   {
    "id": "waink-loc-no-flusher-tag-9",
    "title": "No Flusher Tag #9",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%239+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1128,9 +1321,9 @@
   {
    "id": "waink-loc-no-flusher-tag-10",
    "title": "No Flusher Tag #10",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2310+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1139,9 +1332,9 @@
   {
    "id": "waink-loc-no-flusher-tag-11",
    "title": "No Flusher Tag #11",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2311+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1150,9 +1343,9 @@
   {
    "id": "waink-loc-no-flusher-tag-12",
    "title": "No Flusher Tag #12",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2312+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1161,9 +1354,9 @@
   {
    "id": "waink-loc-no-flusher-tag-13",
    "title": "No Flusher Tag #13",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2313+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1172,9 +1365,9 @@
   {
    "id": "waink-loc-no-flusher-tag-14",
    "title": "No Flusher Tag #14",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2314+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
@@ -1183,9 +1376,9 @@
   {
    "id": "waink-loc-no-flusher-tag-15",
    "title": "No Flusher Tag #15",
+   "group": "No Flusher Tags",
    "region": "Vice-Dale County",
-   "location": "only screenshots in the source, no text",
-   "tip": "Category: No Flusher Tags. Reader comment: the 10th tag supposedly starts a side quest (contact HQ, steal a car), after which remaining tags can't be scanned - unconfirmed; scan all tags first.",
+   "tip": "After the tenth tag a side quest may start (contact HQ, steal a car) that blocks the remaining tags. Scan all tags before you follow it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+No+Flusher+Tag+%2315+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"

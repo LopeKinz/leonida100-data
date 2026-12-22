@@ -6,12 +6,11 @@
    "name": "Prologue",
    "chapter": 0,
    "character": "Lucia",
-   "region": "Hamlet Correctional, flashback",
-   "trigger": "Game start",
-   "description": "Talk with fellow inmates and follow a guard, then play a flashback robbery of a payday loan store, threatening the cashier and grabbing the cash. Afterwards you shake off a two-star wanted level on foot or by vehicle.",
-   "unlocks": [
-    "Ch. 1 (RD)"
-   ],
+   "region": "Hamlet Correctional Institution",
+   "area": "Hamlet",
+   "trigger": "Starts on its own when you begin a new game. Talk to your cellmates, then follow the guard Wilson out when he opens the cell.",
+   "triggerType": "auto",
+   "description": "Talk to your cellmates and follow a guard out of the cell, then play a flashback in which Lucia robs a payday loan store, threatening the cashier and grabbing the cash.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
@@ -24,18 +23,24 @@
    "name": "Gone Fishing",
    "chapter": 1,
    "character": "Jason",
+   "region": "Swamp boat with Cal, Pelican Valley",
+   "area": "Mariana County",
    "giver": "Cal",
-   "region": "Pelican Valley, Brian's Marina (GW, RD)",
-   "trigger": "Start: Mariana County, directly after Prologue",
+   "trigger": "Starts on its own right after the Prologue. You begin on a boat with Cal while Donnie drops packages into the water from a plane overhead.",
    "triggerType": "auto",
+   "requires": [
+    "m01-prologue"
+   ],
    "description": "Fish drug packages out of the water by boat, then infiltrate the Kingfishers' swamp camp to free a captive, choosing between stealth and a loud approach. Finish by flying a seaplane out and driving home.",
+   "rewards": [
+    "Pay in Jason's mailbox",
+    "Zombix healing item, found in the shack"
+   ],
    "unlocks": [
-    "Jason's house in Key Lento",
-    "Trophy Just Like Paradise",
-    "Jason's house (RD)"
+    "Jason's house in Key Lento"
    ],
    "missables": [
-    "Donnie's cash in white-and-red trailer (optional, reputation)"
+    "Recover the optional cash from Donnie's white-and-red trailer."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -50,12 +55,17 @@
    "name": "Gear Up",
    "chapter": 1,
    "character": "Jason",
-   "region": "Ammu-Nation, Key Lento",
-   "trigger": "self-started",
+   "region": "Chuck's Tackle & Shot, Key Lento",
+   "area": "Key Lento",
+   "trigger": "Go to Chuck's Tackle & Shot, the fishing tackle shop with an Ammu-Nation inside, near Jason's house, and buy a longarm.",
    "triggerType": "marker",
-   "description": "Buy a longarm at a tackle shop's gun counter, picking between a rifle and a shotgun and optionally adding attachments. Then fight off a few attackers outside and phone Donnie to wrap up.",
-   "unlocks": [
-    "Longarm (RD)"
+   "needs": "Enough cash for a longarm: $350 for the Moreland 850 shotgun or $450 for the Mediator rifle, plus any attachments you want.",
+   "requires": [
+    "m02-gone-fishing"
+   ],
+   "description": "Buy a longarm at the shop's gun counter, choosing between a rifle and a shotgun and optionally adding attachments. Then fight off three Kingfishers outside, leave the area in case police turn up and phone Donnie to wrap up.",
+   "rewards": [
+    "The longarm you buy"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -70,12 +80,21 @@
    "chapter": 1,
    "character": "Jason",
    "region": "Coastal Auto Care, Key Lento",
-   "trigger": "self",
-   "triggerType": "marker",
-   "description": "Drive Jason's car to a repair shop on Key Lento and get the engine fixed. You pick the engine option and paint colour, with optional custom styling.",
+   "area": "Key Lento",
+   "giver": "Joey",
+   "trigger": "Joey texts you the shop's location. Drive Jason's Ganado to Coastal Auto Care.",
+   "triggerType": "text",
+   "needs": "Jason's '70 Ganado. Choose the stock engine and a free gloss color to pay nothing.",
+   "requires": [
+    "m02-gone-fishing"
+   ],
+   "description": "Drive Jason's '70 Ganado to Joey's repair shop in Key Lento and get the engine restored. You pick the engine option and a gloss paint color, and the stock engine and free colors cost nothing.",
    "unlocks": [
-    "Free Ganado Retro Build at Coastal Auto Care (Pro Builds menu)",
-    "Mod shop (RD)"
+    "Joey as a contact for repairs and deliveries",
+    "Coastal Auto Care mod shop"
+   ],
+   "missables": [
+    "Ultimate Edition owners: apply the free Retro Build before “Tourist Trap”."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -90,19 +109,23 @@
    "name": "Lab Fees",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Brian (title: Collect Brian's Rent)",
-   "region": "Moonstone Boutique, Key Lento (RD); gift shop lab (GW)",
-   "trigger": "self (Brian's rent)",
-   "triggerType": "marker",
-   "description": "Collect rent at a gift shop, with dialogue options to defuse the situation or lean on the clerk. Then grab the chemicals from the hidden lab behind the counter and deliver them to a lockup.",
+   "region": "The Boutique gift shop, Key Lento",
+   "area": "Key Lento",
    "location": {
     "x": 0.548681,
     "y": 0.780049,
     "label": "Billie's Key Lento Gift Shop",
     "anchor": "native_classified_souvenir_swimwear: Billie's Key Lento Gift Shop"
    },
+   "giver": "Brian",
+   "trigger": "Follow the waypoint to The Boutique gift shop to collect Brian's rent. Call Brian on your phone before you go inside.",
+   "triggerType": "call",
+   "requires": [
+    "m02-gone-fishing"
+   ],
+   "description": "Collect Brian's rent at a gift shop, using dialogue to calm the clerk or lean on her. Then take the chemicals from the hidden lab behind the counter and deliver them to Brian's lockup.",
    "unlocks": [
-    "Brian's lockup as fence (RD)"
+    "Brian's lockup as a fence"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -117,12 +140,19 @@
    "name": "Unwanted Attention",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Cal (title: Go See Cal)",
-   "region": "Hamlet, police impound",
-   "trigger": "Cal",
-   "description": "Sneak into the Hamlet police impound and steal a specific car, then lose the police, respray it and deliver it to a garage. During the escape you choose whether to hide or leave the search area.",
-   "unlocks": [
-    "Police scanner app (RD)"
+   "region": "Cal's fishing spot, north of Key Lento",
+   "area": "Key Lento",
+   "giver": "Cal",
+   "trigger": "Follow the task card Go See Cal to the waypoint north of Key Lento, where Cal is fishing, and talk to him.",
+   "triggerType": "marker",
+   "needs": "The WAiNK app, to scan cars at the impound and find the target.",
+   "requires": [
+    "m02-gone-fishing"
+   ],
+   "description": "Sneak into the Hamlet police impound and steal a red Imponte '77 Phoenix, then lose the police, respray it and deliver it to Brian's garage. Wrecking the car fails the mission.",
+   "rewards": [
+    "$150, left at the back of Brian's garage",
+    "Police scanner app, installed by Cal"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -137,12 +167,19 @@
    "name": "Pipework",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Mandy (title: Collect Mandy's Rent)",
    "region": "Mandy's house, Key Lento",
-   "trigger": "Brian/Mandy (after 4 missions)",
-   "description": "Collect rent from a tenant by fixing her plumbing: find a plunger, clear the sink, then repair the pipes with a wrench. A dialogue choice early on lets you let her talk or interrupt.",
-   "missables": [
-    "Optional Shirley tasks (Rum, Scooter) listed right after in PowerPyx"
+   "area": "Key Lento",
+   "giver": "Brian",
+   "trigger": "Answer Brian's call, then follow the waypoint to Mandy's teal clapboard house with the white front door.",
+   "triggerType": "call",
+   "requires": [
+    "m03-gear-up",
+    "m04-just-a-scratch",
+    "m05-lab-fees"
+   ],
+   "description": "Collect rent from a tenant by fixing her plumbing: find the plunger in the bathroom, clear the kitchen sink, then repair the pipes under it with a wrench. A dialogue choice early on lets you let her talk or interrupt.",
+   "rewards": [
+    "Mandy's rent payout"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -157,21 +194,27 @@
    "name": "Hey Arnold!",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Brian (title: Meet Brian)",
-   "region": "Crastenburg pool bar, radar station, docks",
-   "trigger": "Brian Heder",
-   "description": "Track down a target near the radar station, chasing by truck and on foot while fending off motorcycle attackers and jumping gaps in a broken bridge. A choice awaits at the end of the dock.",
+   "region": "Crastenburg Hotel pool bar, Key Lento",
+   "area": "Key Lento",
    "location": {
     "x": 0.534324,
     "y": 0.802543,
     "label": "Crastenburg Hotel pool bar",
     "anchor": "native_region_bars: Crastenburg Hotel Poolside Bar"
    },
-   "unlocks": [
-    "Island Dreams (RD)"
+   "giver": "Brian",
+   "trigger": "Go to the Crastenburg Hotel pool bar in south Key Lento to meet Brian.",
+   "needs": "A gun, because Arnold usually has one or two men with him.",
+   "requires": [
+    "m06-unwanted-attention",
+    "m07-pipework"
+   ],
+   "description": "Pick up Cal in Brian's truck, then track down a target near the Maroon Key radar station, chasing by truck and on foot while fending off motorcycle attackers and jumping gaps in a broken bridge. A choice awaits at the end of the dock.",
+   "rewards": [
+    "Pay in Jason's mailbox"
    ],
    "missables": [
-    "Story choice (spare/kill Arnold) cannot be redone on same save"
+    "Pick carefully at the end of the dock, because the choice cannot be redone on this save."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -186,19 +229,25 @@
    "name": "Island Dreams",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Kenton",
-   "region": "Wreck diving off Key Lento",
-   "trigger": "Kenton Rees",
-   "description": "Join a bachelor-party dive and search the seabed around a wreck with a metal detector for gold coins. You also free a trapped diver and escort the group back, with an optional speargun fight against a shark.",
+   "region": "Island Dreams boat charter, Key Lento",
+   "area": "Key Lento",
    "location": {
     "x": 0.564224,
     "y": 0.773937,
     "label": "Islanddreams Boatcharter",
     "anchor": "native_shops: Islanddreams Boatcharter"
    },
+   "giver": "Kenton",
+   "trigger": "Go into Kenton's shop, Island Dreams, to meet him and begin the dive trip.",
+   "requires": [
+    "m08-hey-arnold"
+   ],
+   "description": "Join a bachelor-party dive and search the seabed around a wreck with a metal detector for gold coins. You also free a trapped diver and bring the group back, with an optional speargun fight against a shark.",
+   "rewards": [
+    "$400"
+   ],
    "unlocks": [
-    "Kenton dive/treasure activity (per KeenGamer)",
-    "Kenton dives (RD, GG)"
+    "Underwater treasure hunting for Kenton"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -213,20 +262,24 @@
    "name": "Feng Shui",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Cal (title: Meet Cal)",
-   "region": "Jason's house",
-   "trigger": "Cal via text",
-   "triggerType": "text",
-   "description": "Help Cal rearrange furniture in Jason's house, then play a couple of console games together. A short dialogue choice comes up when he asks to move the table again.",
+   "region": "Jason's house, Key Lento",
+   "area": "Key Lento",
    "location": {
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
     "anchor": "native_meditations: Meditation (Jason's House)"
    },
+   "giver": "Cal",
+   "trigger": "Cal texts you to come over. Go to Jason's house to begin.",
+   "triggerType": "text",
+   "requires": [
+    "m09-island-dreams"
+   ],
+   "description": "Help Cal rearrange the furniture in Jason's house, then play a couple of console games together. A short dialogue choice comes up when he asks to move the coffee table again.",
    "unlocks": [
-    "Andy clothes errand for Lucia becomes available",
-    "Home console games, Catch a Bigger Fish, Lucia errands (RD)"
+    "Lucia's clothes pickup from Andy",
+    "JoySystem console games at the house"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -241,21 +294,24 @@
    "name": "Coming Home",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Lucia's release",
-   "region": "Hamlet Correctional, Rusty Anchor",
-   "trigger": "Lucia's release",
-   "description": "Drive Lucia from the correctional institution to the Rusty Anchor bar, where you get drinks, dance and play pool. Includes a short fistfight and several optional dialogue choices.",
+   "region": "Hamlet Correctional Institution",
+   "area": "Hamlet",
    "location": {
     "x": 0.525997,
     "y": 0.649754,
     "label": "Hamlet Correctional",
     "anchor": "additional_illegal_operations: Prison Contraband"
    },
-   "unlocks": [
-    "Lucia moves in (RD)"
+   "giver": "Lucia",
+   "trigger": "Pass time until Lucia calls from Hamlet Correctional Institution asking for a pickup, then drive there.",
+   "triggerType": "call",
+   "wait": "Pass time until Lucia calls to ask for her pickup.",
+   "requires": [
+    "m10-feng-shui"
    ],
-   "missables": [
-    "Deadline: homecoming errands (clothes, necklace, flowers, groceries, haircut) and house repairs before this mission"
+   "description": "Drive Lucia from the correctional institution to The Rusty Anchor in northern Key Lento, where you get drinks, dance and play pool. Includes a short fistfight and several optional dialogue choices.",
+   "unlocks": [
+    "Lucia living at Jason's house"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -272,18 +328,25 @@
    "chapter": 1,
    "character": "Jason",
    "region": "Fleeca Bank, Key Lento",
-   "trigger": "Lucia",
-   "description": "Visit the Fleeca bank to talk with the teller and manager, then use the BuckMe phone app to move money into savings. You choose how to answer the manager's deposit question.",
+   "area": "Key Lento",
    "location": {
     "x": 0.536406,
     "y": 0.791899,
     "label": "Fleeca Bank, Key Lento",
     "anchor": "native_region_banks: Fleeca - Key Lento"
    },
+   "trigger": "Go to the Fleeca bank in Key Lento and talk to the teller, who sends you to the manager. Lucia joins you in his office.",
+   "needs": "$100 in your checking account to move into Family Savings.",
+   "requires": [
+    "m11-coming-home"
+   ],
+   "description": "Visit the Fleeca bank to talk with the teller and manager, then use the BuckMe phone app to move money into savings. You choose how to answer the manager's question about a deposit.",
+   "rewards": [
+    "BuckMe banking app"
+   ],
    "unlocks": [
-    "BuckMe app + Family Savings (cap $5,000 in Ch.1)",
-    "RydeMe app (per OfZen: after this mission)",
-    "BuckMe app, Family Savings (RD)"
+    "Family Savings, capped at $5,000 in Chapter 1",
+    "RydeMe app"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -299,10 +362,17 @@
    "name": "Clean Up After Donnie",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Donnie (Donnie's Drop)",
-   "region": "Fishing spot near Hamlet (RD); Grassrivers (GW)",
-   "trigger": "Donnie",
-   "description": "Take a boat from the swamp southwest of Hamlet to a shack, take out three Kingfishers and retrieve a bag. Then deliver it by boat to Donnie's trailer on Key Lento.",
+   "region": "Swamp dock southwest of Hamlet",
+   "giver": "Donnie",
+   "trigger": "Follow the task Donnie's Drop to the dock in the swamp southwest of Hamlet. Talk to the fisherman, then inspect the package under the shelter.",
+   "triggerType": "marker",
+   "requires": [
+    "m11-coming-home"
+   ],
+   "description": "Take a boat from the swamp southwest of Hamlet to a shack, take out three Kingfishers and retrieve a bag. Then deliver it by boat to the green marker at Donnie's trailer on Key Lento.",
+   "rewards": [
+    "$600, paid to Jason's mailbox"
+   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
@@ -316,16 +386,24 @@
    "name": "Down to Earth",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Brian (title: Meet Brian)",
-   "region": "Brian's Marina, Bobcat Bay",
-   "trigger": "Brian",
-   "description": "Pressure-wash a boat, then fly Brian's seaplane to pick up a package from the water and deliver it to three drop points by air. A gunfight with unpaid smugglers lets you choose how aggressive to be.",
+   "region": "Brian's Boat Works & Marina, Key Lento",
+   "area": "Key Lento",
+   "giver": "Brian",
+   "trigger": "Go to Brian's marina, climb to his office upstairs and talk to him.",
+   "requires": [
+    "m12-buck-me"
+   ],
+   "description": "Pressure-wash a boat, then fly Brian's seaplane to pick up a package from the water and deliver it to three drop points by air. A gunfight with unpaid smugglers lets you choose how aggressive to be. Do not wreck the plane.",
+   "rewards": [
+    "$500 from Brian",
+    "Up to $800 more for selling the leftover bag to Donnie"
+   ],
    "unlocks": [
-    "Afterwards: Lucia's balcony meditation (first of 18, unlocks Focus)",
-    "first meditation (RD)"
+    "Lucia's balcony meditation at Jason's house, which unlocks Focus"
    ],
    "missables": [
-    "Balcony meditation only in Ch.1 per KeenGamer (XboxPlay: can be done in Ch.2 after Coffee Break) -> conflict"
+    "Accept Lucia's balcony meditation at Jason's house before “Tourist Trap”.",
+    "Guides disagree on whether Chapter 2 offers it again, so do it now to be safe."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -341,18 +419,24 @@
    "name": "Clear Skies",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Donnie (Join Donnie On A Job)",
-   "region": "Southwind-Airstrips",
-   "trigger": "Brian, then Donnie",
-   "description": "Fly a plane to follow another aircraft, land at an airfield and fight through bikers on foot. Then chase an escape plane on a motorbike and board it.",
-   "unlocks": [
-    "Building a Life; WAiNK scan (RD)"
+   "region": "Boatworks, Southwind",
+   "giver": "Donnie",
+   "trigger": "Drive to the waypoint at the boatworks in Southwind and talk to Donnie, who sends you to Brian at the nearby bar to take the flying job.",
+   "triggerType": "marker",
+   "requires": [
+    "m13-clean-up-after-donnie",
+    "m14-down-to-earth"
+   ],
+   "description": "Fly a plane to follow another aircraft, land at an airfield and fight through bikers on foot. Then chase an escape plane on a motorbike and board it. Keep Donnie alive throughout.",
+   "rewards": [
+    "$1,400 total, $600 through BuckMe and $800 in Jason's mailbox"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-clear-skies"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-clear-skies",
+    "https://finalboss.io/gta-6-chapter-1-walkthrough"
    ]
   },
   {
@@ -360,23 +444,32 @@
    "id": "m16-day-release",
    "name": "Day Release",
    "chapter": 1,
-   "character": "Jason+Lucia",
-   "giver": "Mattia, Kat (Meet Mattia & Kat)",
-   "region": "Rusty Anchor, Yacht, Vice City",
-   "trigger": "Mattia",
-   "description": "Lucia drives a speedboat and races Mattia on jet skis, then shoots champagne bottles on his yacht. The night continues with a supercar drive, a club visit and a hotel scene, with several social choices.",
+   "character": "Jason & Lucia",
+   "region": "The Rusty Anchor, Key Lento",
+   "area": "Key Lento",
    "location": {
     "x": 0.554423,
     "y": 0.756258,
     "label": "The Rusty Anchor",
     "anchor": "native_region_clubs: The Rusty Anchor"
    },
+   "giver": "Mattia",
+   "trigger": "Go to The Rusty Anchor, marked Meet Mattia & Kat on the map, and order a drink to begin.",
+   "triggerType": "marker",
+   "requires": [
+    "m13-clean-up-after-donnie",
+    "m14-down-to-earth"
+   ],
+   "description": "Meet Mattia and Kat at the bar, then Lucia drives a speedboat and races Mattia on jet skis before shooting champagne bottles on his yacht. The night continues with a supercar drive, a club visit and a hotel scene, with several social choices.",
+   "rewards": [
+    "Lucia's free sunglasses from the yacht"
+   ],
    "unlocks": [
-    "Clock Out (RD)"
+    "“Clock Out”, an optional pickup of Lucia from work"
    ],
    "missables": [
-    "Lucia's sunglasses on the yacht (during mission)",
-    "Clock Out optional (pickup Lucia, by 4 PM)"
+    "Talk to the couple at the middle deck railing before going below, for Lucia's sunglasses.",
+    "Pick Lucia up from work by 4 PM for the optional “Clock Out”."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -392,13 +485,20 @@
    "name": "Swamped",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Brian, Lorrie",
-   "region": "Kingfisher-Camp, Grassrivers",
-   "trigger": "Brian",
+   "region": "Brian's Boat Works & Marina, Key Lento",
+   "area": "Key Lento",
+   "giver": "Brian",
+   "trigger": "Meet Brian and Lori at the back of Brian's marina building. Bring your own truck and take a long gun from it before going in.",
+   "requires": [
+    "m15-clear-skies",
+    "m16-day-release"
+   ],
    "description": "Gear up at the marina, fight through a shootout at the Kingfishers' camp, then chase a boat by air and water, shooting from a helicopter and boarding a moving airboat.",
+   "rewards": [
+    "$1,000"
+   ],
    "missables": [
-    "Ring the Bell (Cal invite) only before meeting Brian at start",
-    "Donnie stops fencing Lost Drugs after this mission"
+    "Sell any drugs you carry to Donnie first, because he stops buying them after this mission."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -414,22 +514,28 @@
    "name": "Don Gone",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Donnie (Head to Donnie's Trailer)",
    "region": "Donnie's trailer, Key Lento",
-   "trigger": "Brian",
-   "description": "Pack up Donnie's belongings in his trailer, fight off attackers outside and collect items from the car trunk. You then dispose of the car, choosing between burning it and sinking it.",
+   "area": "Key Lento",
    "location": {
     "x": 0.536969,
     "y": 0.78796,
     "label": "Donnie's trailer",
     "anchor": "donnie_dropoff: Donnie's Trailer"
    },
-   "unlocks": [
-    "H&L .38 in the trunk (RD)"
+   "giver": "Brian",
+   "trigger": "Drive to Donnie's trailer on Key Lento. Arriving starts a phone call with Brian, then you break open the door.",
+   "triggerType": "auto",
+   "requires": [
+    "m17-swamped"
+   ],
+   "description": "Pack up Donnie's belongings in his trailer, fight off attackers outside and stow the bag in the car. You then dispose of the car, choosing between burning it and sinking it.",
+   "rewards": [
+    "$200",
+    "Donnie's H&L .38 revolver, from the car trunk"
    ],
    "missables": [
-    "Donnie's H&L .38 revolver (check car trunk)",
-    "Donnie's sunglasses (trailer)"
+    "Take Donnie's H&L .38 revolver from the car trunk before you destroy the car.",
+    "Grab Donnie's aviator sunglasses in the trailer bathroom."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -445,15 +551,18 @@
    "name": "Recalibration",
    "chapter": 1,
    "character": "Jason",
-   "giver": "Cal (Talk to Lucia / Cal)",
-   "region": "Liquor store, Cal's, fishing spot",
-   "trigger": "Lucia",
-   "description": "Drive to a liquor store and then Cal's house, go fishing from his boat and grill the catch, then drive Lucia home. You can choose whether to keep or release the fish.",
-   "unlocks": [
-    "Point of no return (RD)"
+   "region": "Jason's house, Key Lento",
+   "area": "Key Lento",
+   "giver": "Lucia",
+   "trigger": "Lucia calls about Cal right after “Don Gone”. Go to Jason's house, where you plan a fishing trip with her.",
+   "triggerType": "call",
+   "requires": [
+    "m18-don-gone"
    ],
+   "description": "Drive to a liquor store and then Cal's house, go fishing from his boat and grill the catch, then drive Lucia home. You can choose whether to keep or release the fish.",
    "missables": [
-    "Recommended: manual save before this (leads into Tourist Trap)"
+    "Make a manual save in its own slot first, because “Tourist Trap” cannot be undone.",
+    "Finish what you want in Chapter 1 first, because “Tourist Trap” locks free roam."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -467,23 +576,40 @@
    "id": "m20-tourist-trap",
    "name": "Tourist Trap",
    "chapter": 1,
-   "character": "Jason",
-   "giver": "Mattia/Kat call; starts when Jason picks Lucia up from work",
+   "character": "Jason & Lucia",
    "region": "Grassrivers Visitor Center",
-   "trigger": "Mattia",
-   "description": "Sneak into the Grassrivers Visitor Center in disguise to take a bag from a locker. Then fight out of a police shootout, destroy pursuing cars and escape by boat, switching to Lucia partway.",
+   "area": "Grassrivers",
    "location": {
     "x": 0.535685,
     "y": 0.733865,
     "label": "Grassrivers Visitor Center",
     "anchor": "native_waink_sculptures: Grassrivers Visitor Center Statue"
    },
-   "unlocks": [
-    "Loss of Jason's house (RD)"
+   "giver": "Mattia",
+   "trigger": "After Mattia and Kat call about the job, pick Lucia up from work on the south side of Key Lento to begin.",
+   "requires": [
+    "m19-recalibration"
    ],
+   "description": "Sneak into the Grassrivers Visitor Center in disguise to take a bag from a locker. Then fight out of a police shootout, destroy pursuing cars and escape by boat, switching to Lucia partway. Free roam stays locked until Chapter 2.",
    "missables": [
-    "POINT OF NO RETURN Ch.1: lose Key Lento house, carried/stash cash, BuckMe checking, cars; keep Family Savings, unique weapons, relationship",
-    "Shirley's Rum + Steal the Scooter missable"
+    "Move up to $5,000 into Family Savings first, because checking and carried cash are lost.",
+    "Empty the stash in Jason's bedroom into your bank before you start.",
+    "Spend leftover cash on guns, which wait in a locker in Chapter 2.",
+    "Skip vehicle mods, because Jason's cars are lost.",
+    "Read the books and magazines at Jason's house, such as Off the Hook and Body Copy."
+   ],
+   "loses": [
+    "Jason's Key Lento house",
+    "Jason's cars and their upgrades",
+    "Cash you carry",
+    "Cash in the house stash",
+    "BuckMe checking balance",
+    "Ultimate Edition Dinka Enduro and Crest Kayak"
+   ],
+   "keeps": [
+    "BuckMe Family Savings",
+    "Unique weapons such as the H&L .38",
+    "Your relationship level with Lucia"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -500,15 +626,26 @@
    "chapter": 1,
    "character": "Lucia",
    "region": "Jason's house, Key Lento",
-   "trigger": "directly after Tourist Trap",
-   "triggerType": "auto",
-   "description": "As Lucia, fight off intruders and escape a burning stilt house, then evade a police search. You choose between calling for a ride or sneaking out alone by car or boat.",
+   "area": "Key Lento",
    "location": {
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
     "anchor": "native_meditations: Meditation (Jason's House)"
    },
+   "trigger": "Starts on its own right after “Tourist Trap”. Lucia heads into Jason's stilt house from the yard.",
+   "triggerType": "auto",
+   "requires": [
+    "m20-tourist-trap"
+   ],
+   "description": "As Lucia, fight off two intruders and escape a burning stilt house, then evade a police search. You choose between calling Andy for a ride or sneaking out alone by car or boat.",
+   "rewards": [
+    "Lucia's jacket, only on Andy's route"
+   ],
+   "missables": [
+    "Grab the photo next to the front door on your way out.",
+    "Call Andy and sneak to her car unseen to get the jacket."
+   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -521,12 +658,17 @@
    "id": "m22-discharge-time",
    "name": "Discharge Time",
    "chapter": 1,
-   "character": "B (WG) / L (RD)",
+   "character": "Jason & Lucia",
    "region": "Vice City Hospital",
-   "trigger": "Free roam returns at start of Ch.2 (KeenGamer)",
-   "description": "Escape Vice City Hospital through shootouts and a hand-to-hand fight, then survive an ambulance chase. Optionally shoot out the tires of pursuing police cars.",
-   "unlocks": [
-    "Kap. 2 (RD)"
+   "area": "Vice City",
+   "trigger": "Starts on its own right after “Home Sweet Home” in the hospital lobby. You play Lucia first, then mostly Jason.",
+   "triggerType": "auto",
+   "requires": [
+    "m21-home-sweet-home"
+   ],
+   "description": "Escape Vice City Hospital through shootouts and a hand-to-hand fight, then survive an ambulance chase. Optionally disable the pursuing police cars by shooting out their tires.",
+   "missables": [
+    "Disable the chasing police cars without casualties to build a hardened Criminal Profile."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -541,17 +683,22 @@
    "name": "What's in the Bag?",
    "chapter": 2,
    "character": "Lucia",
-   "region": "Starlet Motel, Port Gellhorn",
-   "trigger": "Region: Port Gellhorn / Starlet Motel (SpawningPoint)",
-   "description": "As Lucia at the Starlet Motel, talk to the manager, check on Jason and search a duffel bag. Then go out to buy food and clothes.",
+   "region": "Starlet Motel",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.428554,
     "y": 0.398645,
     "label": "Starlet Motel",
     "anchor": "easter_eggs_misc: Vercetti Gnome"
    },
+   "trigger": "Starts by itself right after “Discharge Time”. Talk to the manager, Linda, at the front desk of the Starlet Motel.",
+   "triggerType": "auto",
+   "requires": [
+    "m22-discharge-time"
+   ],
+   "description": "As Lucia at the Starlet Motel, talk to the manager, check on Jason and inspect the statuette and hard drive from the duffel bag. The mission ends with Lucia in free roam.",
    "unlocks": [
-    "Lucia open world (RD)"
+    "Free roam as Lucia"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -567,9 +714,17 @@
    "name": "Ambulance Chaser",
    "chapter": 2,
    "character": "Lucia",
-   "region": "Barn near Starlet",
-   "trigger": "Story",
-   "description": "Chase a stolen ambulance on a quad bike, shooting its tires if needed. Once it crashes you destroy it before police arrive, choosing how to do it.",
+   "region": "Barn east of the Starlet Motel",
+   "area": "Port Gellhorn",
+   "trigger": "Leave the motel as Lucia and follow the waypoint to the barn just east of it. Enter through the big door or the back stairs.",
+   "triggerType": "marker",
+   "requires": [
+    "m23-what-s-in-the-bag"
+   ],
+   "description": "After a group of addicts drives off in the ambulance, chase it on the quad bike they leave behind. When it crashes, destroy it before the police find it, by lighting it with gas or shooting an oxygen tank.",
+   "missables": [
+    "Finish before “Slam Dunk”, or the police find the ambulance and the task vanishes."
+   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -583,17 +738,23 @@
    "name": "Just Moved In",
    "chapter": 2,
    "character": "Lucia",
-   "region": "Gas station/Alpha Store near the motel",
-   "trigger": "Story",
-   "description": "Walk to the nearby convenience store, collect a list of eight supplies and bring them back to the motel room. Any brand of soda or protein bar counts.",
+   "region": "Alpha Convenience Store",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.430937,
     "y": 0.395981,
     "label": "Alpha Convenience Store, Port Gellhorn",
     "anchor": "native_region_convenience_stores: Alpha Convenience Store - Gellhorn"
    },
-   "unlocks": [
-    "Relationship boost (RD)"
+   "trigger": "Walk across the road from the Starlet Motel to the Alpha Convenience Store and enter the marker. Lucia buys supplies for Jason.",
+   "triggerType": "marker",
+   "needs": "About $55 in cash for the eight items.",
+   "requires": [
+    "m23-what-s-in-the-bag"
+   ],
+   "description": "Buy eight supplies at the store across from the motel: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag. Then bring them back to the room.",
+   "rewards": [
+    "Relationship boost between Jason and Lucia"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -608,12 +769,23 @@
    "name": "Girls' Trip",
    "chapter": 2,
    "character": "Lucia",
-   "region": "Port Gellhorn, Delights, Dunks Trailer",
-   "trigger": "Motel reception",
+   "region": "Starlet Motel",
+   "area": "Port Gellhorn",
+   "giver": "Vicki",
+   "trigger": "Go to Vicki's room, number 10, at the Starlet Motel and enter the marker. She sends Lucia into town to find Dunk.",
    "triggerType": "marker",
-   "description": "Travel around Port Gellhorn with Vicki to find a pill dealer, with driving and conversation. A confrontation at a car wash offers a choice of tone, then you chase the dealer down in a vehicle.",
+   "requires": [
+    "m25-just-moved-in"
+   ],
+   "description": "Search Port Gellhorn for Dunk with Vicki, with driving and conversation. At a car wash you choose whether to defuse the Kolts or provoke a fight, then you chase the dealer down in a vehicle.",
+   "rewards": [
+    "$50 paid back by Vicki through BuckMe"
+   ],
+   "unlocks": [
+    "Painkiller Supplier task, after Dunk calls"
+   ],
    "missables": [
-    "Vicki's special dance at Delight's: visit promptly after this mission (XboxPlay)"
+    "Visit Delights soon after this mission to see Vicki's special dance."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -629,19 +801,35 @@
    "name": "Moses",
    "chapter": 2,
    "character": "Lucia",
-   "giver": "Moses",
    "region": "Watkins Auto Parts",
-   "trigger": "Moses",
-   "description": "Drive a low-key car to an auto parts yard, scan three vehicles and use a slim jim to quietly break into one. You then choose which car to register as your own and pick its paint.",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.383657,
     "y": 0.40802,
     "label": "Moses' garage",
     "anchor": "moses_dropoff: Moses"
    },
+   "giver": "Moses",
+   "trigger": "Steal a low-key car, drive it to Watkins Auto Parts and enter the marker at the yard.",
+   "triggerType": "marker",
+   "needs": "A low-key car with no tracker. Moses rejects tracked cars, but you can take the Montagne XL from the yard instead.",
+   "requires": [
+    "m26-girls-trip"
+   ],
+   "description": "Drive a low-key car to an auto parts yard, scan three vehicles with the WAiNK app and use a slim jim to quietly break into the Montagne XL. Then pick which car to register as Lucia's own.",
+   "rewards": [
+    "One free respray",
+    "One free registration with new plates in Lucia's name",
+    "Slim jim",
+    "Scooter Bros app",
+    "WAiNK upgrade showing sell value and registration cost"
+   ],
    "unlocks": [
-    "Scooter Bros app + Vice City Real Estate app (after Moses quest, per OfZen)",
-    "Slim Jim, Scooter Bros, vehicle registration; WAiNK scan (RD)"
+    "Moses as a fence for untracked cars he wants",
+    "Vehicle registration for a fee"
+   ],
+   "missables": [
+    "Register the car you plan to keep: the free respray and registration work once."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -656,12 +844,22 @@
    "name": "Daily Driver",
    "chapter": 2,
    "character": "Lucia",
-   "giver": "Moses (Steal the Crawler for Moses)",
-   "region": "Old Traders Union area",
-   "trigger": "Moses",
-   "description": "Sneak into a guarded yard to steal a specific crawler-type vehicle and drive it to Moses' garage. You can unlock the car with a slim jim or smash the window.",
+   "region": "Old Traders Union building",
+   "area": "Port Gellhorn",
+   "giver": "Moses",
+   "trigger": "Wait for Moses to text you a photo of the car, then follow the waypoint to the search area near the old Traders Union building.",
+   "triggerType": "text",
+   "requires": [
+    "m27-moses"
+   ],
+   "description": "Sneak into a guarded yard on foot and steal a white Canis '82 Crawler. Open the locked, alarmed car with the slim jim or smash a window, then drive it to Moses' garage. Damage lowers his payment.",
+   "rewards": [
+    "Free garage in Port Gellhorn",
+    "Payment from Moses, lower if the Crawler is damaged"
+   ],
    "unlocks": [
-    "Port Gellhorn garage, Vice City Real Estate (RD)"
+    "Vice City Real Estate app, for buying more garages",
+    "More car-theft jobs from Moses"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -676,12 +874,21 @@
    "name": "Slam Dunk",
    "chapter": 2,
    "character": "Lucia",
+   "region": "Dunk's trailer",
+   "area": "Port Gellhorn",
    "giver": "Dunk",
-   "region": "Docks, Kolts compound",
-   "trigger": "Dunk",
-   "description": "Drive a doctor to a meeting point while shaking off a gang chasing you from their docks compound. Then fight through gunmen to find Dunk and drive him back to his trailer.",
+   "trigger": "Do other jobs until Dunk calls you back about the pills. Then go to his trailer in Port Gellhorn.",
+   "triggerType": "call",
+   "wait": "Do other Chapter 2 jobs until Dunk calls you back.",
+   "requires": [
+    "m26-girls-trip"
+   ],
+   "description": "Drive to the Kolts' docks compound, escape once they open fire and shake your pursuers. Then pick up Dr. Bill and drive him to Wild Hog Point by the airstrip southwest of Port Gellhorn.",
+   "rewards": [
+    "$1,700 from Dunk, paid some time after the mission"
+   ],
    "unlocks": [
-    "Dunk as fence (RD)"
+    "Dunk as a fence at his trailer for narcotics, jewelry and marked bills"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -694,18 +901,28 @@
    "id": "m30-breakfast-run",
    "name": "Breakfast Run",
    "chapter": 2,
-   "character": "both",
-   "region": "Hank's Waffles, liquor store",
-   "trigger": "Story",
-   "description": "Switch between Jason and Lucia on a timed robbery spree, threatening store staff for cash and returning to the car before time runs out. Then escape the police by driving off-road to break their line of sight.",
+   "character": "Jason & Lucia",
+   "region": "Starlet Motel",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.394122,
     "y": 0.35782,
     "label": "Hank's Waffles",
     "anchor": "native_region_fast_food: Hank's Waffles"
    },
+   "trigger": "Wait for Jason's call, then go to your room at the Starlet Motel. After the scene, drive to Hank's Waffles.",
+   "triggerType": "call",
+   "wait": "Let about half a day of in-game time pass until Jason calls.",
+   "requires": [
+    "m29-slam-dunk"
+   ],
+   "description": "Switch between Jason and Lucia on a timed robbery spree, threatening store staff for cash and returning to the car before the timer ends. Then escape the police by driving off-road to break their line of sight.",
+   "rewards": [
+    "Cash from the store counters",
+    "Trust trophy"
+   ],
    "unlocks": [
-    "Trust trophy, private vehicles (RD)"
+    "Free roam as Jason"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -720,18 +937,29 @@
    "name": "Coffee Break",
    "chapter": 2,
    "character": "Jason",
-   "region": "Kelly County / Starlet kitchen",
-   "trigger": "Story",
-   "description": "Grab coffee at the motel kitchen, walk to the car and ride along while Jason makes a call. You pick which of four jobs to head toward first; the others stay open.",
+   "region": "Starlet Motel kitchen",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.428554,
     "y": 0.398645,
     "label": "Starlet Motel",
     "anchor": "easter_eggs_misc: Vercetti Gnome"
    },
+   "trigger": "Starts at the Starlet Motel right after “Breakfast Run”. Walk with Lucia to the motel kitchen and buy her a coffee from the machine.",
+   "triggerType": "auto",
+   "requires": [
+    "m30-breakfast-run"
+   ],
+   "description": "Grab coffee with Lucia in the motel kitchen, walk to the car and ride along while Jason makes a call. You pick which of four jobs to head toward first; the other three stay open.",
+   "rewards": [
+    "$2,000 BuckMe interest, only if you already met the first $5,000 Family Savings goal"
+   ],
    "unlocks": [
-    "Bret's quest start (FinalBoss: after Coffee Break as Jason)",
-    "Free switching, Wyman, Thrillbilly Mud Club (RD)"
+    "Switching between Jason and Lucia",
+    "BuckMe Silver Checking account with a $100,000 limit",
+    "RydeMe rides at 20% off",
+    "Four jobs: Impound, Bowling Alley, Pawn Shop and Thrillbilly Mud Club",
+    "Prepare for Vice City, which asks you to save $15,000"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -745,18 +973,24 @@
    "id": "m32-afternoon-delight",
    "name": "Afternoon Delight",
    "chapter": 2,
-   "character": "Jason+Lucia",
+   "character": "Jason & Lucia",
    "region": "Delights Cabaret",
-   "trigger": "Vicki",
-   "description": "Infiltrate a strip club, with Jason going backstage and Lucia heading to the office to rob the owner. A help-or-don't-help choice comes up in the dressing room, then you crack the office safe.",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.386982,
     "y": 0.395635,
     "label": "Delights Cabaret",
     "anchor": "native_region_clubs: Delights Cabaret"
    },
-   "unlocks": [
-    "$10,000 (RD)"
+   "giver": "Vicki",
+   "trigger": "Wait for Vicki to call about the job after “Coffee Break”, then go to Delights, the strip club in Port Gellhorn.",
+   "triggerType": "call",
+   "requires": [
+    "m31-coffee-break"
+   ],
+   "description": "Lucia enters the strip club as a ladies' night guest while Jason climbs in through the back. A help-or-don't-help choice in the dressing room changes the route, and you finish by opening the office safe.",
+   "rewards": [
+    "$10,000 through BuckMe, paid the day after the mission"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -770,36 +1004,36 @@
    "id": "m33-checking-out",
    "name": "Checking Out",
    "chapter": 2,
-   "character": "Jason+Lucia",
+   "character": "Jason & Lucia",
    "region": "Starlet Motel",
-   "trigger": "Trigger per XboxPlay: bathroom door in motel room",
-   "requires": [
-    "m23-what-s-in-the-bag",
-    "m24-ambulance-chaser",
-    "m25-just-moved-in",
-    "m26-girls-trip",
-    "m27-moses",
-    "m28-daily-driver",
-    "m29-slam-dunk",
-    "m30-breakfast-run",
-    "m31-coffee-break",
-    "m32-afternoon-delight"
-   ],
-   "needs": "All Chapter 2 story jobs done and $15,000 saved; your partner calls, then use the motel bathroom door. Point of no return: the Starlet Motel is lost.",
-   "triggerType": "marker",
-   "description": "Fight through gunmen at the motel and hold the office with gunfire, switching between Jason and Lucia. Then steal a dirt bike, catch Jason's car and shoot at pursuers from the passenger seat.",
+   "area": "Port Gellhorn",
    "location": {
     "x": 0.428554,
     "y": 0.398645,
     "label": "Starlet Motel",
     "anchor": "easter_eggs_misc: Vercetti Gnome"
    },
-   "unlocks": [
-    "Moves story to Vice City",
-    "Ch. 3 (RD)"
+   "trigger": "Once the needs below are met, your partner calls about the article Cal sent. Then interact with the bathroom door in your motel room.",
+   "triggerType": "call",
+   "needs": "“Afternoon Delight” done and $15,000 saved. Collect and finish everything you want in Chapter 2 first, because the motel closes for good.",
+   "requires": [
+    "m24-ambulance-chaser",
+    "m28-daily-driver",
+    "m32-afternoon-delight"
    ],
+   "description": "Fight through gunmen at the motel and hold the office with gunfire, switching between Jason and Lucia. Then steal a dirt bike, catch Jason's car and shoot at pursuers from the passenger seat.",
    "missables": [
-    "POINT OF NO RETURN Ch.2 (motel closed)"
+    "Collect the Vicki and Victor Maravilla cards in the motel before you leave.",
+    "Watch Vicki's special dance at Delights before you leave, if you have not yet.",
+    "Save in a separate slot before you open the bathroom door."
+   ],
+   "loses": [
+    "Access to the Starlet Motel room",
+    "Vicki's special dance, if not seen yet",
+    "Time-limited Chapter 2 side jobs still open"
+   ],
+   "keeps": [
+    "Books, magazines and collectible cards, moved to new map areas"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -817,19 +1051,27 @@
    "name": "Welcome to Vice City",
    "chapter": 3,
    "character": "Jason",
-   "giver": "Dre'Quan (KeenGamer)",
-   "region": "Jack of Hearts, Bayside Apartment 201",
-   "trigger": "automatic",
-   "triggerType": "auto",
-   "description": "Drive to the Jack of Hearts, meet Dre'Quan at the back entrance and choose whether to throw money at the dancers or skip ahead. Then drive to the Bayside apartment to finish.",
+   "region": "Jack of Hearts nightclub",
+   "area": "Vice City",
    "location": {
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
     "anchor": "native_region_clubs: Jack of Hearts"
    },
+   "giver": "Dre'Quan",
+   "trigger": "Starts by itself when “Checking Out” ends. You drive to the Jack of Hearts at night with Lucia, and you cannot switch characters.",
+   "triggerType": "auto",
+   "requires": [
+    "m33-checking-out"
+   ],
+   "description": "Drive to the Jack of Hearts, meet Dre'Quan at the back entrance and choose whether to take his play money to throw at the dancers or decline it. Either way, you finish at your new Bayside apartment.",
+   "rewards": [
+    "Key to Bayside Apartments 201"
+   ],
    "unlocks": [
-    "Bayside apartment (RD)"
+    "Bayside Apartments 201 as your home",
+    "Pay 'n' Spray garages that buy and register cars with Standard Trackers"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -843,12 +1085,23 @@
    "name": "Dealer's Choice",
    "chapter": 3,
    "character": "Jason",
-   "giver": "Dre'Quan (Go See Dre'Quan)",
-   "region": "La Perle, Crosstown, Southside",
-   "trigger": "Dre'Quan",
-   "description": "Pick up a drug shipment with Dre'Quan, make the deal with the buyers and drive back to Southside. You choose between pure and cut product before delivery.",
+   "region": "Jack of Hearts nightclub",
+   "area": "Vice City",
+   "giver": "Dre'Quan",
+   "trigger": "Follow the Go See Dre'Quan marker to the Jack of Hearts. Go upstairs to the recording studio, then through reception to the control room.",
+   "triggerType": "marker",
+   "wait": "Wait for Dre'Quan's session to end, or ask to see Boobie right away to skip it.",
+   "requires": [
+    "m34-welcome-to-vice-city"
+   ],
+   "description": "Pick up a drug shipment with Dre'Quan, make the deal with the buyers and drive back to Southside. You choose between pure and cut product before delivery. Refusing the half-price offer on cut product starts a shootout.",
+   "rewards": [
+    "Backpack of cash from the buyers, if you deliver the pure product"
+   ],
    "unlocks": [
-    "Yago race text (RD)"
+    "Yago's Elegy street-racing questline",
+    "Encrypted Hard Drive story task",
+    "Visit the Antique Store story task"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -862,17 +1115,27 @@
    "id": "m36-meet-the-heders",
    "name": "Meet the Heders",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Brian, Lorrie",
-   "region": "Effluvia rooftop restaurant",
-   "trigger": "Brian/Lori",
+   "character": "Jason & Lucia",
+   "region": "Bayside Apartments 201",
+   "area": "Bayside",
+   "giver": "Brian Heder",
+   "trigger": "After Cal visits about the hard drive, Brian calls about dinner. Then go to the bag of clothes in your apartment bedroom.",
+   "triggerType": "call",
+   "requires": [
+    "m35-dealer-s-choice"
+   ],
    "description": "Jason joins a rooftop dinner with Brian and Lori, ordering a meal and deciding whether to accept a cigar. Lucia then takes over for a dockyard car theft involving a cut-open container and a motorcycle chase.",
-   "location": {
-    "x": 0.705521,
-    "y": 0.487189,
-    "label": "Effluvia",
-    "anchor": "native_region_bars: Effluvia"
-   },
+   "rewards": [
+    "Cut-off tool for both characters",
+    "Small relationship bonus with Lucia, for ordering Surf and Turf"
+   ],
+   "unlocks": [
+    "Cutting open orange cargo containers around the map"
+   ],
+   "missables": [
+    "Order Surf and Turf at dinner for a small relationship bonus with Lucia.",
+    "Do not tell Lucia to hurry too many times, because it hurts her relationship with Jason."
+   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -885,15 +1148,19 @@
    "id": "m37-dubious-provenance",
    "name": "Dubious Provenance",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "region": "Antiques store, Capri",
-   "trigger": "Story",
-   "description": "Deliver a statue to an antique store and break in, then chase a suspect by jet ski and on foot with some combat. The mission contains several choices.",
-   "unlocks": [
-    "Watch, storage unit (RD)"
+   "character": "Jason & Lucia",
+   "region": "Andrews Antiques, Capri",
+   "area": "Capri",
+   "trigger": "Take the statue bag from the closet in your Bayside apartment, then follow the Visit the Antique Store task to Andrews Antiques in Capri.",
+   "triggerType": "marker",
+   "requires": [
+    "m35-dealer-s-choice"
    ],
-   "missables": [
-    "Presenting statue to Halifax makes Caught Slipping unavailable (XboxPlay); later sections must be done before chapter ends"
+   "description": "Jason takes a statue to an antique store, Lucia breaks in, and then you chase a suspect by jet ski and on foot with some combat. The mission contains several choices.",
+   "rewards": [
+    "About $2,500 in jewelry and cash from a storage container",
+    "Vapid Hustler '32, to keep or sell",
+    "Crowex Octane “Bobby Ambrose” watch, if you give the statue away in part 1"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -909,12 +1176,19 @@
    "name": "Mami Knows Best",
    "chapter": 3,
    "character": "Lucia",
+   "region": "Los Bollos, Peacock Bay",
    "giver": "Mia",
-   "region": "Mia's house near M7 (GW)",
-   "trigger": "Mia",
-   "description": "As Lucia, drive Mia's car to a run-down house, tidy the yard and pool and shoot an alligator. Then use an excavator to smash a neighbouring property before driving Mia to her office.",
+   "trigger": "Switch to Lucia and meet Mia for coffee at Los Bollos in Peacock Bay.",
+   "triggerType": "marker",
+   "requires": [
+    "m35-dealer-s-choice"
+   ],
+   "description": "As Lucia, drive Mia's car to a run-down house in Hamlet, tidy the yard and pool and shoot an alligator. Then use an excavator to smash a neighboring property before driving Mia to her office.",
    "unlocks": [
-    "Andy/Cellerica questline (Lucia) per FinalBoss"
+    "Send Money to Lorena goal: $5,000 through the BuckMe app"
+   ],
+   "missables": [
+    "Shoot the alligator at the pool quickly, aiming for the red spots, or the mission fails."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -929,12 +1203,21 @@
    "name": "South Leonida Real Estate",
    "chapter": 3,
    "character": "Lucia",
+   "region": "Mia's office",
+   "area": "Hamlet",
    "giver": "Mia",
-   "region": "Hamlet (RD) / M7 area (GW)",
-   "trigger": "Mia",
-   "description": "As Lucia, tail a target through Hamlet, keeping out of sight and avoiding a van. Then clear out a house (front and back) before returning to Mia, ending with a gunfight at the last property.",
-   "unlocks": [
-    "$2,000 later (RD)"
+   "trigger": "Wait for Mia's text after “Mami Knows Best”, then inspect the note on the door of her office. A tail starts right away.",
+   "triggerType": "text",
+   "wait": "Mia's text can take several in-game days, so do other jobs or sleep.",
+   "requires": [
+    "m38-mami-knows-best"
+   ],
+   "description": "As Lucia, tail a target through Hamlet, keeping the arrow white and avoiding a van. Then clear out a house, using the south-side door, before returning to Mia and ending with a gunfight at the last property.",
+   "rewards": [
+    "$2,000 from Mia, paid some in-game days after the mission"
+   ],
+   "missables": [
+    "Finish this job before you start “The Cartel Heist”."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -950,9 +1233,15 @@
    "name": "Tyrone",
    "chapter": 3,
    "character": "Jason",
-   "region": "La Perle",
-   "trigger": "Tyrone",
-   "description": "As Jason, travel to Tyrone's apartment complex in La Perle to meet him and get pointed toward a lead on a man named Charles. A short setup mission leading into Here, Kitty Kitty.",
+   "region": "Tyrone's apartment, La Perle",
+   "area": "La Perle",
+   "giver": "Tyrone",
+   "trigger": "Switch to Jason and go to Tyrone's apartment complex in La Perle.",
+   "triggerType": "marker",
+   "requires": [
+    "m35-dealer-s-choice"
+   ],
+   "description": "As Jason, travel to Tyrone's apartment complex in La Perle to meet him and get pointed toward a lead on a man named Charles. A short setup mission that leads straight into “Here, Kitty Kitty”.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
@@ -966,13 +1255,21 @@
    "name": "Here, Kitty Kitty",
    "chapter": 3,
    "character": "Jason",
+   "region": "Tyrone's apartment, La Perle",
+   "area": "La Perle",
    "giver": "Tyrone",
-   "region": "Charles' apartment, La Perle",
-   "trigger": "Tyrone",
-   "description": "Track down Charles, either by paying at a door in Rockridge or by breaking into the apartment and checking a receipt. Then chase him through a parking garage, using melee on people in your way.",
+   "trigger": "Carry on from “Tyrone”: go to his apartment in La Perle as Jason, knock and wait to be let in.",
+   "triggerType": "marker",
+   "requires": [
+    "m40-tyrone"
+   ],
+   "description": "Track down Charles by paying the man at his door $20, or by breaking in and inspecting the bedroom receipt. Both lead to the same camp. Then chase him through a parking garage, using melee on anyone in your way.",
+   "rewards": [
+    "Kitty Litter bag"
+   ],
    "unlocks": [
-    "Tyrone Synthetic Lab markers (FinalBoss)",
-    "Tyrone as fence, Kitty Litter Labs (RD)"
+    "Tyrone as a fence: high rate for narcotics, medium for jewelry and marked bills",
+    "Kitty Litter Labs jobs"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -987,12 +1284,24 @@
    "name": "Car Service",
    "chapter": 3,
    "character": "Lucia",
+   "region": "Chop shop, Salton",
    "giver": "Raul",
-   "region": "Salton chop shop, Balsero",
-   "trigger": "Raul",
-   "description": "As Lucia, sneak into a gang's chop shop using the roofing to stay above the guards and steal a luxury car. Then drive it to a dealership in Balsero; you can choose whether to fight the guards.",
+   "trigger": "About a day after “Meet the Heders”, Raul texts Lucia from a withheld number. Follow the waypoint to the gang's chop shop in Salton.",
+   "triggerType": "text",
+   "wait": "Wait about one in-game day after “Meet the Heders” for Raul's text.",
+   "requires": [
+    "m36-meet-the-heders"
+   ],
+   "description": "As Lucia, sneak into a gang's chop shop using the roofing to stay above the guards and steal the Benefactor Schafter V12. Then drive it to Leonida Auto World in Balsero. Fighting the guards is optional.",
+   "rewards": [
+    "$3,000 when the closing scene ends",
+    "Silenced Klose K17 pistol and flash grenades"
+   ],
    "unlocks": [
-    "$3,000; Randy as fence (RD)"
+    "Randy at Leonida Auto World, who registers cars with Standard Trackers"
+   ],
+   "missables": [
+    "Open the trunk of a car near the chop shop for a silenced Klose K17 and flash grenades."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1006,17 +1315,21 @@
    "id": "m43-top-billing",
    "name": "Top Billing",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Dre'Quan (KeenGamer)",
-   "region": "Jack of Hearts, Peewees, VCIA house",
-   "trigger": "Dimez-Set",
-   "description": "Switch between Lucia and Jason to watch a rap group perform, tail a target by car, order at Peewees and head to a house party. At the party you knock out a guy in melee while the other character cuts the power.",
+   "character": "Jason & Lucia",
+   "region": "Jack of Hearts nightclub",
+   "area": "Vice City",
    "location": {
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
     "anchor": "native_region_clubs: Jack of Hearts"
    },
+   "giver": "Dre'Quan",
+   "trigger": "Dre'Quan invites you to watch the Real Dimez perform. Go to the Jack of Hearts nightclub and enter the marker.",
+   "requires": [
+    "m42-car-service"
+   ],
+   "description": "Switch between Lucia and Jason to watch a rap group perform, tail a target by car, order at Peewees and head to a house party. There you knock out a guy in melee while the other character cuts the power.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
@@ -1030,16 +1343,21 @@
    "name": "Boobie Time",
    "chapter": 3,
    "character": "Jason",
+   "region": "Jack of Hearts nightclub",
+   "area": "Vice City",
    "giver": "Boobie",
-   "region": "North Vice Ave, Rockridge, Little Cuba (GW)",
-   "trigger": "Boobie",
+   "trigger": "After the first part of “Dubious Provenance”, go to the Jack of Hearts nightclub as Jason and talk to Boobie.",
+   "triggerType": "marker",
+   "requires": [
+    "m37-dubious-provenance"
+   ],
    "description": "Drive Boobie to three stops, then chase the thieves who took a cash bag by jet ski, shooting at them and collecting the bag from the water. End with a drive to a smoke shop.",
    "unlocks": [
-    "Yasmani's jewelry jobs follow (FinalBoss)",
-    "Yasmani as fence (RD)"
+    "Yasmani as a fence at the Vape & Smoke Shop",
+    "Yasmani's jewelry jobs"
    ],
    "missables": [
-    "Boobie's apartment laptop: free garage + pink Growler, before Cartel Heist (XboxPlay)"
+    "Use the laptop in Boobie's apartment for a free garage and pink Growler before the heist."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1054,13 +1372,18 @@
    "id": "m45-first-impressions",
    "name": "First Impressions",
    "chapter": 3,
-   "character": "Jason+Lucia",
+   "character": "Jason & Lucia",
+   "region": "Garage, Waxman Island",
    "giver": "Raul",
-   "region": "Waxman/Rialto Islands, Redwood Suites",
-   "trigger": "Raul",
+   "trigger": "Follow the waypoint to the garage on Waxman Island with both characters. The door code is 2404.",
+   "triggerType": "marker",
+   "needs": "Bring both Jason and Lucia to the garage.",
+   "requires": [
+    "m42-car-service"
+   ],
    "description": "Pick up a car from a garage on Waxman Island and fight off a police pursuit by driving and shooting. Then burn the getaway car, take a van and drive Raul to a drop-off in Bayside.",
-   "unlocks": [
-    "$3,000 (RD)"
+   "rewards": [
+    "$3,000"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1074,15 +1397,20 @@
    "id": "m46-caught-slipping",
    "name": "Caught Slipping",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "region": "Bayside apartment, Big House Storage",
-   "trigger": "Break-in",
+   "character": "Jason & Lucia",
+   "region": "Bayside apartment",
+   "area": "Bayside",
+   "trigger": "Follow the waypoint to your Bayside apartment. A scene at the door after the break-in starts the chase.",
+   "triggerType": "marker",
+   "requires": [
+    "m45-first-impressions"
+   ],
    "description": "Chase thieves who ran off with a bag: Lucia pursues on foot and intimidates one in a parked car, while Jason catches another in a pawn shop and fights a masked man. Finish with a pickup drive to a storage facility.",
    "unlocks": [
-    "Bag in locker A726 (RD)"
+    "Storage unit A726 at Big House Storage"
    ],
    "missables": [
-    "Unavailable if statue presented to Halifax in Dubious Provenance (XboxPlay)"
+    "Do not give Halifax the statue in “Dubious Provenance”, or this mission is locked out."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1097,14 +1425,21 @@
    "id": "m47-crosstown-traffic",
    "name": "Crosstown Traffic",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Raul (Lucia) / Karim (Jason)",
-   "region": "Stockyard/La Perle, Vice River (GW)",
-   "trigger": "Raul (L) / Karim (J)",
-   "needs": "Starts at the Courtyard Bar as Lucia or at the La Perle boatyard as Jason.",
+   "character": "Jason & Lucia",
+   "region": "Courtyard Bar or La Perle boatyard",
+   "area": "Stockyard",
+   "giver": "Raul",
+   "trigger": "Raul calls to set up the job. Start as Lucia at the Courtyard Bar in Stockyard, or as Jason at the La Perle boatyard to meet Karim.",
+   "triggerType": "call",
+   "requires": [
+    "m45-first-impressions"
+   ],
    "description": "Chase a convoy of boats along the Vice River, board a train to pressure someone into making a call and seize a shipment. Then escape by boat through gunfights. You choose whether to start as Jason or Lucia.",
+   "rewards": [
+    "$3,000"
+   ],
    "unlocks": [
-    "$3,000 (RD)"
+    "Guardia Brothers locations, texted by Karim"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1119,13 +1454,23 @@
    "id": "m48-credit-check",
    "name": "Credit Check",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Raul (Meet Raul's Crew)",
-   "region": "Stockyard, Fleeca banks",
-   "trigger": "Raul",
+   "character": "Jason & Lucia",
+   "region": "Raul's base, Stockyard",
+   "area": "Stockyard",
+   "giver": "Raul",
+   "trigger": "Go to the “Meet Raul's Crew” marker at Raul's base in Stockyard, near Vice Vinyl, and buzz the gate intercom.",
+   "triggerType": "marker",
+   "requires": [
+    "m47-crosstown-traffic"
+   ],
    "description": "Meet Raul's crew at their Stockyard base, pick a mask set, then rob three Fleeca banks as Jason and Lucia. Tasks include threatening guards, emptying drawers, getting through a locked door, planting a sticky bomb and escaping police.",
+   "rewards": [
+    "$6,000 from Valentina",
+    "Dye pack jammer"
+   ],
    "unlocks": [
-    "Bank Jobs, Dye Pack Jammer, $6,000 (RD, GG)"
+    "Bank robberies in free roam",
+    "Payday loan store robberies"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1139,14 +1484,27 @@
    "id": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "name": "Steal the Zorrusso for Randy (Clonin' Keys, Makin' Gs)",
    "chapter": 3,
-   "character": "both",
+   "character": "Jason & Lucia",
+   "region": "Hathaway Apartments garage",
+   "area": "Ocean Beach",
    "giver": "Randy",
-   "region": "Ocean Beach",
-   "trigger": "Randy",
+   "trigger": "Randy texts you the Key Cloner installer. Install it from your phone, then find the Zorrusso on the east side of the garage's ground floor.",
+   "triggerType": "text",
+   "requires": [
+    "m48-credit-check"
+   ],
    "description": "Use a key cloner on a keyless supercar in a parking garage, then drive it to Randy's showroom without damaging it. A tracker alerts the police if you slow down.",
+   "rewards": [
+    "$21,250",
+    "$10,000 bonus for an undamaged car",
+    "Key Cloner"
+   ],
    "unlocks": [
-    "Randy wish-list board (FinalBoss)",
-    "Key Cloner, $21,250 + $10,000 (RD)"
+    "Randy's wish list board in his showroom",
+    "Cloning keys of keyless high-end cars"
+   ],
+   "missables": [
+    "Deliver the Zorrusso without a scratch, or you lose the $10,000 bonus."
    ],
    "sources": [
     "https://finalboss.io/gta-6-strangers-and-freaks",
@@ -1162,24 +1520,28 @@
    "id": "m50-sinfrontera-national-bank",
    "name": "Sinfrontera National Bank",
    "chapter": 3,
-   "character": "both",
-   "region": "Downtown bank",
-   "trigger": "Cartel Heist prep",
-   "description": "Scout the bank Raul plans to rob, inspecting four security features such as cameras, a guard and a panel. Then meet Raul upstairs.",
+   "character": "Jason & Lucia",
+   "region": "Sinfrontera National Bank",
+   "area": "Tequesta",
    "location": {
     "x": 0.606727,
     "y": 0.592158,
     "label": "Sinfrontera National Bank",
     "anchor": "native_region_banks: Sinfrontera National Bank"
    },
-   "unlocks": [
-    "Security info (RD)"
+   "giver": "Raul",
+   "trigger": "After “Credit Check”, Raul calls and asks you to meet him at Sinfrontera National Bank in Tequesta.",
+   "triggerType": "call",
+   "requires": [
+    "m48-credit-check"
    ],
+   "description": "Scout the bank Raul plans to rob, inspecting four security features such as cameras, a guard and a panel. Then meet Raul upstairs.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://finalboss.io/gta-6-chapter-3-walkthrough"
+    "https://finalboss.io/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
    ]
   },
   {
@@ -1187,13 +1549,16 @@
    "id": "m51-security-expert",
    "name": "Security Expert",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Nicole (KeenGamer)",
-   "region": "Nicole Park's house, Waning Sands",
-   "trigger": "Cartel Heist prep",
+   "character": "Jason & Lucia",
+   "region": "Nicole's house, Lake Bonner Estates",
+   "trigger": "Follow the waypoint to Nicole's street in Lake Bonner Estates, Waning Sands, once the bank scouting ends. It is night when you arrive.",
+   "triggerType": "marker",
+   "requires": [
+    "m50-sinfrontera-national-bank"
+   ],
    "description": "Drive to a security expert's house, sneak on foot to the back door, then carry her to the car and drive her to the crew's planning room in Stockyard.",
    "unlocks": [
-    "Nicole (RD)"
+    "Nicole in the crew group chat"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1207,19 +1572,21 @@
    "name": "Ride or Die",
    "chapter": 3,
    "character": "Jason",
-   "giver": "Dre'Quan",
-   "region": "Eris-Store, Downtown",
-   "trigger": "Dre'Quan",
-   "description": "As Jason, get hold of a pair of sneakers and a way into a VIP lounge, then steal a car from a parking garage. Escape a gang pursuit and drive to the speed shop; some steps offer choices.",
+   "region": "Jack of Hearts nightclub",
+   "area": "Crosstown",
    "location": {
-    "x": 0.637554,
-    "y": 0.525492,
-    "label": "Eris store",
-    "anchor": "native_shops: Eris"
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "native_region_clubs: Jack of Hearts"
    },
-   "unlocks": [
-    "Car for Cooties (RD)"
+   "giver": "Dre'Quan",
+   "trigger": "Finish “Credit Check”, then sit on the ledge outside the Jack of Hearts nightclub in Crosstown and wait for Dre'Quan to come out.",
+   "triggerType": "marker",
+   "requires": [
+    "m48-credit-check"
    ],
+   "description": "As Jason, get hold of a pair of sneakers and a way into a VIP lounge, then steal a car from a parking garage. Escape a gang pursuit and drive to the speed shop; some steps offer choices.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
@@ -1232,19 +1599,29 @@
    "id": "m53-company-property",
    "name": "Company Property",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Brian (Meet Brian)",
-   "region": "Airfield near Hamlet",
-   "trigger": "Cartel Heist prep",
+   "character": "Jason & Lucia",
+   "region": "Skeeter's bar, Hamlet",
+   "area": "Hamlet",
+   "giver": "Brian",
+   "trigger": "After “Security Expert”, follow the waypoint to Skeeter's bar in southern Hamlet and follow Brian out.",
+   "triggerType": "marker",
+   "requires": [
+    "m51-security-expert"
+   ],
    "description": "Grab a weapons crate at an airfield, load it onto a truck and escape the police. Mixes driving, on-foot gunfights at the hangars, mounted gunfire from the truck and flying a light plane.",
-   "unlocks": [
-    "Explosives (RD)"
+   "rewards": [
+    "Explosives for the Cartel Heist"
+   ],
+   "missables": [
+    "Keep as much cargo as you can, since it sets your charges in “Hidden Charges”."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-company-property"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-company-property",
+    "https://finalboss.io/gta-6-chapter-3-walkthrough",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
    ]
   },
   {
@@ -1252,13 +1629,21 @@
    "id": "m54-the-missing-link",
    "name": "The Missing Link",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "giver": "Andrea (Lucia)",
-   "region": "Watson Bay, Vice City",
-   "trigger": "Cartel Heist prep",
+   "character": "Jason & Lucia",
+   "region": "Pier terrace opposite La Polilla Negra",
+   "area": "Vice City",
+   "giver": "Andrea",
+   "trigger": "Follow the “Meet Andrea” waypoint as Lucia to a pier terrace across the street from the La Polilla Negra club.",
+   "triggerType": "marker",
+   "requires": [
+    "m53-company-property"
+   ],
    "description": "Lucia slips something into a cartel money man's drink in a club, fights through a warehouse gunfight and drives him to an island. Jason then takes over to question him using an excavator.",
-   "unlocks": [
-    "Monty's 1992 Pistol, missable (RD)"
+   "rewards": [
+    "Monty's 1992 pistol"
+   ],
+   "missables": [
+    "Grab Monty's 1992 pistol from the photo room floor, since you cannot get it later."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1272,12 +1657,19 @@
    "id": "m55-safe-word",
    "name": "Safe Word",
    "chapter": 3,
-   "character": "Jason+Lucia",
-   "region": "Gil's villa, Peacock Estates (RD); Pornograf villa (GW)",
-   "trigger": "Cartel Heist prep (Steal the Practice Safe)",
-   "description": "Drive to a mansion and sneak inside, follow cues during a film-set scene, then winch a safe out of a wall while escaping a police chase. Afterwards you practise safe-cracking with drilling and cable-camera minigames.",
-   "unlocks": [
-    "Kalinga .50, $1,500 (RD)"
+   "character": "Jason & Lucia",
+   "region": "Raul's compound, Stockyard",
+   "area": "Stockyard",
+   "giver": "Nicole",
+   "trigger": "After “Company Property”, follow the waypoint to Raul's compound in Stockyard and talk to Nicole.",
+   "triggerType": "marker",
+   "requires": [
+    "m53-company-property"
+   ],
+   "description": "Drive to a mansion and sneak inside, follow cues during a film-set scene, then winch a safe out of a wall while escaping a police chase. Afterwards you practice safe-cracking with drilling and cable-camera minigames.",
+   "rewards": [
+    "Kalinga .50 from the practice safe",
+    "$1,500 from the practice safe"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1292,11 +1684,16 @@
    "name": "Cooties",
    "chapter": 3,
    "character": "Lucia",
-   "region": "Crosstown",
-   "trigger": "Shoot the Music Video",
+   "region": "Dre'Quan's video shoot, Crosstown",
+   "area": "Crosstown",
+   "trigger": "Follow the “Shoot the Music Video” task to Dre'Quan's music video shoot in Crosstown.",
+   "triggerType": "marker",
+   "requires": [
+    "m52-ride-or-die"
+   ],
    "description": "As Lucia, help a rap group shoot a music video in Crosstown, driving a car through a dancing crowd and fighting off fans. Later you tag the car with spray paint and drive away from a gang's gunfire.",
-   "unlocks": [
-    "Bae Luxe bat (RD)"
+   "rewards": [
+    "Bae Luxe bat"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1310,13 +1707,22 @@
    "id": "m57-bricked-up",
    "name": "Bricked Up",
    "chapter": 3,
-   "character": "both",
-   "giver": "Boobie (KeenGamer)",
-   "region": "Venture Apartments, Rockridge",
-   "trigger": "Boobie",
+   "character": "Jason & Lucia",
+   "region": "Venture Apartments",
+   "area": "Rockridge",
+   "giver": "Boobie",
+   "trigger": "Boobie texts you to come to Venture Apartments in Rockridge. Park outside the red area on the minimap, then ask for Raymond in the lobby.",
+   "triggerType": "text",
+   "requires": [
+    "m44-boobie-time",
+    "m48-credit-check"
+   ],
    "description": "Enter an apartment building to pick up a bag for Boobie, then fight your way out when police raid it. Finish by meeting Boobie at the Jack of Hearts.",
-   "unlocks": [
-    "$3,500, missable (RD)"
+   "rewards": [
+    "$3,500 for bringing out Boobie's red bag"
+   ],
+   "missables": [
+    "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1330,12 +1736,21 @@
    "id": "m58-hidden-charges",
    "name": "Hidden Charges",
    "chapter": 3,
-   "character": "both",
-   "region": "Garage, Downtown radio towers",
-   "trigger": "Cartel Heist prep",
+   "character": "Jason & Lucia",
+   "region": "Raul's planning room, Stockyard",
+   "area": "Stockyard",
+   "giver": "Karim",
+   "trigger": "Karim contacts you to meet at the planning room in Stockyard, then you drive the van to the marked garage Downtown.",
+   "requires": [
+    "m54-the-missing-link",
+    "m55-safe-word"
+   ],
    "description": "Drive a van downtown and plant explosives on cell towers across Vice City, reaching them over rooftops and switching characters as needed. Then leave the police search area.",
    "unlocks": [
-    "Extra heist time (RD)"
+    "Extra time on the heist timer"
+   ],
+   "missables": [
+    "Plant charges on all three cell towers, since each one adds heist time."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1343,30 +1758,60 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
+   }
   },
   {
    "number": 59,
    "id": "m59-the-cartel-heist",
    "name": "The Cartel Heist",
    "chapter": 3,
-   "character": "both",
-   "giver": "Raul",
-   "region": "Downtown bank, roof, freeway",
-   "trigger": "Raul",
-   "description": "The big bank job against a time limit: take down guards in the lobby, drill into the vault by lining up two indicators, then use an inspection camera to find the cable and hook.",
+   "character": "Jason & Lucia",
+   "region": "Raul's planning room, Stockyard",
+   "area": "Stockyard",
    "location": {
-    "x": 0.606727,
-    "y": 0.592158,
-    "label": "Sinfrontera National Bank",
-    "anchor": "native_region_banks: Sinfrontera National Bank"
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
    },
-   "unlocks": [
-    "$120,000, Ch. 4 (RD)"
+   "giver": "Raul",
+   "trigger": "Finish every other Chapter 3 story mission, then meet Raul at the planning room in Stockyard when he gets in touch.",
+   "needs": "All other Chapter 3 story missions finished. There is no mission replay, so make a manual save in a spare slot first.",
+   "requires": [
+    "m37-dubious-provenance",
+    "m39-south-leonida-real-estate",
+    "m41-here-kitty-kitty",
+    "m43-top-billing",
+    "m44-boobie-time",
+    "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+    "m56-cooties",
+    "m57-bricked-up",
+    "m58-hidden-charges"
+   ],
+   "description": "The big bank job against a time limit: take down guards in the lobby, drill into the vault by lining up two indicators, then use an inspection camera to find the cable and hook.",
+   "rewards": [
+    "$120,000"
    ],
    "missables": [
-    "POINT OF NO RETURN Ch.3 (apartment closes; XboxPlay: 'Go Now' ends chapter, 'Hang Out' keeps free roam)",
-    "Race Against Yago lost; Snapmatic post garage/1010 Cheetah"
+    "Finish Yago's timed race before you start, or you lose his storyline.",
+    "Claim the free garage and 1010 Cheetah from the Snapmatic post on your phone first.",
+    "Use the laptop in your Bayside apartment first to unlock the Del Rio Boulevard garage.",
+    "Choose “Hang Out” after the heist to keep free roam until you enter the apartment."
+   ],
+   "loses": [
+    "Your Bayside apartment, its laptop and two magazines",
+    "Time-limited jobs such as Yago's race and “Dubious Provenance”"
+   ],
+   "keeps": [
+    "Unique weapons you picked up",
+    "Registered vehicles",
+    "Vanessa's Growler and the Del Rio Boulevard garage, once unlocked"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1374,7 +1819,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/"
    ]
   },
   {
@@ -1382,18 +1828,30 @@
    "id": "m60-ocean-beach",
    "name": "Ocean Beach",
    "chapter": 4,
-   "character": "both",
-   "region": "Y Hotel",
-   "trigger": "Y Hotel / Ocean Beach",
-   "description": "Mostly travel and dialogue: return to the Bayside apartment, drive to the Y Hotel, meet Valentina and head up to the suite.",
+   "character": "Jason & Lucia",
+   "region": "Bayside apartment",
+   "area": "Bayside",
    "location": {
     "x": 0.726807,
     "y": 0.477225,
     "label": "Y Hotel",
     "anchor": "native_region_bars: Y Hotel Indoor Bar"
    },
+   "trigger": "Go back into the Bayside apartment after “The Cartel Heist”, then drive to the Y Hotel in Ocean Beach and leave the car with the concierge.",
+   "triggerType": "marker",
+   "requires": [
+    "m59-the-cartel-heist"
+   ],
+   "description": "Mostly travel and dialogue: return to the Bayside apartment, drive to the Y Hotel, meet Valentina and head up to the suite.",
+   "rewards": [
+    "Room 701 at the Y Hotel"
+   ],
    "unlocks": [
-    "Room 701 (RD)"
+    "Y Hotel as your new base",
+    "Santino as your concierge"
+   ],
+   "missables": [
+    "Finish the Bayside apartment laptop puzzle first, because you cannot return there later."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1410,10 +1868,14 @@
    "chapter": 4,
    "character": "Lucia",
    "region": "Flashback",
-   "trigger": "-",
+   "trigger": "Starts by itself as a flashback right after “Ocean Beach”. Pick up the phone from the table to begin.",
+   "triggerType": "auto",
+   "requires": [
+    "m60-ocean-beach"
+   ],
    "description": "A short flashback played as Lucia with her young son, mostly gentle interaction prompts rather than combat.",
-   "unlocks": [
-    "BuckMe Black (RD)"
+   "rewards": [
+    "BuckMe Black account upgrade"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1427,19 +1889,26 @@
    "id": "m62-company-cars",
    "name": "Company Cars",
    "chapter": 4,
-   "character": "both",
-   "giver": "Concierge",
-   "region": "Status Auto Imports, Bayside",
-   "trigger": "Concierge Santino",
-   "description": "Talk to a salesman at a dealership, pick one car for each character and drive back to the Y Hotel.",
-   "unlocks": [
-    "free cars (RD)"
+   "character": "Jason & Lucia",
+   "region": "Y Hotel lobby",
+   "area": "Ocean Beach",
+   "giver": "Santino",
+   "trigger": "After “Pool Day”, talk to Santino, the concierge in the Y Hotel lobby, and pick the dealership trip. If the marker is locked, talk to him directly.",
+   "triggerType": "marker",
+   "requires": [
+    "m61-another-life"
+   ],
+   "description": "Ask for Rob at Status Auto Imports, pick one car for each character and race back to the Y Hotel. The Pfister Comet S2 has the highest base stats.",
+   "rewards": [
+    "Free car for Jason",
+    "Free car for Lucia"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
    ]
   },
   {
@@ -1447,19 +1916,27 @@
    "id": "m63-lawyer-up",
    "name": "Lawyer Up",
    "chapter": 4,
-   "character": "both",
-   "giver": "Abe Gonzalez",
-   "region": "Abe's law office, Downtown",
-   "trigger": "Valentina",
+   "character": "Jason & Lucia",
+   "region": "Abe's law office",
+   "area": "Downtown",
+   "giver": "Valentina",
+   "trigger": "Valentina calls to say a lawyer is arranged. Go to Abe Gonzalez's law office Downtown and check in at reception.",
+   "triggerType": "call",
+   "requires": [
+    "m61-another-life"
+   ],
    "description": "Visit lawyer Abe Gonzalez's office Downtown, check in at reception and finish the meeting upstairs. Mostly a dialogue mission.",
    "unlocks": [
-    "Shayna mission (VGC)"
+    "Abe's $75,000 fee, paid through BuckMe",
+    "A timed Shayna pickup for Lucia"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
    ]
   },
   {
@@ -1467,19 +1944,25 @@
    "id": "m64-party-hard",
    "name": "Party Hard",
    "chapter": 4,
-   "character": "both",
-   "region": "Megamundo HQ, Helipad",
-   "trigger": "Work Personal Security",
-   "description": "Provide personal security for Andres: drive him to the airport, detour for a drink order, then follow him through the Megamundo building. Includes combat and a helicopter escape.",
+   "character": "Jason & Lucia",
+   "region": "Airport",
+   "area": "VCIA",
+   "giver": "Valentina",
+   "trigger": "After “Lawyer Up”, Valentina contacts you about a security job. Meet her at the airport, then drive Andrés de León.",
+   "requires": [
+    "m63-lawyer-up"
+   ],
+   "description": "Provide personal security for Andrés: drive him from the airport, stop for his drink order, then follow him through the Megamundo building. Includes combat and a helicopter escape.",
    "unlocks": [
-    "Bad Driver!, Photo/Shoot (RD)"
+    "“Bad Driver!”"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/"
    ]
   },
   {
@@ -1487,20 +1970,29 @@
    "id": "m65-heavy-lifting",
    "name": "Heavy Lifting",
    "chapter": 4,
-   "character": "both",
-   "giver": "Raul (Bring Raul the Hard Drive)",
-   "region": "Houseboat, Vinewood Beach; Ajax Gym",
-   "trigger": "Raul",
+   "character": "Jason & Lucia",
+   "region": "Storage building",
+   "area": "Crosstown",
+   "giver": "Raul",
+   "trigger": "Raul asks you to bring him the hard drive. Collect it from the marked storage building, then take it to his houseboat.",
+   "requires": [
+    "m64-party-hard"
+   ],
    "description": "Pick up a hard drive and deliver it to Raul's houseboat by boat. Then tour a gym and tail a group of bodybuilders at night.",
    "unlocks": [
-    "Nate side deal (RD)"
+    "A side deal with Nate"
+   ],
+   "missables": [
+    "Max out Jason and Lucia's relationship first, because it can decline afterward."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
    ]
   },
   {
@@ -1508,13 +2000,18 @@
    "id": "m66-photo-shoot",
    "name": "Photo/Shoot",
    "chapter": 4,
-   "character": "B (WG, RD)",
-   "giver": "Dre'Quan",
+   "character": "Jason & Lucia",
    "region": "Tequesta roof",
-   "trigger": "Dre'Quan",
-   "description": "Follow Dre'Quan through a chase, then help with a promotional photo shoot for the rap group.",
-   "unlocks": [
-    "$6,000, W-10 SMGs (RD)"
+   "area": "Tequesta",
+   "giver": "Dre'Quan",
+   "trigger": "After “Party Hard”, Dre'Quan sets up a promo shoot with the Real Dimez. Meet him in Tequesta.",
+   "requires": [
+    "m64-party-hard"
+   ],
+   "description": "Photograph the Real Dimez from a helicopter for a promo shoot, then chase Dre'Quan's car.",
+   "rewards": [
+    "$6,000",
+    "Two W-10 submachine gun variants"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1529,25 +2026,33 @@
    "name": "Making Gainz",
    "chapter": 4,
    "character": "Lucia",
-   "giver": "Raul",
-   "region": "Ajax Gym, Stockyard",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Lucia, train with Nate at the gym to get close to him, mostly workout and social interactions.",
+   "region": "Raul's planning room",
+   "area": "Stockyard",
    "location": {
-    "x": 0.703139,
-    "y": 0.469862,
-    "label": "Ajax Gym",
-    "anchor": "native_region_gyms: Ajax Gym / Lawton Theater"
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
    },
+   "giver": "Raul",
+   "trigger": "After “Heavy Lifting”, Raul contacts Lucia. Meet him at the planning room in Stockyard, then train with Nate at Ajax Gym.",
+   "requires": [
+    "m65-heavy-lifting"
+   ],
+   "description": "As Lucia, train with Nate at the gym to get close to him, mostly workout and social interactions.",
+   "rewards": [
+    "Fitness level 5, if you accept Nate's offer"
+   ],
    "unlocks": [
-    "Jason/Lucia not publicly together until VCIA (RD)"
+    "Trauma Floor at Ajax Gym"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
    ]
   },
   {
@@ -1556,22 +2061,22 @@
    "name": "Watch It",
    "chapter": 4,
    "character": "Jason",
+   "region": "Washington Beach",
    "giver": "Dre'Quan",
-   "region": "VYB nightclub",
-   "trigger": "Dre'Quan",
-   "description": "As Jason, drive Dre'Quan to a meeting with a club owner and help him look the part beforehand.",
-   "location": {
-    "x": 0.727215,
-    "y": 0.494054,
-    "label": "VYB nightclub",
-    "anchor": "native_region_bars: VYB Bar"
-   },
+   "trigger": "Meet Dre'Quan as Jason at the marked store in Washington Beach, then follow him out to your car.",
+   "triggerType": "marker",
+   "needs": "Finish “Making Gainz” first.",
+   "requires": [
+    "m66-photo-shoot"
+   ],
+   "description": "As Jason, help Dre'Quan in a parking-lot scuffle, pick an outfit for him at a clothing store, then go with him to meet a club owner.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-watch-it-walkthrough/"
    ]
   },
   {
@@ -1580,20 +2085,25 @@
    "name": "Cash Injections",
    "chapter": 4,
    "character": "Lucia",
+   "region": "Muscle Beach gym",
+   "area": "Ocean Beach",
    "giver": "Nate",
-   "region": "Ocean Beach",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Lucia, hang out with Nate and join him on an oil deal, including retrieving a package from his car.",
-   "unlocks": [
-    "Synthol sale (RD)"
+   "trigger": "After “Amateur Hour”, Nate texts Lucia to call him. Phone him as Lucia, or wait for his call, then meet him at the Muscle Beach gym.",
+   "triggerType": "call",
+   "wait": "About one in-game day if you do not call Nate yourself.",
+   "needs": "Play as Lucia, after finishing “Amateur Hour”.",
+   "requires": [
+    "m70-amateur-hour"
    ],
+   "description": "As Lucia, hang out with Nate, join him on a deal in a back alley, open his trunk when he asks, then chase a car.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/"
    ]
   },
   {
@@ -1602,16 +2112,24 @@
    "name": "Amateur Hour",
    "chapter": 4,
    "character": "Lucia",
-   "giver": "Cisco",
-   "region": "-",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Lucia, help Cisco confront a director by following the crew to the meeting.",
+   "region": "Ajax Gym",
+   "giver": "Francisco",
+   "trigger": "Play as Lucia and go to the Trauma Floor at Ajax Gym, then talk to Francisco on the deadlift stage.",
+   "needs": "Play as Lucia, after her earlier workout at Ajax Gym. Park in the marked spots at the pickup and at Francisco's space.",
+   "requires": [
+    "m67-making-gainz"
+   ],
+   "description": "As Lucia, help Francisco (Cisco) get money back from a director. Follow him to his car, chase down the camper he is after, then drive him back to the rear of the gym.",
+   "rewards": [
+    "$1,000"
+   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-amateur-hour-mission-walkthrough-and-payout/"
    ]
   },
   {
@@ -1619,21 +2137,31 @@
    "id": "m71-dirty-work",
    "name": "Dirty Work",
    "chapter": 4,
-   "character": "both",
-   "giver": "Raina",
-   "region": "-",
-   "trigger": "VCIA Takedown prep",
-   "description": "Take requested photos of a target from a vantage point using binoculars, after meeting in the planning room to discuss how to handle her.",
-   "unlocks": [
-    "Photos ruin Raina (RD)"
+   "character": "Jason & Lucia",
+   "region": "Raul's planning room",
+   "area": "Stockyard",
+   "giver": "Andrea",
+   "trigger": "“Meet Andrea” in the planning room as Jason or Lucia to plan how to handle Raina.",
+   "needs": "Finish “Too Much Baggage” and “Cash Injections” first.",
+   "requires": [
+    "m69-cash-injections",
+    "m72-too-much-baggage"
    ],
+   "description": "“Meet Andrea” in the planning room, then go to the Velvet Palm Motel in Tequesta. Lucia picks a vantage point and photographs through a window while Jason deals with Raina.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
-   ]
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/"
+   ],
+   "location": {
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
+   }
   },
   {
    "number": 72,
@@ -1641,24 +2169,28 @@
    "name": "Too Much Baggage",
    "chapter": 4,
    "character": "Jason",
-   "region": "VCIA",
-   "trigger": "Scope Out the Airport",
-   "description": "As Jason, work a baggage-handling shift with Omar as cover and place a device at the airport, scouting the place for the upcoming heist.",
+   "region": "VCIA north gate",
+   "area": "VCIA",
    "location": {
     "x": 0.567913,
     "y": 0.57899,
     "label": "VCIA",
     "anchor": "native_stunt_jumps: VCIA Concourse"
    },
-   "unlocks": [
-    "Bugs for Karim (RD)"
+   "giver": "Andrea",
+   "trigger": "As Jason, go to the “Scope Out the Airport” marker at the airport's north gate, talk to the guard, then follow the marker to Andrea.",
+   "triggerType": "marker",
+   "requires": [
+    "m67-making-gainz"
    ],
+   "description": "As Jason, work a baggage-handling shift with Omar as cover. Tag security points through your glasses, then plant a device in a restroom near the security office.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.videogameschronicle.com/guide/gta-6-too-much-baggage-mission-walkthrough/"
    ]
   },
   {
@@ -1667,25 +2199,23 @@
    "name": "Adventures in Babysitting",
    "chapter": 4,
    "character": "Jason",
-   "giver": "Andres",
-   "region": "The Vault nightclub",
-   "trigger": "Security for Andrés",
-   "description": "As Jason, work security for Andres at a nightclub, guarding him through the club and leading him to a helipad.",
-   "location": {
-    "x": 0.614276,
-    "y": 0.522491,
-    "label": "The Vault nightclub",
-    "anchor": "native_region_clubs: The Vault"
-   },
-   "unlocks": [
-    "Rafa kidnapped (RD)"
+   "region": "Andrés's house, Starfish Island",
+   "area": "Vice City",
+   "giver": "Andrés",
+   "trigger": "Some time after “Making Gainz”, Jason gets a call from Andrés. Go to his house on Starfish Island and follow Paulo around the back to meet him.",
+   "triggerType": "call",
+   "needs": "Play as Jason, after finishing “Making Gainz”.",
+   "requires": [
+    "m67-making-gainz"
    ],
+   "description": "As Jason, work security for Andrés at The Vault nightclub. Escort him through the club, fight your way out, then defend his helicopter from pursuers.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/"
    ]
   },
   {
@@ -1694,19 +2224,28 @@
    "name": "Fresh Evidence",
    "chapter": 4,
    "character": "Jason",
+   "region": "Jack of Hearts",
+   "area": "Crosstown",
    "giver": "Dre'Quan",
-   "region": "Dante Freshs Villa",
-   "trigger": "Royce/Dre'Quan",
-   "description": "Sneak through a Starfish Island mansion with Dre'Quan, getting past guards and a tiger to find a key card. Solve a mural puzzle in a hidden room to collect files, then escape by speedboat.",
-   "unlocks": [
-    "Blackmail material (RD)"
+   "trigger": "Go to the Meet Dre'Quan marker at the Jack of Hearts club in Crosstown and talk to him in the office, then drive to the mansion.",
+   "triggerType": "marker",
+   "wait": "Wait until nightfall before you head into the mansion.",
+   "needs": "Finish “Watch It” and “Adventures in Babysitting” first.",
+   "requires": [
+    "m68-watch-it",
+    "m73-adventures-in-babysitting"
+   ],
+   "description": "Sneak through a Starfish Island mansion with Dre'Quan, getting past guards and a tiger to find a key card. Solve a mural puzzle in a hidden room to copy files, then escape by speedboat.",
+   "rewards": [
+    "$10,000"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
    ]
   },
   {
@@ -1715,21 +2254,20 @@
    "name": "Power Play",
    "chapter": 4,
    "character": "Lucia",
-   "giver": "Kordell's crew",
-   "region": "VCIA",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Lucia, photograph plans in a planning room and help Kordell's crew with an armored-truck job.",
-   "location": {
-    "x": 0.567913,
-    "y": 0.57899,
-    "label": "VCIA",
-    "anchor": "native_stunt_jumps: VCIA Concourse"
-   },
-   "unlocks": [
-    "ends Bad Driver! (RD)"
+   "region": "Kordell's crew base, Salton",
+   "giver": "Kordell",
+   "trigger": "After “Child's Play”, Lucia is contacted about helping Kordell's crew. Go to the “Help Kordell's Crew” marker at their base in Salton.",
+   "triggerType": "marker",
+   "needs": "Finish “Child's Play” first.",
+   "requires": [
+    "m76-child-s-play"
+   ],
+   "description": "Photograph the heist plans in a planning room, flipping the whiteboard to find them, then help Kordell's crew with an armored-truck job.",
+   "rewards": [
+    "$40,000"
    ],
    "missables": [
-    "Starting it blocks Bad Driver! (XboxPlay)"
+    "Finish “Bad Driver!” first, because starting this mission closes it for good."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1737,7 +2275,8 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/"
    ]
   },
   {
@@ -1745,20 +2284,27 @@
    "id": "m76-child-s-play",
    "name": "Child's Play",
    "chapter": 4,
-   "character": "both",
-   "giver": "Rafa (rescue)",
-   "region": "Cement factory",
-   "trigger": "Rescue Rafa",
-   "description": "Scout a compound with binoculars, then sneak in and fight guards to rescue a kidnapped boy. It ends with a chase involving vehicles and a forklift.",
-   "unlocks": [
-    "Story trophy (RD)"
+   "character": "Jason & Lucia",
+   "region": "Megamundo HQ",
+   "area": "Downtown",
+   "giver": "Andrés",
+   "trigger": "After “Fresh Evidence”, Andrés reaches out. Go to the story marker at Megamundo HQ in Downtown as Jason or Lucia.",
+   "triggerType": "marker",
+   "needs": "Finish “Fresh Evidence” first.",
+   "requires": [
+    "m74-fresh-evidence"
+   ],
+   "description": "Scout a compound with binoculars. Lucia sneaks in to rescue a boy while Jason defends Andrés at the cars. A long chase by car and bike follows.",
+   "rewards": [
+    "$30,000"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/"
    ]
   },
   {
@@ -1766,25 +2312,41 @@
    "id": "m77-headliners",
    "name": "Headliners",
    "chapter": 4,
-   "character": "both",
-   "region": "VYB club",
-   "trigger": "Help With The Launch Party",
-   "description": "Work the VYB club launch party: set up lights and effects in the DJ booth, handle the guest list and VIP tables and support the rap group's set. Ends with a melee fight.",
+   "character": "Jason & Lucia",
+   "region": "Club VYB",
    "location": {
     "x": 0.727215,
     "y": 0.494054,
     "label": "VYB club",
     "anchor": "native_region_bars: VYB Bar"
    },
-   "unlocks": [
-    "Story trophy (RD)"
+   "giver": "Dre'Quan",
+   "trigger": "Dre'Quan calls about helping with the launch party. Meet him inside Club VYB near the entrance.",
+   "triggerType": "call",
+   "needs": "Finish the other “VCIA Takedown” prep missions first.",
+   "requires": [
+    "m71-dirty-work",
+    "m78-close-surveillance",
+    "m79-delivery-method",
+    "m80-team-building",
+    "m81-fully-catered"
+   ],
+   "description": "Work the launch party at Club VYB: test the lights from the DJ booth, pick VIP groups for the tables and handle the guest list. The night ends in a melee fight.",
+   "rewards": [
+    "Up to about $50,000, based on your VIP picks",
+    "Brass Knuckles"
+   ],
+   "missables": [
+    "Pick up DWNPLY's K17 from the studio room floor, and choose to stay in the club."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
    ]
   },
   {
@@ -1793,18 +2355,23 @@
    "name": "Close Surveillance",
    "chapter": 4,
    "character": "Jason",
-   "region": "Omar's apartment, Ocean Beach",
-   "trigger": "Spy on the Bodybuilders",
-   "description": "As Jason, use a spy drone and binoculars to watch and tail a group of bodybuilders, and place cameras in an apartment.",
-   "unlocks": [
-    "Senator Fuentes material (RD)"
+   "region": "Ocean Beach parking garage",
+   "area": "Ocean Beach",
+   "giver": "Karim",
+   "trigger": "After “Power Play”, go to the marked parking garage in Ocean Beach and meet Karim at the van on the top floor.",
+   "triggerType": "marker",
+   "needs": "Finish “Power Play” first.",
+   "requires": [
+    "m75-power-play"
    ],
+   "description": "As Jason, use a spy drone and binoculars to watch and tail a group of bodybuilders, then place cameras in an apartment. Get the drone back to the van.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/"
    ]
   },
   {
@@ -1813,17 +2380,29 @@
    "name": "Delivery Method",
    "chapter": 4,
    "character": "Jason",
+   "region": "Raul's planning room",
+   "area": "Stockyard",
    "giver": "Andrea",
-   "region": "Transport Security Services building",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Jason, meet Andrea at a security office and set up a wine-inspection cover story as part of the heist preparations.",
+   "trigger": "After “Power Play”, meet Andrea in the planning room as Jason. She sends you to the airport with a delivery to get past the security gate.",
+   "needs": "Finish “Power Play” first.",
+   "requires": [
+    "m75-power-play"
+   ],
+   "description": "As Jason, set up a wine-inspection cover story for Lucia at the airport. Slip past the gate with a delivery, then use a flash drive on computers in the Transport Security Services office.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
-   ]
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/"
+   ],
+   "location": {
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
+   }
   },
   {
    "number": 80,
@@ -1831,19 +2410,21 @@
    "name": "Team Building",
    "chapter": 4,
    "character": "Lucia",
+   "region": "Ajax Gym",
    "giver": "Kordell",
-   "region": "Underground fight club",
-   "trigger": "VCIA Takedown prep",
-   "description": "As Lucia, win a cage fight to recruit a new crew member, then drive Kordell to Riverbank.",
-   "unlocks": [
-    "brought to Raul (RD)"
+   "trigger": "After “Power Play”, Kordell asks Lucia to meet him at Ajax Gym. Follow him to his car in the alley and drive to the warehouse.",
+   "needs": "Finish “Power Play” first.",
+   "requires": [
+    "m75-power-play"
    ],
+   "description": "As Lucia, win a cage fight at a warehouse to recruit a new crew member, then drive Kordell to Riverbank Waterside Bar.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/"
    ]
   },
   {
@@ -1851,16 +2432,24 @@
    "id": "m81-fully-catered",
    "name": "Fully Catered",
    "chapter": 4,
-   "character": "both",
-   "region": "Airport catering",
-   "trigger": "Steal a Catering Truck",
-   "description": "Steal a catering truck from the airport cargo area, deliver it to the crew and pack decoy cash.",
+   "character": "Jason & Lucia",
+   "region": "VCIA cargo area",
+   "area": "VCIA",
+   "giver": "Raul",
+   "trigger": "Raul contacts you about the truck. Go to the marked yard in the airport cargo area as Jason or Lucia and stay out of sight of the workers.",
+   "triggerType": "marker",
+   "needs": "Finish “Power Play” first.",
+   "requires": [
+    "m75-power-play"
+   ],
+   "description": "Sneak into the airport cargo area, steal a white catering truck and deliver it to the marked drop-off. Back in the planning room, pack decoy cash into bags.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/"
    ]
   },
   {
@@ -1868,28 +2457,41 @@
    "id": "m82-vcia-takedown",
    "name": "VCIA Takedown",
    "chapter": 4,
-   "character": "both",
-   "region": "Vice City International Airport",
-   "trigger": "Airport heist",
-   "description": "The airport heist, played in several stages: infiltrate the terminal, hack a terminal on the roof, open the vault, load bags onto a plane and survive a tarmac chase.",
+   "character": "Jason & Lucia",
+   "region": "Raul's planning room",
+   "area": "Stockyard",
    "location": {
-    "x": 0.567913,
-    "y": 0.57899,
-    "label": "Vice City International Airport",
-    "anchor": "native_stunt_jumps: VCIA Concourse"
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "native_unique_weapons: Raul's 1922"
    },
+   "giver": "Raul",
+   "trigger": "Walk into the planning room as Jason or Lucia and start the “Airport Heist” marker once every prep mission and “Headliners” are done.",
+   "triggerType": "marker",
+   "needs": "Finish all “VCIA Takedown” prep missions and “Headliners”. Save in a separate slot first, because it cannot be replayed.",
+   "requires": [
+    "m77-headliners"
+   ],
+   "description": "The airport heist, played in several stages: infiltrate the terminal, reach the roof terminal within five minutes, open the vault, load bags onto a plane and survive a chase.",
+   "rewards": [
+    "$250,000",
+    "Francisco's LMG-6 variant"
+   ],
    "unlocks": [
-    "Hi-Jacked trophy, Yasmani vaults (RD)"
+    "Yasmani's bank job, an optional follow-up"
    ],
    "missables": [
-    "Mid-chapter cutoff: seals certain Kordell/Francisco rewards (SpawningPoint)"
+    "Grab Francisco's LMG-6 from the ground in the Defend Andrea section, before the van."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
    ]
   },
   {
@@ -1897,22 +2499,31 @@
    "id": "m83-sunset",
    "name": "Sunset",
    "chapter": 4,
-   "character": "both",
-   "region": "Y Hotel, leaving the houseboat",
-   "trigger": "Y Hotel front desk, read note (XboxPlay)",
-   "triggerType": "marker",
-   "description": "Fight along a marina dock, take out a police helicopter, then escape by boat and through a canal while defending the boat from pursuit.",
+   "character": "Jason & Lucia",
+   "region": "Y Hotel front desk",
    "location": {
     "x": 0.726807,
     "y": 0.477225,
     "label": "Y Hotel",
     "anchor": "native_region_bars: Y Hotel Indoor Bar"
    },
-   "unlocks": [
-    "Raul dies (RD)"
+   "trigger": "After “VCIA Takedown”, go to the Y Hotel front desk marker and pick up the waiting message. Do not use Santino's concierge desk.",
+   "triggerType": "marker",
+   "wait": "Wait a while after the heist, or call Valentina back to speed it up.",
+   "requires": [
+    "m62-company-cars",
+    "m82-vcia-takedown"
    ],
-   "missables": [
-    "POINT OF NO RETURN Ch.4 (Y Hotel closes, free roam locked until Ch.5)"
+   "description": "Fight along a marina dock, take out a police helicopter, then escape by boat through a canal while defending it from pursuit. Guides disagree on how long free roam stays locked, so finish your errands and save first.",
+   "loses": [
+    "Free roam, until the next chapter's story stretch is done",
+    "Y Hotel suite and Santino's concierge services",
+    "Timed Chapter 4 jobs, such as Shayna's pickup"
+   ],
+   "keeps": [
+    "Cash and BuckMe balance",
+    "Registered vehicles",
+    "Unique weapons, stored in the Ammu-Nation locker"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -1920,7 +2531,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/"
    ]
   },
   {
@@ -1928,18 +2541,20 @@
    "id": "m84-starting-from-zero",
    "name": "Starting From Zero",
    "chapter": 4,
-   "character": "both",
-   "region": "Storage Lockup (GW)",
-   "trigger": "Ch. 4 finale",
-   "description": "Escape a police-filled city, drive to the Aqua Stadium to meet someone, recover a bag and head to a rooftop bar meeting. Closes out the chapter.",
-   "unlocks": [
-    "Giorgio Gallo, trophies (RD)"
+   "character": "Jason & Lucia",
+   "region": "Aqua Stadium",
+   "trigger": "It starts by itself right after “Sunset”. Take a car and avoid the police as you drive across the city.",
+   "triggerType": "auto",
+   "requires": [
+    "m83-sunset"
    ],
+   "description": "Escape a police-filled city, drive to Aqua Stadium to meet someone, recover a bag from Big House Storage and head to a rooftop bar meeting. Closes out the chapter.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
    ]
   },
   {
@@ -1947,18 +2562,22 @@
    "id": "m85-bird-in-the-hand",
    "name": "Bird in the Hand",
    "chapter": 5,
-   "character": "both",
-   "region": "Giorgio's penthouse; Mile Zero Air Station",
-   "trigger": "Hard drive explained",
-   "description": "Fly to the Coast Guard base, board a boat and sneak into a hangar through a roof hatch. Then defend a helicopter from jets using a heavy mounted weapon.",
-   "unlocks": [
-    "Helicopter theft (RD)"
+   "character": "Jason & Lucia",
+   "region": "Giorgio's penthouse",
+   "area": "Tequesta",
+   "giver": "Giorgio",
+   "trigger": "It starts by itself after “Starting From Zero”: Giorgio wakes you in the penthouse, then you follow the crew to the helicopter.",
+   "triggerType": "auto",
+   "requires": [
+    "m84-starting-from-zero"
    ],
+   "description": "Jason flies the crew to a Coast Guard base while Lucia scouts. Take a boat in and sneak into a hangar through a roof hatch, then defend a helicopter from jets with a heavy weapon.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/"
    ]
   },
   {
@@ -1966,18 +2585,22 @@
    "id": "m86-taking-liberties",
    "name": "Taking Liberties",
    "chapter": 5,
-   "character": "both",
+   "character": "Jason & Lucia",
    "region": "Giorgio's spa",
-   "trigger": "Albanian killer",
-   "description": "A short, non-combat mission: walk to a spa, meet Giorgio and follow him to his office for a conversation.",
-   "unlocks": [
-    "Pardons (RD)"
+   "area": "Tequesta",
+   "giver": "Giorgio",
+   "trigger": "It starts by itself once you are back in the penthouse after “Bird in the Hand”. Walk to the marked spa room near the gym and meet Giorgio.",
+   "triggerType": "auto",
+   "requires": [
+    "m85-bird-in-the-hand"
    ],
+   "description": "A short mission without combat: meet Giorgio in the spa next to the gym and follow him to his office for a conversation. Nothing can be failed.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/"
    ]
   },
   {
@@ -1985,20 +2608,24 @@
    "id": "m87-vc-baby",
    "name": "VC Baby",
    "chapter": 5,
-   "character": "-",
-   "giver": "Mattia",
+   "character": "Jason & Lucia",
    "region": "Giorgio's penthouse",
-   "trigger": "Kat's labor",
-   "description": "A mostly dialogue-driven mission at the penthouse where you choose whether to help Mattia. Helping involves a distraction, stealing a key fob and driving to a hospital.",
-   "unlocks": [
-    "Mattia asks for help (RD)"
+   "area": "Tequesta",
+   "giver": "Mattia",
+   "trigger": "After “Taking Liberties”, walk over to Kat and Mattia on the penthouse's white outdoor sofas and talk to Mattia.",
+   "triggerType": "marker",
+   "needs": "Finish “Taking Liberties” first.",
+   "requires": [
+    "m86-taking-liberties"
    ],
+   "description": "You choose whether to help Mattia. Helping means Lucia distracts Dardan while you take a key fob, then you drive to the hospital in just under four minutes. Refusing ends the mission quickly.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/"
    ]
   },
   {
@@ -2006,20 +2633,24 @@
    "id": "m88-doggie-bag",
    "name": "Doggie Bag",
    "chapter": 5,
-   "character": "L (RD) / - (WG)",
+   "character": "Lucia",
+   "region": "Giorgio's penthouse balcony",
+   "area": "Tequesta",
    "giver": "Vinny",
-   "region": "Coast Guard HQ, cruise ship (GW: harbor)",
-   "trigger": "Vinny",
-   "description": "As Lucia, sneak onto a cruise ship, subdue the Coast Guard's sniffer dog with non-lethal means and carry it across the deck to a helicopter pickup.",
-   "unlocks": [
-    "Dog Rocco (RD)"
+   "trigger": "Talk to Vinny on the balcony by the pool in the penthouse after “Taking Liberties”, then follow him to the cruise terminal.",
+   "triggerType": "marker",
+   "needs": "Finish “Taking Liberties” first.",
+   "requires": [
+    "m86-taking-liberties"
    ],
+   "description": "As Lucia, board a cruise ship quietly with non-lethal ammo, feed the Coast Guard's sniffer dog Rocco a sedative treat and carry him to the helicopter pickup at the back of the ship.",
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/"
    ]
   },
   {
@@ -2027,18 +2658,32 @@
    "id": "m89-operation-savage-glory",
    "name": "Operation Savage Glory",
    "chapter": 5,
-   "character": "both",
-   "region": "Coast Guard HQ",
-   "trigger": "Albanian demand",
-   "description": "A multi-stage heist: plant charges on bridge supports, clear a cargo ship and plant explosives on containers, then escape by hooking a cargo load to a helicopter while fighting off pursuers.",
+   "character": "Jason & Lucia",
+   "region": "Giorgio's penthouse",
+   "area": "Tequesta",
+   "giver": "Vinny",
+   "trigger": "After “Doggie Bag” and “VC Baby”, meet Vinny upstairs in the penthouse. Either Jason or Lucia can start it.",
+   "triggerType": "marker",
+   "needs": "Finish “Doggie Bag” and “VC Baby” first.",
+   "requires": [
+    "m87-vc-baby",
+    "m88-doggie-bag"
+   ],
+   "description": "A heist played in two teams: plant charges on a bridge, clear a cargo ship and plant explosives on containers, then break into a Coast Guard base and escape by hooking cargo to a helicopter.",
+   "rewards": [
+    "$50,000",
+    "Return of all your weapons, equipment and outfits"
+   ],
    "unlocks": [
-    "Story trophy (RD)"
+    "Pegassi Residences penthouse",
+    "Free roam returns"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/"
    ]
   },
   {
@@ -2046,17 +2691,26 @@
    "id": "m90-protective-custody",
    "name": "Protective Custody",
    "chapter": 5,
-   "character": "both",
+   "character": "Jason & Lucia",
+   "region": "Abe's office",
+   "area": "Downtown",
    "giver": "Abe",
-   "region": "-",
-   "trigger": "Prompt at Abe's office door: Proceed vs Postpone",
-   "description": "Escape a precinct, barricade doors and resupply at an armory, then fight across a street toward a warehouse. Ends in a large firefight against a task force.",
-   "unlocks": [
-    "Mendez choice: shoot (Bridge) / accept deal (Penthouse)",
-    "Giorgio betrays (RD)"
+   "trigger": "After you pay Abe's fee, go to his office door in Downtown and choose Proceed on the prompt. Choose Postpone to stay in free roam.",
+   "triggerType": "marker",
+   "needs": "Send $150,000 to Abe's law firm through BuckMe first, and make a manual save before you press Proceed.",
+   "requires": [
+    "m89-operation-savage-glory"
    ],
+   "description": "Escape a precinct, barricade doors and resupply at an armory, then fight across a street toward a warehouse. The mission ends in a large firefight against a task force.",
    "missables": [
-    "POINT OF NO RETURN Ch.5: Proceed locks into finale; endings depend on Family Savings, criminal profile, relationship"
+    "Move any cash you want to keep into Family Savings before you press Proceed."
+   ],
+   "loses": [
+    "Cash in your checking account",
+    "Free roam, until the credits end"
+   ],
+   "keeps": [
+    "Money in Family Savings"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -2064,7 +2718,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/"
    ]
   },
   {
@@ -2072,340 +2727,26 @@
    "id": "m91-the-end-of-the-road",
    "name": "The End of the Road",
    "chapter": 5,
-   "character": "both",
+   "character": "Jason & Lucia",
    "region": "Giorgio's penthouse",
-   "trigger": "Finale",
+   "trigger": "It starts by itself right after “Protective Custody”. Stock up on weapons, body armor and explosives before you leave the starting area.",
+   "triggerType": "auto",
+   "requires": [
+    "m90-protective-custody"
+   ],
    "description": "Fight through a waterfront tower to recover a hard drive, switching between Jason inside the building and Lucia in the helicopter, with driving segments afterward.",
    "unlocks": [
-    "Gold trophy, ending (RD)"
+    "100% completion checklist",
+    "Free roam after the credits"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
-    "https://finalboss.io/gta-6-chapter-5-walkthrough"
+    "https://finalboss.io/gta-6-chapter-5-walkthrough",
+    "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/"
    ]
   }
  ],
- "optionalTasks": {
-  "required": 100,
-  "requirementSource": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-  "countsAs": [
-   "Moses and Randy car deliveries (+1 each)",
-   "Each Synthetic Lab for Tyrone",
-   "18 Meditations (+2 if done with both Jason and Lucia, per PowerPyx)",
-   "Cal's fishing challenges",
-   "Strangers & Freaks quests",
-   "Story-based optional missions (purple map icons; black bg/pink letters)"
-  ],
-  "note": "PowerPyx estimates 200-300 optional tasks exist; well over 100 done automatically. Nothing missable for 100% (free roam after story).",
-  "storyOptional": [
-   "Get Shirley's Rum (Ch1, missable)",
-   "Steal the Scooter (Ch1, missable)",
-   "Pick up/Drop off Groceries",
-   "Buy Flowers",
-   "Buy Lucia a Necklace",
-   "Get The Chop",
-   "Get Lucia's Clothes",
-   "Find the Lost Drugs",
-   "Clock Out",
-   "Pick Up A Gun",
-   "Hit Avery Pawn",
-   "Hit Kingpin Bowling",
-   "Impounded Vehicle",
-   "Get Your Wheels",
-   "It's A Date!",
-   "Bad Driver! (Find Felipe)",
-   "Dre'Quan's Gift",
-   "Pick Up Shayna (Ch3-4, Lucia, time-sensitive, missable)",
-   "That's Where The Money Is... (Ch4, unlocks bank vaults)",
-   "Attend Eddie Acosta's Party (Ch4)"
-  ],
-  "strangersTrophy": {
-   "requirement": "Complete 8 stranger mission strands (GamesHorizon). Silver trophy per PowerPyx 'counts for Silver' column.",
-   "eightStrands": [
-    {
-     "strand": "The Final Flush",
-     "giver": "Dr. Merle",
-     "chapter": "Any",
-     "location": "Tequesta, Vice City",
-     "chars": "both"
-    },
-    {
-     "strand": "Freddie (Retest Freddie's Defenses / Freddie Gibbs quest)",
-     "giver": "Freddie",
-     "chapter": "Any",
-     "location": "North Leonard County",
-     "chars": "both"
-    },
-    {
-     "strand": "Search for the Skunk Ape",
-     "giver": "Kirk",
-     "chapter": 1,
-     "location": "Flyer at Skeeter's Bar, Hamlet; night only",
-     "chars": "both"
-    },
-    {
-     "strand": "Kyle McKittrick questline",
-     "giver": "Kyle",
-     "chapter": 2,
-     "location": "Starlet Motel flyer, Kelly County",
-     "chars": "both"
-    },
-    {
-     "strand": "Gellhorn's Missing Tourists",
-     "giver": "Alvan / poster",
-     "chapter": 2,
-     "location": "Port Gellhorn",
-     "chars": "both"
-    },
-    {
-     "strand": "Yago street race",
-     "giver": "Yago",
-     "chapter": 3,
-     "location": "Salton, Vice City",
-     "chars": "Jason"
-    },
-    {
-     "strand": "The Unknown Stuntman (Papa Audacity)",
-     "giver": "Papa Audacity",
-     "chapter": 3,
-     "location": "Ocean Beach",
-     "chars": "both"
-    },
-    {
-     "strand": "The Last Mile: Passing the Torch",
-     "giver": "Pilot Pete",
-     "chapter": 4,
-     "location": "Sundown Private Airfield; after Pool Day",
-     "chars": "Jason"
-    }
-   ],
-   "source": "https://gameshorizon.com/guides/how-to-get-the-strangers-freaks-trophy-in-gta-6/",
-   "silverCountingPerPowerPyx": [
-    "Dr. Merle",
-    "Freddie",
-    "Dodos Rising (4 quests)",
-    "Kirk",
-    "Kyle",
-    "Alvan",
-    "Yago",
-    "Papa Audacity",
-    "Pilot Pete"
-   ],
-   "powerpyxSource": "https://powerpyx.com/gta-6-all-strangers-freaks-side-missions"
-  },
-  "strangers": [
-   {
-    "giver": "Shirley",
-    "chapter": 1,
-    "quests": [
-     "Get Shirley's Rum",
-     "Steal the Scooter"
-    ],
-    "missable": true
-   },
-   {
-    "giver": "Kenton",
-    "chapter": 1,
-    "quests": [
-     "Search the Dive Sites",
-     "Check in with Kenton",
-     "Maritime Dispute (Ch3 entry, trophy This Was No Boat Accident)"
-    ]
-   },
-   {
-    "giver": "Cal",
-    "chapter": 1,
-    "quests": [
-     "Catch a Bigger Fish"
-    ]
-   },
-   {
-    "giver": "Kirk",
-    "chapter": 1,
-    "quests": [
-     "Search for the Skunk Ape (night)",
-     "Search for Tree Effigies",
-     "Help Kirk Find Mr. Mangrove (night; ends Ch2)"
-    ]
-   },
-   {
-    "giver": "Kyle",
-    "chapter": 2,
-    "quests": [
-     "Check Out McKittrick Farm",
-     "Collect Chemicals for Kyle",
-     "Buddy? (Check on Kyle)"
-    ]
-   },
-   {
-    "giver": "Alvan",
-    "chapter": 2,
-    "quests": [
-     "Gellhorn's Missing Tourists",
-     "Missing Person"
-    ]
-   },
-   {
-    "giver": "Moses",
-    "chapter": 2,
-    "quests": [
-     "Steal Vehicles for Moses",
-     "Collect Moses' Gift"
-    ]
-   },
-   {
-    "giver": "Bret Vogel",
-    "chapter": 2,
-    "quests": [
-     "Veteran Hunted (Jason)",
-     "Bret's Target Decks"
-    ],
-    "location": "Lummox County (FinalBoss)"
-   },
-   {
-    "giver": "Billy",
-    "chapter": 2,
-    "quests": [
-     "Thrillbillies",
-     "Twist Wrist, Smash, Grab",
-     "Mall Rats",
-     "The Impaler",
-     "Hometown Heroes (trophy The Lone Rider)"
-    ],
-    "location": "Mud Club"
-   },
-   {
-    "giver": "Wyman",
-    "chapter": 2,
-    "quests": [
-     "Find Cars for Wyman (Ultimate Edition exclusive)"
-    ]
-   },
-   {
-    "giver": "Yago",
-    "chapter": 3,
-    "quests": [
-     "Join a Street Race",
-     "Bumper to Bumper (Jason)",
-     "Race Against Yago (time-sensitive, missable)",
-     "Brother to Brother (Jason)"
-    ]
-   },
-   {
-    "giver": "Andy",
-    "chapter": 3,
-    "quests": [
-     "Climbing the Cellerichain",
-     "Pay the Cellerica Fee",
-     "Peach!",
-     "Read the Label",
-     "Puff Puff Pass (trophy Road to Rehabilitation)"
-    ],
-    "character": "Lucia only"
-   },
-   {
-    "giver": "Yasmani",
-    "chapter": 3,
-    "quests": [
-     "Jewelry Jobs",
-     "ATM Jobs",
-     "Payday Loan Jobs",
-     "Steal the Gold Blammer",
-     "Bank Jobs",
-     "That's Where the Money Is... (Ch4 unlocks vaults)",
-     "Tail the Security Van"
-    ]
-   },
-   {
-    "giver": "Randy",
-    "chapter": 3,
-    "quests": [
-     "Randy's Wish List",
-     "Steal the Coquette D10",
-     "Dale Mamba",
-     "Mansion Thrax",
-     "Delivery Day (trophy Supply & Demand)",
-     "Collect the Tempesta"
-    ]
-   },
-   {
-    "giver": "Tyrone",
-    "chapter": 3,
-    "quests": [
-     "Take Out Kitty Litter",
-     "Spin On This (trophy Spin On This!)"
-    ]
-   },
-   {
-    "giver": "Dunk",
-    "chapter": 3,
-    "quests": [
-     "Dunk's Robbery Tips"
-    ]
-   },
-   {
-    "giver": "Papa Audacity",
-    "chapter": 3,
-    "quests": [
-     "The Unknown Stuntman",
-     "Trial by Tire",
-     "Quit Your Job, Sell Your House",
-     "AudaCity Stunts",
-     "Catching a Whale",
-     "The Audacity"
-    ]
-   },
-   {
-    "giver": "Eddie Acosta",
-    "chapter": 4,
-    "quests": [
-     "Attend Eddie Acosta's Party"
-    ]
-   },
-   {
-    "giver": "Pilot Pete",
-    "chapter": 4,
-    "quests": [
-     "The Last Mile: Passing the Torch",
-     "The Last Mile: Backseat Pilot",
-     "Pete's Deliveries (Southpoint Airfield; Avery Allen & Co.; Deliver Packages)"
-    ],
-    "character": "Jason only"
-   },
-   {
-    "giver": "Shayna",
-    "chapter": "3-4",
-    "quests": [
-     "This is a Free Call From... (Lucia, time-sensitive, missable)"
-    ]
-   },
-   {
-    "giver": "Dr. Merle / Freddie / Dodos Rising / Scarlet",
-    "chapter": "Any",
-    "quests": [
-     "The Final Flush",
-     "Retest Freddie's Defenses",
-     "Bring Out the Chimp",
-     "Sisters of the Sea",
-     "Twin Flames",
-     "Dodo Rise",
-     "Scarlet Sun"
-    ]
-   },
-   {
-    "giver": "Secret (unmarked)",
-    "chapter": "Any",
-    "quests": [
-     "No Paws Clause (missable)",
-     "Mind Maze Mushroom",
-     "Hyde Island Kidnapping",
-     "President Russo"
-    ]
-   }
-  ],
-  "strangersSource": "https://powerpyx.com/gta-6-all-strangers-freaks-side-missions"
- },
- "countNote": "91 main missions per gamerblurb/keengamer/Dexerto; other counts (103, 151) include optional missions and sub-tasks."
+ "countNote": "The app follows the common count of 91 main missions. Optional missions are listed as side quests."
 }

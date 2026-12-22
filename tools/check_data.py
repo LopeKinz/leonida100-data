@@ -1,166 +1,340 @@
 """Validate data/ before it reaches the app. Run: python tools/check_data.py
-Exit code 1 on errors (CI blocks the push); German-text hits are only warnings."""
-import json, pathlib, re, sys
+Exit code 1 on errors (CI blocks the push); warnings are only printed."""
+import collections, json, pathlib, re, sys
+from urllib.parse import urlparse
 
-DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
-errors, warnings = [], []
-ids = {}
+DATA = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "data")
+errors, warnings, ids = [], [], {}
+err = errors.append
 
-def err(msg): errors.append(msg)
+# The app loads tiles, symbols and photos from these hosts only (Net.hosts in the app).
+HOSTS = {"raw.githubusercontent.com", "jeanropke.github.io", "map-tiles.b-cdn.net"}
 
-def load(rel):
+# What the app decodes (Model/Content.swift): "?" = may be missing or null, "*" = list. One wrong
+# type makes the app reject the whole download, so every field it reads is listed here.
+SCHEMA = {
+    "Group": "id:str name:str",
+    "Category": "id:str group:str name:str summary:str? icon:str? required:int total:int? unit:str weight:int mandatory:bool hours:num "
+                "unlockChapter:int? unlockNote:str trigger:str? beforeContinuing:str? howItWorks:str? tools:str? tracking:str? tip:str "
+                "video:str? notes:str? sources:str* countsTowards:str*?",
+    "Fence": "id:str title:str region:str? location:str? chapter:int? tip:str sources:str*",
+    "Checklist": "groups:Group* quickTips:str* categories:Category* fences:Fence* fencingHowItWorks:str",
+    "Item": "id:str title:str group:str? kind:str? region:str? location:str? chapter:int? chapterNote:str? trigger:str? goal:str? reward:str? "
+            "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? "
+            "points:str*? layers:str*?",
+    "Items": "category:str items:Item*",
+    "Spot": "x:num y:num label:str",
+    "Chapter": "number:int name:str pointOfNoReturn:str? note:str? place:Spot? route:xy*?",
+    "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
+    "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
+               "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? location:Spot? requires:str*? sources:str*",
+    "Missions": "missions:Mission* countNote:str",
+    "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? trigger:str? consequence:str blocks100:bool? "
+                "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
+    "Missables": "missables:Missable*",
+    "Step": "title:str text:str hours:str?",
+    "AutoEarn": "missions:str*? category:str? count:int? rule:str?",
+    "Trophy": "id:str name:str grade:str gamerscore:int description:str hidden:bool howToGet:str chapter:int? chapterNote:str? missable:bool? "
+              "missableReason:str? tips:str? comesWith100:bool? autoEarn:AutoEarn? sources:str*",
+    "Trophies": "trophies:Trophy* steps:Step* notes:str",
+    "System": "name:str summary:str? raises:str*? lowers:str*? howItChanges:str effects:str sources:str*",
+    "Level": "level:int name:str note:str?",
+    "Option": "choice:str immediate:str longTerm:str effects:str*? best:bool?",
+    "Decision": "mission:str missionId:str? title:str? chapter:int options:Option* sources:str*",
+    "Ending": "name:str outcome:str? requirements:str trophies:str sources:str*",
+    "BestEnding": "jason:str lucia:str relationship:str mendez:str bridge:str savings:int deadline:str note:str sources:str*",
+    "Node": "id:str label:str kind:str",
+    "Edge": "from:str to:str label:str?",
+    "Flowchart": "chapter:int nodes:Node* edges:Edge*",
+    "Choices": "systems:System* relationshipLevels:Level* criminalProfiles:str* profileNote:str decisions:Decision* endings:Ending* "
+               "endingsNote:str bestEnding:BestEnding flowcharts:Flowchart*",
+    "Place": "name:str x:num y:num kind:str zoom:num",
+    "Places": "places:Place*",
+    "Tiles": "day:str night:str",
+    "Layer": "key:str name:str group:str groupName:str icon:str? color:str? category:str? collectible:bool file:str count:int",
+    "MapIndex": "source:str sourceUrl:str license:str iconBase:str? tiles:Tiles layers:Layer*",
+    "Point": "id:str? title:str? x:num y:num desc:str? code:str? images:str*?",
+    "PointLayer": "key:str points:Point*",
+    "MapFile": "layers:PointLayer*",
+    "Manifest": "schemaVersion:int updated:str files:str*",
+}
+SCHEMA = {t: [re.fullmatch(r"(\w+):(\w+)(\*?)(\??)", f).groups() for f in fields.split()] for t, fields in SCHEMA.items()}
+
+
+def is_type(v, kind):
+    number = isinstance(v, (int, float)) and not isinstance(v, bool)
+    if kind == "str": return isinstance(v, str)
+    if kind == "bool": return isinstance(v, bool)
+    if kind == "int": return number and isinstance(v, int)
+    if kind == "num": return number
+    return isinstance(v, list) and len(v) == 2 and all(is_type(n, "num") for n in v)  # xy
+
+
+def check_shape(obj, kind, where):
+    if kind not in SCHEMA:
+        if not is_type(obj, kind): err(f"{where}: must be {kind}, got {str(obj)[:60]!r}")
+        elif kind == "str" and not obj.strip() and not where.endswith((".immediate", ".longTerm")): err(f"{where}: empty text")
+        return
+    if not isinstance(obj, dict): return err(f"{where}: must be an object")
+    for name, sub, many, optional in SCHEMA[kind]:
+        v = obj.get(name)
+        if v is None:
+            if not optional: err(f"{where}: missing '{name}'")
+        elif many and not isinstance(v, list): err(f"{where}.{name}: must be a list")
+        elif many:
+            for i, e in enumerate(v):
+                check_shape(e, sub, f"{where}.{name}[{(e.get('id') or i) if isinstance(e, dict) else i}]")
+        else: check_shape(v, sub, f"{where}.{name}")
+
+
+def load(rel, kind):
     try:
-        return json.loads((DATA / rel).read_text(encoding="utf-8"))
+        d = json.loads((DATA / rel).read_text(encoding="utf-8"))
     except Exception as e:
-        err(f"{rel}: cannot parse ({e})")
-        return None
+        return err(f"{rel}: cannot read ({e})")
+    check_shape(d, kind, rel)
+    return d
 
-def chapter_ok(v): return v is None or (isinstance(v, int) and 0 <= v <= 5)
 
-def unique(i, where):
-    if i in ids:
-        err(f"{where}: duplicate id '{i}' (also in {ids[i]})")
-    ids[i] = where
+def finish():
+    for w in warnings[:40]: print("WARN", w)
+    if len(warnings) > 40: print(f"WARN ... {len(warnings) - 40} more")
+    for e in errors[:200]: print("ERROR", e)
+    print(f"{len(errors)} errors, {len(warnings)} warnings, {len(ids)} ids")
+    sys.exit(1 if errors else 0)
 
-def urls_ok(lst, where):
-    for u in lst or []:
-        if not isinstance(u, str) or not u.startswith("https://"):
-            err(f"{where}: source is not an https URL: {u!r}")
 
-GERMAN = re.compile(r"[äöüßÄÖÜ]|\b(und|nicht|oder|nach|beim|wird|sind|Kapitel|Quelle)\b")
-def scan_language(obj, where):
-    if isinstance(obj, dict):
-        for k, v in obj.items():
-            if k not in ("sources", "video", "source", "id"):
-                scan_language(v, where)
-    elif isinstance(obj, list):
-        for v in obj: scan_language(v, where)
-    elif isinstance(obj, str) and GERMAN.search(obj):
-        warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
-
-manifest = load("manifest.json") or {}
-if not isinstance(manifest.get("schemaVersion"), int):
-    err("manifest.json: schemaVersion must be an integer")
-listed = set(manifest.get("files", []))
+# ---- Files and field types. Everything after this block may rely on them.
+manifest = load("manifest.json", "Manifest")
+if errors: finish()
+listed = set(manifest["files"])
 on_disk = {p.relative_to(DATA).as_posix() for p in DATA.rglob("*.json")} - {"manifest.json"}
 for f in sorted(on_disk - listed): err(f"{f}: exists but is not listed in manifest.json")
 for f in sorted(listed - on_disk): err(f"manifest.json lists missing file {f}")
+for f in sorted(listed):
+    if not re.fullmatch(r"[A-Za-z0-9_\-./]+\.json", f) or ".." in f or f.startswith("/"): err(f"manifest.json: unsafe file name {f}")
+if len(manifest["files"]) != len(listed): err("manifest.json: a file is listed twice")
+if len(listed) > 400: err("manifest.json: the app accepts at most 400 files")
 
-checklist = load("checklist.json") or {}
-cats = checklist.get("categories", [])
-cat_ids = {c["id"] for c in cats}
-group_ids = {g["id"] for g in checklist.get("groups", [])}
+KINDS = {"checklist.json": "Checklist", "chapters.json": "Chapters", "missions.json": "Missions", "missables.json": "Missables",
+         "trophies.json": "Trophies", "choices.json": "Choices", "places.json": "Places", "map/index.json": "MapIndex"}
+for f in sorted(KINDS.keys() - listed): err(f"manifest.json: {f} is missing")
+files = {}
+for f in sorted(listed & on_disk):
+    kind = KINDS.get(f) or ("Items" if f.startswith("items/") else "MapFile" if f.startswith("map/") else None)
+    if kind: files[f] = load(f, kind)
+    else: err(f"{f}: the app does not know this file")
+if errors: finish()
+
+checklist, choices, index = files["checklist.json"], files["choices.json"], files["map/index.json"]
+cats, missions, chapters = checklist["categories"], files["missions.json"]["missions"], files["chapters.json"]["chapters"]
+missables, trophies = files["missables.json"]["missables"], files["trophies.json"]["trophies"]
+item_files = {f: d for f, d in files.items() if f.startswith("items/")}
+map_files = {f: d for f, d in files.items() if f.startswith("map/") and f != "map/index.json"}
+
+# ---- Ids: one namespace, because ticks are stored by id.
+def unique(i, where):
+    if i in ids: err(f"{where}: duplicate id '{i}' (also in {ids[i]})")
+    ids[i] = where
+
+for where, rows in [("checklist.json", cats), ("missions.json", missions), ("missables.json", missables), ("trophies.json", trophies),
+                    *((f, d["items"]) for f, d in item_files.items())]:
+    for row in rows: unique(row["id"], where)
+points, spots = {}, set()
+for f, d in map_files.items():
+    for layer in d["layers"]:
+        for p in layer["points"]:
+            if not (0 <= p["x"] <= 1 and 0 <= p["y"] <= 1): err(f"{f}: point outside the map {p}")
+            spots.add((p["x"], p["y"]))
+            if p.get("id"):
+                if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
+                unique(p["id"], f)
+                points[p["id"]] = p
+for name, rows, key in [("checklist.json fences", checklist["fences"], "id"), ("checklist.json groups", checklist["groups"], "id"),
+                        ("chapters.json", chapters, "number"), ("missions.json numbers", missions, "number"), ("choices.json endings", choices["endings"], "name"),
+                        ("choices.json systems", choices["systems"], "name"), ("choices.json levels", choices["relationshipLevels"], "level"),
+                        ("choices.json flowcharts", choices["flowcharts"], "chapter"), ("trophies.json steps", files["trophies.json"]["steps"], "title"),
+                        ("places.json", files["places.json"]["places"], "name")]:
+    for v, n in collections.Counter(r[key] for r in rows).items():
+        if n > 1: err(f"{name}: '{v}' appears {n} times")
+
+cat_ids, mission_by_id = {c["id"] for c in cats}, {m["id"]: m for m in missions}
+items = {i["id"]: i for d in item_files.values() for i in d["items"]}
+quest_ids = {i["id"] for d in item_files.values() if d["category"] == "optional" for i in d["items"]}
+layer_keys = {l["key"] for l in index["layers"]}
+
+# ---- Rules shared by several files
+def known(value, pool, where):
+    if value is not None and value not in pool: err(f"{where}: unknown '{value}'")
+
+def chapter_ok(v, where):
+    if v is not None and not 0 <= v <= 5: err(f"{where}: chapter must be null or 0-5")
+
+def link_ok(url, where, hosts=None):
+    u = urlparse(url)
+    if u.scheme != "https" or not u.netloc or re.search(r"\s", url): err(f"{where}: not an https link: {url!r}")
+    elif hosts and u.netloc not in hosts: err(f"{where}: the app does not load anything from {u.netloc}")
+
+def inside(x, y, where):
+    if not (0 <= x <= 1 and 0 <= y <= 1): err(f"{where}: outside the map")
+
+STATUS = {"confirmed", "disputed", "unverified"}
+def common(row, where):
+    for u in row["sources"]: link_ok(u, f"{where}.sources")
+    if row.get("video"): link_ok(row["video"], f"{where}.video")
+    chapter_ok(row.get("chapter"), where)
+    known(row.get("status"), STATUS, f"{where}.status")
+    spot = row.get("location")
+    # Pins are copied from a real map point, never invented.
+    if isinstance(spot, dict) and (spot["x"], spot["y"]) not in spots: err(f"{where}: location is not an existing map point")
+
+# ---- Checklist and entries
 if len(cats) != 35: err(f"checklist.json: expected 35 categories, got {len(cats)}")
-if sum(c.get("weight", 0) for c in cats) != 100: err("checklist.json: weights must sum to 100")
+if sum(c["weight"] for c in cats) != 100: err("checklist.json: weights must add up to 100")
+if not {"story", "optional"} <= cat_ids: err("checklist.json: the app needs the categories 'story' and 'optional'")
+icons = {l.get("icon") for l in index["layers"]}
 for c in cats:
-    w = f"checklist.json:{c.get('id')}"
-    unique(c["id"], "checklist.json")
-    for k in ("name", "group", "required", "unit", "weight", "mandatory", "hours", "tip", "video"):
-        if k not in c: err(f"{w}: missing '{k}'")
-    if c.get("group") not in group_ids: err(f"{w}: unknown group {c.get('group')}")
-    if c.get("unit") not in ("count", "usd"): err(f"{w}: unit must be count or usd")
-    if "total" in c and c["total"] < c["required"]: err(f"{w}: total < required")
-    if c.get("mandatory") and c.get("total") != c.get("required"): err(f"{w}: mandatory but total != required")
-    if not chapter_ok(c.get("unlockChapter")): err(f"{w}: unlockChapter must be null or 0-5")
-    for t in c.get("countsTowards", []):
-        if t not in cat_ids: err(f"{w}: countsTowards unknown category {t}")
-    urls_ok(c.get("sources"), w)
-scan_language(checklist, "checklist.json")
+    w = f"checklist.json:{c['id']}"
+    common(c, w)
+    chapter_ok(c.get("unlockChapter"), w)
+    known(c["group"], {g["id"] for g in checklist["groups"]}, f"{w}.group")
+    known(c["unit"], {"count", "usd"}, f"{w}.unit")
+    known(c.get("icon"), icons, f"{w}.icon")
+    for t in c.get("countsTowards") or []: known(t, cat_ids - {c["id"]}, f"{w}.countsTowards")
+    if c["required"] < 1 or c["weight"] < 0 or c["hours"] < 0: err(f"{w}: required, weight and hours must be positive")
+    if c.get("total") is not None and c["total"] < c["required"]: err(f"{w}: total < required")
+    if c["mandatory"] and c.get("total") != c["required"]: err(f"{w}: mandatory but total != required")
+for f in checklist["fences"]: common(f, f"checklist.json:{f['id']}")
 
-unlocked_by, located = [], []
-for f in sorted(x for x in listed if x.startswith("items/")):
-    d = load(f)
-    if not d: continue
-    if d.get("category") not in cat_ids: err(f"{f}: unknown category {d.get('category')}")
-    for it in d.get("items", []):
-        w = f"{f}:{it.get('id')}"
-        if not it.get("id") or not it.get("title"): err(f"{w}: item needs id and title")
-        unique(it.get("id"), f)
-        if not chapter_ok(it.get("chapter")): err(f"{w}: chapter must be null or 0-5")
-        if it.get("status") not in (None, "confirmed", "disputed", "unverified"): err(f"{w}: bad status")
-        urls_ok(it.get("sources"), w)
-        for k in ("unlockedBy", "availableUntil"):
-            if k in it: unlocked_by.append((w, it[k]))
-        if "after" in it and (it["after"] == it["id"] or it["after"] not in {x.get("id") for x in d.get("items", [])}):
-            err(f"{w}: after must name another entry in the same file")
-    scan_language(d, f)
+listed_amount = collections.Counter()
+for f, d in item_files.items():
+    known(d["category"], cat_ids, f"{f}: category")
+    if f != f"items/{d['category']}.json": err(f"{f}: file name and category differ")
+    own = {i["id"] for i in d["items"]}
+    for i in d["items"]:
+        w = f"{f}:{i['id']}"
+        common(i, w)
+        known(i.get("unlockedBy"), mission_by_id, f"{w}.unlockedBy")
+        known(i.get("availableUntil"), mission_by_id, f"{w}.availableUntil")
+        known(i.get("after"), own - {i["id"]}, f"{w}.after")
+        for p in i.get("points") or []: known(p, points, f"{w}.points")
+        for l in i.get("layers") or []: known(l, layer_keys, f"{w}.layers")
+        if len(set(i.get("points") or [])) != len(i.get("points") or []): err(f"{w}: a point is listed twice")
+        amount = 1 if i.get("amount") is None else i["amount"]
+        if amount < 0: err(f"{w}: amount must not be negative")
+        listed_amount[d["category"]] += amount
+        seen, step = set(), i  # side-quest chains must have a beginning
+        while step and step.get("after"):
+            if step["id"] in seen: err(f"{w}: 'after' runs in a circle"); break
+            seen.add(step["id"])
+            step = items.get(step["after"])
+for c in cats:
+    if c.get("total") and listed_amount[c["id"]] > c["total"]:
+        warnings.append(f"items/{c['id']}.json: entries add up to {listed_amount[c['id']]}, but only {c['total']} exist (amount 0 = does not count)")
 
-missions = (load("missions.json") or {}).get("missions", [])
-mission_ids = {m.get("id") for m in missions}
-for w, mid in unlocked_by:
-    if mid not in mission_ids: err(f"{w}: unlockedBy/availableUntil unknown mission {mid}")
+# ---- Chapters and story
+if [c["number"] for c in chapters] != list(range(6)): err("chapters.json: expected chapters 0 to 5 in order")
+for c in chapters:
+    w = f"chapters.json:{c['number']}"
+    if not c.get("place"): err(f"{w}: place is missing")
+    else: inside(c["place"]["x"], c["place"]["y"], f"{w}.place")
+    if c["number"] < 5 and len(c.get("route") or []) < 2: err(f"{w}: route to the next chapter is missing")
+    for x, y in c.get("route") or []: inside(x, y, f"{w}.route")
+    if c.get("pointOfNoReturn") and c["pointOfNoReturn"] not in {m["name"] for m in missions if m["chapter"] == c["number"]}:
+        err(f"{w}: pointOfNoReturn is not a mission of this chapter")
+
+if sorted(m["number"] for m in missions) != list(range(1, 92)): err("missions.json: expected missions 1 to 91")
+missions.sort(key=lambda m: m["number"])
+if [m["chapter"] for m in missions] != sorted(m["chapter"] for m in missions): err("missions.json: chapters must go up with the mission number")
 for m in missions:
-    w = f"missions.json:{m.get('number')}"
-    unique(m.get("id"), "missions.json")
-    if "location" in m: located.append((w, m["location"]))
-    if "description" in m and not m["description"].strip(): err(f"{w}: empty description")
-    for req in m.get("requires", []):
-        if req not in mission_ids or req == m.get("id"): err(f"{w}: requires unknown mission {req}")
-    if m.get("triggerType") not in (None, "call", "text", "marker", "auto", "time"): err(f"{w}: bad triggerType")
-    if not chapter_ok(m.get("chapter")): err(f"{w}: chapter must be 0-5")
-    urls_ok(m.get("sources"), w)
+    w = f"missions.json:{m['id']}"
+    common(m, w)
+    known(m["character"], {"Jason", "Lucia", "Jason & Lucia"}, f"{w}.character")
+    known(m.get("triggerType"), {"call", "text", "marker", "auto", "time"}, f"{w}.triggerType")
+    for r in m.get("requires") or []: known(r, mission_by_id.keys() - {m["id"]}, f"{w}.requires")
+# Play the story: without "requires" a mission needs the one before it.
+needs = {m["id"]: m["requires"] if m.get("requires") is not None else [b["id"]] if b else [] for b, m in zip([None, *missions], missions)}
+done = set()
+while ready := [m for m, r in needs.items() if m not in done and done.issuperset(r)]: done.update(ready)
+for m in needs.keys() - done: err(f"missions.json:{m}: can never be started, its requirements wait for each other")
 
-for m in (load("missables.json") or {}).get("missables", []):
-    w = f"missables.json:{m.get('id')}"
-    unique(m.get("id"), "missables.json")
-    if "location" in m: located.append((w, m["location"]))
-    if not chapter_ok(m.get("chapter")): err(f"{w}: chapter must be null or 0-5")
-    if m.get("status") not in ("confirmed", "disputed", "unverified"): err(f"{w}: status must be confirmed/disputed/unverified")
-    urls_ok(m.get("sources"), w)
+for m in missables:
+    w = f"missables.json:{m['id']}"
+    common(m, w)
+    known(m.get("before"), mission_by_id, f"{w}.before")
+    for q in m.get("quests") or []: known(q, quest_ids, f"{w}.quests")
 
-trophies = (load("trophies.json") or {}).get("trophies", [])
+# ---- Trophies
 if len(trophies) != 55: err(f"trophies.json: expected 55 trophies, got {len(trophies)}")
-if sum(t.get("gamerscore", 0) for t in trophies) != 1000: err("trophies.json: gamerscore must sum to 1000")
+if sum(t["gamerscore"] for t in trophies) != 1000: err("trophies.json: gamerscore must add up to 1000")
 for t in trophies:
-    unique(t.get("id"), "trophies.json")
-    if t.get("grade") not in ("Platinum", "Gold", "Silver", "Bronze"): err(f"trophies.json:{t.get('id')}: bad grade")
-    ae, w = t.get("autoEarn"), f"trophies.json:{t.get('id')}"
-    if ae is not None:
-        if not any(k in ae for k in ("missions", "category", "rule")): err(f"{w}: autoEarn has no condition")
-        for mid in ae.get("missions", []):
-            if not mid.startswith("m") or mid not in ids: err(f"{w}: autoEarn unknown mission {mid}")
-        if "category" in ae and (ae["category"] not in cat_ids or not isinstance(ae.get("count"), int)):
-            err(f"{w}: autoEarn needs a known category and an int count")
-        if ae.get("rule") not in (None, "100%", "platinum"): err(f"{w}: unknown autoEarn rule {ae['rule']}")
+    w, auto = f"trophies.json:{t['id']}", t.get("autoEarn")
+    common(t, w)
+    known(t["grade"], {"Platinum", "Gold", "Silver", "Bronze"}, f"{w}.grade")
+    if auto is None: continue
+    if not (auto.get("missions") or auto.get("category") or auto.get("rule")): err(f"{w}: autoEarn has no condition")
+    for m in auto.get("missions") or []: known(m, mission_by_id, f"{w}.autoEarn")
+    known(auto.get("category"), cat_ids, f"{w}.autoEarn")
+    if (auto.get("category") is None) != (auto.get("count") is None): err(f"{w}: autoEarn needs category and count together")
+    known(auto.get("rule"), {"100%", "platinum"}, f"{w}.autoEarn")
 
-choices = load("choices.json") or {}
-for fc in choices.get("flowcharts", []):
-    nodes = {n["id"] for n in fc.get("nodes", [])}
-    for e in fc.get("edges", []):
-        if e.get("from") not in nodes or e.get("to") not in nodes:
-            err(f"choices.json: flowchart {fc.get('chapter')} edge {e} points to a missing node")
+# ---- Choices
+EFFECTS = {"relationshipUp", "relationshipDown", "profileRestrained", "profileRuthless", "money", "item", "cosmetic", "story"}
+decision_ids = collections.Counter()
+for d in choices["decisions"]:
+    w = f"choices.json:{d['mission']}"
+    common(d, w)
+    known(d.get("missionId"), mission_by_id, w)
+    decision_ids[(d["chapter"], d.get("missionId") or d["mission"], d.get("title"))] += 1
+    if len({o["choice"] for o in d["options"]}) != len(d["options"]) or not d["options"]: err(f"{w}: needs options that differ")
+    for o in d["options"]:
+        if not (o["immediate"] or o["longTerm"]): err(f"{w}: '{o['choice']}' says neither what happens now nor later")
+        for e in o.get("effects") or []: known(e, EFFECTS, f"{w}.effects")
+for k, n in decision_ids.items():
+    if n > 1: err(f"choices.json: decision {k} needs its own title")
+for row in [*choices["systems"], *choices["endings"], choices["bestEnding"]]: common(row, f"choices.json:{row.get('name', 'bestEnding')}")
+for fc in choices["flowcharts"]:
+    w, nodes = f"choices.json: flowchart {fc['chapter']}", [n["id"] for n in fc["nodes"]]
+    chapter_ok(fc["chapter"], w)
+    if len(set(nodes)) != len(nodes): err(f"{w}: duplicate node id")
+    for n in fc["nodes"]: known(n["kind"], {"step", "decision"}, f"{w}.kind")
+    for e in fc["edges"]:
+        known(e["from"], nodes, f"{w} edge")
+        known(e["to"], nodes, f"{w} edge")
 
-map_index = load("map/index.json") if "map/index.json" in listed else None
-if map_index:
-    map_icons = {l.get("icon") for l in map_index.get("layers", [])}
-    for c in cats:
-        if c.get("icon") and c["icon"] not in map_icons: err(f"checklist.json:{c['id']}: icon {c['icon']} is not a map icon")
-    layer_keys = {l["key"] for l in map_index.get("layers", [])}
-    for l in map_index.get("layers", []):
-        if l.get("category") is not None and l["category"] not in cat_ids:
-            err(f"map/index.json: layer {l['key']} has unknown category {l['category']}")
-        if l.get("file") not in listed: err(f"map/index.json: layer {l['key']} file {l.get('file')} not in manifest")
-    spots = set()
-    for f in sorted(x for x in listed if x.startswith("map/") and x != "map/index.json"):
-        for l in (load(f) or {}).get("layers", []):
-            if l.get("key") not in layer_keys: err(f"{f}: layer {l.get('key')} missing from map/index.json")
-            for p in l.get("points", []):
-                if not (0 <= p.get("x", -1) <= 1 and 0 <= p.get("y", -1) <= 1): err(f"{f}: point outside map {p}")
-                spots.add((p.get("x"), p.get("y")))
-                if "item" in p and p["item"] not in ids: err(f"{f}: point links to unknown item {p['item']}")
-                if "id" in p:
-                    if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
-                    unique(p["id"], f)
+# ---- Map
+for p in files["places.json"]["places"]:
+    inside(p["x"], p["y"], f"places.json:{p['name']}")
+    known(p["kind"], {"city", "town", "district", "nature", "water", "place"}, f"places.json:{p['name']}.kind")
+    if not 0 <= p["zoom"] <= 20: err(f"places.json:{p['name']}: zoom must be 0-20")
+for url in [index["iconBase"] or "", *index["tiles"].values()]: link_ok(url, "map/index.json", HOSTS)
+link_ok(index["sourceUrl"], "map/index.json")
+for p in points.values():
+    for u in p.get("images") or []: link_ok(u, p["id"], HOSTS)
+in_file = {(f, l["key"]): len(l["points"]) for f, d in map_files.items() for l in d["layers"]}
+in_index = {(l["file"], l["key"]): l["count"] for l in index["layers"]}
+for k in in_file.keys() ^ in_index.keys(): err(f"map: {k} is only in one of map/index.json and its file")
+for k in in_file.keys() & in_index.keys():
+    if in_file[k] != in_index[k]: err(f"map: {k} has {in_file[k]} points, the index says {in_index[k]}")
+for l in index["layers"]:
+    known(l.get("category"), cat_ids, f"map/index.json:{l['key']}.category")
+    if l.get("color") and not re.fullmatch(r"#[0-9a-fA-F]{6}", l["color"]): err(f"map/index.json:{l['key']}: bad color {l['color']}")
 
-    # Locations must be copied from a real map point, never invented.
-    for w, loc in located:
-        if (loc.get("x"), loc.get("y")) not in spots or not loc.get("label"): err(f"{w}: location is not an existing map point (or has no label)")
+# ---- Leftovers in texts people read (markers keep the wording of their source)
+BANNED = re.compile(r"\b(TODO|FIXME|TBD|XXX|lorem|ipsum|undefined|null|NaN)\b|https?:|www\.|[—→·]|</?[a-z]+>|\*\*[^*]+\*\*"
+                    r"|\b(PowerPyx|KeenGamer|GTABoss|Nexzy|gtaculture|theclick|finalboss|allthings|single source)\b|gta\.wiki|games\.gg", re.I)
+GERMAN = re.compile(r"[äöüß]|\b(und|nicht|oder|nach|beim|wird|sind|Kapitel|Quelle)\b", re.I)
+def scan(obj, where):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in ("id", "sources", "video", "anchor", "points", "layers"): scan(v, f"{where}.{k}")
+    elif isinstance(obj, list):
+        for v in obj: scan(v, where)
+    elif isinstance(obj, str):
+        if hit := BANNED.search(obj): err(f"{where}: leftover {hit.group()!r} in {obj[:80]!r}")
+        if GERMAN.search(obj): warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
+        if obj != obj.strip() or "  " in obj: err(f"{where}: stray spaces in {obj[:80]!r}")
+for f, d in files.items():
+    if not f.startswith("map/"): scan(d, f)
 
-for f in ("chapters.json", "missions.json", "missables.json", "trophies.json", "choices.json"):
-    scan_language(load(f), f)
-
-for w in warnings[:40]: print("WARN", w)
-if len(warnings) > 40: print(f"WARN ... {len(warnings) - 40} more")
-for e in errors: print("ERROR", e)
-print(f"{len(errors)} errors, {len(warnings)} warnings, {len(ids)} ids")
-sys.exit(1 if errors else 0)
+finish()

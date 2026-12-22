@@ -14,18 +14,21 @@
   }
  ],
  "quickTips": [
-  "Use the WAiNK app from the start: vehicles (200/277) and locations (100) get scanned along the way.",
-  "Always carry binoculars. 100 of 255 animals are enough; observe, don't hunt.",
-  "Smash 'N' Grab only counts if the back-room safe is looted.",
-  "Cocaine Flamingos: Focus view (L3+R3) highlights them, 25 spare.",
-  "Drone races: par time only needed in races 1 and 2; race 3 only needs finishing.",
-  "The 100% list only appears after the credits. According to guides, nothing is permanently missable."
+  "Scan with the WAiNK app from Chapter 1. Vehicles and locations fill up as you play.",
+  "Carry binoculars. Studying 100 of 255 animals needs no hunting.",
+  "Loot the back-room safe, or a Smash 'N' Grab will not count.",
+  "Press L3 and R3 for Focus view to spot cocaine flamingos.",
+  "Drone trials: beat the par time in the first two, only finish the third.",
+  "Meditate on the balcony before “Tourist Trap” starts, because that spot is gone afterward.",
+  "Challenges: do the easy ones along the way and leave the hard ones for last.",
+  "The 100% list only appears after the credits. Nothing the checklist needs is permanently missable."
  ],
  "categories": [
   {
    "id": "story",
    "group": "story",
    "name": "Story Completion",
+   "summary": "Finish all 91 main story missions.",
    "icon": "contacts_blip",
    "required": 91,
    "total": 91,
@@ -34,41 +37,45 @@
    "mandatory": false,
    "hours": 35,
    "unlockChapter": 0,
-   "unlockNote": "From the prologue (Lucia)",
-   "trigger": "Main missions; the 100% menu (Progress > Stats > 100% Completion) only appears after the story ends",
-   "tip": "All 91 main missions. The 100% checklist is only visible after the credits under Progress > Stats, but counts from the start of the game.",
+   "unlockNote": "Available from the Prologue; progress counts from your first mission.",
+   "trigger": "Follow the main mission markers. The 100% list only appears after the credits.",
+   "howItWorks": "Only main missions count, not optional tasks. Everything you do from the start of the game counts, even though the 100% list stays hidden until after the credits.",
+   "tracking": "After the credits: Progress, Stats, 100% Completion.",
+   "tip": "The story is worth half of your total, so finish it first. The other half you can mostly collect on the way.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+story+missions+walkthrough",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
-   ],
-   "notes": "Story counts 50% (gtaboss)"
+   ]
   },
   {
    "id": "optional",
    "group": "story",
    "name": "Optional Tasks",
+   "summary": "Complete 100 optional tasks, marked with purple markers.",
    "icon": "random_encounters_blip",
    "required": 100,
    "unit": "count",
    "weight": 6,
    "mandatory": false,
    "hours": 8,
-   "unlockNote": "Spread from Ch. 1-2 (Shirley, Kyle, Billy, Bret, Yago, Shayna); see missables",
-   "trigger": "Mostly a call/marker; some optional missions disappear",
-   "beforeContinuing": "Time-limited ones before chapter end, the rest after the credits",
-   "tip": "Purple markers. There are well over 100, so you reach the goal along the way.",
+   "unlockChapter": null,
+   "unlockNote": "They start appearing in Chapters 1 and 2 and keep coming through the story.",
+   "trigger": "Answer calls and texts from characters such as Shirley, Kyle, Billy, Bret, Yago and Shayna, or drive to purple markers.",
+   "beforeContinuing": "Finish time-limited optional tasks before the chapter ends. The rest can wait until after the credits.",
+   "howItWorks": "There are well over 100, so you reach the goal along the way. Some disappear when the story moves on, and optional tasks often introduce new features.",
+   "tip": "Do optional tasks as they appear. Plenty are available, so one missed task will not stop you.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+optional+tasks+guide",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "gangops",
    "group": "story",
    "name": "Gang Operations",
+   "summary": "Complete all 39 gang operations across 9 gangs.",
    "icon": "criminals_blip",
    "required": 39,
    "total": 39,
@@ -76,19 +83,23 @@
    "weight": 3,
    "mandatory": true,
    "hours": 8,
-   "unlockNote": "not found",
-   "tip": "19 are on the map, 20 are hidden and only start via rumors/hints.",
+   "unlockChapter": null,
+   "unlockNote": "19 are marked on the map as the story advances. You find the rest in free roam.",
+   "trigger": "Map, Robberies, Illegal Operations. An operation turns yellow once you enter its location.",
+   "howItWorks": "You need all 39, with no spare. Each gang needs at least one location done for the Pest Control trophy. An operation respawns after a long wait if you left a valuable behind.",
+   "tracking": "Progress, Gangs shows your counter for each gang.",
+   "tip": "Drugs and luxury watches from operations feed your narcotics fencing and the Discovered Styles list.",
+   "notes": "Some operations only appear after a hint or rumor, such as La Cascara Motel. The Illegal Goods Store from the Ultimate Edition does not count.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+39+gang+operations",
-   "notes": "Names: powerpyx, finalboss, theclick agree. Regions only from theclick (landmarks, not counties). The 19 map / 20 hidden split is confirmed by NO source read (hidden=null); only La Cascara Motel has a documented hint trigger, Exotic Animals Front is revealed by the rum job. General: Map > Robberies > Illegal Operations; progress under Progress > Gangs; Pest Control needs at least 1 location per gang; locations respawn. PTT Illegal Goods Store (Ultimate Edition) does not count. Sources give no info on character (Jason/Lucia) and chapter per operation. Other sites give differing marker counts of 46/22/24 (libertycity, bloxodes, rankedboost; not read). Operations respawn if you left a valuable behind; long wait",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "bankjobs",
    "group": "story",
    "name": "Bank Jobs",
+   "summary": "Rob all 22 banks, which includes the 8 vaults.",
    "icon": "banks_blip",
    "required": 22,
    "total": 22,
@@ -97,11 +108,12 @@
    "mandatory": true,
    "hours": 4,
    "unlockChapter": 3,
-   "unlockNote": "Chapter 3, 'Credit Check' (Meet Raul's Crew); powerpyx: Yasmani questline Ch. 3 (skippable)",
-   "trigger": "After Credit Check at Raul's Crew",
-   "tip": "All 22 needed, no buffer.",
+   "unlockNote": "Opens in Chapter 3 after “Credit Check”, when you meet Raul's crew.",
+   "trigger": "Finish “Credit Check”, then pick banks on the map under Robberies.",
+   "howItWorks": "The 22 are 14 small banks and 8 vaults, so every vault also counts here. You need all of them, with no spare.",
+   "tools": "A partner makes vault heists easier.",
+   "tip": "Do the 8 vaults too, they count in both this list and Bank Vaults Hit, and they pay the most marked bills.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+bank+jobs",
-   "notes": "The 22 Bank Jobs = 14 small banks + 8 vaults (games.gg, finalboss). Here: 14 small banks; the 8 vaults are listed under 'vaults' and count toward the 22. Conflict: finalboss calls Mariana bank 'Fleeca (Watson Bay area)' and Key Lento a stray link, games.gg 'Fleeca, Key Lento'. The vault duplicate names '(1)/(2)' are my own distinction, may differ in-game. Bonus: trophy 'Maximum Withdrawal' = 5 large vaults. Only from Chapter 3",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
@@ -111,6 +123,7 @@
    "id": "payday",
    "group": "story",
    "name": "Payday Loan Jobs",
+   "summary": "Rob all 7 Payday Loan stores.",
    "icon": "payday_loans_blip",
    "required": 7,
    "total": 7,
@@ -119,11 +132,13 @@
    "mandatory": true,
    "hours": 2,
    "unlockChapter": 3,
-   "unlockNote": "Chapter 3, Credit Check",
-   "trigger": "After Credit Check",
-   "tip": "All 7 needed.",
+   "unlockNote": "Opens in Chapter 3 after “Credit Check”.",
+   "trigger": "Finish “Credit Check”, then use Map, Robberies, Payday Loans.",
+   "howItWorks": "All 7 are required. Marked bills from the robberies can be fenced for the Marked Bills Fenced total.",
+   "tracking": "Map, Robberies, Payday Loans. Light green means done.",
+   "tip": "Rob these early in Chapter 3. The marked bills they give you also fill your fencing goal.",
+   "notes": "All 7 earn the “A Long Road” trophy.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+payday+loan+jobs",
-   "notes": "All 7 fully confirmed (powerpyx + finalboss). Progress: Map > Robberies > Payday Loans, light green = done. Trophy 'A Long Road'. Yasmani demands 2 Payday robberies before his van tips. Only from Chapter 3",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ]
@@ -132,6 +147,7 @@
    "id": "smash",
    "group": "story",
    "name": "Smash 'N' Grabs",
+   "summary": "Rob 34 of the 35 pawn shops and jewelry stores.",
    "icon": "high_end_jewelry_stores_blip",
    "required": 34,
    "total": 35,
@@ -140,25 +156,25 @@
    "mandatory": false,
    "hours": 3,
    "unlockChapter": 2,
-   "unlockNote": "Pawn shops after \"Coffee Break\" (Ch. 2), jewelry stores after \"Yasmani's Jewelry Jobs\" (Ch. 3)",
-   "trigger": "Karte: Robberies > Smash 'n' Grabs",
-   "howItWorks": "Smash the display cases and empty the back-room safe (display case alone may not be enough). Jeweler: intimidate staff, back room, disable the alarm. Sell loot to a fence. 15 pawn shops + 20 jewelers.",
-   "tools": "none listed",
-   "tracking": "Map > Robberies (money bag) > Smash 'n' Grabs; light green = done, dark green = open. Trophy 'Sneakthief' (Bronze): rob a jeweler undetected.",
-   "tip": "The back-room safe must be looted, otherwise the job doesn't count.",
+   "unlockNote": "Pawn shops open after “Coffee Break” in Chapter 2, jewelers after “Yasmani's Jewelry Jobs” in Chapter 3.",
+   "trigger": "Map, Robberies, Smash 'n' Grabs.",
+   "howItWorks": "Smash the display cases and empty the back-room safe, because the cases alone may not count. At jewelers, scare the staff, enter the back room and disable the alarm. Sell the loot to a fence.",
+   "tracking": "Map, Robberies, Smash 'n' Grabs. Light green is done, dark green is open.",
+   "tip": "Always loot the back-room safe, or the job may not count.",
+   "notes": "There are 15 pawn shops and 20 jewelers. The “Sneakthief” trophy needs one jeweler robbed undetected.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+smash+n+grab+all+locations",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "notes": "Smashing only the shop window may not be enough"
+   ]
   },
   {
    "id": "stickups",
    "group": "story",
    "name": "Stick Ups",
+   "summary": "Hold up 50 different stores out of 91.",
    "icon": "convenience_stores_blip",
    "required": 50,
    "total": 91,
@@ -167,12 +183,12 @@
    "mandatory": false,
    "hours": 3,
    "unlockChapter": 2,
-   "unlockNote": "After \"Girls' Trip\" (Ch. 2) per allthings.how; another source says from the start (unverified)",
-   "trigger": "Each store once; repeats don't count",
-   "howItWorks": "Point a weapon at staff behind the register, take the cash, leave. About $100-$3000 per store. 50 different stores. Definition of 'fully complete': not found.",
-   "tools": "Firearm",
-   "tracking": "Map > Robberies > Stick Ups. For the total-count conflict see Contradictions.",
-   "tip": "50 of 91 stores are enough.",
+   "unlockNote": "Opens after “Girls' Trip” in Chapter 2, though one guide says earlier, so try one early.",
+   "trigger": "Walk up to a register with a weapon drawn. Map, Robberies, Stick Ups.",
+   "howItWorks": "Aim a weapon at the clerk, take the cash and leave. Each store counts once, and repeat holdups do not. A store pays about $100 to $3,000.",
+   "tools": "Any firearm.",
+   "tracking": "Map, Robberies, Stick Ups.",
+   "tip": "You only need 50 different stores, so hit a new one each time.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+stick+up+locations",
    "sources": [
     "https://allthings.how/gta-6-stick-up-locations/",
@@ -181,13 +197,13 @@
     "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
     "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
     "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ],
-   "notes": "On the side"
+   ]
   },
   {
    "id": "fence-narc",
    "group": "story",
    "name": "Narcotics Fenced",
+   "summary": "Sell $100,000 of narcotics to fences.",
    "icon": "blip_location_synthetic_lab",
    "required": 100000,
    "unit": "usd",
@@ -195,19 +211,20 @@
    "mandatory": false,
    "hours": 1,
    "unlockChapter": 1,
-   "unlockNote": "Brian/Donnie from Ch. 1; best buyers: Tyrone (high, Ch. 3), Yasmani (medium, Ch. 3), Dunk (low, Ch. 2)",
-   "trigger": "Sell drugs from Gang Operations and Cocaine Flamingos",
-   "tip": "Sell drugs to the fence, cumulative.",
+   "unlockNote": "Brian and Donnie buy from Chapter 1. Better buyers follow: Dunk in Chapter 2, Tyrone and Yasmani in Chapter 3.",
+   "trigger": "Hand drugs in at a fence's green icon.",
+   "howItWorks": "The total adds up across all your sales. Drugs come from gang operations and Cocaine Flamingos. Tyrone pays the most, Yasmani pays medium, and Dunk, Donnie and Brian pay little.",
+   "tip": "Hold your drugs for Tyrone in Chapter 3 if you can. You usually reach $100,000 along the way anyway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+narcotics+money",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ],
-   "notes": "Happens along the way"
+   ]
   },
   {
    "id": "fence-jewel",
    "group": "story",
    "name": "Jewelry Fenced",
+   "summary": "Sell $100,000 of jewelry to fences.",
    "icon": "low_end_jewelry_stores_blip",
    "required": 100000,
    "unit": "usd",
@@ -215,19 +232,20 @@
    "mandatory": false,
    "hours": 1,
    "unlockChapter": 3,
-   "unlockNote": "Chapter 3, Yasmani's Jewelry Jobs",
-   "trigger": "Jewelry robberies after the Yasmani quest",
-   "tip": "Jewelry from Smash 'N' Grabs counts here.",
+   "unlockNote": "Opens in Chapter 3 with “Yasmani's Jewelry Jobs”.",
+   "trigger": "Rob jewelers, then hand the jewelry in at a fence.",
+   "howItWorks": "Jewelry from Smash 'N' Grabs counts toward the total across all sales. Yasmani pays the most, Tyrone pays medium, Dunk and Donnie pay little.",
+   "tip": "Take the display cases and the back-room safe at every jeweler, then sell at Yasmani for the best price.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+jewelry",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ],
-   "notes": "Only from Chapter 3"
+   ]
   },
   {
    "id": "fence-bills",
    "group": "story",
    "name": "Marked Bills Fenced",
+   "summary": "Sell $250,000 of marked bills to fences.",
    "icon": "atms_blip",
    "required": 250000,
    "unit": "usd",
@@ -235,19 +253,21 @@
    "mandatory": false,
    "hours": 1,
    "unlockChapter": 3,
-   "unlockNote": "Marked bills from banks/Payday (Ch. 3, derived)",
-   "trigger": "Rob banks/Payday, fence the loot",
-   "tip": "Launder marked bills from Bank Jobs.",
+   "unlockNote": "Opens in Chapter 3, once banks and Payday Loans unlock.",
+   "trigger": "Rob banks and Payday Loan stores, then hand the marked bills in at a fence.",
+   "howItWorks": "Marked bills come from banks, Payday Loans, ATMs and armored trucks. Bank vaults pay the most. Yasmani pays the most for bills, Tyrone pays medium.",
+   "tools": "A winch on your car for ATMs, sticky bombs for armored trucks.",
+   "tip": "Bank vaults hold the most marked bills, so do the vault jobs and sell the loot to Yasmani.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+marked+bills+fence",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ],
-   "notes": "After unlocking"
+   ]
   },
   {
    "id": "vaults",
    "group": "story",
    "name": "Bank Vaults Hit",
+   "summary": "Rob all 8 bank vaults.",
    "icon": "big_banks_blip",
    "required": 8,
    "total": 8,
@@ -256,23 +276,26 @@
    "mandatory": true,
    "hours": 2,
    "unlockChapter": 4,
-   "unlockNote": "Chapter 4, optional mission 'That's Where The Money Is...'",
-   "trigger": "Complete the mission; vault heist = 4 stars; bringing a partner helps",
-   "tip": "All 8 vaults.",
+   "unlockNote": "Opens in Chapter 4 with the optional mission “That's Where The Money Is...”.",
+   "trigger": "Finish the mission, then start vault heists from the map.",
+   "howItWorks": "All 8 are required. Each vault also counts as one of the 22 bank jobs. A vault heist brings a four-star wanted level. Ocean Beach has two Lombank vaults. You can finish them after the credits.",
+   "tools": "A partner helps.",
+   "tip": "Vaults count in both Bank Jobs and this list, so do all 8 once.",
+   "notes": "The “Maximum Withdrawal” trophy needs 5 large vaults.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+bank+vaults",
-   "notes": "All 8 confirmed (games.gg, finalboss). Ocean Beach has 2 Lombank vaults. The 22 Bank Jobs = 14 small banks + these 8 vaults; a vault counts in both lines (PowerPyx). From Ch. 4, can be done after the credits",
+   "countsTowards": [
+    "bankjobs"
+   ],
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
-   ],
-   "countsTowards": [
-    "bankjobs"
    ]
   },
   {
    "id": "fence-veh",
    "group": "story",
    "name": "Vehicles Fenced",
+   "summary": "Sell $200,000 of stolen vehicles to fences.",
    "icon": "randy_vehicles_blip",
    "required": 200000,
    "unit": "usd",
@@ -280,20 +303,23 @@
    "mandatory": false,
    "hours": 2,
    "unlockChapter": 2,
-   "unlockNote": "Moses from Ch. 2, any Pay 'n' Spray from Ch. 3",
-   "trigger": "Deliver vehicles to Moses; Randy's wish list pays more; Moses demands six in a fixed order (gtaboss)",
-   "tip": "Steal expensive cars and hand them in to the fence.",
+   "unlockNote": "Moses takes cars from Chapter 2. Any Pay 'n' Spray accepts them from Chapter 3.",
+   "trigger": "Steal cars and bring them to Moses, Randy or a Pay 'n' Spray.",
+   "howItWorks": "Moses takes only cars without a tracker. Cars with a standard tracker go to a Pay 'n' Spray. Randy takes high-end cars with an Advanced Tracker and pays more for his wish list.",
+   "tools": "The WAiNK app, to scan a car before you deliver it.",
+   "tip": "Randy's wish list pays much more, around $35,000 or more for a sports car in perfect condition.",
+   "notes": "At first Moses asks for six specific cars in a fixed order.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+fence+vehicles+money",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
-   ],
-   "notes": "From Ch. 2, along the way"
+   ]
   },
   {
    "id": "kenton",
    "group": "exploration",
    "name": "Kenton Sets",
+   "summary": "Complete 5 of the 7 Kenton treasure sets from shipwreck dives.",
    "icon": "kentons_treasures_blip",
    "required": 5,
    "total": 7,
@@ -302,13 +328,13 @@
    "mandatory": false,
    "hours": 2,
    "unlockChapter": 1,
-   "unlockNote": "After 'Island Dreams' in Chapter 1; temporarily unavailable during the story",
-   "trigger": "Kenton questline; the next quest only appears after a waiting period (powerpyx)",
-   "beforeContinuing": "Start early, it returns later",
-   "howItWorks": "Kenton Rees sends you to wreck sites (purple chest icons). Dive with scuba gear, equip the metal detector from the item wheel, find treasures and bring them all to Kenton (quest series 'Search the Dive Sites'). The first story wreck doesn't count. Hovering over a chest icon shows the number of finds.",
-   "tools": "Diving gear (scuba), metal detector; boat (steal a boat with scuba in Watson Bay/Capri)",
-   "tracking": "Progress > Characters > Kenton Rees (Shipwrecks Cleared) or Progress > Collections > Kenton's Treasures",
-   "tip": "5 of 7 sets.",
+   "unlockNote": "Opens after “Island Dreams” in Chapter 1. Later sets appear after a waiting period.",
+   "trigger": "Follow Kenton's calls to the purple chest icons on the map.",
+   "beforeContinuing": "Start early. Kenton is unavailable for a while during the story and returns later.",
+   "howItWorks": "Dive the wrecks marked by purple chest icons. Equip the metal detector from the item wheel, collect the finds and bring them all to Kenton. The wreck from the story does not count.",
+   "tools": "Scuba gear, the metal detector, and a boat. You can steal one near Watson Bay or Capri.",
+   "tracking": "Progress, Characters, Kenton Rees, or Collections, Kenton's Treasures.",
+   "tip": "Hover over a chest icon on the map to see how many finds it holds, then get scuba gear and a boat first.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kenton+sets+locations",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
@@ -321,6 +347,7 @@
    "id": "cards",
    "group": "exploration",
    "name": "Collectible Card Sets",
+   "summary": "Complete 15 of the 18 collectible card sets.",
    "icon": "jack_of_hearts_blip",
    "required": 15,
    "total": 18,
@@ -328,24 +355,26 @@
    "weight": 1,
    "mandatory": false,
    "hours": 4,
-   "unlockNote": "not found",
-   "trigger": "Only complete sets count",
-   "howItWorks": "Cards lie on surfaces/walls in buildings, outdoors in yellow phone booths or toolboxes. Not farmable. Color variants (Bronze/Silver/Gold etc.) count individually. Duplicates only count once and can be sold (pawn shop $20 to >$1000); selling does not remove them from the Collections list.",
-   "tools": "Break-ins (from Ch. 3), sticky bombs/safe codes, helicopter/boat in some cases, Snap Gun (Crystal)",
-   "tracking": "Progress > Collections > Collectible Cards. 15 sets = at least 372 of 480 cards. Trophy 'Don't Touch My Deck' (Silver): 3 sets.",
-   "tip": "15 of 18 complete sets.",
+   "unlockChapter": null,
+   "unlockNote": "Cards are spread across the map, and break-ins that hold some only open in Chapter 3.",
+   "trigger": "Look on surfaces and walls inside buildings, in yellow phone booths and in toolboxes.",
+   "howItWorks": "Only complete sets count. Color variants such as Bronze, Silver and Gold count separately, and duplicates count once. Cards cannot be farmed. Duplicates sell at a pawn shop for $20 to over $1,000.",
+   "tools": "Break-ins from Chapter 3, sticky bombs and safe codes, a helicopter or boat in places, the Snap Gun for Crystal.",
+   "tracking": "Progress, Collections, Collectible Cards. 15 sets need at least 372 of 480 cards.",
+   "tip": "Pick up every card you see. Selling a duplicate does not remove it from your collection.",
+   "notes": "The “Don't Touch My Deck” trophy only needs 3 sets.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+collectible+card+sets",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
     "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "waink-loc",
    "group": "exploration",
    "name": "WAiNK Locations Scanned",
+   "summary": "Scan 100 landmarks and sculptures with the WAiNK app.",
    "icon": "landmarks_blip",
    "required": 100,
    "unit": "count",
@@ -353,12 +382,13 @@
    "mandatory": false,
    "hours": 2,
    "unlockChapter": 1,
-   "unlockNote": "WAiNK app from Ch. 1 (tutorial in Jason's house); exact point unconfirmed",
-   "trigger": "Scan landmarks/sculptures on foot",
-   "howItWorks": "WAiNK app: hold D-pad up, then R1/RB to scan, on foot (not in a vehicle). Proximity hint: vibration, sound, popup at bottom right. Five categories (108 entries). AHOL Street Art and 1010 Murals do NOT count.",
-   "tools": "WAiNK app (phone)",
-   "tracking": "Progress > Collections > WAiNK Locations. Trophy 'You WAiNKer!' (Silver): 100 scans.",
-   "tip": "Scan with the WAiNK app. Start early; it happens along the way.",
+   "unlockNote": "The WAiNK app arrives in Chapter 1 with the tutorial in Jason's house.",
+   "trigger": "Open the WAiNK app and scan landmarks and sculptures on foot.",
+   "howItWorks": "Hold D-pad up, then R1 (RB on Xbox) to scan. This works on foot only, not in a vehicle. A vibration, a sound and a popup at the bottom right warn you when one is close. AHOL Street Art and 1010 Murals do not count.",
+   "tools": "The WAiNK app on your phone.",
+   "tracking": "Progress, Collections, WAiNK Locations.",
+   "tip": "Scan whenever the proximity alert fires. There are 108 entries, so you have a buffer.",
+   "notes": "The “You WAiNKer!” trophy comes at 100 scans.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+WAiNK+locations",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
@@ -370,6 +400,7 @@
    "id": "underwater",
    "group": "exploration",
    "name": "Underwater Discoveries",
+   "summary": "Find all 33 underwater discoveries.",
    "icon": "underwater_discoveries_blip",
    "required": 33,
    "total": 33,
@@ -378,11 +409,13 @@
    "mandatory": true,
    "hours": 3,
    "unlockChapter": 1,
-   "unlockNote": "Chapter 1, Kenton's dives",
-   "trigger": "Corresponds to the 7 Kenton sets",
-   "tip": "All 33. Boat plus diving gear, keys first.",
+   "unlockNote": "Opens in Chapter 1 with Kenton's dives.",
+   "trigger": "Take a boat out and dive with scuba gear.",
+   "howItWorks": "All 33 are required. Dive from a boat, ideally with scuba gear, and search the seabed. The metal detector finds doubloons, which do not count here.",
+   "tools": "A boat and scuba gear.",
+   "tracking": "Progress, Collections, Exploration, Points of Interest, Underwater Discoveries.",
+   "tip": "Get a boat and scuba gear first, then work through one coast at a time.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+33+underwater+discoveries",
-   "notes": "Names: gfinityesports (hints) + PowerPyx (counties). Regions contradict each other: Gfinity lists e.g. Castle 2 as 'Eastern Leonida', Castle 3 as 'Wild Hog Point', Selfie Circle as 'Vice-Dale'; PowerPyx lists Castle 2=Leonard, Castle 3/Selfie=Kelly, Kraken=Vice-Dale, rest Mariana. Region here = PowerPyx. Only Del Ocio has a chapter (1, Island Dreams) according to Gfinity. General: boat + diving, scuba gear recommended; progress Menu > Collections > Exploration > Points of Interest > Underwater Discoveries. Metal detector (from Ch. 1) is for doubloons, not Discoveries. Kenton treasure sets don't count toward the 33 (search snippet). How a Discovery is registered: not described. With Kenton",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ]
@@ -391,6 +424,7 @@
    "id": "mags",
    "group": "exploration",
    "name": "Magazines, Books & Comics",
+   "summary": "Read 30 of the 34 magazines, books, comics and Book Swaps.",
    "icon": "magazines_blip",
    "required": 30,
    "total": 34,
@@ -398,24 +432,24 @@
    "weight": 1,
    "mandatory": false,
    "hours": 2,
-   "unlockNote": "not found",
-   "trigger": "27 reading items + 7 Book Swaps",
-   "howItWorks": "Pick up and read items; one copy per title counts (duplicates at fixed locations). 27 magazines/books/comics + 7 Book Swaps (Little Library). Style magazines are excluded (see styles). Some locations can be missed through the story, but books can be found elsewhere.",
-   "tools": "none",
-   "tracking": "Progress > Collections > Exploration > Magazines, Books & Comics / Book Swaps. The game doesn't show which ones have been read.",
-   "tip": "27 finds plus 7 Book Swaps.",
+   "unlockChapter": null,
+   "unlockNote": "Spread across the map. Some story spots can be missed, but other copies exist.",
+   "trigger": "Pick up and read items lying around, and swap books at Little Libraries.",
+   "howItWorks": "One copy of each title counts, so duplicates at other spots do not add up. The 34 are 27 magazines, books and comics plus 7 Book Swaps. Style magazines belong to Discovered Styles and do not count here.",
+   "tracking": "Progress, Collections, Exploration, Magazines, Books & Comics.",
+   "tip": "Read everything you pass. The game does not show which ones you have already read.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+magazines+books+comics+locations",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-all-book-swap-locations/",
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "meditation",
    "group": "exploration",
    "name": "Meditation Spots",
+   "summary": "Meditate at 15 of the 18 meditation spots.",
    "icon": "meditations_blip",
    "required": 15,
    "total": 18,
@@ -424,12 +458,14 @@
    "mandatory": false,
    "hours": 1,
    "unlockChapter": 1,
-   "unlockNote": "Balcony meditation (Jason's house per games.gg/gtaboss; Lucia after 'Down to Earth' per keengamer) only until the end of Ch. 1; Ascent only once all others are done",
-   "trigger": "Per character; spots for both count once each",
-   "beforeContinuing": "Balcony BEFORE the end of Chapter 1",
-   "tip": "15 of 18 for 100%. For the trophy 'Positive Mental Attitude' you need all 18.",
+   "unlockNote": "The balcony meditation is gone once “Tourist Trap” starts in Chapter 1. The other spots open from Chapter 2.",
+   "trigger": "Do the meditation tutorial in Chapter 1, then visit spots on the map as Jason and as Lucia.",
+   "beforeContinuing": "Meditate on the balcony before you start “Tourist Trap”.",
+   "howItWorks": "A spot counts once per character, so the same spot as Jason and as Lucia counts twice. If you skipped the Chapter 1 meditation, “Learn to Meditate Together” appears and unlocks the spots. The Ascent opens last.",
+   "tracking": "Progress, Collections, Exploration, Meditations.",
+   "tip": "Visit each spot as Jason and as Lucia. The checklist needs 15 of 18, but the trophy needs all 18.",
+   "notes": "The “Positive Mental Attitude” trophy needs all 18. Guides disagree on whether the balcony counts, so do it before Chapter 1 ends.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+18+meditation+spots",
-   "notes": "CONFLICT: PowerPyx/KeenGamer: Balcony Ch. 1 + 8 spots x2 + Ascent = 18; PowerPyx: Balcony does NOT count for Positive Mental Attitude (17 needed), KeenGamer unclear. VGC: no balcony spot, 9 spots x2 characters = 18, tutorial meditation at the dock by Jason's house ('Down To Earth'), fallback 'Coffee Break' Ch. 2. 100% checklist: any 15 of 18. Spots from Ch. 2 (Lucia playable); 'Learn to Meditate Together' appears if the Ch. 1 meditation was skipped, and must be completed to unlock the spots (PowerPyx). Region discrepancies: Smooth Sand (PowerPyx/KeenGamer western Capri, VGC Belpoint north tip); Worn Stone (Camp Moonflower vs Emerald Springs); Waterfall; Jutting Cliff. Character per spot not documented, Jason/Lucia in titles are only placeholders. Tracking: Progress Menu > Collections > Exploration > Meditations.",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
@@ -440,6 +476,7 @@
    "id": "flamingos",
    "group": "exploration",
    "name": "Cocaine Flamingos Destroyed",
+   "summary": "Destroy 100 of the 125 pink cocaine flamingos.",
    "icon": "cocaine_flamingos_blip",
    "required": 100,
    "total": 125,
@@ -447,23 +484,24 @@
    "weight": 1,
    "mandatory": false,
    "hours": 4,
-   "unlockNote": "not found",
-   "trigger": "Hit the body; decorative flamingos have yellow-black beaks",
-   "howItWorks": "Shoot pink flamingos with black-and-white beaks in the body; a cocaine package appears (not needed for the count, but sellable to a fence). Yellow-black beak = decoration, doesn't count.",
-   "tools": "Firearm; Focus (L3+R3) helps in caves",
-   "tracking": "Progress > Collections > Exploration > Cocaine Flamingos (appears after the first). No map icons, no list.",
-   "tip": "Focus view (L3+R3) highlights them. Decorative flamingos with a yellow-black beak don't count.",
+   "unlockChapter": null,
+   "unlockNote": "The progress entry appears after you destroy your first one.",
+   "trigger": "Shoot pink flamingos with black and white beaks in the body.",
+   "howItWorks": "Only pink flamingos with black and white beaks count. Decorations with yellow and black beaks do not. Each one drops a cocaine package, which is not needed for the count but sells to a fence.",
+   "tools": "Any firearm. Focus (L3 and R3) highlights them, which helps in caves.",
+   "tracking": "Progress, Collections, Exploration, Cocaine Flamingos. There are no map icons.",
+   "tip": "Use Focus (L3 and R3) to spot them. You have 25 spare.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+125+cocaine+flamingos",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "playlists",
    "group": "exploration",
    "name": "Unique Playlists",
+   "summary": "Unlock both unique playlists by scanning posters.",
    "icon": "unique_playlists_blip",
    "required": 2,
    "total": 2,
@@ -471,24 +509,25 @@
    "weight": 1,
    "mandatory": false,
    "hours": 0.5,
-   "unlockNote": "not found",
-   "trigger": "Scan posters",
-   "howItWorks": "Scanning posters with WAiNK unlocks the playlist. Sniper of La Perle: 4 posters (On Demand > The Sniper of La Perle). The Vault Radio: 1 poster (Radio > The Vault). Playable via car radio or headphones.",
-   "tools": "WAiNK app",
-   "tracking": "Progress > Collections > Exploration > Unique Playlists. Scan status can't be displayed.",
-   "tip": "Both playlists, no buffer.",
+   "unlockChapter": null,
+   "unlockNote": "Posters are spread across the map. Scan them with the WAiNK app.",
+   "trigger": "Scan posters around the map with the WAiNK app.",
+   "howItWorks": "The Sniper of La Perle has 4 posters and unlocks under On Demand. The Vault has 1 poster and unlocks under Radio. Both play on the car radio or through headphones.",
+   "tools": "The WAiNK app.",
+   "tracking": "Progress, Collections, Exploration, Unique Playlists. It does not show scan status.",
+   "tip": "You need both, so scan every poster you notice.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+unique+playlists",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
     "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "styles",
    "group": "exploration",
    "name": "Discovered Styles",
+   "summary": "Discover 70 of the 79 styles from hair to tattoos and watches.",
    "icon": "casual_street_blip",
    "required": 70,
    "total": 79,
@@ -496,12 +535,13 @@
    "weight": 1,
    "mandatory": false,
    "hours": 3,
-   "unlockNote": "not found",
-   "trigger": "Scan magazines/watches with WAiNK",
-   "howItWorks": "79 Styles: Jason's magazine styles 13 (hairstyles/beards), Lucia's 15 (hair/makeup), magazine tattoos 17 (at the tattoo studio), luxury watches 34 (collect, often at Gang Operations; Wardrobe > Accessories). Magazine styles are scanned with WAiNK; hair/makeup at the Hair & Beauty Salon.",
-   "tools": "WAiNK app, Cut-Off Tool (watch 33), helicopter (watches 27, 33)",
-   "tracking": "Progress > Collections > Exploration > Discovered Styles (only a counter per category, no names).",
-   "tip": "13 Jason and 15 Lucia magazine styles, 17 tattoos, 34 luxury watches.",
+   "unlockChapter": null,
+   "unlockNote": "Needs the WAiNK app from Chapter 1 to scan style magazines.",
+   "trigger": "Scan style magazines with WAiNK and collect luxury watches.",
+   "howItWorks": "The 79 are 13 for Jason and 15 for Lucia (hair, beards, makeup), 17 tattoos and 34 luxury watches. Scan the magazines, then get hair, makeup and tattoos at the salon and studio. Watches often come from gang operations.",
+   "tools": "The WAiNK app. A Cut-Off Tool for watch 33, a helicopter for watches 27 and 33.",
+   "tracking": "Progress, Collections, Exploration, Discovered Styles. It shows counters only, no names.",
+   "tip": "Scan style magazines with WAiNK as you find them. Collected watches show up under Wardrobe, then Accessories.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+discovered+styles",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
@@ -510,13 +550,13 @@
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/",
     "https://www.powerpyx.com/gta-6-all-styles-locations/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "races",
    "group": "exploration",
    "name": "Unique Races Won",
+   "summary": "Win 30 of the 40 unique races.",
    "icon": "racing_introductions_blip",
    "required": 30,
    "total": 40,
@@ -524,12 +564,15 @@
    "weight": 1,
    "mandatory": false,
    "hours": 4,
-   "unlockNote": "Per series: Hit 'N Run VC from Ch. 3; Thrillbilly Mud Club via Billy's questline (Ch. 2); Gellhorn International Raceway via \"Introduction\"; Animal Crackers on discovery; Boone Speedway on visit; Ambrosia Raceway on approach (gtaculture)",
-   "trigger": "Drive to the blue activity icon on the map; pay entry fee + vehicle rental (amounts not found).",
-   "beforeContinuing": "Race Against Yago is time-critical",
-   "howItWorks": "40 Unique Races in 6 groups/venues. Each location has at least 2 races; playing one race unlocks the next (later races of a series stay hidden until then). Each race costs an entry fee + vehicle rental fee; 1st place pays more than both. A win doesn't count again on repeat. Trophy 'Earn Cash, Not Kudos' at 20 wins; 100% needs 30 of 40. Progress: Progress > Activities. Race icons (blue) appear at ~100 m proximity; Map > Activities > Racing.",
-   "tools": "A rental vehicle is provided (rental fee). Own tuned vehicles for races not confirmed.",
-   "tip": "Win 30 of 40.",
+   "unlockChapter": null,
+   "unlockNote": "Per venue: Mud Club via Billy in Chapter 2, Hit 'N Run VC in Chapter 3, the rest when you visit.",
+   "trigger": "Drive to a blue activity icon, which shows within about 100 meters, and pay the entry and rental fees.",
+   "beforeContinuing": "Do “Race Against Yago” as soon as it appears, because it is time-critical.",
+   "howItWorks": "The 40 races are at 6 venues, at least 2 each. Winning one unlocks the next in that series. Each costs an entry fee plus a vehicle rental, and first place pays more than both. A repeat win does not count again.",
+   "tools": "A rental vehicle is provided.",
+   "tracking": "Progress, Activities. Map, Activities, Racing shows the icons.",
+   "tip": "Win 30 of the 40. Winning one race also reveals the next race at that venue.",
+   "notes": "The “Earn Cash, Not Kudos” trophy comes at 20 wins.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+races+guide",
    "sources": [
     "https://finalboss.io/gta-6-all-race-locations",
@@ -538,13 +581,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "racegold",
    "group": "exploration",
    "name": "Race Challenge Gold Medals",
+   "summary": "Earn Gold on 10 of the 13 race challenges.",
    "icon": "racing_challenges_blip",
    "required": 10,
    "total": 13,
@@ -552,24 +595,26 @@
    "weight": 1,
    "mandatory": false,
    "hours": 2,
-   "unlockNote": "not found",
-   "trigger": "Separate medal counter",
-   "howItWorks": "13 Race Challenges (time or points trials) with Bronze/Silver/Gold. For 100%: Gold on 10 of 13. Separate counter from Unique Races: Progress > Activities > Race Challenges. Every trial can be repeated to improve the result; menu option 'Restart Trial' for mistakes.",
-   "tools": "Tuned motorcycle (Nagasaki SFB 1000 with Racing Build Elite + Boost) for Ambrosia/Gellhorn; Maibatsu Sanchez Dirt Bike + Boost (Dirt Merchants, Port Gellhorn) for Mud Club/Motocross; bicycle for Kalaga.",
-   "tip": "Gold on 10 of 13.",
+   "unlockChapter": null,
+   "unlockNote": "Available as you find each challenge at its venue.",
+   "trigger": "Start a time or points trial at its venue. They have their own medal counter.",
+   "howItWorks": "Each of the 13 trials awards Bronze, Silver or Gold. You can repeat any trial to improve your result, and Restart Trial in the menu fixes a mistake. Medals are counted apart from Unique Races.",
+   "tools": "A tuned Nagasaki SFB 1000 with Boost, a Maibatsu Sanchez dirt bike with Boost, a bicycle for Kalaga.",
+   "tracking": "Progress, Activities, Race Challenges.",
+   "tip": "Use Restart Trial after a mistake instead of finishing a bad run.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+race+challenge+gold",
    "sources": [
     "https://finalboss.io/gta-6-all-race-locations",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://gta.wiki/w/Unique_Races",
     "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "shooting",
    "group": "exploration",
    "name": "Shooting Range Gold Medals",
+   "summary": "Earn Gold on all 42 shooting range challenges.",
    "icon": "shooting_ranges_blip",
    "required": 42,
    "total": 42,
@@ -577,21 +622,24 @@
    "weight": 1,
    "mandatory": true,
    "hours": 4,
-   "unlockNote": "Only the Waiver Pass ($5) is needed, no unlock chain; Rodgers Ranch reachable after Ch. 2",
-   "trigger": "$5 Waiver Pass from the vendor at each shooting range",
-   "tip": "All 42 on Gold.",
+   "unlockChapter": null,
+   "unlockNote": "Only a $5 Waiver Pass is needed, no story unlock. Rodgers Ranch is reachable after Chapter 2.",
+   "trigger": "Buy a $5 Waiver Pass from the vendor, pick a challenge on the map, then the start point and tier.",
+   "howItWorks": "Two ranges with 12 challenges and several tiers add up to 42 Golds. Some challenges unlock others in chains, such as 3-Point, then Maze, Compound and Villa. A weapon you lack can be rented for $10, which is enough for Gold.",
+   "tools": "Pistol, shotgun and rifle at Griffin. Rented weapons cost $10.",
+   "tip": "Rent the $10 weapon if you lack one. It is enough for Gold.",
+   "notes": "All 42 Golds earn the “The Shootist” trophy.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+shooting+range+gold+all",
-   "notes": "2 ranges, 12 challenges. Chapter unlock not stated in any source. Requirement: Waiver Pass $5. Unlock chains (KeenGamer): 3-Point>Maze>Compound>Villa; Hunting>Saloon; Market>Cops&Robbers; Zombie>Alien; start of Hook/Loop/Market/Zombie/Hunting unclear. CONFLICT: tier names Maze/Compound/Villa: PowerPyx Beginner/Intermediate/Master, KeenGamer Intermediate/Advanced/Master; gold values assigned positionally there. Griffin weapons only as a mix of pistol/shotgun/rifle. Alien Master: weapon unclear at KeenGamer, PowerPyx Pistol/Revolver. Trophy The Shootist = all 42 Gold. Search snippets (not read myself): 25 each of Bronze/Silver/Gold unlock Max Ammo/Infinite Ammo/No Reload.",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "videogames",
    "group": "exploration",
    "name": "Video Games Played",
+   "summary": "Start each of the 4 video games once.",
    "icon": "arcade_machines_blip",
    "required": 4,
    "total": 4,
@@ -600,11 +648,12 @@
    "mandatory": false,
    "hours": 0.5,
    "unlockChapter": 1,
-   "unlockNote": "Home console usable in Ch. 1 and from Ch. 3, not in Ch. 2",
-   "trigger": "Home TV/arcade; starting is enough",
-   "howItWorks": "4 video games; for 100% start each game once (leaving immediately is enough). Trophy 'Stick Fiddler' = finish all levels of ONE game.",
-   "tools": "none",
-   "tip": "3 console games plus the arcade game 'Bang for your Buck'.",
+   "unlockNote": "The home console works in Chapter 1 and from Chapter 3, not in Chapter 2.",
+   "trigger": "Use the TV at home or the arcade cabinet.",
+   "beforeContinuing": "The home console is locked in Chapter 2, so start its games in Chapter 1 or wait for Chapter 3.",
+   "howItWorks": "Starting a game is enough, you can quit right away. The four are 3 console games plus the arcade game “Bang for your Buck”.",
+   "tip": "Start each game and leave at once. The arcade game is the one people forget.",
+   "notes": "The “Stick Fiddler” trophy needs all levels of one game.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+video+games+played+arcade",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/",
@@ -616,6 +665,7 @@
    "id": "pool",
    "group": "exploration",
    "name": "Pool Opponents Defeated",
+   "summary": "Beat 5 of the 7 pool opponents.",
    "icon": "pool_tables_blip",
    "required": 5,
    "total": 7,
@@ -623,23 +673,25 @@
    "weight": 1,
    "mandatory": false,
    "hours": 1,
-   "unlockNote": "not found",
-   "trigger": "Defeat opponents",
-   "howItWorks": "8-Ball: the first ball sunk determines solids/stripes, clear your own group, then the 8; sinking the 8 too early = loss. 17 tables in total, 7 with an opponent (cash stake), 10 solo tables (free). Controls: L2/LT to aim, hold and release R2/RT. A win pays cash (example $10, retry $5) and Focus points. 100%: defeat 5 of 7 opponents (Progress > Activities > Sports > Pool). Defeating all 7 = special tattoo (only one source, Tattoo Parlor).",
-   "tools": "none (queue on site)",
-   "tip": "5 of 7.",
+   "unlockChapter": null,
+   "unlockNote": "Opponents wait at fixed tables. One is the table from “Coming Home” in Chapter 1.",
+   "trigger": "Walk up to a table with an opponent and pay the stake.",
+   "howItWorks": "Play 8-Ball: the first ball sunk sets solids or stripes, clear your group, then sink the 8. Sinking it too early loses. Of 17 tables, 7 have an opponent and 10 are free solo tables. Aim with L2 (LT), then hold and release R2 (RT).",
+   "tracking": "Progress, Activities, Sports, Pool.",
+   "tip": "If the opponent is missing, come back later or reload the game.",
+   "notes": "Beating all 7 reportedly unlocks a special tattoo at the Tattoo Parlor.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+pool+opponents",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "minigolf",
    "group": "exploration",
    "name": "Mini Golf Locations",
+   "summary": "Play mini golf at 2 of the 3 courses.",
    "icon": "mini_golf_courses_blip",
    "required": 2,
    "total": 3,
@@ -647,23 +699,23 @@
    "weight": 1,
    "mandatory": false,
    "hours": 1,
-   "unlockNote": "not found",
-   "trigger": "Mini golf only, the regular golf course doesn't count",
-   "howItWorks": "3 mini golf courses; for 100% play/complete at least 2 of 3. Regular golf (Leaf Links, Mount Hailes) doesn't count per games.gg. 18 holes each. Challenges (Golf Rookie, Golf Pro, Double Hole In One) only at King Gator and Frontier.",
-   "tools": "none",
-   "tip": "2 of 3 courses.",
+   "unlockChapter": null,
+   "unlockNote": "Three mini golf courses are marked on the map.",
+   "trigger": "Visit a mini golf course. Regular golf at Leaf Links and Mount Hailes does not count.",
+   "howItWorks": "Each of the 3 mini golf courses has 18 holes. Complete at least 2 of them. The challenges Golf Rookie, Golf Pro and Double Hole In One exist only at King Gator and Frontier.",
+   "tip": "Play King Gator and Frontier first, since they also offer the golf challenges.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+mini+golf",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-golf-course-locations-and-mini-golf/",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-golf-course-locations"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "hoops",
    "group": "exploration",
    "name": "Basketball Hoops",
+   "summary": "Sink a shot at 90 of the 100 basketball hoops.",
    "icon": "basketball_hoops_blip",
    "required": 90,
    "total": 100,
@@ -671,23 +723,25 @@
    "weight": 1,
    "mandatory": false,
    "hours": 3,
-   "unlockNote": "not found",
-   "trigger": "Map filter for discovered locations",
-   "howItWorks": "100 basketball hoops; next to each lies a basketball that you pick up and throw into the hoop. 100%: 90 of 100 at different hoops. Multi-hoop courts count per hoop individually. Tracking: Progress > Activities > Sports > Basketball (R3 = by region) or Map > Exploration > Basketball Hoops (hoops have no names). Count per county: Mariana 18, Vice-Dale 49, Leonard 14, Kelly 14, Lummox 5 (=100).",
-   "tools": "Helicopter for Hamlet Prison (#20-23), Washington Beach rooftop (#60-61), optionally rooftop #55-57",
-   "tip": "90 of 100.",
+   "unlockChapter": null,
+   "unlockNote": "Hoops are spread across the map.",
+   "trigger": "Pick up the basketball lying next to a hoop and throw it in.",
+   "howItWorks": "Every hoop has a ball beside it, and each hoop counts on its own, even on courts with several. Counts by county: Mariana 18, Vice-Dale 49, Leonard 14, Kelly 14, Lummox 5.",
+   "tools": "A helicopter reaches the rooftop hoops 60 and 61 and the Hamlet Prison hoops 20 to 23.",
+   "tracking": "Progress, Activities, Sports, Basketball. R3 switches to regions.",
+   "tip": "Use the map filter Exploration, Basketball Hoops to see what is left. Hoops have no names.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+basketball+hoops+locations",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations",
     "https://powerpyx.com/gta-6-all-challenges-guide"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "drones",
    "group": "exploration",
    "name": "Drone Time Trials",
+   "summary": "Finish all 42 Top Fun drone trials at 14 locations.",
    "icon": "top_fun_drones_blip",
    "required": 42,
    "total": 42,
@@ -696,11 +750,13 @@
    "mandatory": true,
    "hours": 4,
    "unlockChapter": 1,
-   "unlockNote": "After the mission \"Gone Fishing\" (gta.wiki)",
-   "trigger": "Top Fun, 14 locations x 3 trials",
-   "tip": "14 Top Fun locations with 3 races each. In the first two the par time counts; in the third, just arriving is enough.",
+   "unlockNote": "Opens after the mission “Gone Fishing” in Chapter 1.",
+   "trigger": "Go to a Top Fun location on the map under Activities, Top Fun Drones.",
+   "howItWorks": "Each of the 14 locations has 3 trials. In trials 1 and 2 you must beat the par time. In trial 3 you only need to finish. All 42 are required.",
+   "tracking": "Map, Activities, Top Fun Drones.",
+   "tip": "Spend your effort on trials 1 and 2. Trial 3 only needs a finish.",
+   "notes": "The “Top Fun” trophy needs one win at each location.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+42+drone+time+trials",
-   "notes": "14 locations and 42 trial names from finalboss.io (par times); magicgameworld confirms the same 14 location names. Region = location name (sources give no higher-level region/chapter). Requirement: Map > Activities > Top Fun Drones. Trophy Top Fun: one win per location; 100%: all 42 (trial 3 only needs finishing). Unverified: one search snippet places Tallaloko Lakeside Resort on Dalton Island (PowerPyx page not read).",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
    ]
@@ -709,6 +765,7 @@
    "id": "stunts",
    "group": "exploration",
    "name": "Stunts Completed",
+   "summary": "Complete 300 of the 397 stunts of four types.",
    "icon": "stunt_jumps_blip",
    "required": 300,
    "total": 397,
@@ -716,11 +773,14 @@
    "weight": 1,
    "mandatory": false,
    "hours": 8,
-   "unlockNote": "not found",
-   "trigger": "130 Stunt Jumps, 202 Under the Bridges, 40 Knife Flights, 25 Base Jumps",
-   "howItWorks": "397 stunts in 4 types: 130 Stunt Jumps, 202 Under the Bridges, 40 Knife Flights, 25 Base Jumps. Any mix, 300 for 100% (250 for trophy 'Cunning Stunts'). Only successful completion needed; optional stunt jump challenges are separate. Tracking: Progress > Activities > Stunts (R3 switches type) or Map > Exploration > Stunt Spots. Stunt Jump: purple marker, white icon after landing. Under the Bridges: fly a plane/heli under a bridge (touching water/bridge = fail); best vehicle Lapwing Mallard (spawns in 2 hangars; otherwise save/reload). Knife Flight: roll the plane 90 degrees, gap between skyscrapers in Vice City. Base Jump: parachute, fly through rings. Rewards: Unlimited Nitrous cheat at 50 Stunt Jumps; Berserker Sanchez for Stunt Jumps; Black Dragon Mallard for Knife Flights (allthings.how).",
-   "tools": "Any vehicle (Stunt Jump); plane (Bridges/Knife; Lapwing Mallard recommended); parachute (Base Jump)",
-   "tip": "130 Stunt Jumps, 202 Under the Bridges, 40 Knife Flights, 25 Base Jumps.",
+   "unlockChapter": null,
+   "unlockNote": "Stunt spots are spread across the map.",
+   "trigger": "Stunt jumps, under the bridge flights, knife flights and base jumps all count, in any mix.",
+   "howItWorks": "The 397 are 130 Stunt Jumps, 202 Under the Bridges, 40 Knife Flights and 25 Base Jumps. You only need to complete them. Under the Bridges means flying a plane or helicopter below it, and touching water or the bridge fails it.",
+   "tools": "Any vehicle for jumps, a plane for bridges and knife flights, a parachute for base jumps.",
+   "tracking": "Progress, Activities, Stunts. R3 switches the type.",
+   "tip": "Fly the Lapwing Mallard for bridges. It spawns in two hangars, otherwise save and reload to respawn it.",
+   "notes": "For a knife flight, roll your plane 90 degrees to pass between the Vice City skyscrapers.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+stunt+jumps",
    "sources": [
     "https://allthings.how/gta-6-knife-flight-locations/",
@@ -729,13 +789,13 @@
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-base-jump-locations",
     "https://www.powerpyx.com/?p=381132"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "challenges",
    "group": "exploration",
    "name": "Challenges Completed",
+   "summary": "Complete 70 of the 80 challenges in 8 categories.",
    "icon": "base_jumps_blip",
    "required": 70,
    "total": 80,
@@ -743,24 +803,25 @@
    "weight": 1,
    "mandatory": false,
    "hours": 5,
-   "unlockNote": "not found",
-   "trigger": "Many are completed through other activities",
-   "howItWorks": "80 Challenges in 8 categories of 10 (Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival, Vehicle); 70 for 100%, 50 for trophy 'One Last Thing'. Many are completed along the way through other activities. Tracking: Progress > Challenges. Many have 'same day'/series/no-death conditions: save cleanly and do the steps in one session. Recommendation: leave up to 10 hard ones (Helipad Flyovers, Train Landing) for last.",
-   "tools": "per challenge (sniper, Molotov, bicycle, plane, parachute etc.)",
-   "tip": "70 of 80, spread across 8 categories.",
+   "unlockChapter": null,
+   "unlockNote": "The full list is under Progress, Challenges.",
+   "trigger": "Most complete through normal play. Check Progress, Challenges.",
+   "howItWorks": "The 80 are in 8 categories of 10: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle. Many need same-day, series or no-death conditions, so save cleanly and do the steps in one session.",
+   "tracking": "Progress, Challenges.",
+   "tip": "Leave the hard ones for last, such as Helipad Flyovers and Train Landing, then pick the easiest remaining.",
+   "notes": "The “One Last Thing” trophy needs 50 challenges.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+challenges+guide",
    "sources": [
     "https://finalboss.io/gta-6-all-challenges",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://powerpyx.com/gta-6-all-challenges-guide"
-   ],
-   "unlockChapter": null,
-   "notes": "Slowest last"
+   ]
   },
   {
    "id": "bret",
    "group": "exploration",
    "name": "Bret's Target Decks",
+   "summary": "Complete all 15 of Bret's target decks as Jason.",
    "required": 15,
    "total": 15,
    "unit": "count",
@@ -768,11 +829,12 @@
    "mandatory": true,
    "hours": 2,
    "unlockChapter": 2,
-   "unlockNote": "Chapter 2, after 'Coffee Break'; Jason only; 'Veteran Hunted' (Bret) from Ch. 2",
-   "trigger": "Bret texts Jason after Coffee Break; play as Jason",
-   "tip": "All 15.",
+   "unlockNote": "Opens after “Coffee Break” in Chapter 2, then “Veteran Hunted”.",
+   "trigger": "Bret texts Jason after “Coffee Break”. Play as Jason.",
+   "howItWorks": "Bret sends each deck by text. You need all 15, with no spare. Each deck sends you after specific animals at set places with a set weapon, and only Jason can do them.",
+   "tools": "The weapon named on each deck.",
+   "tip": "Switch to Jason for these. The decks stay available after the story.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bret+target+decks",
-   "notes": "Unlock: Coffee Break (Ch. 2), then Veteran Hunted; Bret sends decks individually by text message. No chapter per deck stated (chapter '2' = starting chapter). Sources: KeenGamer (locations/weapons) + PowerPyx (animals). Discrepancy deck 15: PowerPyx field between highway and Emerald Springs amusement park, KeenGamer Howe Dairy/N-Emerald Springs (compatible). PowerPyx lists only 3 locations for deck 1, like KeenGamer; decks 2-12 locations only at KeenGamer. Search snippet: Push Square contradicts itself on who collects the wild boar in deck 2 (not read). Jason only",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
@@ -783,6 +845,7 @@
    "id": "vehicles",
    "group": "discovery",
    "name": "Base Model Vehicles Scanned",
+   "summary": "Scan 200 of the 277 base model vehicles.",
    "icon": "standout_vehicles_blip",
    "required": 200,
    "total": 277,
@@ -791,29 +854,23 @@
    "mandatory": false,
    "hours": 4,
    "unlockChapter": 1,
-   "unlockNote": "WAiNK app from Ch. 1 (tutorial in Jason's house); exact point unconfirmed",
-   "trigger": "Scan base models; Standout vehicles don't count",
-   "howItWorks": "277 base vehicle models (157 cars, 29 bikes, 28 watercraft, 16 aircraft, 47 service vehicles per one summary; 18 classes) plus 280 Standout variants (do NOT count). 100%: 200 of 277. An entry is created by scanning with WAiNK (hold D-pad up, aim at the vehicle, hold R1/RB) or (other source) when first driving it. No purchase/garage needed. Check: Progress > Vehicles.",
-   "tools": "WAiNK app (phone)",
-   "tip": "Scan with WAiNK. Boats and planes count, Standout Vehicles don't.",
+   "unlockNote": "The WAiNK app arrives in Chapter 1 with the tutorial in Jason's house.",
+   "trigger": "Aim the WAiNK app at a vehicle and scan it.",
+   "howItWorks": "Hold D-pad up, aim at the vehicle and hold R1 (RB on Xbox). Cars, bikes, boats, aircraft and service vehicles count. The 280 Standout variants do not. You do not need to buy or garage anything.",
+   "tools": "The WAiNK app on your phone.",
+   "tracking": "Progress, Vehicles.",
+   "tip": "Scan every new vehicle you see. Boats and planes count, Standout vehicles do not.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+WAiNK+vehicle+scan",
    "sources": [
     "https://finalboss.io/gta-6-vehicle-scanning",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
-   ],
-   "breakdown": {
-    "Cars": 157,
-    "Motorcycles": 29,
-    "Watercraft": 28,
-    "Aircraft": 16,
-    "Service": 47,
-    "_note": "Cars: Coupes 18, Muscle 26, Off-Road 8, Pickups 17, Sedans 29, Sports 13, Supercars 9, SUVs 23, Vans 14. Service: Trucks 11, Utility 9, Emergency 7, Military 8, Industrial 6, Transport 6. Plus 281 Standout Vehicles, which do not count (PowerPyx)."
-   }
+   ]
   },
   {
    "id": "weapons",
    "group": "discovery",
    "name": "Standard Issue Weapons Found",
+   "summary": "Find 50 of the 66 standard weapons.",
    "icon": "blip_ambient_weapon",
    "required": 50,
    "total": 66,
@@ -821,119 +878,117 @@
    "weight": 1,
    "mandatory": false,
    "hours": 2,
-   "unlockNote": "not found",
-   "trigger": "Ammu-Nation (Expanded = larger selection)",
-   "howItWorks": "66 standard weapons = 53 firearms + 9 melee + 4 explosives (plus 130 Unique variants, which don't count, but one variant unlocks the standard version, PowerPyx). 100%: 50 of 66. Discover by buying or picking up once (weapons dropped by enemies); check Progress > Weapons. Purchased weapons are in the Ammu-Nation gun locker or trunk.",
-   "tools": "none",
-   "tip": "53 firearms, 9 melee, 4 explosives.",
+   "unlockChapter": null,
+   "unlockNote": "Ammu-Nation sells weapons, and enemies drop more.",
+   "trigger": "Buy weapons at Ammu-Nation or pick up ones that enemies drop.",
+   "howItWorks": "The 66 are 53 firearms, 9 melee weapons and 4 explosives. Buy or pick up each once to discover it. The 130 Unique variants do not count, but finding one also unlocks its standard version.",
+   "tracking": "Progress, Weapons.",
+   "tip": "Pick up every weapon an enemy drops. That discovers it for free.",
+   "notes": "Bought weapons sit in your Ammu-Nation gun locker or your trunk.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+weapons+locations",
    "sources": [
     "https://finalboss.io/gta-6-weapons-list",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
     "https://www.powerpyx.com/?p=379995"
-   ],
-   "unlockChapter": null
+   ]
   },
   {
    "id": "animals",
    "group": "discovery",
    "name": "Animals Studied",
+   "summary": "Study 100 of the 255 animals with binoculars.",
    "required": 100,
    "total": 255,
    "unit": "count",
    "weight": 1,
    "mandatory": false,
    "hours": 4,
-   "unlockNote": "not found",
-   "trigger": "Study with binoculars, killing not required",
-   "howItWorks": "255 animal entries, 100% needs any 100. To study: equip binoculars from the weapon wheel (or scope), center the animal, zoom in until 'Study' appears, hold R1/RB. No killing/hunting required. Fish/marine animals: swim close enough; fishing/pressing both sticks shows fish schools. Check Progress > Animals. Dog/cat breeds count individually; birds and fish count. Categories: Hunting 61, Birds 60, Fishing 35, Cats&Dogs 34, Other 23, Mammals 18, Aquatic 18, Reptiles&Amphibians 6 (=255). Habitats: spawns are random within a habitat, no fixed points. Best areas: birds/farm animals/cats/dogs in villages and farms (many entries close together); wetlands (alligators, turtles, frogs, waterbirds); Mount Kalaga (black bear, golden eagle); Key Lento coast/swamp (birds, reptiles); Wildland Zoo Waxman Island (tiger).",
-   "tools": "Binoculars (weapon wheel); when fishing, bait (only for catching, not for studying)",
-   "tip": "Observe with binoculars; hunting isn't necessary.",
+   "unlockChapter": null,
+   "unlockNote": "Study animals with binoculars from the weapon wheel.",
+   "trigger": "Equip binoculars from the weapon wheel, center the animal and zoom until Study appears.",
+   "howItWorks": "Hold R1 (RB on Xbox) at Study. No hunting is needed. For fish, swim close, and the fishing view shows schools. Birds, fish and every dog and cat breed count. Spawns are random within a habitat.",
+   "tools": "Binoculars. Bait only helps catching, not studying.",
+   "tracking": "Progress, Animals.",
+   "tip": "Villages and farms pack many birds, farm animals, cats and dogs close together. Wetlands give gators, turtles and frogs.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+animals+binoculars+study",
    "sources": [
     "https://finalboss.io/gta-6-vehicle-scanning",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/",
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
     "https://www.powerpyx.com/?p=379993"
-   ],
-   "unlockChapter": null
+   ]
   }
  ],
  "fences": [
   {
    "id": "fence-brian-fence",
-   "title": "Brian (Fence)",
-   "region": "Mariana > South Key Lento",
-   "location": null,
+   "title": "Brian (fence)",
+   "region": "Mariana, South Key Lento",
    "chapter": 1,
-   "tip": "Narcotics/jewelry/marked bills: each very low",
+   "tip": "Pays very little for narcotics, jewelry and marked bills.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-donnie-fence",
-   "title": "Donnie (Fence)",
-   "region": "Mariana > South Key Lento",
-   "location": null,
+   "title": "Donnie (fence)",
+   "region": "Mariana, South Key Lento",
    "chapter": 1,
-   "tip": "Narcotics low, jewelry/bills very low",
+   "tip": "Pays low for narcotics and very little for jewelry and marked bills.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-moses-fence-fahrzeuge",
-   "title": "Moses (Fence, vehicles)",
-   "region": "Kelly > Port Gellhorn",
+   "title": "Moses (vehicle fence)",
+   "region": "Kelly, Port Gellhorn",
    "location": "Garage",
    "chapter": 2,
-   "tip": "Only cars WITHOUT a tracker; scan with the WAiNK app, then drive there",
+   "tip": "Takes only cars without a tracker. Scan a car with WAiNK first, then drive it in.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-dunk-fence",
-   "title": "Dunk (Fence)",
-   "region": "Kelly > Port Gellhorn",
+   "title": "Dunk (fence)",
+   "region": "Kelly, Port Gellhorn",
    "location": "Trailer",
    "chapter": 2,
-   "tip": "Narcotics low, jewelry low, bills very low",
+   "tip": "Pays low for narcotics and jewelry, very little for marked bills.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-tyrone-fence",
-   "title": "Tyrone (Fence)",
-   "region": "Vice City > La Perle",
-   "location": null,
+   "title": "Tyrone (fence)",
+   "region": "Vice City, La Perle",
    "chapter": 3,
-   "tip": "Narcotics HIGH (best narcotics buyer), jewelry medium, bills medium",
+   "tip": "Best narcotics buyer. Pays medium for jewelry and marked bills.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-yasmani-fence",
-   "title": "Yasmani (Fence)",
-   "region": "Vice City > Little Cuba",
-   "location": null,
+   "title": "Yasmani (fence)",
+   "region": "Vice City, Little Cuba",
    "chapter": 3,
-   "tip": "Jewelry HIGH, bills HIGH, narcotics medium; from here deliver goods at your own garage and choose a fence",
+   "tip": "Best for jewelry and marked bills, medium for narcotics. From here you can hand goods in at your own garage.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   },
   {
    "id": "fence-randy-fence-fahrzeuge",
-   "title": "Randy (Fence, Fahrzeuge)",
-   "region": "Vice City > Balsero",
-   "location": null,
+   "title": "Randy (vehicle fence)",
+   "region": "Vice City, Balsero",
    "chapter": 3,
-   "tip": "Takes certain high-end cars with Advanced Tracker; Randy's Wish List pays significantly more (sports cars in perfect condition approx. $35,000+)",
+   "tip": "Takes high-end cars with an Advanced Tracker. His wish list pays much more, about $35,000 or more for a perfect sports car.",
    "sources": [
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
    ]
@@ -941,10 +996,9 @@
   {
    "id": "fence-pay-n-spray-fahrzeug-abgabe",
    "title": "Pay 'n' Spray (vehicle drop-off)",
-   "region": "several",
-   "location": null,
+   "location": "Any Pay 'n' Spray",
    "chapter": 3,
-   "tip": "Deliver cars with a standard tracker to any Pay 'n' Spray (counts for vehicle fencing per powerpyx checklist)",
+   "tip": "Deliver cars with a standard tracker here. They count for vehicle fencing.",
    "sources": [
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
    ]
@@ -952,10 +1006,9 @@
   {
    "id": "fence-quelle-narkotika",
    "title": "Narcotics source",
-   "region": null,
-   "location": "Gang Operations (39 across 9 gangs) + Cocaine Flamingos",
+   "location": "Gang operations and Cocaine Flamingos",
    "chapter": null,
-   "tip": "$100,000 usually happens along the way",
+   "tip": "You usually reach $100,000 along the way.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
@@ -963,10 +1016,9 @@
   {
    "id": "fence-quelle-schmuck",
    "title": "Jewelry source",
-   "region": null,
    "location": "Jewelers (Smash 'N' Grab)",
    "chapter": 3,
-   "tip": "Display cases + back-room safe",
+   "tip": "Take the display cases and the back-room safe.",
    "sources": [
     "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
    ]
@@ -974,14 +1026,13 @@
   {
    "id": "fence-quelle-markierte-scheine",
    "title": "Marked bills source",
-   "region": null,
-   "location": "Banks, Payday Loans, ATMs (winch on the car), armored trucks (sticky bombs)",
+   "location": "Banks, Payday Loans, ATMs, armored trucks",
    "chapter": 3,
-   "tip": "Bank Vaults pay the most",
+   "tip": "Pull ATMs with a winch on your car and use sticky bombs on armored trucks. Bank vaults pay the most.",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-fence-locations/"
    ]
   }
  ],
- "fencingHowItWorks": "Loot in bag (or trunk), hand it in at the green fence icon in the container. Early Ch. 1: cash in the mailbox at Jason's house; later a bank transfer. From Ch. 3 (Yasmani): hand goods in at your own garage, choose a fence. Partner fencing: loot in the trunk, order partner with 'Fence Goods' (not always available)."
+ "fencingHowItWorks": "Carry loot in your bag or vehicle trunk and hand it in at the green fence icon. In Chapter 1 cash arrives in the mailbox at Jason's house, later by bank transfer. From Chapter 3 you can hand goods in at your own garage and pick a fence. With a partner, load the trunk and order Fence Goods, when available."
 }

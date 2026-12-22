@@ -1,40 +1,73 @@
 {
  "category": "kenton",
  "found": 7,
- "notes": null,
  "items": [
   {
    "id": "kenton-nuestra-senora-de-la-etica-laxa-5",
-   "title": "Nuestra Senora De La Etica Laxa (5)",
-   "location": "Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant",
+   "title": "Nuestra Señora De La Ética Laxa",
+   "group": "Opens after “Island Dreams”",
+   "region": "Mariana County",
+   "location": "Wreck south of Key Lento",
    "chapter": 1,
-   "chapterNote": "Chapter 1, Island Dreams",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "unlockedBy": "m09-island-dreams",
+   "trigger": "Opens after “Island Dreams” in Chapter 1.",
+   "goal": "Bring back all five items: Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_nuestra_senora_de_la_etica_laxa",
+    "map-native_kenton_relics-kenton_relic_medallion_dented",
+    "map-native_kenton_relics-kenton_relic_gold_chalice",
+    "map-native_kenton_relics-kenton_relic_gold_pendant",
+    "map-native_kenton_relics-kenton_relic_gold_snuff",
+    "map-native_kenton_relics-kenton_relic_gold_spoon"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Senora+De+La+Etica+Laxa+%285%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "kenton-nuestra-senora-de-la-noche-7",
-   "title": "Nuestra Senora De La Noche (7)",
-   "location": "Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon",
+   "title": "Nuestra Señora De La Noche",
+   "group": "Opens after “Island Dreams”",
+   "region": "Mariana County",
+   "location": "Wreck south of Key Lento",
    "chapter": 1,
-   "chapterNote": "Chapter 1, Island Dreams",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "unlockedBy": "m09-island-dreams",
+   "trigger": "Opens after “Island Dreams” in Chapter 1.",
+   "goal": "Find all seven items listed in the tip and bring them to Kenton.",
+   "tip": "Items: Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_nuestra_senora_de_la_noche",
+    "map-native_kenton_relics-kenton_relic_medallion_dirty",
+    "map-native_kenton_relics-kenton_relic_candlestick",
+    "map-native_kenton_relics-kenton_relic_gem",
+    "map-native_kenton_relics-kenton_relic_silver_hand",
+    "map-native_kenton_relics-kenton_relic_snake_figurine",
+    "map-native_kenton_relics-kenton_relic_ivory_pipe",
+    "map-native_kenton_relics-kenton_relic_ivory_figurine"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Senora+De+La+Noche+%287%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "kenton-urca-de-cinco-torres-6",
-   "title": "Urca De Cinco Torres (6)",
-   "location": "Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace",
-   "chapterNote": "Check in With Kenton (Sets 3-5 marked together)",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "title": "Urca De Cinco Torres",
+   "group": "Opens with “Check In With Kenton”",
+   "region": "Mariana County",
+   "location": "Wreck off the Key Lento coast",
+   "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
+   "goal": "Bring all six: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_urca_de_cinco_torres",
+    "map-native_kenton_relics-kenton_relic_medallion_rusty",
+    "map-native_kenton_relics-kenton_relic_gold_glove",
+    "map-native_kenton_relics-kenton_relic_ceremonial_cup",
+    "map-native_kenton_relics-kenton_relic_gold_mask",
+    "map-native_kenton_relics-kenton_relic_necklace",
+    "map-native_kenton_relics-kenton_relic_sun_disc"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Urca+De+Cinco+Torres+%286%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
@@ -42,10 +75,21 @@
   },
   {
    "id": "kenton-nuestra-senora-lujuriosa-6",
-   "title": "Nuestra Senora Lujuriosa (6)",
-   "location": "Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon",
-   "chapterNote": "Check in With Kenton",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "title": "Nuestra Señora Lujuriosa",
+   "group": "Opens with “Check In With Kenton”",
+   "region": "Mariana County",
+   "location": "Wreck south of Key Lento",
+   "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
+   "goal": "Bring all six: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_nuestra_senora_lujuriosa",
+    "map-native_kenton_relics-kenton_relic_medallion_shiny",
+    "map-native_kenton_relics-kenton_relic_bowl",
+    "map-native_kenton_relics-kenton_relic_llama_figurine",
+    "map-native_kenton_relics-kenton_relic_male_figurine",
+    "map-native_kenton_relics-kenton_relic_ancient_knife",
+    "map-native_kenton_relics-kenton_relic_vessel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Senora+Lujuriosa+%286%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
@@ -53,10 +97,22 @@
   },
   {
    "id": "kenton-urca-de-santa-sierra-6",
-   "title": "Urca De Santa Sierra (6)",
-   "location": "Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon",
-   "chapterNote": "Check in With Kenton",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "title": "Urca De Santa Sierra",
+   "group": "Opens with “Check In With Kenton”",
+   "region": "Mariana County",
+   "location": "Wreck east of Key Lento",
+   "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
+   "goal": "Find all six items listed in the tip and bring them to Kenton.",
+   "tip": "Items: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_urca_de_santa_sierra",
+    "map-native_kenton_relics-kenton_relic_medallion_worn",
+    "map-native_kenton_relics-kenton_relic_compass",
+    "map-native_kenton_relics-kenton_relic_map_tool",
+    "map-native_kenton_relics-kenton_relic_ship_bell",
+    "map-native_kenton_relics-kenton_relic_spyglass",
+    "map-native_kenton_relics-kenton_relic_tea_caddy"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Urca+De+Santa+Sierra+%286%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
@@ -64,12 +120,23 @@
   },
   {
    "id": "kenton-bobcat-dive-site-6",
-   "title": "Bobcat Dive Site (6)",
-   "region": "west along the coast of Mariana County",
-   "location": "Captain's Whistle, Pirate's Buckle, Ivory Sundial, Astrolabe, Ceramic Pirate, Naval Hourglass",
+   "title": "Bobcat Dive Site",
+   "group": "Opens with “Maritime Dispute”",
+   "region": "Mariana County",
+   "location": "West along the Mariana County coast",
    "chapter": 3,
-   "chapterNote": "Maritime Dispute (later Chapter 3)",
-   "tip": "Set 6/7: stealing a boat with diving gear in Watson Bay or Capri is faster than driving from Kenton's shop.",
+   "trigger": "Opens in Chapter 3 with Kenton's “Maritime Dispute”.",
+   "goal": "Bring back all six: Captain's Whistle, Pirate's Buckle, Ivory Sundial, Astrolabe, Ceramic Pirate, Naval Hourglass.",
+   "tip": "Steal a boat with diving gear in Watson Bay or Capri. It is faster than driving from Kenton's shop.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_bobcat_dive_site",
+    "map-native_kenton_relics-kenton_relic_star_chart",
+    "map-native_kenton_relics-kenton_relic_belt_buckle",
+    "map-native_kenton_relics-kenton_relic_sundial",
+    "map-native_kenton_relics-kenton_relic_ceramic_character",
+    "map-native_kenton_relics-kenton_relic_whistle",
+    "map-native_kenton_relics-kenton_relic_egg_timer"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Dive+Site+%286%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
@@ -77,11 +144,21 @@
   },
   {
    "id": "kenton-belpoint-strait-5",
-   "title": "Belpoint Strait (5)",
-   "location": "Avian Plate, Ancient Ingot, Golden Fish, Lover's Grail, Ancient Bracelet",
+   "title": "Belpoint Strait",
+   "group": "Opens with “Maritime Dispute”",
+   "region": "Mariana County",
+   "location": "Belpoint Strait",
    "chapter": 3,
-   "chapterNote": "Maritime Dispute (later Chapter 3)",
-   "tip": "Exact dive spots: not found (only items per set).",
+   "trigger": "Opens in Chapter 3 with Kenton's “Maritime Dispute”.",
+   "goal": "Bring back all five items: Avian Plate, Ancient Ingot, Golden Fish, Lover's Grail, Ancient Bracelet.",
+   "points": [
+    "map-native_kentons_treasures-kenton_treasure_belpoint_strait",
+    "map-native_kenton_relics-kenton_relic_gold_cup",
+    "map-native_kenton_relics-kenton_relic_gold_bar",
+    "map-native_kenton_relics-kenton_relic_gold_bracelet",
+    "map-native_kenton_relics-kenton_relic_gold_fish",
+    "map-native_kenton_relics-kenton_relic_gold_plate"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Belpoint+Strait+%285%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"

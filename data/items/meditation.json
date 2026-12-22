@@ -1,269 +1,351 @@
 {
  "category": "meditation",
  "found": 18,
- "notes": "CONFLICT: PowerPyx/KeenGamer: Ch. 1 balcony + 8 spots x2 + Ascent = 18; PowerPyx: balcony does NOT count toward Positive Mental Attitude (17 needed), KeenGamer unclear. VGC: no balcony spot, 9 spots x2 characters = 18, tutorial meditation at the dock by Jason's house ('Down To Earth'), fallback 'Coffee Break' Ch. 2. 100% checklist: any 15 of 18. Spots from Ch. 2 (Lucia playable); 'Learn to Meditate Together' appears if the Ch. 1 meditation was skipped, and must be completed to unlock the spots (PowerPyx). Region discrepancies: Smooth Sand (PowerPyx/KeenGamer west of Capri, VGC Belpoint north tip); Worn Stone (Camp Moonflower vs Emerald Springs); Waterfall; Jutting Cliff. Character per spot not confirmed, Jason/Lucia in titles are only placeholders. Tracking: Progress Menu > Collections > Exploration > Meditations.",
  "items": [
   {
    "id": "meditation-jason-s-house-balcony-kapitel-1",
-   "title": "Jason's House Balcony (Chapter 1)",
-   "region": "Key Lento, Mariana County",
+   "title": "Jason's House Balcony",
+   "group": "Chapter 1 only",
+   "region": "Mariana County",
+   "location": "Balcony of Jason's house, Key Lento",
    "chapter": 1,
-   "trigger": "Scene in Chapter 1: after Down to Earth, follow Lucia onto the balcony and accept the quest popup. Not on the map. Counts toward the 100% checklist (15 of 18), according to PowerPyx NOT toward Positive Mental Attitude.",
-   "tip": "Missable: Chapter 1 only; Lucia invites you in the morning after Down to Earth.",
+   "unlockedBy": "m14-down-to-earth",
+   "trigger": "After “Down to Earth”, follow Lucia onto the balcony and accept the prompt.",
+   "goal": "Meditate on the balcony.",
+   "tip": "You can miss this after Chapter 1. Guides disagree on whether the Positive Mental Attitude trophy needs it, so do it to be safe.",
+   "points": [
+    "map-native_meditations-meditation_jasons_house"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jason%27s+House+Balcony+%28Kapitel+1%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
-   ],
-   "unlockedBy": "m14-down-to-earth"
+   ]
   },
   {
    "id": "meditation-smooth-sand-jason",
-   "title": "Smooth Sand (Jason)",
+   "title": "Smooth Sand",
+   "group": "Jason",
    "region": "Mariana County",
+   "location": "Sandbar, north tip of Belpoint, west of Capri",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Sandbar north of Belpoint, west of Capri (boat)",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "tip": "Reach it by boat.",
+   "points": [
+    "map-native_meditations-meditation_smooth_sand"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Smooth+Sand+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-smooth-sand-lucia",
-   "title": "Smooth Sand (Lucia)",
+   "title": "Smooth Sand",
+   "group": "Lucia",
    "region": "Mariana County",
+   "location": "Sandbar, north tip of Belpoint, west of Capri",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Sandbar north of Belpoint, west of Capri (boat)",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "tip": "Reach it by boat.",
+   "points": [
+    "map-native_meditations-meditation_smooth_sand"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Smooth+Sand+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-swamp-jason",
-   "title": "Swamp (Jason)",
+   "title": "Swamp",
+   "group": "Jason",
    "region": "Kelly County",
+   "location": "Walkway at the lookout tower, Buckskin Swamp",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Wooden walkway at the lookout tower in Buckskin Swamp (airboat is fastest)",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "tip": "An airboat is the fastest way.",
+   "points": [
+    "map-native_meditations-meditation_swamp"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Swamp+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-swamp-lucia",
-   "title": "Swamp (Lucia)",
+   "title": "Swamp",
+   "group": "Lucia",
    "region": "Kelly County",
+   "location": "Walkway at the lookout tower, Buckskin Swamp",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Wooden walkway at the lookout tower in Buckskin Swamp (airboat is fastest)",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "tip": "An airboat is the fastest way.",
+   "points": [
+    "map-native_meditations-meditation_swamp"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Swamp+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-worn-stone-jason",
-   "title": "Worn Stone (Jason)",
+   "title": "Worn Stone",
+   "group": "Jason",
    "region": "Kelly County",
+   "location": "Bank of the Emerald River, near Camp Moonflower",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Bank of the Emerald River near Camp Moonflower",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "points": [
+    "map-native_meditations-meditation_worn_stone"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Worn+Stone+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-worn-stone-lucia",
-   "title": "Worn Stone (Lucia)",
+   "title": "Worn Stone",
+   "group": "Lucia",
    "region": "Kelly County",
+   "location": "Bank of the Emerald River, near Camp Moonflower",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Bank of the Emerald River near Camp Moonflower",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "points": [
+    "map-native_meditations-meditation_worn_stone"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Worn+Stone+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-red-rocks-jason",
-   "title": "Red Rocks (Jason)",
+   "title": "Red Rocks",
+   "group": "Jason",
    "region": "Kelly County",
+   "location": "Manifest Canyon, where the rails cross the road",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Manifest Canyon, where the rail line crosses the road",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "points": [
+    "map-native_meditations-meditation_red_rocks"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Rocks+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-red-rocks-lucia",
-   "title": "Red Rocks (Lucia)",
+   "title": "Red Rocks",
+   "group": "Lucia",
    "region": "Kelly County",
+   "location": "Manifest Canyon, where the rails cross the road",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Manifest Canyon, where the rail line crosses the road",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "points": [
+    "map-native_meditations-meditation_red_rocks"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Rocks+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-water-wheel-jason",
-   "title": "Water Wheel (Jason)",
+   "title": "Water Wheel",
+   "group": "Jason",
    "region": "Lummox County",
+   "location": "Paper mill water wheel, south of Moreau",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Water wheel at Lawton Co. Paper Mill, south of Moreau",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "tip": "The water wheel is at Lawton Co. Paper Mill.",
+   "points": [
+    "map-native_meditations-meditation_water_wheel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Water+Wheel+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-water-wheel-lucia",
-   "title": "Water Wheel (Lucia)",
+   "title": "Water Wheel",
+   "group": "Lucia",
    "region": "Lummox County",
+   "location": "Paper mill water wheel, south of Moreau",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Water wheel at Lawton Co. Paper Mill, south of Moreau",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "tip": "The water wheel is at Lawton Co. Paper Mill.",
+   "points": [
+    "map-native_meditations-meditation_water_wheel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Water+Wheel+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-jutting-cliff-jason",
-   "title": "Jutting Cliff (Jason)",
+   "title": "Jutting Cliff",
+   "group": "Jason",
    "region": "Lummox County",
+   "location": "Rock ledge by the tower above the mine",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Rock ledge at the tower above the mine, Mount Kalaga NP",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "tip": "It is in Mount Kalaga National Park.",
+   "points": [
+    "map-native_meditations-meditation_jutting_cliff"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jutting+Cliff+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-jutting-cliff-lucia",
-   "title": "Jutting Cliff (Lucia)",
+   "title": "Jutting Cliff",
+   "group": "Lucia",
    "region": "Lummox County",
+   "location": "Rock ledge by the tower above the mine",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Rock ledge at the tower above the mine, Mount Kalaga NP",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "tip": "It is in Mount Kalaga National Park.",
+   "points": [
+    "map-native_meditations-meditation_jutting_cliff"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jutting+Cliff+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-waterfall-jason",
-   "title": "Waterfall (Jason)",
+   "title": "Waterfall",
+   "group": "Jason",
    "region": "Lummox County",
+   "location": "Above the waterfall, northwest of Tallaloko",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Northwest of Tallaloko above the waterfall",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "points": [
+    "map-native_meditations-meditation_waterfall"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waterfall+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-waterfall-lucia",
-   "title": "Waterfall (Lucia)",
+   "title": "Waterfall",
+   "group": "Lucia",
    "region": "Lummox County",
+   "location": "Above the waterfall, northwest of Tallaloko",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Northwest of Tallaloko above the waterfall",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "points": [
+    "map-native_meditations-meditation_waterfall"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waterfall+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-seaside-jason",
-   "title": "Seaside (Jason)",
+   "title": "Seaside",
+   "group": "Jason",
    "region": "Leonard County",
+   "location": "Rock ledge on the beach east of Waning Sands",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Rock ledge on the beach east of Waning Sands",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Jason.",
+   "points": [
+    "map-native_meditations-meditation_seaside"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seaside+%28Jason%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-seaside-lucia",
-   "title": "Seaside (Lucia)",
+   "title": "Seaside",
+   "group": "Lucia",
    "region": "Leonard County",
+   "location": "Rock ledge on the beach east of Waning Sands",
    "chapter": 2,
-   "trigger": "Free roam from Coffee Break (Ch. 2) once Lucia is playable; each spot once with Jason and once with Lucia. Map > Exploration > Meditate Around Leonida. (Character assignment per spot not backed by a source.)",
-   "tip": "Rock ledge on the beach east of Waning Sands",
+   "unlockedBy": "m31-coffee-break",
+   "goal": "Meditate here as Lucia.",
+   "points": [
+    "map-native_meditations-meditation_seaside"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seaside+%28Lucia%29+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",
     "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
     "https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "meditation-ascent-mountain",
    "title": "Ascent Mountain",
+   "group": "Last spot",
    "region": "Lummox County",
+   "location": "Stone circle at the summit of Mount Kalaga",
    "chapter": 2,
-   "trigger": "Appears only once all other meditations are done; a map popup announces the new icon.",
-   "tip": "Stone circle at the summit of Mount Kalaga.",
+   "trigger": "Appears once you have done all the other meditations. A map popup announces the new icon.",
+   "goal": "Meditate at the stone circle.",
+   "points": [
+    "map-native_meditations-meditation_ascent"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ascent+Mountain+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-meditation-spot-locations",

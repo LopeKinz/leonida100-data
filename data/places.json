@@ -1,0 +1,494 @@
+{
+ "places": [
+  {
+   "name": "Vice City",
+   "x": 0.601,
+   "y": 0.54,
+   "kind": "city",
+   "zoom": 8.0
+  },
+  {
+   "name": "Port Gellhorn",
+   "x": 0.387,
+   "y": 0.396,
+   "kind": "town",
+   "zoom": 8.0
+  },
+  {
+   "name": "Key Lento",
+   "x": 0.551,
+   "y": 0.779,
+   "kind": "town",
+   "zoom": 8.0
+  },
+  {
+   "name": "Ambrosia",
+   "x": 0.537,
+   "y": 0.37,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Hamlet",
+   "x": 0.534,
+   "y": 0.657,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Ocean Beach",
+   "x": 0.723,
+   "y": 0.508,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Capri",
+   "x": 0.369,
+   "y": 0.524,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Waning Sands",
+   "x": 0.643,
+   "y": 0.38,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Belville",
+   "x": 0.593,
+   "y": 0.433,
+   "kind": "town",
+   "zoom": 10.2
+  },
+  {
+   "name": "Grayson",
+   "x": 0.415,
+   "y": 0.27,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Millport",
+   "x": 0.604,
+   "y": 0.285,
+   "kind": "town",
+   "zoom": 9.4
+  },
+  {
+   "name": "Moreau",
+   "x": 0.486,
+   "y": 0.233,
+   "kind": "town",
+   "zoom": 10.2
+  },
+  {
+   "name": "Bonanza",
+   "x": 0.478,
+   "y": 0.208,
+   "kind": "town",
+   "zoom": 10.2
+  },
+  {
+   "name": "Southwind",
+   "x": 0.386,
+   "y": 0.802,
+   "kind": "town",
+   "zoom": 10.2
+  },
+  {
+   "name": "Watson Bay",
+   "x": 0.442,
+   "y": 0.674,
+   "kind": "town",
+   "zoom": 10.2
+  },
+  {
+   "name": "Grassrivers",
+   "x": 0.492,
+   "y": 0.705,
+   "kind": "nature",
+   "zoom": 8.0
+  },
+  {
+   "name": "Mount Kalaga",
+   "x": 0.473,
+   "y": 0.288,
+   "kind": "nature",
+   "zoom": 8.0
+  },
+  {
+   "name": "Buckskin Swamp",
+   "x": 0.492,
+   "y": 0.498,
+   "kind": "nature",
+   "zoom": 9.4
+  },
+  {
+   "name": "Manifest Canyon",
+   "x": 0.409,
+   "y": 0.323,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Emerald Springs",
+   "x": 0.49,
+   "y": 0.436,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Lake Leonida",
+   "x": 0.566,
+   "y": 0.348,
+   "kind": "water",
+   "zoom": 8.0
+  },
+  {
+   "name": "Lake Tallaloko",
+   "x": 0.57,
+   "y": 0.258,
+   "kind": "water",
+   "zoom": 10.2
+  },
+  {
+   "name": "Cottonmouth Lake",
+   "x": 0.493,
+   "y": 0.69,
+   "kind": "water",
+   "zoom": 11.0
+  },
+  {
+   "name": "Wetman Bay",
+   "x": 0.464,
+   "y": 0.724,
+   "kind": "water",
+   "zoom": 10.2
+  },
+  {
+   "name": "Three Toe Lake",
+   "x": 0.49,
+   "y": 0.56,
+   "kind": "water",
+   "zoom": 11.0
+  },
+  {
+   "name": "Featherstone Islands",
+   "x": 0.423,
+   "y": 0.222,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Little Hardin Island",
+   "x": 0.664,
+   "y": 0.305,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Draper Island",
+   "x": 0.356,
+   "y": 0.348,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Bobcat Key",
+   "x": 0.385,
+   "y": 0.613,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Belpoint",
+   "x": 0.323,
+   "y": 0.548,
+   "kind": "nature",
+   "zoom": 9.4
+  },
+  {
+   "name": "Shoeless Keys",
+   "x": 0.486,
+   "y": 0.768,
+   "kind": "nature",
+   "zoom": 10.6
+  },
+  {
+   "name": "Permit Keys",
+   "x": 0.409,
+   "y": 0.813,
+   "kind": "nature",
+   "zoom": 10.6
+  },
+  {
+   "name": "Riquezas Keys",
+   "x": 0.404,
+   "y": 0.826,
+   "kind": "nature",
+   "zoom": 11.2
+  },
+  {
+   "name": "Abismo Key",
+   "x": 0.456,
+   "y": 0.84,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Corsair Key",
+   "x": 0.586,
+   "y": 0.737,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Isla Maldia",
+   "x": 0.61,
+   "y": 0.7,
+   "kind": "nature",
+   "zoom": 10.2
+  },
+  {
+   "name": "Mile Zero Air Station",
+   "x": 0.364,
+   "y": 0.806,
+   "kind": "place",
+   "zoom": 9.8
+  },
+  {
+   "name": "Goose Key",
+   "x": 0.376,
+   "y": 0.778,
+   "kind": "nature",
+   "zoom": 11.2
+  },
+  {
+   "name": "Vice City International Airport",
+   "x": 0.556,
+   "y": 0.579,
+   "kind": "place",
+   "zoom": 9.8
+  },
+  {
+   "name": "Downtown",
+   "x": 0.619,
+   "y": 0.548,
+   "kind": "district",
+   "zoom": 10.2
+  },
+  {
+   "name": "Bayside",
+   "x": 0.631,
+   "y": 0.478,
+   "kind": "district",
+   "zoom": 10.6
+  },
+  {
+   "name": "Tequesta",
+   "x": 0.609,
+   "y": 0.583,
+   "kind": "district",
+   "zoom": 10.4
+  },
+  {
+   "name": "Little Cuba",
+   "x": 0.599,
+   "y": 0.532,
+   "kind": "district",
+   "zoom": 10.8
+  },
+  {
+   "name": "Rockridge",
+   "x": 0.593,
+   "y": 0.506,
+   "kind": "district",
+   "zoom": 10.6
+  },
+  {
+   "name": "Balsero",
+   "x": 0.557,
+   "y": 0.506,
+   "kind": "district",
+   "zoom": 10.4
+  },
+  {
+   "name": "Crosstown",
+   "x": 0.616,
+   "y": 0.504,
+   "kind": "district",
+   "zoom": 10.8
+  },
+  {
+   "name": "La Perle",
+   "x": 0.605,
+   "y": 0.484,
+   "kind": "district",
+   "zoom": 10.6
+  },
+  {
+   "name": "Stockyard",
+   "x": 0.635,
+   "y": 0.464,
+   "kind": "district",
+   "zoom": 11.2
+  },
+  {
+   "name": "Decor District",
+   "x": 0.637,
+   "y": 0.452,
+   "kind": "district",
+   "zoom": 11.2
+  },
+  {
+   "name": "Salton",
+   "x": 0.579,
+   "y": 0.548,
+   "kind": "district",
+   "zoom": 11.0
+  },
+  {
+   "name": "Southside",
+   "x": 0.578,
+   "y": 0.626,
+   "kind": "district",
+   "zoom": 10.4
+  },
+  {
+   "name": "Peacock Bay",
+   "x": 0.595,
+   "y": 0.613,
+   "kind": "district",
+   "zoom": 10.8
+  },
+  {
+   "name": "Peacock Estates",
+   "x": 0.597,
+   "y": 0.651,
+   "kind": "district",
+   "zoom": 11.0
+  },
+  {
+   "name": "Bluegrass",
+   "x": 0.522,
+   "y": 0.629,
+   "kind": "district",
+   "zoom": 10.6
+  },
+  {
+   "name": "Panos Plaza",
+   "x": 0.641,
+   "y": 0.515,
+   "kind": "district",
+   "zoom": 11.2
+  },
+  {
+   "name": "Washington Beach",
+   "x": 0.713,
+   "y": 0.453,
+   "kind": "district",
+   "zoom": 10.4
+  },
+  {
+   "name": "Leaf Links",
+   "x": 0.705,
+   "y": 0.424,
+   "kind": "district",
+   "zoom": 11.0
+  },
+  {
+   "name": "Waxman Island",
+   "x": 0.656,
+   "y": 0.525,
+   "kind": "district",
+   "zoom": 11.0
+  },
+  {
+   "name": "Starfish Island",
+   "x": 0.673,
+   "y": 0.531,
+   "kind": "district",
+   "zoom": 11.2
+  },
+  {
+   "name": "Salton Memorial Island",
+   "x": 0.678,
+   "y": 0.506,
+   "kind": "district",
+   "zoom": 11.4
+  },
+  {
+   "name": "Catalan Key",
+   "x": 0.648,
+   "y": 0.607,
+   "kind": "district",
+   "zoom": 10.4
+  },
+  {
+   "name": "Gloriana Key",
+   "x": 0.672,
+   "y": 0.61,
+   "kind": "district",
+   "zoom": 10.8
+  },
+  {
+   "name": "Dalton Island",
+   "x": 0.725,
+   "y": 0.596,
+   "kind": "district",
+   "zoom": 10.2
+  },
+  {
+   "name": "Port Vice City",
+   "x": 0.657,
+   "y": 0.557,
+   "kind": "district",
+   "zoom": 10.8
+  },
+  {
+   "name": "Tequesta Retreat",
+   "x": 0.648,
+   "y": 0.584,
+   "kind": "district",
+   "zoom": 11.2
+  },
+  {
+   "name": "Gellhorn International Raceway",
+   "x": 0.385,
+   "y": 0.46,
+   "kind": "place",
+   "zoom": 10.6
+  },
+  {
+   "name": "Wild Hog Point",
+   "x": 0.34,
+   "y": 0.41,
+   "kind": "nature",
+   "zoom": 10.4
+  },
+  {
+   "name": "Breakwater Quarry",
+   "x": 0.464,
+   "y": 0.582,
+   "kind": "place",
+   "zoom": 10.8
+  },
+  {
+   "name": "Big Pine",
+   "x": 0.48,
+   "y": 0.637,
+   "kind": "town",
+   "zoom": 10.8
+  },
+  {
+   "name": "Frogswater",
+   "x": 0.456,
+   "y": 0.386,
+   "kind": "town",
+   "zoom": 10.4
+  }
+ ]
+}

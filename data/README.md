@@ -17,7 +17,13 @@ Run the same check locally with `python tools/check_data.py`.
 - `chapter` / `unlockChapter`: `0` = Prologue, `1`–`5` = chapters, `null` = unknown or available any time.
 - `status` (optional): `confirmed`, `disputed` or `unverified`. Missing means confirmed. Use `note` to explain a conflict.
 - `sources`: list of `https://` URLs you actually checked.
-- All text is English.
+- All text is English, finished copy: no source names, links, notes to self or dashes as separators in texts. The validator rejects them.
+- `amount`: how many an entry counts for. Missing means 1, `3` is a roof with three hoops, `0` is an entry that is worth listing but does not count.
+- `points`: ids of the map markers that show this entry (from `map/*.json`). A marker used by one entry shares its tick; a marker used by several does not.
+- `layers`: keys of whole map layers (from `map/index.json`), for sets, species and vehicle models.
+- `unlockedBy` / `availableUntil`: id of the story mission that opens or ends an entry. `after`: id of the previous part of its quest chain, in the same file.
+- `location` of a mission or missable: `x`, `y` copied exactly from an existing map marker (`anchor` says which), at the place where it starts. Leave it out if there is no such marker.
+- `requires` of a mission: ids of the missions needed first. Missing means the mission before it. All 91 must stay reachable.
 - A new file must be added to `manifest.json` → `files`.
 
 ## Files
@@ -27,16 +33,17 @@ Run the same check locally with `python tools/check_data.py`.
 | `manifest.json` | Schema version, last update, list of files the app loads |
 | `checklist.json` | The 35 official 100% lines: weight, targets, unlock, trigger, tips; fences |
 | `items/<category>.json` | Individual items of a category (locations, triggers, tips, sources) |
-| `chapters.json` | Prologue + 5 chapters, points of no return, regions |
+| `chapters.json` | Prologue + 5 chapters, points of no return, base (`place`) and road to the next chapter (`route`, map coordinates 0 to 1) |
 | `missions.json` | 91 main missions: chapter, character, giver, location, trigger, unlocks |
-| `missables.json` | Time-limited / missable content with deadline and consequence |
+| `missables.json` | Time-limited / missable content: `before` is the mission that ends it, `quests` the side quests that are the same thing |
 | `trophies.json` | All 55 trophies/achievements |
+| `places.json` | Names printed on the map: position, kind and the zoom level they appear at |
 | `choices.json` | Story decisions, relationship/criminal profile systems, endings, per-chapter flowcharts |
 
-`schemaVersion` only changes when the file format changes in a way older app versions can't read. Bump `updated` when you like; the app doesn't depend on it.
+`schemaVersion` only changes when the file format changes in a way older app versions can't read. Apps download only when `updated` changes. The action stamps it on every push to `main`, so you don't have to.
 
 Raw research notes (German, with every source and conflict) live in `../research/`.
 
 ## Map (`data/map/`)
 
-Generated daily by `tools/sync_gtavimap.py` from GTAVIMap. Do not edit these files by hand; changes are overwritten by the next sync. To link a map layer to a checklist category, edit the `CATEGORY` / `PREFIX_CATEGORY` tables in the script.
+Generated daily by `tools/sync_gtavimap.py` from GTAVIMap. Do not edit these files by hand; changes are overwritten by the next sync. Links to checklist entries live in `items/` (`points`, `layers`) and survive every sync. To link a map layer to a checklist category, edit the `CATEGORY` / `PREFIX_CATEGORY` tables in the script.

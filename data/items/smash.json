@@ -1,16 +1,18 @@
 {
  "category": "smash",
  "found": 35,
- "notes": null,
  "items": [
   {
    "id": "smash-the-siren-s-chest",
    "title": "The Siren's Chest",
+   "kind": "Jewelry store",
    "region": "Mariana County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f887f000_719118033"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Siren%27s+Chest+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -19,25 +21,31 @@
   {
    "id": "smash-timeless-peculiars",
    "title": "Timeless Peculiars",
+   "kind": "Pawn shop",
    "region": "Mariana County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8896000_1599634042"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Timeless+Peculiars+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-victoria-lee-jeweler",
    "title": "Victoria Lee Jeweler",
+   "kind": "Jewelry store",
    "region": "Mariana County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_jewelry_stores_unclassified-native_shop_region_f8890000_2098234933"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Victoria+Lee+Jeweler+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -46,53 +54,65 @@
   {
    "id": "smash-hamlet-pawn",
    "title": "Hamlet Pawn",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f888a000_1334765452"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-joyeria-empenos",
    "title": "Joyeria Empenos",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8877000_1045098832"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Joyeria+Empenos+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-ernesto-s-pawn",
    "title": "Ernesto's Pawn",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8877000_2014292170"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ernesto%27s+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-donovan-banks-co",
    "title": "Donovan Banks & Co.",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f8821000_812716835"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Donovan+Banks+%26+Co.+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -101,11 +121,14 @@
   {
    "id": "smash-plush",
    "title": "Plush",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f8821000_3200765747"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Plush+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -114,25 +137,31 @@
   {
    "id": "smash-pawn-city",
    "title": "Pawn City",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8877000_2247394023"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pawn+City+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-icegem-diamonds-watches",
    "title": "Icegem Diamonds & Watches",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f881c000_940493067"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Icegem+Diamonds+%26+Watches+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -141,11 +170,14 @@
   {
    "id": "smash-richardson-jewelry-diamonds",
    "title": "Richardson Jewelry & Diamonds",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f881c000_1132372909"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Richardson+Jewelry+%26+Diamonds+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -154,11 +186,14 @@
   {
    "id": "smash-all-that-glitters",
    "title": "All That Glitters",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f881c000_2091560515"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+All+That+Glitters+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -167,11 +202,14 @@
   {
    "id": "smash-peacock",
    "title": "Peacock",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f881c000_307245513"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Peacock+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -180,25 +218,31 @@
   {
    "id": "smash-fast-cash",
    "title": "Fast Cash",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8877000_613724083"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fast+Cash+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-the-jewelry-place",
    "title": "The Jewelry Place",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f882a000_443112575"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Jewelry+Place+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -207,11 +251,14 @@
   {
    "id": "smash-crown-jewels",
    "title": "Crown Jewels",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f882a000_1088523934"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crown+Jewels+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -220,81 +267,99 @@
   {
    "id": "smash-dorado-pawn-shop",
    "title": "Dorado Pawn Shop",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8872000_379380094"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dorado+Pawn+Shop+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-white-sands-jewelry-pawn",
    "title": "White Sands Jewelry Pawn",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8872000_1693720796"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+White+Sands+Jewelry+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-down-town-pawn",
    "title": "Down Town Pawn",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f885f000_3156978775"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Down+Town+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-vice-city-pawn",
    "title": "Vice City Pawn",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f885f000_3445163961"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+City+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-pawn-stash",
    "title": "Pawn Stash",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8872000_3745203496"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pawn+Stash+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-blanc-giroux",
    "title": "Blanc & Giroux",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f885a000_3354057884"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blanc+%26+Giroux+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -303,11 +368,14 @@
   {
    "id": "smash-roval-jewelry",
    "title": "Roval Jewelry",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f885a000_3044918361"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Roval+Jewelry+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -316,11 +384,14 @@
   {
    "id": "smash-covgari",
    "title": "Covgari",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f885a000_2847800207"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Covgari+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -329,11 +400,14 @@
   {
    "id": "smash-akoya-jewelers",
    "title": "Akoya Jewelers",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f8867000_3863791906"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Akoya+Jewelers+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -342,11 +416,14 @@
   {
    "id": "smash-marshal-s",
    "title": "Marshal's",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f8863000_301696521"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Marshal%27s+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -355,25 +432,31 @@
   {
    "id": "smash-casa-de-empeno",
    "title": "Casa De Empeno",
+   "kind": "Pawn shop",
    "region": "Vice-Dale County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8867000_3562637628"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Casa+De+Empeno+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-rococo-rich",
    "title": "Rococo Rich",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_low_end_jewelry_stores-native_shop_region_f8867000_3311229494"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rococo+Rich+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -382,11 +465,14 @@
   {
    "id": "smash-legendary-custom-jewelry",
    "title": "Legendary Custom Jewelry",
+   "kind": "Jewelry store",
    "region": "Vice-Dale County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_high_end_jewelry_stores-native_shop_region_f886d000_2625603129"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Legendary+Custom+Jewelry+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -395,11 +481,14 @@
   {
    "id": "smash-brilliant-cuts",
    "title": "Brilliant Cuts",
+   "kind": "Jewelry store",
    "region": "Leonard County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $9k-20k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$9,000 to $20,000 in loot",
+   "points": [
+    "map-native_jewelry_stores_unclassified-native_shop_region_f8894000_3709668859"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brilliant+Cuts+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -408,11 +497,14 @@
   {
    "id": "smash-skala",
    "title": "Skala",
+   "kind": "Jewelry store",
    "region": "Leonard County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_jewelry_stores_unclassified-native_shop_region_f8852000_1716988009"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Skala+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -421,11 +513,14 @@
   {
    "id": "smash-kowalski",
    "title": "Kowalski",
+   "kind": "Jewelry store",
    "region": "Leonard County",
-   "location": "Jeweler; exact location/street: not found",
    "chapter": 3,
-   "chapterNote": "Ch. 3 after 'Yasmani's Jewelry Jobs'",
-   "tip": "Loot approx. $14k-25k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "reward": "$14,000 to $25,000 in loot",
+   "points": [
+    "map-native_jewelry_stores_unclassified-native_shop_region_f8852000_798622265"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kowalski+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
@@ -434,44 +529,53 @@
   {
    "id": "smash-buck-s-jewelry-pawn",
    "title": "Buck's Jewelry & Pawn",
+   "kind": "Pawn shop",
    "region": "Kelly County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_catalog_b57115fe"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buck%27s+Jewelry+%26+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-avery-pawn",
    "title": "Avery Pawn",
+   "kind": "Pawn shop",
    "region": "Kelly County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $1k-10k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$1,000 to $10,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f8886000_1821899339"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Avery+Pawn+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   },
   {
    "id": "smash-florence-co",
    "title": "Florence & Co.",
+   "kind": "Pawn shop",
    "region": "Kelly County",
-   "location": "Pawn shop; exact location/street: not found",
    "chapter": 2,
-   "chapterNote": "Ch. 2 after 'Coffee Break'",
-   "tip": "Loot approx. $4.5k-12k. Smash the display cases AND empty the back-room safe.",
+   "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
+   "reward": "$4,500 to $12,000 in loot",
+   "points": [
+    "map-native_region_pawn_shops-native_shop_region_f888d000_2059008420"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Florence+%26+Co.+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ],
-   "unlockedBy": "m31-coffee-break"
+   ]
   }
  ]
 }

@@ -1,14 +1,16 @@
 {
  "category": "drones",
  "found": 42,
- "notes": "14 locations and 42 trial names from finalboss.io (par times); magicgameworld confirms the same 14 location names. Region = location name (sources give no parent region/chapter). Requirement: Map > Activities > Top Fun Drones. Top Fun trophy: one win per location; 100%: all 42 (Trial 3 only needs finishing). Unverified: a search snippet places Tallaloko Lakeside Resort on Dalton Island (PowerPyx page not read).",
  "items": [
   {
    "id": "drones-hamlet-deep-roots-trial-1",
-   "title": "Hamlet: Deep Roots (Trial 1)",
-   "region": "Hamlet",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:31.",
-   "tip": "Par time 1:31. Prize $750 (Nexzy).",
+   "title": "Trial 1: Deep Roots",
+   "group": "Hamlet",
+   "goal": "Beat the par time of 1:31.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_hamlet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet%3A+Deep+Roots+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -17,10 +19,13 @@
   },
   {
    "id": "drones-hamlet-power-station-south-trial-2",
-   "title": "Hamlet: Power Station South (Trial 2)",
-   "region": "Hamlet",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:26.",
-   "tip": "Par time 1:26. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Power Station South",
+   "group": "Hamlet",
+   "goal": "Beat the par time of 1:26.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_hamlet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet%3A+Power+Station+South+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -29,10 +34,14 @@
   },
   {
    "id": "drones-hamlet-power-station-north-trial-3",
-   "title": "Hamlet: Power Station North (Trial 3)",
-   "region": "Hamlet",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 2:04 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Power Station North",
+   "group": "Hamlet",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_hamlet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hamlet%3A+Power+Station+North+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -41,10 +50,13 @@
   },
   {
    "id": "drones-watson-bay-leonida-rc-raceway-trial-1",
-   "title": "Watson Bay: Leonida RC Raceway (Trial 1)",
-   "region": "Watson Bay",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:27.",
-   "tip": "Par time 1:27. Prize $750 (Nexzy).",
+   "title": "Trial 1: Leonida RC Raceway",
+   "group": "Watson Bay",
+   "goal": "Beat the par time of 1:27.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_watson_bay"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Watson+Bay%3A+Leonida+RC+Raceway+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -53,10 +65,13 @@
   },
   {
    "id": "drones-watson-bay-watson-bay-trial-2",
-   "title": "Watson Bay: Watson Bay (Trial 2)",
-   "region": "Watson Bay",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:34.",
-   "tip": "Par time 1:34. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Watson Bay",
+   "group": "Watson Bay",
+   "goal": "Beat the par time of 1:34.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_watson_bay"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Watson+Bay%3A+Watson+Bay+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -65,10 +80,14 @@
   },
   {
    "id": "drones-watson-bay-marshland-animal-park-trial-3",
-   "title": "Watson Bay: Marshland Animal Park (Trial 3)",
-   "region": "Watson Bay",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:17 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Marshland Animal Park",
+   "group": "Watson Bay",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_watson_bay"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Watson+Bay%3A+Marshland+Animal+Park+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -77,10 +96,13 @@
   },
   {
    "id": "drones-capri-capri-train-station-trial-1",
-   "title": "Capri: Capri Train Station (Trial 1)",
-   "region": "Capri",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:50.",
-   "tip": "Par time 1:50. Prize $750 (Nexzy).",
+   "title": "Trial 1: Capri Train Station",
+   "group": "Capri",
+   "goal": "Beat the par time of 1:50.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_capri"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Capri%3A+Capri+Train+Station+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -89,10 +111,13 @@
   },
   {
    "id": "drones-capri-ravella-drive-trial-2",
-   "title": "Capri: Ravella Drive (Trial 2)",
-   "region": "Capri",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:51.",
-   "tip": "Par time 1:51. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Ravella Drive",
+   "group": "Capri",
+   "goal": "Beat the par time of 1:51.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_capri"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Capri%3A+Ravella+Drive+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -101,10 +126,14 @@
   },
   {
    "id": "drones-capri-capri-lake-trial-3",
-   "title": "Capri: Capri Lake (Trial 3)",
-   "region": "Capri",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 2:01 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Capri Lake",
+   "group": "Capri",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_capri"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Capri%3A+Capri+Lake+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -113,10 +142,13 @@
   },
   {
    "id": "drones-buckskin-swamp-kowaachobee-village-trial-1",
-   "title": "Buckskin Swamp: Kowaachobee Village (Trial 1)",
-   "region": "Buckskin Swamp",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:24.",
-   "tip": "Par time 1:24. Prize $750 (Nexzy).",
+   "title": "Trial 1: Kowaachobee Village",
+   "group": "Buckskin Swamp",
+   "goal": "Beat the par time of 1:24.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_buckskin_swamp"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp%3A+Kowaachobee+Village+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -125,10 +157,13 @@
   },
   {
    "id": "drones-buckskin-swamp-swampy-sal-s-safari-park-trial-2",
-   "title": "Buckskin Swamp: Swampy Sal's Safari Park (Trial 2)",
-   "region": "Buckskin Swamp",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:40.",
-   "tip": "Par time 1:40. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Swampy Sal's Safari Park",
+   "group": "Buckskin Swamp",
+   "goal": "Beat the par time of 1:40.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_buckskin_swamp"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp%3A+Swampy+Sal%27s+Safari+Park+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -137,10 +172,14 @@
   },
   {
    "id": "drones-buckskin-swamp-camp-moonflower-trial-3",
-   "title": "Buckskin Swamp: Camp Moonflower (Trial 3)",
-   "region": "Buckskin Swamp",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:48 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Camp Moonflower",
+   "group": "Buckskin Swamp",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_buckskin_swamp"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buckskin+Swamp%3A+Camp+Moonflower+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -149,10 +188,13 @@
   },
   {
    "id": "drones-balsero-navitrak-trial-1",
-   "title": "Balsero: Navitrak (Trial 1)",
-   "region": "Balsero",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:29.",
-   "tip": "Par time 1:29. Prize $750 (Nexzy).",
+   "title": "Trial 1: Navitrak",
+   "group": "Balsero",
+   "goal": "Beat the par time of 1:29.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_balsero"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero%3A+Navitrak+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -161,10 +203,13 @@
   },
   {
    "id": "drones-balsero-apollo-aggregates-trial-2",
-   "title": "Balsero: Apollo Aggregates (Trial 2)",
-   "region": "Balsero",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:27.",
-   "tip": "Par time 1:27. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Apollo Aggregates",
+   "group": "Balsero",
+   "goal": "Beat the par time of 1:27.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_balsero"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero%3A+Apollo+Aggregates+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -173,10 +218,14 @@
   },
   {
    "id": "drones-balsero-tisha-wocka-flea-market-trial-3",
-   "title": "Balsero: Tisha-Wocka Flea Market (Trial 3)",
-   "region": "Balsero",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:08 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Tisha-Wocka Flea Market",
+   "group": "Balsero",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_balsero"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Balsero%3A+Tisha-Wocka+Flea+Market+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -185,10 +234,13 @@
   },
   {
    "id": "drones-downtown-future-leonida-art-museum-trial-1",
-   "title": "Downtown: Future Leonida Art Museum (Trial 1)",
-   "region": "Downtown",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:47.",
-   "tip": "Par time 1:47. Prize $750 (Nexzy).",
+   "title": "Trial 1: Future Leonida Art Museum",
+   "group": "Downtown",
+   "goal": "Beat the par time of 1:47.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_downtown"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown%3A+Future+Leonida+Art+Museum+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -197,10 +249,13 @@
   },
   {
    "id": "drones-downtown-shoreline-market-trial-2",
-   "title": "Downtown: Shoreline Market (Trial 2)",
-   "region": "Downtown",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 2:01.",
-   "tip": "Par time 2:01. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Shoreline Market",
+   "group": "Downtown",
+   "goal": "Beat the par time of 2:01.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_downtown"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown%3A+Shoreline+Market+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -209,10 +264,14 @@
   },
   {
    "id": "drones-downtown-wildland-zoo-trial-3",
-   "title": "Downtown: Wildland Zoo (Trial 3)",
-   "region": "Downtown",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:30 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Wildland Zoo",
+   "group": "Downtown",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_downtown"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Downtown%3A+Wildland+Zoo+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -221,10 +280,13 @@
   },
   {
    "id": "drones-dalton-island-avarice-petroleum-trial-1",
-   "title": "Dalton Island: Avarice Petroleum (Trial 1)",
-   "region": "Dalton Island",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:53.",
-   "tip": "Par time 1:53. Prize $750 (Nexzy).",
+   "title": "Trial 1: Avarice Petroleum",
+   "group": "Dalton Island",
+   "goal": "Beat the par time of 1:53.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_dalton_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dalton+Island%3A+Avarice+Petroleum+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -233,10 +295,13 @@
   },
   {
    "id": "drones-dalton-island-the-jamaica-trial-2",
-   "title": "Dalton Island: The Jamaica (Trial 2)",
-   "region": "Dalton Island",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:16.",
-   "tip": "Par time 1:16. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: The Jamaica",
+   "group": "Dalton Island",
+   "goal": "Beat the par time of 1:16.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_dalton_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dalton+Island%3A+The+Jamaica+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -245,10 +310,14 @@
   },
   {
    "id": "drones-dalton-island-ivory-towers-trial-3",
-   "title": "Dalton Island: Ivory Towers (Trial 3)",
-   "region": "Dalton Island",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:42 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Ivory Towers",
+   "group": "Dalton Island",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_dalton_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dalton+Island%3A+Ivory+Towers+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -257,10 +326,13 @@
   },
   {
    "id": "drones-vice-beach-leaf-links-trial-1",
-   "title": "Vice Beach: Leaf Links (Trial 1)",
-   "region": "Vice Beach",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:30.",
-   "tip": "Par time 1:30. Prize $750 (Nexzy).",
+   "title": "Trial 1: Leaf Links",
+   "group": "Vice Beach",
+   "goal": "Beat the par time of 1:30.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_vice_beach"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+Beach%3A+Leaf+Links+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -269,10 +341,13 @@
   },
   {
    "id": "drones-vice-beach-vice-regal-hotel-trial-2",
-   "title": "Vice Beach: Vice Regal Hotel (Trial 2)",
-   "region": "Vice Beach",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:41.",
-   "tip": "Par time 1:41. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Vice Regal Hotel",
+   "group": "Vice Beach",
+   "goal": "Beat the par time of 1:41.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_vice_beach"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+Beach%3A+Vice+Regal+Hotel+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -281,10 +356,14 @@
   },
   {
    "id": "drones-vice-beach-st-vitus-medical-center-trial-3",
-   "title": "Vice Beach: St. Vitus Medical Center (Trial 3)",
-   "region": "Vice Beach",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 2:00 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: St. Vitus Medical Center",
+   "group": "Vice Beach",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_vice_beach"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vice+Beach%3A+St.+Vitus+Medical+Center+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -293,10 +372,13 @@
   },
   {
    "id": "drones-waning-sands-hot-skidz-trial-1",
-   "title": "Waning Sands: Hot Skidz (Trial 1)",
-   "region": "Waning Sands",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:39.",
-   "tip": "Par time 1:39. Prize $750 (Nexzy).",
+   "title": "Trial 1: Hot Skidz",
+   "group": "Waning Sands",
+   "goal": "Beat the par time of 1:39.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_waning_sands"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands%3A+Hot+Skidz+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -305,10 +387,13 @@
   },
   {
    "id": "drones-waning-sands-thundergolf-trial-2",
-   "title": "Waning Sands: Thundergolf (Trial 2)",
-   "region": "Waning Sands",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:57.",
-   "tip": "Par time 1:57. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Thundergolf",
+   "group": "Waning Sands",
+   "goal": "Beat the par time of 1:57.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_waning_sands"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands%3A+Thundergolf+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -317,10 +402,14 @@
   },
   {
    "id": "drones-waning-sands-evergreen-mall-trial-3",
-   "title": "Waning Sands: Evergreen Mall (Trial 3)",
-   "region": "Waning Sands",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:52 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Evergreen Mall",
+   "group": "Waning Sands",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_waning_sands"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands%3A+Evergreen+Mall+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -329,10 +418,13 @@
   },
   {
    "id": "drones-ambrosia-captain-o-malley-marina-trial-1",
-   "title": "Ambrosia: Captain O'Malley Marina (Trial 1)",
-   "region": "Ambrosia",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 2:03.",
-   "tip": "Par time 2:03. Prize $750 (Nexzy).",
+   "title": "Trial 1: Captain O'Malley Marina",
+   "group": "Ambrosia",
+   "goal": "Beat the par time of 2:03.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_ambrosia"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia%3A+Captain+O%27Malley+Marina+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -341,10 +433,13 @@
   },
   {
    "id": "drones-ambrosia-allied-crystal-trial-2",
-   "title": "Ambrosia: Allied Crystal (Trial 2)",
-   "region": "Ambrosia",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 2:02.",
-   "tip": "Par time 2:02. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Allied Crystal",
+   "group": "Ambrosia",
+   "goal": "Beat the par time of 2:02.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_ambrosia"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia%3A+Allied+Crystal+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -353,10 +448,14 @@
   },
   {
    "id": "drones-ambrosia-waste-transfer-services-trial-3",
-   "title": "Ambrosia: Waste Transfer Services (Trial 3)",
-   "region": "Ambrosia",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:55 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Waste Transfer Services",
+   "group": "Ambrosia",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_ambrosia"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia%3A+Waste+Transfer+Services+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -365,10 +464,13 @@
   },
   {
    "id": "drones-port-gellhorn-manifest-canyon-trial-1",
-   "title": "Port Gellhorn: Manifest Canyon (Trial 1)",
-   "region": "Port Gellhorn",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:28.",
-   "tip": "Par time 1:28. Prize $750 (Nexzy).",
+   "title": "Trial 1: Manifest Canyon",
+   "group": "Port Gellhorn",
+   "goal": "Beat the par time of 1:28.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_port_gellhorn"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Port+Gellhorn%3A+Manifest+Canyon+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -377,10 +479,13 @@
   },
   {
    "id": "drones-port-gellhorn-red-apple-orchard-trial-2",
-   "title": "Port Gellhorn: Red Apple Orchard (Trial 2)",
-   "region": "Port Gellhorn",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:12.",
-   "tip": "Par time 1:12. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Red Apple Orchard",
+   "group": "Port Gellhorn",
+   "goal": "Beat the par time of 1:12.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_port_gellhorn"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Port+Gellhorn%3A+Red+Apple+Orchard+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -389,10 +494,14 @@
   },
   {
    "id": "drones-port-gellhorn-port-gellhorn-trial-3",
-   "title": "Port Gellhorn: Port Gellhorn (Trial 3)",
-   "region": "Port Gellhorn",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:39 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Port Gellhorn",
+   "group": "Port Gellhorn",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_port_gellhorn"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Port+Gellhorn%3A+Port+Gellhorn+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -401,10 +510,13 @@
   },
   {
    "id": "drones-draper-island-draper-island-terminal-trial-1",
-   "title": "Draper Island: Draper Island Terminal (Trial 1)",
-   "region": "Draper Island",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:49.",
-   "tip": "Par time 1:49. Prize $750 (Nexzy).",
+   "title": "Trial 1: Draper Island Terminal",
+   "group": "Draper Island",
+   "goal": "Beat the par time of 1:49.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_draper_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island%3A+Draper+Island+Terminal+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -413,10 +525,13 @@
   },
   {
    "id": "drones-draper-island-draper-refinery-east-trial-2",
-   "title": "Draper Island: Draper Refinery East (Trial 2)",
-   "region": "Draper Island",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:44.",
-   "tip": "Par time 1:44. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Draper Refinery East",
+   "group": "Draper Island",
+   "goal": "Beat the par time of 1:44.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_draper_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island%3A+Draper+Refinery+East+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -425,10 +540,14 @@
   },
   {
    "id": "drones-draper-island-draper-refinery-west-trial-3",
-   "title": "Draper Island: Draper Refinery West (Trial 3)",
-   "region": "Draper Island",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 1:51 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Draper Refinery West",
+   "group": "Draper Island",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_draper_island"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Draper+Island%3A+Draper+Refinery+West+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -437,10 +556,13 @@
   },
   {
    "id": "drones-moreau-sawmill-abandoned-mining-pit-trial-1",
-   "title": "Moreau Sawmill: Abandoned Mining Pit (Trial 1)",
-   "region": "Moreau Sawmill",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:03.",
-   "tip": "Par time 1:03. Prize $750 (Nexzy).",
+   "title": "Trial 1: Abandoned Mining Pit",
+   "group": "Moreau Sawmill",
+   "goal": "Beat the par time of 1:03.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_moreau_sawmill"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Moreau+Sawmill%3A+Abandoned+Mining+Pit+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -449,10 +571,13 @@
   },
   {
    "id": "drones-moreau-sawmill-adler-creek-trial-2",
-   "title": "Moreau Sawmill: Adler Creek (Trial 2)",
-   "region": "Moreau Sawmill",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:21.",
-   "tip": "Par time 1:21. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Adler Creek",
+   "group": "Moreau Sawmill",
+   "goal": "Beat the par time of 1:21.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_moreau_sawmill"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Moreau+Sawmill%3A+Adler+Creek+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -461,10 +586,14 @@
   },
   {
    "id": "drones-moreau-sawmill-macalister-gold-mine-trial-3",
-   "title": "Moreau Sawmill: Macalister Gold Mine (Trial 3)",
-   "region": "Moreau Sawmill",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 0:59 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Macalister Gold Mine",
+   "group": "Moreau Sawmill",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_moreau_sawmill"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Moreau+Sawmill%3A+Macalister+Gold+Mine+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -473,10 +602,13 @@
   },
   {
    "id": "drones-millport-millport-trial-1",
-   "title": "Millport: Millport (Trial 1)",
-   "region": "Millport",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 1:31.",
-   "tip": "Par time 1:31. Prize $750 (Nexzy).",
+   "title": "Trial 1: Millport",
+   "group": "Millport",
+   "goal": "Beat the par time of 1:31.",
+   "reward": "$750",
+   "points": [
+    "map-top_fun_drones-top_fun_millport"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Millport%3A+Millport+%28Trial+1%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -485,10 +617,13 @@
   },
   {
    "id": "drones-millport-rushwood-logging-trial-2",
-   "title": "Millport: Rushwood Logging (Trial 2)",
-   "region": "Millport",
-   "trigger": "Map > Activities > Top Fun Drones, drive to the blue marker at the location. Beat par time 2:08.",
-   "tip": "Par time 2:08. Prize $1,500 (Nexzy).",
+   "title": "Trial 2: Rushwood Logging",
+   "group": "Millport",
+   "goal": "Beat the par time of 2:08.",
+   "reward": "$1,500",
+   "points": [
+    "map-top_fun_drones-top_fun_millport"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Millport%3A+Rushwood+Logging+%28Trial+2%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",
@@ -497,10 +632,14 @@
   },
   {
    "id": "drones-millport-tallaloko-lakeside-resort-trial-3",
-   "title": "Millport: Tallaloko Lakeside Resort (Trial 3)",
-   "region": "Millport",
-   "trigger": "Unlocked only after par-time wins in Trials 1 and 2 of this location; no par time, just finish.",
-   "tip": "Par time 2:05 (PowerPyx/gta.wiki). For 100% finishing is enough. Prize $3,000 (Nexzy).",
+   "title": "Trial 3: Tallaloko Lakeside Resort",
+   "group": "Millport",
+   "trigger": "Beat the par time in trials 1 and 2 here first.",
+   "goal": "Just finish the course. The par time does not matter for 100%.",
+   "reward": "$3,000",
+   "points": [
+    "map-top_fun_drones-top_fun_millport"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Millport%3A+Tallaloko+Lakeside+Resort+%28Trial+3%29+location",
    "sources": [
     "https://finalboss.io/gta-6-drone-time-trials",

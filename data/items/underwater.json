@@ -1,437 +1,586 @@
 {
  "category": "underwater",
  "found": 33,
- "notes": "Names: gfinityesports (hints) + PowerPyx (counties). Regions contradict each other: Gfinity lists e.g. Burg 2 as 'Eastern Leonida', Burg 3 as 'Wild Hog Point', Selfie Circle as 'Vice-Dale'; PowerPyx lists Burg 2 = Leonard, Burg 3/Selfie = Kelly, Kraken = Vice-Dale, rest Mariana. Region here = PowerPyx. Only Del Ocio has a chapter (1, Island Dreams) according to Gfinity. General: boat + diving, scuba gear recommended; progress in Menu > Collections > Exploration > Points of Interest > Underwater Discoveries. Metal detector (from Ch. 1) is for doubloons, not Discoveries. Kenton treasure sets do not count toward the 33 (search snippet). How a Discovery is registered: not described.",
  "items": [
   {
    "id": "underwater-burg-facility-1",
    "title": "Burg Facility 1",
+   "group": "Burg facilities",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "West of Mile Zero Air Station, under a yellow surface platform",
+   "location": "West of Mile Zero Air Station",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down to the facility under the platform.",
+   "tip": "A yellow platform floats on the surface above it.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_burg_facility_1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burg+Facility+1+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-burg-facility-2",
    "title": "Burg Facility 2",
+   "group": "Burg facilities",
    "region": "Leonard County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Little Hardin Island, under a yellow platform",
+   "location": "East of Little Hardin Island",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down to the facility under the platform.",
+   "tip": "A yellow platform floats on the surface above it.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_burg_facility_2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burg+Facility+2+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-burg-facility-3",
    "title": "Burg Facility 3",
+   "group": "Burg facilities",
    "region": "Kelly County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Off the west coast (Wild Hog Point), under a yellow platform",
+   "location": "Off the west coast, near Wild Hog Point",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down to the facility under the platform.",
+   "tip": "A yellow platform floats on the surface above it.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_burg_facility_3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burg+Facility+3+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-burg-facility-4",
    "title": "Burg Facility 4",
+   "group": "Burg facilities",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "North of Mile Zero Air Station, under a yellow platform",
+   "location": "North of Mile Zero Air Station",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down to the facility under the platform.",
+   "tip": "A yellow platform floats on the surface above it.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_burg_facility_4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burg+Facility+4+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-burg-facility-5",
    "title": "Burg Facility 5",
+   "group": "Burg facilities",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento, yellow platform at the surface",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down to the facility under the platform.",
+   "tip": "A yellow platform floats on the surface above it.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_burg_facility_5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burg+Facility+5+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-nuestra-senora-de-las-etica-laxa",
-   "title": "Nuestra Señora De Las Ética Laxa",
+   "title": "Nuestra Señora De La Ética Laxa",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck south of Key Lento (Leonida Straits)",
+   "location": "South of Key Lento, Leonida Straits",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Also one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_nuestra_senora_de_las_etica_laxa"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Se%C3%B1ora+De+Las+%C3%89tica+Laxa+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-nuestra-senora-de-la-noche",
    "title": "Nuestra Señora De La Noche",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck south of Key Lento",
+   "location": "South of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Also one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_nuestra_senora_de_la_noche"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Se%C3%B1ora+De+La+Noche+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-nuestra-senora-del-ocio",
    "title": "Nuestra Señora Del Ocio",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
+   "location": "East of Key Lento",
    "chapter": 1,
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams). Nuestra Señora Del Ocio unlocks in Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck east of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Not one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_nuestra_senora_del_ocio"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Se%C3%B1ora+Del+Ocio+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-nuestra-senora-lujuriosa",
    "title": "Nuestra Señora Lujuriosa",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck south of Key Lento, near Urca De Cinco Torres",
+   "location": "South of Key Lento, near Urca De Cinco Torres",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Also one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_nuestra_senora_lujuriosa"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nuestra+Se%C3%B1ora+Lujuriosa+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-urca-de-cinco-torres",
    "title": "Urca De Cinco Torres",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck off the coast of Key Lento",
+   "location": "Off the coast of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Also one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_urca_de_cinco_torres"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Urca+De+Cinco+Torres+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-urca-de-santa-sierra",
    "title": "Urca De Santa Sierra",
+   "group": "Kenton wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Kenton wreck east of Key Lento",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "tip": "Also one of Kenton's treasure sets.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_urca_de_santa_sierra"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Urca+De+Santa+Sierra+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-aquatic-bones",
    "title": "Aquatic Bones",
+   "group": "Bones and carcasses",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Deep open water near Bobcat Key, approx. 20 m deep",
+   "location": "Open water near Bobcat Key",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the bones.",
+   "tip": "About 20 meters deep.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_aquatic_bones"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Aquatic+Bones+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-bobcat-key-carcass",
    "title": "Bobcat Key Carcass",
+   "group": "Bones and carcasses",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Northwest of Watson Bay, south of the Bobcat Key runway",
+   "location": "South of the Bobcat Key runway",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the carcass.",
+   "tip": "Northwest of Watson Bay.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_bobcat_key_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bobcat+Key+Carcass+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-capri-sound-carcass",
    "title": "Capri Sound Carcass",
+   "group": "Bones and carcasses",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Between Capri and Belpoint, shallow (approx. 5 m)",
+   "location": "Between Capri and Belpoint",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the carcass.",
+   "tip": "Shallow, about 5 meters deep.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_capri_sound_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Capri+Sound+Carcass+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-leonida-bay-carcass",
    "title": "Leonida Bay Carcass",
+   "group": "Bones and carcasses",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Southwest of Watson Bay, approx. 10 m deep",
+   "location": "Southwest of Watson Bay",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the carcass.",
+   "tip": "About 10 meters deep.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_leonida_bay_carcass"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Bay+Carcass+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-coral-farm",
    "title": "Coral Farm",
+   "group": "Landmarks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "South of Mile Zero Air Station, east of the Wrecked Galleon",
+   "location": "South of Mile Zero Air Station",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the coral farm.",
+   "tip": "It lies east of the Wrecked Galleon.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_coral_farm"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Coral+Farm+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-kraken-sculpture",
    "title": "Kraken Sculpture",
+   "group": "Landmarks",
    "region": "Vice-Dale County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Far out south of Gloriana Key near the map edge",
+   "location": "South of Gloriana Key, near the map edge",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the sculpture.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_kraken_sculpture"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kraken+Sculpture+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-selfie-circle",
    "title": "Selfie Circle",
-   "region": "Kelly County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Off Vice Beach/Ocean Drive: ring of sunken statues",
+   "group": "Landmarks",
+   "region": "Vice-Dale County",
+   "location": "Off Vice Beach and Ocean Drive",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the ring of sunken statues.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_selfie_circle"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Selfie+Circle+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-trolley-car-reefs",
    "title": "Trolley Car Reefs",
+   "group": "Landmarks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Southeast of Leonida Bay",
+   "location": "Southeast of Leonida Bay",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the sunken trolley cars.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_trolley_car_reefs"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Trolley+Car+Reefs+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-underwater-hotel",
    "title": "Underwater Hotel",
+   "group": "Landmarks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Far out east, near the reef south of Trolley Car Reefs",
+   "location": "Far east, south of Trolley Car Reefs",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the hotel.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_underwater_hotel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Underwater+Hotel+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-downed-private-jet",
    "title": "Downed Private Jet",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Southwest of Mile Zero Air Station",
+   "location": "Southwest of Mile Zero Air Station",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the jet.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_downed_private_jet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Downed+Private+Jet+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-freighter-wreck",
    "title": "Freighter Wreck",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_freighter_wreck"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Freighter+Wreck+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-old-shipwreck",
    "title": "Old Shipwreck",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Southeast of Key Lento, near the Kenton wrecks",
+   "location": "Southeast of Key Lento, near the Kenton wrecks",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_old_shipwreck"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Old+Shipwreck+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sailboat-wreck",
    "title": "Sailboat Wreck",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of northern Key Lento",
+   "location": "East of northern Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sailboat_wreck"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sailboat+Wreck+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-submerged-fishing-boat",
    "title": "Submerged Fishing Boat",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_submerged_fishing_boat"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Submerged+Fishing+Boat+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sunken-fighter-plane",
    "title": "Sunken Fighter Plane",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Northeast of Key Lento",
+   "location": "Northeast of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the plane.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sunken_fighter_plane"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunken+Fighter+Plane+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sunken-fishing-vessel",
    "title": "Sunken Fishing Vessel",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "South of Key Lento between the Kenton wrecks",
+   "location": "South of Key Lento, between the Kenton wrecks",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sunken_fishing_vessel"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunken+Fishing+Vessel+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sunken-helicopter",
    "title": "Sunken Helicopter",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento near Freighter Wreck",
+   "location": "East of Key Lento, near the Freighter Wreck",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the helicopter.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sunken_helicopter"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunken+Helicopter+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sunken-passenger-jet",
    "title": "Sunken Passenger Jet",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Deep water southeast of Key Lento",
+   "location": "Southeast of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the jet.",
+   "tip": "It lies in deep water.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sunken_passenger_jet"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunken+Passenger+Jet+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-sunken-yacht",
    "title": "Sunken Yacht",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the yacht.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_sunken_yacht"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunken+Yacht+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-wrecked-galleon",
    "title": "Wrecked Galleon",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Far south, south of Mile Zero Air Station",
+   "location": "Far south, south of Mile Zero Air Station",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the galleon.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_wrecked_galleon"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wrecked+Galleon+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-wrecked-sailing-ship",
    "title": "Wrecked Sailing Ship",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "East of Key Lento",
+   "location": "East of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the wreck.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_wrecked_sailing_ship"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wrecked+Sailing+Ship+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   },
   {
    "id": "underwater-wrecked-submarine",
    "title": "Wrecked Submarine",
+   "group": "Wrecks",
    "region": "Mariana County",
-   "trigger": "Drive to the position by boat and dive down; diving gear recommended (found on some boats). Diving from Chapter 1 (Island Dreams).",
-   "tip": "Deep water southeast of Key Lento",
+   "location": "Southeast of Key Lento",
+   "unlockedBy": "m09-island-dreams",
+   "goal": "Dive down and find the submarine.",
+   "tip": "It lies in deep water.",
+   "points": [
+    "map-native_underwater_discoveries-underwater_wrecked_submarine"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wrecked+Submarine+location",
    "sources": [
     "https://www.gfinityesports.com/article/gta-6-all-33-underwater-discoveries-locations-guide",
     "https://www.powerpyx.com/?p=380060"
-   ],
-   "unlockedBy": "m09-island-dreams"
+   ]
   }
  ]
 }

@@ -1,127 +1,159 @@
 {
  "category": "vaults",
  "found": 8,
- "notes": "All 8 confirmed (games.gg, finalboss). Ocean Beach has 2 Lombank vaults.",
  "items": [
   {
    "id": "vaults-fleeca-vcia",
    "title": "Fleeca, VCIA",
-   "region": "VCIA, Vice City",
+   "group": "Fleeca",
+   "region": "Vice City",
+   "location": "Vice City International Airport",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "Airport vault, $100-150k",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$100,000 to $150,000",
+   "tip": "The airport vault.",
+   "points": [
+    "map-big_banks-native_shop_region_f8877000_3833125770"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+VCIA+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-fleeca-tequesta",
    "title": "Fleeca, Tequesta",
+   "group": "Fleeca",
    "region": "Tequesta, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$65-110k, lowest vault yield",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$65,000 to $110,000",
+   "tip": "The lowest vault payout.",
+   "points": [
+    "map-big_banks-native_shop_region_f8821000_964542593"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Tequesta+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-lombank-downtown",
    "title": "Lombank, Downtown",
+   "group": "Lombank",
    "region": "Downtown, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$135-205k, highest yield",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$135,000 to $205,000",
+   "tip": "The highest vault payout.",
+   "points": [
+    "map-big_banks-native_shop_region_f881c000_2419885052"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Downtown+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-fleeca-downtown",
    "title": "Fleeca, Downtown",
+   "group": "Fleeca",
    "region": "Downtown, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$100-150k",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$100,000 to $150,000",
+   "points": [
+    "map-big_banks-native_shop_region_f881c000_1484222391"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Downtown+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-lombank-ocean-beach-1",
-   "title": "Lombank, Ocean Beach (1)",
+   "title": "Lombank, Ocean Beach (high security)",
+   "group": "Lombank",
    "region": "Ocean Beach, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$135-205k, highest yield; High Security",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$135,000 to $205,000",
+   "tip": "The highest vault payout. High security.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Ocean+Beach+%281%29+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-fleeca-ocean-beach",
    "title": "Fleeca, Ocean Beach",
+   "group": "Fleeca",
    "region": "Ocean Beach, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$75-135k; do not confuse with small bank",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$75,000 to $135,000",
+   "tip": "Do not mix it up with the small Fleeca bank in Ocean Beach.",
+   "points": [
+    "map-big_banks-native_shop_region_f886d000_3089200151"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fleeca%2C+Ocean+Beach+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-lombank-ocean-beach-2",
-   "title": "Lombank, Ocean Beach (2)",
+   "title": "Lombank, Ocean Beach (medium security)",
+   "group": "Lombank",
    "region": "Ocean Beach, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "Medium security, $75-135k; second Lombank vault, separate job",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$75,000 to $135,000",
+   "tip": "Medium security. A separate job from the other Lombank vault in Ocean Beach.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lombank%2C+Ocean+Beach+%282%29+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   },
   {
    "id": "vaults-shorefront-ocean-beach",
    "title": "Shorefront, Ocean Beach",
+   "group": "Shorefront",
    "region": "Ocean Beach, Vice City",
    "chapter": 4,
-   "trigger": "Optional mission 'That's Where The Money Is... (Wait at the Cafe)' near the end of Chapter 4 after VCIA Takedown. Only enterable while armored-truck cash is being carried in: follow the van, wait until it stops. Yasmani sells van tips for $10k (after his earlier jobs incl. 2 Payday robberies). Immediate 4 stars; prepare a getaway vehicle. Loot vault, drawer and safe.",
-   "tip": "$95-140k",
+   "unlockedBy": "m82-vcia-takedown",
+   "goal": "Follow the security van into the bank and loot the vault, the drawer and the safe.",
+   "reward": "$95,000 to $140,000",
+   "points": [
+    "map-big_banks-native_shop_region_f8867000_3181814133"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shorefront%2C+Ocean+Beach+location",
    "sources": [
     "https://finalboss.io/gta-6-bank-jobs-vaults",
     "https://games.gg/grand-theft-auto-vi/guides/all-bank-locations-gta-6/",
     "https://www.gamerfuzion.com/gta-6-robberies-explained-bank-jobs-smash-and-grab-payday-loans/"
-   ],
-   "unlockedBy": "m82-vcia-takedown"
+   ]
   }
  ]
 }

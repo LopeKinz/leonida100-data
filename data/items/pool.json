@@ -1,14 +1,18 @@
 {
  "category": "pool",
  "found": 8,
- "notes": null,
  "items": [
   {
    "id": "pool-the-rusty-anchor",
    "title": "The Rusty Anchor",
-   "region": "Mariana County > Key Lento",
-   "location": "Same table as in the Chapter 1 mission 'Coming Home' (Jason vs. Mattia)",
-   "tip": "Opponent is not always present: come back later or reload the game",
+   "group": "Opponent tables",
+   "region": "Key Lento, Mariana County",
+   "location": "Same table as in “Coming Home”",
+   "goal": "Beat the opponent at 8-ball.",
+   "tip": "The opponent is not always there. Come back later or reload the game.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_fbd419b5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Rusty+Anchor+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -17,8 +21,13 @@
   {
    "id": "pool-skeeter-s",
    "title": "Skeeter's",
-   "region": "Vice-Dale County > Hamlet",
-   "location": "South edge of Hamlet, table on the south side of the building",
+   "group": "Opponent tables",
+   "region": "Hamlet, Vice-Dale County",
+   "location": "South edge of Hamlet, south side of the building",
+   "goal": "Beat the opponent at 8-ball.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_d2d4caff"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Skeeter%27s+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -27,8 +36,13 @@
   {
    "id": "pool-zotico-s",
    "title": "Zotico's",
-   "region": "Vice City > Balsero (PowerPyx: 'Baslero')",
-   "location": "West edge of Balsero, table on the east side of the bar",
+   "group": "Opponent tables",
+   "region": "Balsero, Vice City",
+   "location": "West edge of Balsero, east side of the bar",
+   "goal": "Beat the opponent at 8-ball.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_82aa1e47"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zotico%27s+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -37,8 +51,13 @@
   {
    "id": "pool-the-thirsty-wolf",
    "title": "The Thirsty Wolf",
-   "region": "Leonard County > Belville",
-   "location": "Northwest edge of Belville, table on the north side",
+   "group": "Opponent tables",
+   "region": "Belville, Leonard County",
+   "location": "Northwest edge of Belville, north side",
+   "goal": "Beat the opponent at 8-ball.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_283796a6"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Thirsty+Wolf+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -47,8 +66,14 @@
   {
    "id": "pool-jacob-s-tavern",
    "title": "Jacob's Tavern",
-   "region": "Lummox County > Milport (Millport)",
-   "location": "East side of Milport next to Pay 'n' Spray, table on the north side",
+   "group": "Opponent tables",
+   "region": "Millport, Lummox County",
+   "location": "East Millport, next to Pay 'n' Spray",
+   "goal": "Beat the opponent at 8-ball.",
+   "tip": "The table is on the north side.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_d644ae95"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jacob%27s+Tavern+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -57,9 +82,15 @@
   {
    "id": "pool-delights-cabaret",
    "title": "Delights Cabaret",
-   "region": "Kelly County > Port Gellhorn",
+   "group": "Opponent tables",
+   "region": "Port Gellhorn, Kelly County",
    "location": "Table in the middle of the building",
-   "tip": "If not defeated by the end of Chapter 2: can be done later after it reopens (games.gg: missable in Ch. 2, can be made up later)",
+   "chapterNote": "Best done in Chapter 2.",
+   "goal": "Beat the opponent at 8-ball.",
+   "tip": "Beat this opponent before Chapter 2 ends. If you miss it, you can still do it once the club reopens later.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_36847191"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Delights+Cabaret+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -68,8 +99,13 @@
   {
    "id": "pool-kowaachobee-cafe-bar",
    "title": "Kowaachobee Cafe & Bar",
-   "region": "Kelly County > Buckskin Swamp",
-   "location": "Right on the highway through Buckskin Swamp, table on the west side",
+   "group": "Opponent tables",
+   "region": "Buckskin Swamp, Kelly County",
+   "location": "On the highway through the swamp, west side",
+   "goal": "Beat the opponent at 8-ball.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_c6e1b959"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kowaachobee+Cafe+%26+Bar+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-pool-opponent-locations"
@@ -77,13 +113,28 @@
   },
   {
    "id": "pool-solo-tische-kein-gegner",
-   "title": "Solo tables (no opponent)",
-   "location": "Isla Tropical, Tiki Touchdown, Riquezas Keys, The White Clam, Dalton Island, Tisha-Wocka Flea Market, Grand Majestic, Sands of Time, Sumerian Hotel, Pegassi Residences",
-   "tip": "Do not count toward 100%; useful for challenges (Triple Bank, 8-Ball Break)",
+   "title": "Solo tables",
+   "group": "Solo tables",
+   "location": "Ten venues around Leonida",
+   "goal": "No opponent here. Use them for challenges like Triple Bank and 8-Ball Break.",
+   "tip": "Isla Tropical, Tiki Touchdown, Riquezas Keys, The White Clam, Dalton Island, Tisha-Wocka Flea Market, Grand Majestic, Sands of Time, Sumerian Hotel, Pegassi Residences.",
+   "points": [
+    "map-native_world_pool_tables-native_catalog_1ba69a41",
+    "map-native_world_pool_tables-native_catalog_87abc264",
+    "map-native_world_pool_tables-native_catalog_6a857d2a",
+    "map-native_world_pool_tables-native_catalog_1f3987ba",
+    "map-native_world_pool_tables-native_catalog_0bdac1fa",
+    "map-native_world_pool_tables-native_catalog_4d7eef27",
+    "map-native_world_pool_tables-native_catalog_b8a80116",
+    "map-native_world_pool_tables-native_catalog_6b397be2",
+    "map-native_world_pool_tables-native_catalog_c489c7ce",
+    "map-native_world_pool_tables-native_catalog_eb28ff69"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Solo-Tische+%28kein+Gegner%29+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/"
-   ]
+   ],
+   "amount": 0
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
  "category": "challenges",
  "found": 80,
- "notes": null,
  "items": [
   {
    "id": "challenges-speed-kills",
    "title": "Speed Kills",
-   "region": "Combat",
-   "tip": "Requirement: Kill 3 enemies in under 30 seconds. | Tip: Usually earned naturally in story fights.",
+   "group": "Combat",
+   "goal": "Kill 3 enemies in under 30 seconds.",
+   "tip": "Usually earned naturally in story fights.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Speed+Kills+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -16,8 +16,9 @@
   {
    "id": "challenges-melee-combat",
    "title": "Melee Combat",
-   "region": "Combat",
-   "tip": "Requirement: Kill or knock out 5 enemies in a row with melee weapons without dying. | Tip: Use a bat at a robbery site wearing body armor.",
+   "group": "Combat",
+   "goal": "Kill or knock out 5 enemies in a row with melee weapons without dying.",
+   "tip": "Use a bat at a robbery site wearing body armor.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Melee+Combat+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -26,8 +27,9 @@
   {
    "id": "challenges-explosive-combat",
    "title": "Explosive Combat",
-   "region": "Combat",
-   "tip": "Requirement: Kill or injure 3 enemies with one explosive. | Tip: Usually earned during Chapter 4–5 vehicle attacks.",
+   "group": "Combat",
+   "goal": "Kill or injure 3 enemies with one explosive.",
+   "tip": "Usually earned during Chapter 4–5 vehicle attacks.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Explosive+Combat+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -36,8 +38,9 @@
   {
    "id": "challenges-headshots",
    "title": "Headshots",
-   "region": "Combat",
-   "tip": "Requirement: Get 4 headshots in one Focus use. | Tip: Boost Focus with food, drink, or a shower, then use a handgun on a grouped crowd.",
+   "group": "Combat",
+   "goal": "Get 4 headshots in one Focus use.",
+   "tip": "Boost Focus with food, drink, or a shower, then use a handgun on a grouped crowd.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Headshots+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -46,8 +49,9 @@
   {
    "id": "challenges-drive-bys",
    "title": "Drive-Bys",
-   "region": "Combat",
-   "tip": "Requirement: Kill 5 enemies in under 1 minute from a vehicle. | Tip: Aim for headshots, and an SMG helps. You can stay stopped.",
+   "group": "Combat",
+   "goal": "Kill 5 enemies in under 1 minute from a vehicle.",
+   "tip": "Aim for headshots, and an SMG helps. You can stay stopped.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Drive-Bys+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -56,8 +60,9 @@
   {
    "id": "challenges-stealth-sniping",
    "title": "Stealth Sniping",
-   "region": "Combat",
-   "tip": "Requirement: Kill 7 unalerted enemies with a scoped sniper rifle without dying or being arrested. | Tip: Use a suppressor at the Industrial Weed Grow site in North Mariana County.",
+   "group": "Combat",
+   "goal": "Kill 7 unalerted enemies with a scoped sniper rifle without dying or being arrested.",
+   "tip": "Use a suppressor at the Industrial Weed Grow site in North Mariana County.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stealth+Sniping+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -66,8 +71,9 @@
   {
    "id": "challenges-incendiary",
    "title": "Incendiary",
-   "region": "Combat",
-   "tip": "Requirement: Damage 5 enemies with fire in under 15 seconds. | Tip: Find Molotovs in robbery sites and throw them into groups.",
+   "group": "Combat",
+   "goal": "Damage 5 enemies with fire in under 15 seconds.",
+   "tip": "Find Molotovs in robbery sites and throw them into groups.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Incendiary+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -76,8 +82,9 @@
   {
    "id": "challenges-revolver-headshots",
    "title": "Revolver Headshots",
-   "region": "Combat",
-   "tip": "Requirement: Land 6 headshots in a row with one revolver, without reloading or switching. | Tip: Use Focus, and you can holster the gun between kills.",
+   "group": "Combat",
+   "goal": "Land 6 headshots in a row with one revolver, without reloading or switching.",
+   "tip": "Use Focus, and you can holster the gun between kills.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Revolver+Headshots+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -86,8 +93,9 @@
   {
    "id": "challenges-long-range-sniping",
    "title": "Long-Range Sniping",
-   "region": "Combat",
-   "tip": "Requirement: Kill 3 enemies in under 10 seconds with a scoped sniper rifle from 300 ft/91.5 m. | Tip: Climb the northeast towers at the Industrial Weed Grow site.",
+   "group": "Combat",
+   "goal": "Kill 3 enemies in under 10 seconds with a scoped sniper rifle from 300 ft/91.5 m.",
+   "tip": "Climb the northeast towers at the Industrial Weed Grow site.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Long-Range+Sniping+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -96,8 +104,9 @@
   {
    "id": "challenges-high-explosive",
    "title": "High Explosive",
-   "region": "Combat",
-   "tip": "Requirement: Injure 8 enemies with explosives in under 20 seconds without taking damage. | Tip: Use grenades or sticky bombs, or a grenade launcher in Focus, at a large robbery site.",
+   "group": "Combat",
+   "goal": "Injure 8 enemies with explosives in under 20 seconds without taking damage.",
+   "tip": "Use grenades or sticky bombs, or a grenade launcher in Focus, at a large robbery site.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+High+Explosive+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -106,8 +115,9 @@
   {
    "id": "challenges-mugging",
    "title": "Mugging",
-   "region": "Criminal",
-   "tip": "Requirement: Rob 5 pedestrians. | Tip: Rob crouching pedestrians inside jewelry stores or banks.",
+   "group": "Criminal",
+   "goal": "Rob 5 pedestrians.",
+   "tip": "Rob crouching pedestrians inside jewelry stores or banks.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mugging+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -116,8 +126,9 @@
   {
    "id": "challenges-stick-ups",
    "title": "Stick Ups",
-   "region": "Criminal",
-   "tip": "Requirement: Rob 3 stores in one day without dying or being arrested. | Tip: Same requirement as the Retail Therapy trophy, done with your partner.",
+   "group": "Criminal",
+   "goal": "Rob 3 stores in one day without dying or being arrested.",
+   "tip": "Same requirement as the Retail Therapy trophy, done with your partner.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Ups+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -126,8 +137,9 @@
   {
    "id": "challenges-carjacking",
    "title": "Carjacking",
-   "region": "Criminal",
-   "tip": "Requirement: Carjack 3 pedestrian-driven cars and deliver them to a Pay 'n' Spray in one day. | Tip: Parked cars don't count.",
+   "group": "Criminal",
+   "goal": "Carjack 3 pedestrian-driven cars and deliver them to a Pay 'n' Spray in one day.",
+   "tip": "Parked cars don't count.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -136,8 +148,9 @@
   {
    "id": "challenges-mugging-spree",
    "title": "Mugging Spree",
-   "region": "Criminal",
-   "tip": "Requirement: Steal $500 from pedestrians in one day. | Tip: Rob stores and banks, and sleep until midnight for more time.",
+   "group": "Criminal",
+   "goal": "Steal $500 from pedestrians in one day.",
+   "tip": "Rob stores and banks, and sleep until midnight for more time.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mugging+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -146,8 +159,9 @@
   {
    "id": "challenges-cop-car-theft",
    "title": "Cop Car Theft",
-   "region": "Criminal",
-   "tip": "Requirement: Stay wanted for 5 minutes in a stolen police vehicle. | Tip: Drive in Vice City and stay at 3 stars or below.",
+   "group": "Criminal",
+   "goal": "Stay wanted for 5 minutes in a stolen police vehicle.",
+   "tip": "Drive in Vice City and stay at 3 stars or below.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cop+Car+Theft+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -156,8 +170,9 @@
   {
    "id": "challenges-cop-weapon-theft",
    "title": "Cop Weapon Theft",
-   "region": "Criminal",
-   "tip": "Requirement: Take a gun from the trunks of 5 different police vehicles without dying or being arrested. | Tip: Use police station lots, and open side doors with a Slim Jim.",
+   "group": "Criminal",
+   "goal": "Take a gun from the trunks of 5 different police vehicles without dying or being arrested.",
+   "tip": "Use police station lots, and open side doors with a Slim Jim.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cop+Weapon+Theft+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -166,8 +181,9 @@
   {
    "id": "challenges-stick-up-spree",
    "title": "Stick Up Spree",
-   "region": "Criminal",
-   "tip": "Requirement: Rob 2 stores in each of the 5 counties within 20 real minutes. | Tip: Hit restaurant and gas station registers, and use a fast bike between stops.",
+   "group": "Criminal",
+   "goal": "Rob 2 stores in each of the 5 counties within 20 real minutes.",
+   "tip": "Hit restaurant and gas station registers, and use a fast bike between stops.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Up+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -176,8 +192,9 @@
   {
    "id": "challenges-cop-tow",
    "title": "Cop Tow",
-   "region": "Criminal",
-   "tip": "Requirement: Tow an occupied police vehicle for 1 mile without stopping. | Tip: Use a tow truck or a truck with a winch.",
+   "group": "Criminal",
+   "goal": "Tow an occupied police vehicle for 1 mile without stopping.",
+   "tip": "Use a tow truck or a truck with a winch.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cop+Tow+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -186,8 +203,9 @@
   {
    "id": "challenges-carjacking-spree",
    "title": "Carjacking Spree",
-   "region": "Criminal",
-   "tip": "Requirement: Register or respray stolen cars from 10 manufacturers at a Pay 'n' Spray within 30 real minutes. | Tip: Steal cars at least 300 ft/100 m from the Pay 'n' Spray, and track manufacturers.",
+   "group": "Criminal",
+   "goal": "Register or respray stolen cars from 10 manufacturers at a Pay 'n' Spray within 30 real minutes.",
+   "tip": "Steal cars at least 100 m (300 ft) from the Pay 'n' Spray, and track manufacturers.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -196,8 +214,9 @@
   {
    "id": "challenges-carjacking-pro",
    "title": "Carjacking Pro",
-   "region": "Criminal",
-   "tip": "Requirement: Earn $100,000 from selling stolen cars in one day. | Tip: Randy's Wish List pays best, and otherwise sell expensive cars to Pay 'n' Sprays.",
+   "group": "Criminal",
+   "goal": "Earn $100,000 from selling stolen cars in one day.",
+   "tip": "Randy's Wish List pays best, and otherwise sell expensive cars to Pay 'n' Sprays.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+Pro+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -206,8 +225,14 @@
   {
    "id": "challenges-waink-locations",
    "title": "WAiNK Locations",
-   "region": "Exploration",
-   "tip": "Requirement: Scan 4 landmarks, curiosities, or sculptures. | Tip: Covered by the 100% scan requirement.",
+   "group": "Exploration",
+   "goal": "Scan 4 landmarks, curiosities, or sculptures.",
+   "tip": "Covered by the 100% scan requirement.",
+   "layers": [
+    "native_waink_landmarks",
+    "native_waink_curiosities",
+    "native_waink_sculptures"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+WAiNK+Locations+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -216,8 +241,12 @@
   {
    "id": "challenges-skyscrapers",
    "title": "Skyscrapers",
-   "region": "Exploration",
-   "tip": "Requirement: Reach the top of the 5 tallest buildings in Vice City and Vice Beach. | Tip: Several need a helicopter.",
+   "group": "Exploration",
+   "goal": "Reach the top of the 5 tallest buildings in Vice City and Vice Beach.",
+   "tip": "Several need a helicopter.",
+   "layers": [
+    "challenge_skyscrapers"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Skyscrapers+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -226,8 +255,29 @@
   {
    "id": "challenges-collectible-cards",
    "title": "Collectible Cards",
-   "region": "Exploration",
-   "tip": "Requirement: Find 3 collectible cards in each of the 5 counties. | Tip: Required for 100% completion.",
+   "group": "Exploration",
+   "goal": "Find 3 collectible cards in each of the 5 counties.",
+   "tip": "Required for 100% completion.",
+   "layers": [
+    "native_cards_jack_of_hearts",
+    "native_cards_corkers",
+    "native_cards_panic",
+    "native_cards_narcos",
+    "native_cards_manatees",
+    "native_cards_wrath",
+    "native_cards_pounders",
+    "native_cards_nine1nine",
+    "native_cards_delights",
+    "native_cards_flamingos",
+    "native_cards_swingers",
+    "native_cards_penetrators",
+    "native_cards_clubfutbol",
+    "native_cards_bywrestling",
+    "native_cards_hooker",
+    "native_cards_ratface",
+    "native_cards_amhero",
+    "native_cards_eduni"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collectible+Cards+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -236,8 +286,9 @@
   {
    "id": "challenges-encyclopedia",
    "title": "Encyclopedia",
-   "region": "Exploration",
-   "tip": "Requirement: Discover 100 animals, vehicles, and weapons. | Tip: Achieved naturally while pursuing 100% completion.",
+   "group": "Exploration",
+   "goal": "Discover 100 animals, vehicles, and weapons.",
+   "tip": "Achieved naturally while pursuing 100% completion.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Encyclopedia+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -246,8 +297,12 @@
   {
    "id": "challenges-underwater-discoveries",
    "title": "Underwater Discoveries",
-   "region": "Exploration",
-   "tip": "Requirement: Visit 25 underwater sights. | Tip: All 33 are needed for 100% completion.",
+   "group": "Exploration",
+   "goal": "Visit 25 underwater sights.",
+   "tip": "All 33 are needed for 100% completion.",
+   "layers": [
+    "native_underwater_discoveries"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Underwater+Discoveries+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -256,8 +311,9 @@
   {
    "id": "challenges-rail-tour",
    "title": "Rail Tour",
-   "region": "Exploration",
-   "tip": "Requirement: Ride a train at least 1 mile through each county in one day without skipping travel. | Tip: Ride the Amloco Railway loop and let the game run.",
+   "group": "Exploration",
+   "goal": "Ride a train at least 1 mile through each county in one day without skipping travel.",
+   "tip": "Ride the Amloco Railway loop and let the game run.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rail+Tour+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -266,8 +322,9 @@
   {
    "id": "challenges-underwater-treasures",
    "title": "Underwater Treasures",
-   "region": "Exploration",
-   "tip": "Requirement: Collect 85 underwater treasures. | Tip: Kenton's sets give 51, so you need about 34 doubloons from discoveries.",
+   "group": "Exploration",
+   "goal": "Collect 85 underwater treasures.",
+   "tip": "Kenton's sets give 51, so you need about 34 doubloons from discoveries.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Underwater+Treasures+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -276,8 +333,9 @@
   {
    "id": "challenges-black-hole-wrecks",
    "title": "Black Hole Wrecks",
-   "region": "Exploration",
-   "tip": "Requirement: Visit all 11 black hole wrecks. | Tip: They require scuba gear, and you'll find them while completing the discoveries.",
+   "group": "Exploration",
+   "goal": "Visit all 11 black hole wrecks.",
+   "tip": "They require scuba gear, and you'll find them while completing the discoveries.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Black+Hole+Wrecks+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -286,8 +344,9 @@
   {
    "id": "challenges-road-trip",
    "title": "Road Trip",
-   "region": "Exploration",
-   "tip": "Requirement: Drive to every Leonida city and town in one day without leaving your vehicle, except to refuel. | Tip: Use a sturdy car or truck, and entering a town's map region counts.",
+   "group": "Exploration",
+   "goal": "Drive to every Leonida city and town in one day without leaving your vehicle, except to refuel.",
+   "tip": "Use a sturdy car or truck, and entering a town's map region counts.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Road+Trip+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -296,8 +355,12 @@
   {
    "id": "challenges-helipad-flyovers",
    "title": "Helipad Flyovers",
-   "region": "Exploration",
-   "tip": "Requirement: Fly within 100 ft/30.5 m of all 41 Vice City and Vice Beach helipads in under 10 minutes. | Tip: Hover directly over each pad. The source notes 43 helipads exist, with 2 unconfirmed as required.",
+   "group": "Exploration",
+   "goal": "Fly within 100 ft/30.5 m of all 41 Vice City and Vice Beach helipads in under 10 minutes.",
+   "tip": "Hover directly over each pad. The city has 43 pads, so fly over the extra two as well to be safe.",
+   "layers": [
+    "challenge_helipads"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Helipad+Flyovers+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -306,8 +369,12 @@
   {
    "id": "challenges-gym-member",
    "title": "Gym Member",
-   "region": "Fitness",
-   "tip": "Requirement: Become a member of any gym. | Tip: Gyms appear on the map after the fog lifts in Vice-Dale County.",
+   "group": "Fitness",
+   "goal": "Become a member of any gym.",
+   "tip": "Gyms appear on the map after the fog lifts in Vice-Dale County.",
+   "layers": [
+    "native_region_gyms"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gym+Member+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -316,8 +383,9 @@
   {
    "id": "challenges-foot-travel",
    "title": "Foot Travel",
-   "region": "Fitness",
-   "tip": "Requirement: Travel 5 miles/8 km on foot in one day. | Tip: The Waning Sands Run covers about half.",
+   "group": "Fitness",
+   "goal": "Travel 5 miles/8 km on foot in one day.",
+   "tip": "The Waning Sands Run covers about half.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Foot+Travel+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -326,8 +394,9 @@
   {
    "id": "challenges-pro-cyclist",
    "title": "Pro Cyclist",
-   "region": "Fitness",
-   "tip": "Requirement: Cycle 15 miles/24 km in one day. | Tip: The Southwind Cycle covers about three-quarters.",
+   "group": "Fitness",
+   "goal": "Cycle 15 miles/24 km in one day.",
+   "tip": "The Southwind Cycle covers about three-quarters.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Cyclist+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -336,8 +405,9 @@
   {
    "id": "challenges-pro-swimmer",
    "title": "Pro Swimmer",
-   "region": "Fitness",
-   "tip": "Requirement: Swim 3 miles/4.9 km in one day. | Tip: The Tequesta Swim covers just under half.",
+   "group": "Fitness",
+   "goal": "Swim 3 miles/4.9 km in one day.",
+   "tip": "The Tequesta Swim covers just under half.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Swimmer+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -346,8 +416,9 @@
   {
    "id": "challenges-balanced-workout",
    "title": "Balanced Workout",
-   "region": "Fitness",
-   "tip": "Requirement: Complete every gym equipment type in one day. | Tip: Requires Chapter 5 or later as Lucia, using the penthouse and Ajax Gym's trauma floor.",
+   "group": "Fitness",
+   "goal": "Complete every gym equipment type in one day.",
+   "tip": "Requires Chapter 5 or later as Lucia, using the penthouse and Ajax Gym's trauma floor.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Balanced+Workout+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -356,8 +427,9 @@
   {
    "id": "challenges-strength-regime",
    "title": "Strength Regime",
-   "region": "Fitness",
-   "tip": "Requirement: Keep Strength Level 4 with Jason and Lucia for 5 consecutive days. | Tip: Work out together, since missing two periods at max level is allowed.",
+   "group": "Fitness",
+   "goal": "Keep Strength Level 4 with Jason and Lucia for 5 consecutive days.",
+   "tip": "Work out together, since missing two periods at max level is allowed.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Strength+Regime+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -366,8 +438,9 @@
   {
    "id": "challenges-cardio-regime",
    "title": "Cardio Regime",
-   "region": "Fitness",
-   "tip": "Requirement: Keep Cardio Level 4 with both characters for 5 consecutive days. | Tip: Use the same method as Strength Regime.",
+   "group": "Fitness",
+   "goal": "Keep Cardio Level 4 with both characters for 5 consecutive days.",
+   "tip": "Use the same method as Strength Regime.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cardio+Regime+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -376,8 +449,9 @@
   {
    "id": "challenges-waning-sands-run",
    "title": "Waning Sands Run",
-   "region": "Fitness",
-   "tip": "Requirement: Run from the Tip pier to Waning Sands in under 13 minutes without taking damage. | Tip: Stick to sidewalks, alternate sprinting and jogging, and watch for cars.",
+   "group": "Fitness",
+   "goal": "Run from the Tip pier to Waning Sands in under 13 minutes without taking damage.",
+   "tip": "Stick to sidewalks, alternate sprinting and jogging, and watch for cars.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Waning+Sands+Run+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -386,8 +460,9 @@
   {
    "id": "challenges-tequesta-swim",
    "title": "Tequesta Swim",
-   "region": "Fitness",
-   "tip": "Requirement: Swim from Tequesta Retreat to Starfish Island in under 15 minutes. | Tip: Swim under the bridge on Waxman Island's east side.",
+   "group": "Fitness",
+   "goal": "Swim from Tequesta Retreat to Starfish Island in under 15 minutes.",
+   "tip": "Swim under the bridge on Waxman Island's east side.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tequesta+Swim+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -396,8 +471,9 @@
   {
    "id": "challenges-southwind-cycle",
    "title": "Southwind Cycle",
-   "region": "Fitness",
-   "tip": "Requirement: Bike from Williams Guest House in Grayson to Chicky's Tiki Bar in under 22 minutes without falling. | Tip: Use a road bike, such as the Endurex Aerobike east of Ledford Motorcycle Workshop.",
+   "group": "Fitness",
+   "goal": "Bike from Williams Guest House in Grayson to Chicky's Tiki Bar in under 22 minutes without falling.",
+   "tip": "Use a road bike, such as the Endurex Aerobike east of Ledford Motorcycle Workshop.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Southwind+Cycle+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -406,8 +482,12 @@
   {
    "id": "challenges-vehicle-modder",
    "title": "Vehicle Modder",
-   "region": "Shopping",
-   "tip": "Requirement: Make 5 modifications at a mod shop. | Tip: Any options count.",
+   "group": "Shopping",
+   "goal": "Make 5 modifications at a mod shop.",
+   "tip": "Any options count.",
+   "layers": [
+    "native_mod_shops"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vehicle+Modder+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -416,8 +496,13 @@
   {
    "id": "challenges-grocery-shopper",
    "title": "Grocery Shopper",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $250+ at convenience or liquor stores in one day. | Tip: Buy Pindayho 6-packs repeatedly, about 13 total.",
+   "group": "Shopping",
+   "goal": "Spend $250+ at convenience or liquor stores in one day.",
+   "tip": "Buy Pindayho 6-packs repeatedly, about 13 total.",
+   "layers": [
+    "native_region_convenience_stores",
+    "native_region_liquor_stores"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grocery+Shopper+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -426,8 +511,12 @@
   {
    "id": "challenges-well-armed",
    "title": "Well Armed",
-   "region": "Shopping",
-   "tip": "Requirement: Buy 3 sidearms and 3 longarms at Ammu-Nation. | Tip: Any guns in each category count.",
+   "group": "Shopping",
+   "goal": "Buy 3 sidearms and 3 longarms at Ammu-Nation.",
+   "tip": "Any guns in each category count.",
+   "layers": [
+    "native_gun_stores"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Well+Armed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -436,8 +525,12 @@
   {
    "id": "challenges-well-groomed",
    "title": "Well Groomed",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $1,000+ at barbershops, hairdressers, or salons. | Tip: Hairstyles cost money each time, so swap styles repeatedly.",
+   "group": "Shopping",
+   "goal": "Spend $1,000+ at barbershops, hairdressers, or salons.",
+   "tip": "Hairstyles cost money each time, so swap styles repeatedly.",
+   "layers": [
+    "native_hair_beauty"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Well+Groomed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -446,8 +539,12 @@
   {
    "id": "challenges-stylishly-armed",
    "title": "Stylishly Armed",
-   "region": "Shopping",
-   "tip": "Requirement: Buy cosmetic upgrades for 5 sidearms and 5 longarms. | Tip: Use the Modify > Cosmetics menu.",
+   "group": "Shopping",
+   "goal": "Buy cosmetic upgrades for 5 sidearms and 5 longarms.",
+   "tip": "Use the Modify > Cosmetics menu.",
+   "layers": [
+    "native_gun_stores"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stylishly+Armed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -456,8 +553,9 @@
   {
    "id": "challenges-well-dressed",
    "title": "Well Dressed",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $5,000+ on clothing. | Tip: Ferruccio Tucci in Ocean Beach sells items for $2,000+.",
+   "group": "Shopping",
+   "goal": "Spend $5,000+ on clothing.",
+   "tip": "Ferruccio Tucci in Ocean Beach sells items for $2,000+.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Well+Dressed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -466,8 +564,9 @@
   {
    "id": "challenges-custom-ride",
    "title": "Custom Ride",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $20,000+ on one vehicle in a single mod shop visit. | Tip: Use the Pro Build Full Kit on high-end cars.",
+   "group": "Shopping",
+   "goal": "Spend $20,000+ on one vehicle in a single mod shop visit.",
+   "tip": "Use the Pro Build Full Kit on high-end cars.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Custom+Ride+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -476,8 +575,12 @@
   {
    "id": "challenges-heavily-armed",
    "title": "Heavily Armed",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $50,000+ cumulatively at Ammu-Nation. | Tip: Buy weapons and variants.",
+   "group": "Shopping",
+   "goal": "Spend $50,000+ in total at Ammu-Nation.",
+   "tip": "Buy weapons and variants.",
+   "layers": [
+    "native_gun_stores"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Heavily+Armed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -486,8 +589,12 @@
   {
    "id": "challenges-serious-modder",
    "title": "Serious Modder",
-   "region": "Shopping",
-   "tip": "Requirement: Spend $125,000+ cumulatively at mod shops. | Tip: Fully upgrade high-end cars late in the game.",
+   "group": "Shopping",
+   "goal": "Spend $125,000 or more in total at mod shops.",
+   "tip": "Fully upgrade high-end cars late in the game.",
+   "layers": [
+    "native_mod_shops"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Serious+Modder+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -496,8 +603,9 @@
   {
    "id": "challenges-nest-egg",
    "title": "Nest Egg",
-   "region": "Shopping",
-   "tip": "Requirement: Have $1,500,000 in your BuckMe checking account at once. | Tip: The Premium account from Chapter 4 has a $2M limit, and bank vault robberies pay well.",
+   "group": "Shopping",
+   "goal": "Have $1,500,000 in your BuckMe checking account at once.",
+   "tip": "The Premium account from Chapter 4 has a $2M limit, and bank vault robberies pay well.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nest+Egg+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -506,8 +614,9 @@
   {
    "id": "challenges-basketball-rookie",
    "title": "Basketball Rookie",
-   "region": "Sports",
-   "tip": "Requirement: Score at 3 different hoops in one day. | Tip: Four hoops sit under the highway between Salton and Tequesta.",
+   "group": "Sports",
+   "goal": "Score at 3 different hoops in one day.",
+   "tip": "Four hoops sit under the highway between Salton and Tequesta.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Rookie+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -516,8 +625,11 @@
   {
    "id": "challenges-golf-rookie",
    "title": "Golf Rookie",
-   "region": "Sports",
-   "tip": "Requirement: Finish 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes, at 3 under par or better. | Tip: The source contradicts itself, saying \"3 minutes\" in the body, so verify the time limit.",
+   "group": "Sports",
+   "goal": "Finish 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes, at 3 under par or better.",
+   "layers": [
+    "native_minigolf_venues"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Rookie+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -526,8 +638,9 @@
   {
    "id": "challenges-basketball-streak",
    "title": "Basketball Streak",
-   "region": "Sports",
-   "tip": "Requirement: Make 10 shots in a row in under 2 minutes. | Tip: Aim at the backboard's center and release when the circles align.",
+   "group": "Sports",
+   "goal": "Make 10 shots in a row in under 2 minutes.",
+   "tip": "Aim at the backboard's center and release when the circles align.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -536,8 +649,9 @@
   {
    "id": "challenges-pool-streak",
    "title": "Pool Streak",
-   "region": "Sports",
-   "tip": "Requirement: Win pool at 3 locations in one day without losing, quitting, or reloading. | Tip: Use the 100% pool opponents or play your partner.",
+   "group": "Sports",
+   "goal": "Win pool at 3 locations in one day without losing, quitting, or reloading.",
+   "tip": "Use the 100% pool opponents or play your partner.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pool+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -546,8 +660,9 @@
   {
    "id": "challenges-basketball-tour",
    "title": "Basketball Tour",
-   "region": "Sports",
-   "tip": "Requirement: Score a basket in each of the 5 counties. | Tip: Covered by the 90-hoop requirement.",
+   "group": "Sports",
+   "goal": "Score a basket in each of the 5 counties.",
+   "tip": "Covered by the 90-hoop requirement.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Tour+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -556,8 +671,12 @@
   {
    "id": "challenges-golf-pro",
    "title": "Golf Pro",
-   "region": "Sports",
-   "tip": "Requirement: Finish 18 holes at both golf courses in one day, at par or better. | Tip: Complete Golf Rookie first.",
+   "group": "Sports",
+   "goal": "Finish 18 holes at both golf courses in one day, at par or better.",
+   "tip": "Complete Golf Rookie first.",
+   "layers": [
+    "native_golf_courses"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Pro+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -566,8 +685,9 @@
   {
    "id": "challenges-triple-bank",
    "title": "Triple Bank",
-   "region": "Sports",
-   "tip": "Requirement: Pot a ball after the cue ball hits 3 rails. | Tip: Line up a bank shot that bounces off three walls.",
+   "group": "Sports",
+   "goal": "Pot a ball after the cue ball hits 3 rails.",
+   "tip": "Line up a bank shot that bounces off three walls.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Triple+Bank+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -576,8 +696,12 @@
   {
    "id": "challenges-basketball-pro",
    "title": "Basketball Pro",
-   "region": "Sports",
-   "tip": "Requirement: Score at all 100 hoops in Leonida. | Tip: You need 90 for 100% completion, so finish the last 10.",
+   "group": "Sports",
+   "goal": "Score at all 100 hoops in Leonida.",
+   "tip": "You need 90 for 100% completion, so finish the last 10.",
+   "layers": [
+    "native_world_basketball_hoops"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Pro+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -586,8 +710,9 @@
   {
    "id": "challenges-8-ball-break",
    "title": "8-Ball Break",
-   "region": "Sports",
-   "tip": "Requirement: Win a pool game by sinking the 8-ball on the break. | Tip: This is RNG-heavy, so rack and retry as needed.",
+   "group": "Sports",
+   "goal": "Win a pool game by sinking the 8-ball on the break.",
+   "tip": "This is RNG-heavy, so rack and retry as needed.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+8-Ball+Break+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -596,8 +721,9 @@
   {
    "id": "challenges-double-hole-in-one",
    "title": "Double Hole In One",
-   "region": "Sports",
-   "tip": "Requirement: Get two consecutive holes-in-one in one game at King Gator or Frontier Adventure Golf. | Tip: Choose the easier course and keep trying.",
+   "group": "Sports",
+   "goal": "Get two consecutive holes-in-one in one game at King Gator or Frontier Adventure Golf.",
+   "tip": "Choose the easier course and keep trying.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Double+Hole+In+One+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -606,8 +732,9 @@
   {
    "id": "challenges-alligator-kills",
    "title": "Alligator Kills",
-   "region": "Survival",
-   "tip": "Requirement: Kill 3 wild alligators. | Tip: Bret's Target Decks cover at least 2.",
+   "group": "Survival",
+   "goal": "Kill 3 wild alligators.",
+   "tip": "Bret's Target Decks cover at least 2.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alligator+Kills+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -616,8 +743,9 @@
   {
    "id": "challenges-big-fish",
    "title": "Big Fish",
-   "region": "Survival",
-   "tip": "Requirement: Catch a fish weighing 20+ pounds. | Tip: Cal's \"Catch a Bigger Fish\" missions cover it.",
+   "group": "Survival",
+   "goal": "Catch a fish weighing 20+ pounds.",
+   "tip": "Cal's \"Catch a Bigger Fish\" missions cover it.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Big+Fish+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -626,8 +754,12 @@
   {
    "id": "challenges-marksman",
    "title": "Marksman",
-   "region": "Survival",
-   "tip": "Requirement: Earn a medal at both shooting ranges in one day. | Tip: Early range challenges give easy medals.",
+   "group": "Survival",
+   "goal": "Earn a medal at both shooting ranges in one day.",
+   "tip": "Early range challenges give easy medals.",
+   "layers": [
+    "native_region_shooting_ranges"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Marksman+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -636,8 +768,9 @@
   {
    "id": "challenges-catch-of-the-day",
    "title": "Catch of the Day",
-   "region": "Survival",
-   "tip": "Requirement: Catch 3 fish with each of the 4 lure types in one day. | Tip: Large lures unlock after Cal's missions.",
+   "group": "Survival",
+   "goal": "Catch 3 fish with each of the 4 lure types in one day.",
+   "tip": "Large lures unlock after Cal's missions.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Catch+of+the+Day+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -646,8 +779,9 @@
   {
    "id": "challenges-zoologist",
    "title": "Zoologist",
-   "region": "Survival",
-   "tip": "Requirement: Study 20 different animal species. | Tip: Bret's Target Decks cover this.",
+   "group": "Survival",
+   "goal": "Study 20 different animal species.",
+   "tip": "Bret's Target Decks cover this.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zoologist+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -656,8 +790,9 @@
   {
    "id": "challenges-angler",
    "title": "Angler",
-   "region": "Survival",
-   "tip": "Requirement: Catch 4 fish species in under 6 minutes. | Tip: Freshwater is faster, and mixing lures helps.",
+   "group": "Survival",
+   "goal": "Catch 4 fish species in under 6 minutes.",
+   "tip": "Freshwater is faster, and mixing lures helps.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Angler+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -666,8 +801,9 @@
   {
    "id": "challenges-pro-marksman",
    "title": "Pro Marksman",
-   "region": "Survival",
-   "tip": "Requirement: Earn gold in 3 Master-difficulty range events in a row without failing or quitting. | Tip: Do this after all golds, using your favorite events.",
+   "group": "Survival",
+   "goal": "Earn gold in 3 Master-difficulty range events in a row without failing or quitting.",
+   "tip": "Do this after all golds, using your favorite events.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Marksman+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -676,8 +812,9 @@
   {
    "id": "challenges-hunting-spree",
    "title": "Hunting Spree",
-   "region": "Survival",
-   "tip": "Requirement: Kill a boar, a rattlesnake, and a panther in under 15 minutes without taking damage. | Tip: Hunt in North Kelly County.",
+   "group": "Survival",
+   "goal": "Kill a boar, a rattlesnake, and a panther in under 15 minutes without taking damage.",
+   "tip": "Hunt in North Kelly County.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -686,8 +823,9 @@
   {
    "id": "challenges-pro-angler",
    "title": "Pro Angler",
-   "region": "Survival",
-   "tip": "Requirement: Catch every fish species. | Tip: Buy all lure types from fishing-icon Ammu-Nations.",
+   "group": "Survival",
+   "goal": "Catch every fish species.",
+   "tip": "Buy all lure types from fishing-icon Ammu-Nations.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Angler+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -696,8 +834,9 @@
   {
    "id": "challenges-legendary-hunter",
    "title": "Legendary Hunter",
-   "region": "Survival",
-   "tip": "Requirement: Kill all 8 unique Snapmatic animals. | Tip: Unlocked through Bret's Target Decks and his texts.",
+   "group": "Survival",
+   "goal": "Kill all 8 unique Snapmatic animals.",
+   "tip": "Unlocked through Bret's Target Decks and his texts.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Legendary+Hunter+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -706,8 +845,9 @@
   {
    "id": "challenges-vehicle-discovery",
    "title": "Vehicle Discovery",
-   "region": "Vehicle",
-   "tip": "Requirement: Examine or discover 6 vehicles. | Tip: Completed automatically by driving.",
+   "group": "Vehicle",
+   "goal": "Examine or discover 6 vehicles.",
+   "tip": "Completed automatically by driving.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vehicle+Discovery+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -716,8 +856,9 @@
   {
    "id": "challenges-wheelie",
    "title": "Wheelie",
-   "region": "Vehicle",
-   "tip": "Requirement: Perform a wheelie for 0.25 mi/0.4 km in one attempt. | Tip: Dirt bikes are easier to control.",
+   "group": "Vehicle",
+   "goal": "Perform a wheelie for 0.25 mi/0.4 km in one attempt.",
+   "tip": "Dirt bikes are easier to control.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wheelie+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -726,8 +867,9 @@
   {
    "id": "challenges-winning-streak",
    "title": "Winning Streak",
-   "region": "Vehicle",
-   "tip": "Requirement: Win 3 races, one each with a muscle car, sports car, and supercar. | Tip: The wins don't need to be consecutive.",
+   "group": "Vehicle",
+   "goal": "Win 3 races, one each with a muscle car, sports car, and supercar.",
+   "tip": "The wins don't need to be consecutive.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Winning+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -736,8 +878,9 @@
   {
    "id": "challenges-throttled",
    "title": "Throttled",
-   "region": "Vehicle",
-   "tip": "Requirement: Maintain 100+ mph/161+ kph for 2 mi/3.2 km. | Tip: Use a long straight highway, such as through Waning Sands, on a bike.",
+   "group": "Vehicle",
+   "goal": "Maintain 100+ mph/161+ kph for 2 mi/3.2 km.",
+   "tip": "Use a long straight highway, such as through Waning Sands, on a bike.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Throttled+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -746,8 +889,9 @@
   {
    "id": "challenges-drawbridge-jump",
    "title": "Drawbridge Jump",
-   "region": "Vehicle",
-   "tip": "Requirement: Jump 100+ ft/31 m over a drawbridge 3 times without exiting. | Tip: Raise the Bayside–Washington Beach bridge partway.",
+   "group": "Vehicle",
+   "goal": "Jump 100+ ft/31 m over a drawbridge 3 times without exiting.",
+   "tip": "Raise the Bayside–Washington Beach bridge partway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Drawbridge+Jump+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -756,8 +900,9 @@
   {
    "id": "challenges-top-speed",
    "title": "Top Speed",
-   "region": "Vehicle",
-   "tip": "Requirement: Reach 175 mph/282 kph. | Tip: Use a fully upgraded high-end car or motorbike with boost on a long straight.",
+   "group": "Vehicle",
+   "goal": "Reach 175 mph/282 kph.",
+   "tip": "Use a fully upgraded high-end car or motorbike with boost on a long straight.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Top+Speed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -766,8 +911,9 @@
   {
    "id": "challenges-train-landing",
    "title": "Train Landing",
-   "region": "Vehicle",
-   "tip": "Requirement: Land a plane on a moving train without destroying it. | Tip: Use the Vice City Southside rail line.",
+   "group": "Vehicle",
+   "goal": "Land a plane on a moving train without destroying it.",
+   "tip": "Use the Vice City Southside rail line.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Train+Landing+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -776,8 +922,9 @@
   {
    "id": "challenges-oceanarium-jump",
    "title": "Oceanarium Jump",
-   "region": "Vehicle",
-   "tip": "Requirement: Parachute from 0.5 mi/0.8 km into an Oceanarium tank without dying. | Tip: Fly a helicopter above the Oceanarium and aim for the center tank.",
+   "group": "Vehicle",
+   "goal": "Parachute from 0.5 mi/0.8 km into an Oceanarium tank without dying.",
+   "tip": "Fly a helicopter above the Oceanarium and aim for the center tank.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Oceanarium+Jump+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -786,8 +933,9 @@
   {
    "id": "challenges-rally-winner",
    "title": "Rally Winner",
-   "region": "Vehicle",
-   "tip": "Requirement: Win 3 consecutive first-place races across Thrillbilly Mud Club, Gellhorn Raceway, and Boone Speedway in one day. | Tip: Start with Gellhorn and finish with Boone.",
+   "group": "Vehicle",
+   "goal": "Win 3 consecutive first-place races across Thrillbilly Mud Club, Gellhorn Raceway, and Boone Speedway in one day.",
+   "tip": "Start with Gellhorn and finish with Boone.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rally+Winner+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
@@ -796,8 +944,9 @@
   {
    "id": "challenges-train-jump",
    "title": "Train Jump",
-   "region": "Vehicle",
-   "tip": "Requirement: Jump a motorcycle 75 ft/23 m onto a moving train twice within 20 minutes. | Tip: Use the Manifest Canyon spot and target the oncoming train.",
+   "group": "Vehicle",
+   "goal": "Jump a motorcycle 75 ft/23 m onto a moving train twice within 20 minutes.",
+   "tip": "Use the Manifest Canyon spot and target the oncoming train.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Train+Jump+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"

@@ -2,12 +2,14 @@
  "category": "vehicles",
  "found": 264,
  "status": "unverified",
- "notes": "Names from theclick.gg, not independently confirmed. A complete list of the 277 base models is not published anywhere.",
  "items": [
   {
    "id": "vehicles-85-futo",
    "title": "'85 Futo",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_7836ce2f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2785+Futo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -16,7 +18,10 @@
   {
    "id": "vehicles-90-elegy",
    "title": "'90 Elegy",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_0bba2261"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2790+Elegy+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -25,7 +30,10 @@
   {
    "id": "vehicles-97-penumbra-ff",
    "title": "'97 Penumbra FF",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_d3be5f0c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2797+Penumbra+FF+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -34,7 +42,10 @@
   {
    "id": "vehicles-akane",
    "title": "Akane",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_8777ee43"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Akane+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -43,7 +54,10 @@
   {
    "id": "vehicles-apoc",
    "title": "Apoc",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_b8e2ae18"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Apoc+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -52,7 +66,7 @@
   {
    "id": "vehicles-blista-compact",
    "title": "Blista Compact",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blista+Compact+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -61,7 +75,10 @@
   {
    "id": "vehicles-cypher",
    "title": "Cypher",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_68a5d1ef"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cypher+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -70,7 +87,10 @@
   {
    "id": "vehicles-fr36",
    "title": "FR36",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_e43c11e5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+FR36+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -79,7 +99,10 @@
   {
    "id": "vehicles-hustler",
    "title": "Hustler",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_23ca25f2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hustler+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -88,7 +111,10 @@
   {
    "id": "vehicles-paragon",
    "title": "Paragon",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_e550775b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Paragon+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -97,7 +123,10 @@
   {
    "id": "vehicles-penumbra",
    "title": "Penumbra",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_e9805550"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Penumbra+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -106,7 +135,10 @@
   {
    "id": "vehicles-vectre",
    "title": "Vectre",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_a42fc3a5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vectre+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -115,7 +147,10 @@
   {
    "id": "vehicles-windsor-drop",
    "title": "Windsor Drop",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_8cf5cae1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Windsor+Drop+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -124,7 +159,10 @@
   {
    "id": "vehicles-90-willard-lasso",
    "title": "'90 Willard Lasso",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_2a083060"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2790+Willard+Lasso+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -133,7 +171,10 @@
   {
    "id": "vehicles-93-dundreary-arcturus",
    "title": "'93 Dundreary Arcturus",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_32f45821"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2793+Dundreary+Arcturus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -142,7 +183,10 @@
   {
    "id": "vehicles-benefactor-schutzen",
    "title": "Benefactor Schutzen",
-   "tip": "Class: Coupes",
+   "group": "Coupes",
+   "layers": [
+    "native_vehicle_model_34cfa6fa"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Benefactor+Schutzen+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -151,7 +195,7 @@
   {
    "id": "vehicles-55-stanier",
    "title": "'55 Stanier",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2755+Stanier+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -160,7 +204,10 @@
   {
    "id": "vehicles-65-buccaneer",
    "title": "'65 Buccaneer",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_d756460c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2765+Buccaneer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -169,7 +216,10 @@
   {
    "id": "vehicles-65-chino",
    "title": "'65 Chino",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_14d69010"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2765+Chino+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -178,7 +228,10 @@
   {
    "id": "vehicles-65-dominator",
    "title": "'65 Dominator",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_e2234987"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2765+Dominator+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -187,7 +240,10 @@
   {
    "id": "vehicles-68-stallion",
    "title": "'68 Stallion",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_a6a7128a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2768+Stallion+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -196,7 +252,10 @@
   {
    "id": "vehicles-70-ganado",
    "title": "'70 Ganado",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_cb84df29"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2770+Ganado+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -205,7 +264,10 @@
   {
    "id": "vehicles-72-picador",
    "title": "'72 Picador",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_59e0fbf3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2772+Picador+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -214,7 +276,10 @@
   {
    "id": "vehicles-72-tulip",
    "title": "'72 Tulip",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_56d42971"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2772+Tulip+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -223,7 +288,10 @@
   {
    "id": "vehicles-74-vamos",
    "title": "'74 Vamos",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_fd128dfd"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2774+Vamos+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -232,7 +300,10 @@
   {
    "id": "vehicles-77-manana",
    "title": "'77 Manana",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_81634188"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2777+Manana+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -241,7 +312,10 @@
   {
    "id": "vehicles-77-phoenix",
    "title": "'77 Phoenix",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_831a21d5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2777+Phoenix+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -250,7 +324,10 @@
   {
    "id": "vehicles-78-tulip-m-100",
    "title": "'78 Tulip M-100",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_1004eda4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2778+Tulip+M-100+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -259,7 +336,10 @@
   {
    "id": "vehicles-82-ruiner",
    "title": "'82 Ruiner",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_f26ceff9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2782+Ruiner+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -268,7 +348,10 @@
   {
    "id": "vehicles-dominator",
    "title": "Dominator",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_04ce68ac"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dominator+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -277,7 +360,10 @@
   {
    "id": "vehicles-dominator-asp",
    "title": "Dominator ASP",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_196f9418"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dominator+ASP+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -286,7 +372,10 @@
   {
    "id": "vehicles-dominator-gt",
    "title": "Dominator GT",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_e5b3aca1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dominator+GT+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -295,7 +384,10 @@
   {
    "id": "vehicles-gauntlet-hellfire",
    "title": "Gauntlet Hellfire",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_734c5e50"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gauntlet+Hellfire+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -304,7 +396,10 @@
   {
    "id": "vehicles-slamvan",
    "title": "Slamvan",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_2b7f9de3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Slamvan+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -313,7 +408,10 @@
   {
    "id": "vehicles-vigero-zx-convertible",
    "title": "Vigero ZX Convertible",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_1635c007"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vigero+ZX+Convertible+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -322,7 +420,7 @@
   {
    "id": "vehicles-albany-hermes",
    "title": "Albany Hermes",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Albany+Hermes+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -331,7 +429,10 @@
   {
    "id": "vehicles-bravado-gauntlet-custom",
    "title": "Bravado Gauntlet Custom",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_817afaad"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bravado+Gauntlet+Custom+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -340,7 +441,7 @@
   {
    "id": "vehicles-vapid-dominator-gtx",
    "title": "Vapid Dominator GTX",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Dominator+GTX+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -349,7 +450,10 @@
   {
    "id": "vehicles-59-albany-devanity",
    "title": "'59 Albany Devanity",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_fa9d4065"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2759+Albany+Devanity+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -358,7 +462,10 @@
   {
    "id": "vehicles-55-declasse-bobcat-500",
    "title": "'55 Declasse Bobcat 500",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_0443b4f4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2755+Declasse+Bobcat+500+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -367,7 +474,10 @@
   {
    "id": "vehicles-67-declasse-yosemite",
    "title": "'67 Declasse Yosemite",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_6f946279"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2767+Declasse+Yosemite+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -376,7 +486,10 @@
   {
    "id": "vehicles-64-invetero-coquette",
    "title": "'64 Invetero Coquette",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
+   "layers": [
+    "native_vehicle_model_3c4e2113"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2764+Invetero+Coquette+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -385,7 +498,7 @@
   {
    "id": "vehicles-72-schyster-deviant",
    "title": "'72 Schyster Deviant",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2772+Schyster+Deviant+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -394,7 +507,7 @@
   {
    "id": "vehicles-67-sirius-transgressor",
    "title": "'67 Sirius Transgressor",
-   "tip": "Class: Muscle",
+   "group": "Muscle",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2767+Sirius+Transgressor+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -403,7 +516,7 @@
   {
    "id": "vehicles-64-mamba-gt",
    "title": "'64 Mamba GT",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2764+Mamba+GT+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -412,7 +525,10 @@
   {
    "id": "vehicles-85-sentinel",
    "title": "'85 Sentinel",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_fc878c91"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2785+Sentinel+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -421,7 +537,10 @@
   {
    "id": "vehicles-88-comet",
    "title": "'88 Comet",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_c189e231"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2788+Comet+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -430,7 +549,10 @@
   {
    "id": "vehicles-8f-drafter",
    "title": "8F Drafter",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_28eab80f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+8F+Drafter+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -439,7 +561,10 @@
   {
    "id": "vehicles-banshee",
    "title": "Banshee",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_c1e908d2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Banshee+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -448,7 +573,10 @@
   {
    "id": "vehicles-carbonizzare",
    "title": "Carbonizzare",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_7b8ab45f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carbonizzare+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -457,7 +585,10 @@
   {
    "id": "vehicles-comet-s2",
    "title": "Comet S2",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_440851d8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Comet+S2+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -466,7 +597,10 @@
   {
    "id": "vehicles-coquette",
    "title": "Coquette",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_067bc037"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Coquette+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -475,7 +609,10 @@
   {
    "id": "vehicles-coquette-d10",
    "title": "Coquette D10",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_98f65a5e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Coquette+D10+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -484,7 +621,10 @@
   {
    "id": "vehicles-growler",
    "title": "Growler",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_4dc079d7"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Growler+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -493,7 +633,10 @@
   {
    "id": "vehicles-neon",
    "title": "Neon",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_91ca96ee"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Neon+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -502,7 +645,10 @@
   {
    "id": "vehicles-schafter-v12",
    "title": "Schafter V12",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_a774b5a6"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Schafter+V12+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -511,7 +657,10 @@
   {
    "id": "vehicles-sultan",
    "title": "Sultan",
-   "tip": "Class: Sports",
+   "group": "Sports",
+   "layers": [
+    "native_vehicle_model_39da2754"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sultan+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -520,7 +669,7 @@
   {
    "id": "vehicles-pfister-comet-s2-cabrio",
    "title": "Pfister Comet S2 Cabrio",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pfister+Comet+S2+Cabrio+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -529,7 +678,7 @@
   {
    "id": "vehicles-grotti-itali-gto",
    "title": "Grotti Itali GTO",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grotti+Itali+GTO+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -538,7 +687,7 @@
   {
    "id": "vehicles-grotti-bestia-gts",
    "title": "Grotti Bestia GTS",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Grotti+Bestia+GTS+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -547,7 +696,7 @@
   {
    "id": "vehicles-ocelot-locust",
    "title": "Ocelot Locust",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ocelot+Locust+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -556,7 +705,7 @@
   {
    "id": "vehicles-vysser-neo",
    "title": "Vysser Neo",
-   "tip": "Class: Sports",
+   "group": "Sports",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vysser+Neo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -565,7 +714,10 @@
   {
    "id": "vehicles-95-cheetah",
    "title": "'95 Cheetah",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_0d4e5f4d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2795+Cheetah+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -574,7 +726,10 @@
   {
    "id": "vehicles-96-infernus",
    "title": "'96 Infernus",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_ac33179c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2796+Infernus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -583,7 +738,10 @@
   {
    "id": "vehicles-emerus",
    "title": "Emerus",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_4ee74355"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Emerus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -592,7 +750,10 @@
   {
    "id": "vehicles-furia",
    "title": "Furia",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_3944d5a0"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Furia+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -601,7 +762,10 @@
   {
    "id": "vehicles-itali-rsx",
    "title": "Itali RSX",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_bb78956a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Itali+RSX+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -610,7 +774,10 @@
   {
    "id": "vehicles-tempesta",
    "title": "Tempesta",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_1044926f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tempesta+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -619,7 +786,10 @@
   {
    "id": "vehicles-vitello",
    "title": "Vitello",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_78529595"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vitello+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -628,7 +798,10 @@
   {
    "id": "vehicles-zorrusso",
    "title": "Zorrusso",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_d757d97d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zorrusso+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -637,7 +810,10 @@
   {
    "id": "vehicles-truffade-thrax",
    "title": "Truffade Thrax",
-   "tip": "Class: Supercars",
+   "group": "Supercars",
+   "layers": [
+    "native_vehicle_model_3e3d1f59"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Truffade+Thrax+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -646,7 +822,10 @@
   {
    "id": "vehicles-07-buffalo",
    "title": "'07 Buffalo",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_edd516c6"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2707+Buffalo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -655,7 +834,10 @@
   {
    "id": "vehicles-71-parkland",
    "title": "'71 Parkland",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_615872f5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2771+Parkland+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -664,7 +846,10 @@
   {
    "id": "vehicles-85-emperor",
    "title": "'85 Emperor",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_d7278283"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2785+Emperor+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -673,7 +858,10 @@
   {
    "id": "vehicles-92-grouse",
    "title": "'92 Grouse",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_7eaac5f4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2792+Grouse+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -682,7 +870,10 @@
   {
    "id": "vehicles-95-impaler-sz",
    "title": "'95 Impaler SZ",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_e3788bb1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2795+Impaler+SZ+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -691,7 +882,10 @@
   {
    "id": "vehicles-98-feroci",
    "title": "'98 Feroci",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_3a196cea"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2798+Feroci+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -700,7 +894,10 @@
   {
    "id": "vehicles-animus",
    "title": "Animus",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_b98738f8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Animus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -709,7 +906,10 @@
   {
    "id": "vehicles-asterope-gz",
    "title": "Asterope GZ",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_d3d366b1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Asterope+GZ+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -718,7 +918,10 @@
   {
    "id": "vehicles-bogan",
    "title": "Bogan",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_ff2cd77b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bogan+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -727,7 +930,10 @@
   {
    "id": "vehicles-chavos",
    "title": "Chavos",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_16186345"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Chavos+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -736,7 +942,10 @@
   {
    "id": "vehicles-greta",
    "title": "Greta",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_edb3aebd"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Greta+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -745,7 +954,7 @@
   {
    "id": "vehicles-impaler",
    "title": "Impaler",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Impaler+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -754,7 +963,10 @@
   {
    "id": "vehicles-intruder",
    "title": "Intruder",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_34dd8aa1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Intruder+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -763,7 +975,10 @@
   {
    "id": "vehicles-jugular",
    "title": "Jugular",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_f38c4245"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jugular+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -772,7 +987,10 @@
   {
    "id": "vehicles-lowline",
    "title": "Lowline",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_57a536c6"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lowline+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -781,7 +999,10 @@
   {
    "id": "vehicles-pmp-700",
    "title": "PMP 700",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_20fe4623"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+PMP+700+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -790,7 +1011,10 @@
   {
    "id": "vehicles-primo",
    "title": "Primo",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_bb6b404f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Primo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -799,7 +1023,10 @@
   {
    "id": "vehicles-raiden",
    "title": "Raiden",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_a4d99b7d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Raiden+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -808,7 +1035,7 @@
   {
    "id": "vehicles-schafter",
    "title": "Schafter",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Schafter+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -817,7 +1044,7 @@
   {
    "id": "vehicles-stanier",
    "title": "Stanier",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stanier+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -826,7 +1053,7 @@
   {
    "id": "vehicles-stratum",
    "title": "Stratum",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stratum+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -835,7 +1062,10 @@
   {
    "id": "vehicles-sugoi",
    "title": "Sugoi",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_3adb9758"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sugoi+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -844,7 +1074,10 @@
   {
    "id": "vehicles-tailgater-s",
    "title": "Tailgater S",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_b5d306a4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tailgater+S+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -853,7 +1086,10 @@
   {
    "id": "vehicles-transient",
    "title": "Transient",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_737daec2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Transient+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -862,7 +1098,10 @@
   {
    "id": "vehicles-v-str",
    "title": "V-STR",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_56cdee7d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+V-STR+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -871,7 +1110,10 @@
   {
    "id": "vehicles-benefactor-schafter-s",
    "title": "Benefactor Schafter S",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_cff986eb"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Benefactor+Schafter+S+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -880,7 +1122,10 @@
   {
    "id": "vehicles-19-bravado-buffalo",
    "title": "'19 Bravado Buffalo",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_36f2d2cf"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2719+Bravado+Buffalo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -889,7 +1134,10 @@
   {
    "id": "vehicles-85-schyster-woodland",
    "title": "'85 Schyster Woodland",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_dcbe2e3f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2785+Schyster+Woodland+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -898,7 +1146,10 @@
   {
    "id": "vehicles-61-sirius-sungrazer",
    "title": "'61 Sirius Sungrazer",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_cc891feb"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2761+Sirius+Sungrazer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -907,7 +1158,10 @@
   {
    "id": "vehicles-vapid-stanier-g2",
    "title": "Vapid Stanier G2",
-   "tip": "Class: Sedans",
+   "group": "Sedans",
+   "layers": [
+    "native_vehicle_model_33f2dea5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Stanier+G2+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -916,7 +1170,10 @@
   {
    "id": "vehicles-82-crawler",
    "title": "'82 Crawler",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_cf37bcc3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2782+Crawler+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -925,7 +1182,10 @@
   {
    "id": "vehicles-95-hellion",
    "title": "'95 Hellion",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_ea6a047f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2795+Hellion+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -934,7 +1194,10 @@
   {
    "id": "vehicles-aleutian",
    "title": "Aleutian",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_fdaebf27"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Aleutian+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -943,7 +1206,10 @@
   {
    "id": "vehicles-allander",
    "title": "Allander",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_e8ee6ce3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Allander+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -952,7 +1218,10 @@
   {
    "id": "vehicles-astron",
    "title": "Astron",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_258c9364"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Astron+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -961,7 +1230,10 @@
   {
    "id": "vehicles-baller",
    "title": "Baller",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_08852855"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Baller+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -970,7 +1242,10 @@
   {
    "id": "vehicles-baller-st-d",
    "title": "Baller ST-D",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_cc8a305c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Baller+ST-D+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -979,7 +1254,10 @@
   {
    "id": "vehicles-dorado",
    "title": "Dorado",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_d2389392"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dorado+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -988,7 +1266,10 @@
   {
    "id": "vehicles-dubsta",
    "title": "Dubsta",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_462fe277"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dubsta+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -997,7 +1278,10 @@
   {
    "id": "vehicles-granger",
    "title": "Granger",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_9628879c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Granger+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1006,7 +1290,10 @@
   {
    "id": "vehicles-granger-3600lx",
    "title": "Granger 3600LX",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_1677cbb9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Granger+3600LX+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1015,7 +1302,10 @@
   {
    "id": "vehicles-jubilee",
    "title": "Jubilee",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_1b8165d3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jubilee+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1024,7 +1314,10 @@
   {
    "id": "vehicles-kamacho",
    "title": "Kamacho",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_f8c2e0e7"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kamacho+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1033,7 +1326,10 @@
   {
    "id": "vehicles-landstalker-xl",
    "title": "Landstalker XL",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_ce0b9f22"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Landstalker+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1042,7 +1338,10 @@
   {
    "id": "vehicles-mesa",
    "title": "Mesa",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_36848602"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mesa+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1051,7 +1350,10 @@
   {
    "id": "vehicles-montagne",
    "title": "Montagne",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_e1b7c320"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Montagne+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1060,7 +1362,10 @@
   {
    "id": "vehicles-rebla-gts",
    "title": "Rebla GTS",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_d77e5276"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rebla+GTS+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1069,7 +1374,10 @@
   {
    "id": "vehicles-toros",
    "title": "Toros",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_ba5334ac"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Toros+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1078,7 +1386,10 @@
   {
    "id": "vehicles-xls",
    "title": "XLS",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_47bbcf2e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+XLS+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1087,7 +1398,10 @@
   {
    "id": "vehicles-vapid-montagne-xl",
    "title": "Vapid Montagne XL",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_16c43d15"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Montagne+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1096,7 +1410,10 @@
   {
    "id": "vehicles-albany-cavalcade-xl",
    "title": "Albany Cavalcade XL",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_c29f8f4e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Albany+Cavalcade+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1105,7 +1422,10 @@
   {
    "id": "vehicles-bravado-gresley-xt",
    "title": "Bravado Gresley XT",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_d7c7b446"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bravado+Gresley+XT+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1114,7 +1434,7 @@
   {
    "id": "vehicles-canis-seminole-frontier",
    "title": "Canis Seminole Frontier",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Canis+Seminole+Frontier+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1123,7 +1443,7 @@
   {
    "id": "vehicles-lampadati-novak",
    "title": "Lampadati Novak",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lampadati+Novak+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1132,7 +1452,10 @@
   {
    "id": "vehicles-karin-vivanite",
    "title": "Karin Vivanite",
-   "tip": "Class: SUVs",
+   "group": "SUVs",
+   "layers": [
+    "native_vehicle_model_ae2cc02a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Karin+Vivanite+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1141,7 +1464,10 @@
   {
    "id": "vehicles-70-reclaimer",
    "title": "'70 Reclaimer",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_b9ab1496"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2770+Reclaimer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1150,7 +1476,10 @@
   {
    "id": "vehicles-81-walton",
    "title": "'81 Walton",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_62d848c4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2781+Walton+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1159,7 +1488,10 @@
   {
    "id": "vehicles-84-bobcat-xl",
    "title": "'84 Bobcat XL",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_3fc5d440"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2784+Bobcat+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1168,7 +1500,10 @@
   {
    "id": "vehicles-86-rancher",
    "title": "'86 Rancher",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_52db01e0"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2786+Rancher+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1177,7 +1512,10 @@
   {
    "id": "vehicles-bison",
    "title": "Bison",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_fefd644f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bison+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1186,7 +1524,10 @@
   {
    "id": "vehicles-bison-900",
    "title": "Bison 900",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_ab092c04"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bison+900+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1195,7 +1536,10 @@
   {
    "id": "vehicles-caracara-4x4",
    "title": "Caracara 4x4",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_f3a5f200"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Caracara+4x4+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1204,7 +1548,10 @@
   {
    "id": "vehicles-contender",
    "title": "Contender",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_28b67aca"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Contender+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1213,7 +1560,10 @@
   {
    "id": "vehicles-reclaimer",
    "title": "Reclaimer",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_39dd8bb8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Reclaimer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1222,7 +1572,7 @@
   {
    "id": "vehicles-riata",
    "title": "Riata",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Riata+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1231,7 +1581,10 @@
   {
    "id": "vehicles-sandking-xl",
    "title": "Sandking XL",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_ddc0337e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sandking+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1240,7 +1593,10 @@
   {
    "id": "vehicles-sandking-xt",
    "title": "Sandking XT",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_5255a737"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sandking+XT+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1249,7 +1605,10 @@
   {
    "id": "vehicles-yosemite-1500",
    "title": "Yosemite 1500",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_8ef5e388"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Yosemite+1500+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1258,7 +1617,10 @@
   {
    "id": "vehicles-bravado-bison-1800",
    "title": "Bravado Bison 1800",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_17b17bf8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bravado+Bison+1800+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1267,7 +1629,10 @@
   {
    "id": "vehicles-bravado-bison-3800",
    "title": "Bravado Bison 3800",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_50a8bee2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bravado+Bison+3800+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1276,7 +1641,10 @@
   {
    "id": "vehicles-vapid-montagne-pickup",
    "title": "Vapid Montagne Pickup",
-   "tip": "Class: Pickups",
+   "group": "Pickups",
+   "layers": [
+    "native_vehicle_model_4e393796"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Montagne+Pickup+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1285,7 +1653,7 @@
   {
    "id": "vehicles-67-dominator-buggy",
    "title": "'67 Dominator Buggy",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2767+Dominator+Buggy+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1294,7 +1662,10 @@
   {
    "id": "vehicles-73-injection",
    "title": "'73 Injection",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_44546439"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2773+Injection+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1303,7 +1674,7 @@
   {
    "id": "vehicles-77-bandito",
    "title": "'77 Bandito",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2777+Bandito+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1312,7 +1683,10 @@
   {
    "id": "vehicles-blast",
    "title": "Blast",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_194c4397"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blast+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1321,7 +1695,10 @@
   {
    "id": "vehicles-outlaw",
    "title": "Outlaw",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_185e2ff3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Outlaw+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1330,7 +1707,10 @@
   {
    "id": "vehicles-rebel",
    "title": "Rebel",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_b802dd46"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rebel+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1339,7 +1719,10 @@
   {
    "id": "vehicles-wastelander",
    "title": "Wastelander",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_8e08ec82"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wastelander+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1348,7 +1731,10 @@
   {
    "id": "vehicles-bravado-swamp-blaster",
    "title": "Bravado Swamp Blaster",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_12516aec"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bravado+Swamp+Blaster+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1357,7 +1743,10 @@
   {
    "id": "vehicles-vapid-marshall",
    "title": "Vapid Marshall",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
+   "layers": [
+    "native_vehicle_model_49863e9c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Marshall+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1366,7 +1755,7 @@
   {
    "id": "vehicles-vapid-liberator",
    "title": "Vapid Liberator",
-   "tip": "Class: Off-road",
+   "group": "Off-road",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vapid+Liberator+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1375,7 +1764,10 @@
   {
    "id": "vehicles-74-youga",
    "title": "'74 Youga",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_3d29cd2b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2774+Youga+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1384,7 +1776,10 @@
   {
    "id": "vehicles-78-journey",
    "title": "'78 Journey",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_f8d48e7a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2778+Journey+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1393,7 +1788,10 @@
   {
    "id": "vehicles-79-youga-xl",
    "title": "'79 Youga XL",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_1779bdf3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2779+Youga+XL+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1402,7 +1800,10 @@
   {
    "id": "vehicles-83-moocher",
    "title": "'83 Moocher",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_3e5dc117"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2783+Moocher+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1411,7 +1812,10 @@
   {
    "id": "vehicles-98-burrito",
    "title": "'98 Burrito",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_afbb2ca4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2798+Burrito+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1420,7 +1824,10 @@
   {
    "id": "vehicles-boxville",
    "title": "Boxville",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_898eccea"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Boxville+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1429,7 +1836,10 @@
   {
    "id": "vehicles-rumpo",
    "title": "Rumpo",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_4543b74d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rumpo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1438,7 +1848,10 @@
   {
    "id": "vehicles-shifter",
    "title": "Shifter",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_ae679517"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shifter+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1447,7 +1860,10 @@
   {
    "id": "vehicles-sojourn",
    "title": "Sojourn",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_ed7eada4"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sojourn+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1456,7 +1872,10 @@
   {
    "id": "vehicles-speedo",
    "title": "Speedo",
-   "tip": "Class: Vans",
+   "group": "Vans",
+   "layers": [
+    "native_vehicle_model_cfb3870c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Speedo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1465,7 +1884,7 @@
   {
    "id": "vehicles-youga-classic",
    "title": "Youga Classic",
-   "tip": "Class: Vans",
+   "group": "Vans",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Youga+Classic+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1474,7 +1893,10 @@
   {
    "id": "vehicles-72-enduro",
    "title": "'72 Enduro",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_6882fa73"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2772+Enduro+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1483,7 +1905,10 @@
   {
    "id": "vehicles-alvino-v1",
    "title": "Alvino V1",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_2d6d913b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alvino+V1+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1492,7 +1917,10 @@
   {
    "id": "vehicles-aphid",
    "title": "Aphid",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_afca1a4f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Aphid+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1501,7 +1929,10 @@
   {
    "id": "vehicles-avarus",
    "title": "Avarus",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_81e38f7f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Avarus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1510,7 +1941,10 @@
   {
    "id": "vehicles-boomazoom",
    "title": "Boomazoom",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_a9cd7aa5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Boomazoom+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1519,7 +1953,10 @@
   {
    "id": "vehicles-carbon-rs",
    "title": "Carbon RS",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_00abb0c0"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carbon+RS+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1528,7 +1965,10 @@
   {
    "id": "vehicles-cruiser",
    "title": "Cruiser",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_1aba13b5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cruiser+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1537,7 +1977,10 @@
   {
    "id": "vehicles-double-t",
    "title": "Double-T",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_9c669788"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Double-T+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1546,7 +1989,10 @@
   {
    "id": "vehicles-fan-e",
    "title": "Fan-E",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_015e402d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fan-E+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1555,7 +2001,10 @@
   {
    "id": "vehicles-lombike",
    "title": "Lombike",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_4ec25b53"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lombike+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1564,7 +2013,10 @@
   {
    "id": "vehicles-manchez",
    "title": "Manchez",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_a5325278"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Manchez+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1573,7 +2025,10 @@
   {
    "id": "vehicles-nightblade",
    "title": "Nightblade",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_4b70d427"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nightblade+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1582,7 +2037,10 @@
   {
    "id": "vehicles-nimbe",
    "title": "Nimbe",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_a91f52d1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nimbe+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1591,7 +2049,10 @@
   {
    "id": "vehicles-ragno",
    "title": "Ragno",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_8a7c7ac3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ragno+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1600,7 +2061,10 @@
   {
    "id": "vehicles-sanchez",
    "title": "Sanchez",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_2ef89e46"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sanchez+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1609,7 +2073,10 @@
   {
    "id": "vehicles-scorcher",
    "title": "Scorcher",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_f4e1aa15"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Scorcher+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1618,7 +2085,10 @@
   {
    "id": "vehicles-sfb-1000",
    "title": "SFB 1000",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_4e4efe36"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+SFB+1000+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1627,7 +2097,10 @@
   {
    "id": "vehicles-sovereign",
    "title": "Sovereign",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_0aaa8b43"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sovereign+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1636,7 +2109,10 @@
   {
    "id": "vehicles-street-blazer",
    "title": "Street Blazer",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_e5ba6858"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Street+Blazer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1645,7 +2121,10 @@
   {
    "id": "vehicles-verus",
    "title": "Verus",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_11cbc051"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Verus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1654,7 +2133,10 @@
   {
    "id": "vehicles-zombie-bobber",
    "title": "Zombie Bobber",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_de05fb87"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Bobber+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1663,7 +2145,10 @@
   {
    "id": "vehicles-tuff-bmx",
    "title": "Tuff BMX",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_43779c54"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tuff+BMX+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1672,7 +2157,10 @@
   {
    "id": "vehicles-principe-esskey",
    "title": "Principe Esskey",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_794cb30c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Principe+Esskey+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1681,7 +2169,10 @@
   {
    "id": "vehicles-western-cliffhanger",
    "title": "Western Cliffhanger",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_17420102"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Western+Cliffhanger+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1690,7 +2181,10 @@
   {
    "id": "vehicles-del-perro-erode",
    "title": "Del Perro Erode",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_7324e3d9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Del+Perro+Erode+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1699,7 +2193,10 @@
   {
    "id": "vehicles-principe-lectro",
    "title": "Principe Lectro",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
+   "layers": [
+    "native_vehicle_model_26321e67"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Principe+Lectro+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1708,7 +2205,7 @@
   {
    "id": "vehicles-ubermacht-fcr-1000",
    "title": "Ubermacht FCR 1000",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ubermacht+FCR+1000+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1717,7 +2214,7 @@
   {
    "id": "vehicles-pegassi-bati-801",
    "title": "Pegassi Bati 801",
-   "tip": "Class: Bikes",
+   "group": "Bikes",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pegassi+Bati+801+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1726,7 +2223,10 @@
   {
    "id": "vehicles-airboat-09",
    "title": "Airboat 09",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_32e37f93"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Airboat+09+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1735,7 +2235,10 @@
   {
    "id": "vehicles-clarion",
    "title": "Clarion",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_69f61675"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Clarion+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1744,7 +2247,7 @@
   {
    "id": "vehicles-dinghy",
    "title": "Dinghy",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dinghy+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1753,7 +2256,10 @@
   {
    "id": "vehicles-kayak",
    "title": "Kayak",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_e593f7e3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kayak+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1762,7 +2268,10 @@
   {
    "id": "vehicles-marquis",
    "title": "Marquis",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_c1ce1183"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Marquis+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1771,7 +2280,10 @@
   {
    "id": "vehicles-s23-ccs",
    "title": "S23 CCS",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_270b486f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+S23+CCS+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1780,7 +2292,7 @@
   {
    "id": "vehicles-seashark",
    "title": "Seashark",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seashark+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1789,7 +2301,10 @@
   {
    "id": "vehicles-speeder",
    "title": "Speeder",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_7c0d5fbd"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Speeder+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1798,7 +2313,10 @@
   {
    "id": "vehicles-squalo",
    "title": "Squalo",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_17df5ec2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Squalo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1807,7 +2325,10 @@
   {
    "id": "vehicles-tao",
    "title": "Tao",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_bdfea41a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tao+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1816,7 +2337,10 @@
   {
    "id": "vehicles-seashark-azure",
    "title": "Seashark Azure",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_b66ead61"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seashark+Azure+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1825,7 +2349,10 @@
   {
    "id": "vehicles-seashark-hydroblast",
    "title": "Seashark Hydroblast",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_c2974024"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seashark+Hydroblast+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1834,7 +2361,10 @@
   {
    "id": "vehicles-seashark-sedna",
    "title": "Seashark Sedna",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_e36b87a2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Seashark+Sedna+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1843,7 +2373,10 @@
   {
    "id": "vehicles-calder-cb69",
    "title": "Calder CB69",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_6c2bb75f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Calder+CB69+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1852,7 +2385,10 @@
   {
    "id": "vehicles-calder-shasa",
    "title": "Calder Shasa",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_5f677ec0"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Calder+Shasa+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1861,7 +2397,10 @@
   {
    "id": "vehicles-calder-torlan",
    "title": "Calder Torlan",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_aa8e730d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Calder+Torlan+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1870,7 +2409,10 @@
   {
    "id": "vehicles-calder-yakuruna",
    "title": "Calder Yakuruna",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_c50e1fdc"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Calder+Yakuruna+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1879,7 +2421,10 @@
   {
    "id": "vehicles-dingus-como",
    "title": "Dingus Como",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_3d961290"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dingus+Como+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1888,7 +2433,10 @@
   {
    "id": "vehicles-dingus-nepa",
    "title": "Dingus Nepa",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_8c308d16"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dingus+Nepa+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1897,7 +2445,10 @@
   {
    "id": "vehicles-hulls-flatdeck",
    "title": "Hulls Flatdeck",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_0273c534"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hulls+Flatdeck+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1906,7 +2457,10 @@
   {
    "id": "vehicles-hulls-sea-enchantress",
    "title": "Hulls Sea Enchantress",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_65ec9656"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hulls+Sea+Enchantress+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1915,7 +2469,10 @@
   {
    "id": "vehicles-rugger-fortune",
    "title": "Rugger Fortune",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_255fc509"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rugger+Fortune+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1924,7 +2481,10 @@
   {
    "id": "vehicles-rugger-hemming",
    "title": "Rugger Hemming",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_4912da6a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rugger+Hemming+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1933,7 +2493,10 @@
   {
    "id": "vehicles-lure-predator-l20s",
    "title": "Lure Predator L20S",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
+   "layers": [
+    "native_vehicle_model_928c8bbc"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lure+Predator+L20S+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1942,7 +2505,7 @@
   {
    "id": "vehicles-lure-predator-l208",
    "title": "Lure Predator L208",
-   "tip": "Class: Watercraft",
+   "group": "Watercraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lure+Predator+L208+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1951,7 +2514,10 @@
   {
    "id": "vehicles-buzzard",
    "title": "Buzzard",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_2f03547b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buzzard+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1960,7 +2526,10 @@
   {
    "id": "vehicles-dodo",
    "title": "Dodo",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_ca495705"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dodo+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1969,7 +2538,10 @@
   {
    "id": "vehicles-duster",
    "title": "Duster",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_39d6779e"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Duster+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1978,7 +2550,10 @@
   {
    "id": "vehicles-mallard",
    "title": "Mallard",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_8c0b8052"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mallard+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1987,7 +2562,10 @@
   {
    "id": "vehicles-mammatus",
    "title": "Mammatus",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_97e55d11"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mammatus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -1996,7 +2574,10 @@
   {
    "id": "vehicles-maverick",
    "title": "Maverick",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_9d0450ca"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Maverick+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2005,7 +2586,10 @@
   {
    "id": "vehicles-nimbus",
    "title": "Nimbus",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_b2cf7250"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Nimbus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2014,7 +2598,10 @@
   {
    "id": "vehicles-sea-sparrow",
    "title": "Sea Sparrow",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_d4ae63d9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sea+Sparrow+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2023,7 +2610,10 @@
   {
    "id": "vehicles-shamal",
    "title": "Shamal",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_b79c1bf5"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shamal+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2032,7 +2622,7 @@
   {
    "id": "vehicles-supervolito",
    "title": "SuperVolito",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+SuperVolito+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2041,7 +2631,10 @@
   {
    "id": "vehicles-swift",
    "title": "Swift",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_ebc24df2"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Swift+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2050,7 +2643,10 @@
   {
    "id": "vehicles-hauners-p-996-lazer",
    "title": "Hauners P-996 Lazer",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_b39b0ae6"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hauners+P-996+Lazer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2059,7 +2655,10 @@
   {
    "id": "vehicles-botticher-015a",
    "title": "Botticher 015A",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_8e6971d3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Botticher+015A+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2068,7 +2667,7 @@
   {
    "id": "vehicles-lapwing-300-h",
    "title": "Lapwing 300-H",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lapwing+300-H+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2077,7 +2676,10 @@
   {
    "id": "vehicles-lapwing-streamer-216-c",
    "title": "Lapwing Streamer 216-C",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_6c1af021"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lapwing+Streamer+216-C+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2086,7 +2688,10 @@
   {
    "id": "vehicles-buckingham-volatus",
    "title": "Buckingham Volatus",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
+   "layers": [
+    "native_vehicle_model_920016f1"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buckingham+Volatus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2095,7 +2700,7 @@
   {
    "id": "vehicles-blimp",
    "title": "Blimp",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blimp+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2104,7 +2709,7 @@
   {
    "id": "vehicles-bottcher-020",
    "title": "Bottcher 020",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bottcher+020+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2113,7 +2718,7 @@
   {
    "id": "vehicles-decker-crake",
    "title": "Decker Crake",
-   "tip": "Class: Aircraft",
+   "group": "Aircraft",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Decker+Crake+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2122,7 +2727,10 @@
   {
    "id": "vehicles-80-yankee",
    "title": "'80 Yankee",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_b12314e0"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2780+Yankee+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2131,7 +2739,10 @@
   {
    "id": "vehicles-81-phantom-custom",
    "title": "'81 Phantom Custom",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_0a90ed5c"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2781+Phantom+Custom+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2140,7 +2751,10 @@
   {
    "id": "vehicles-airtug",
    "title": "Airtug",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_5d0aac8f"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Airtug+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2149,7 +2763,7 @@
   {
    "id": "vehicles-ambulance",
    "title": "Ambulance",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambulance+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2158,7 +2772,10 @@
   {
    "id": "vehicles-b3000-excavator",
    "title": "B3000 Excavator",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_6e132b60"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+B3000+Excavator+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2167,7 +2784,10 @@
   {
    "id": "vehicles-biff",
    "title": "Biff",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_32b91ae8"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Biff+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2176,7 +2796,7 @@
   {
    "id": "vehicles-brigade",
    "title": "Brigade",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brigade+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2185,7 +2805,10 @@
   {
    "id": "vehicles-caddy",
    "title": "Caddy",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_44623884"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Caddy+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2194,7 +2817,10 @@
   {
    "id": "vehicles-d7700",
    "title": "D7700",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_02e19879"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+D7700+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2203,7 +2829,10 @@
   {
    "id": "vehicles-dashound",
    "title": "Dashound",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_84718d34"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dashound+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2212,7 +2841,10 @@
   {
    "id": "vehicles-furrow-tc-2350",
    "title": "Furrow TC 2350",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_375e35b9"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Furrow+TC+2350+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2221,7 +2853,10 @@
   {
    "id": "vehicles-guardian-tx2",
    "title": "Guardian TX2",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_70cb15b3"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Guardian+TX2+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2230,7 +2865,10 @@
   {
    "id": "vehicles-hauler",
    "title": "Hauler",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_5a82f9ae"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hauler+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2239,7 +2877,10 @@
   {
    "id": "vehicles-iota",
    "title": "Iota",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_2954a08a"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Iota+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2248,7 +2889,10 @@
   {
    "id": "vehicles-mb2-10",
    "title": "MB2-10",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_9c46d824"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+MB2-10+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2257,7 +2901,10 @@
   {
    "id": "vehicles-mule",
    "title": "Mule",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_35ed670b"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mule+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2266,7 +2913,10 @@
   {
    "id": "vehicles-packer",
    "title": "Packer",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_21eee87d"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Packer+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2275,7 +2925,10 @@
   {
    "id": "vehicles-police-riot",
    "title": "Police Riot",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_b822a1aa"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Police+Riot+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2284,7 +2937,10 @@
   {
    "id": "vehicles-pumper",
    "title": "Pumper",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_65bca221"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pumper+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2293,7 +2949,10 @@
   {
    "id": "vehicles-rental-bus",
    "title": "Rental Bus",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_be819c63"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rental+Bus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2302,7 +2961,10 @@
   {
    "id": "vehicles-rhino-tank",
    "title": "Rhino Tank",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_2ea68690"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rhino+Tank+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2311,7 +2973,10 @@
   {
    "id": "vehicles-rubble",
    "title": "Rubble",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_9a5b1dcc"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rubble+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2320,7 +2985,7 @@
   {
    "id": "vehicles-taxi",
    "title": "Taxi",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Taxi+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2329,7 +2994,10 @@
   {
    "id": "vehicles-hauners-apc",
    "title": "Hauners APC",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_2189d250"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hauners+APC+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2338,7 +3006,10 @@
   {
    "id": "vehicles-mammoth-patriot",
    "title": "Mammoth Patriot",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
+   "layers": [
+    "native_vehicle_model_d80f4a44"
+   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mammoth+Patriot+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2347,7 +3018,7 @@
   {
    "id": "vehicles-mtl-dump",
    "title": "MTL Dump",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+MTL+Dump+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2356,7 +3027,7 @@
   {
    "id": "vehicles-brute-stockade",
    "title": "Brute Stockade",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brute+Stockade+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2365,7 +3036,7 @@
   {
    "id": "vehicles-brute-airport-bus",
    "title": "Brute Airport Bus",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brute+Airport+Bus+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
@@ -2374,7 +3045,7 @@
   {
    "id": "vehicles-jobuilt-flatbed",
    "title": "JoBuilt Flatbed",
-   "tip": "Class: Service_and_utility",
+   "group": "Service and utility",
    "video": "https://www.youtube.com/results?search_query=GTA+6+JoBuilt+Flatbed+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"

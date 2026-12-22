@@ -1,9 +1,9 @@
 {
  "systems": [
   {
-   "name": "Relationship (Jason & Lucia)",
-   "howItChanges": "Rises with: joint main missions, holding hands, text replies, sleeping next to each other, kissing, heists, sports/pool, mini golf/diving/kayak/gym, playing as Lucia; mission choices (house repairs, Day Release jet ski/hands, mentioning Brian's retirement, Surf and Turf, Lorena $5,000, declining Safe Word, Hidden Charges with help, Pool Day Tequila Sunrise, staying in the club in Headliners). Falls with: ignoring texts/calls, abandoning the partner, long solo time, running over the partner, taking part in Safe Word, leaving the partner standing in Bricked Up, withholding Brian's retirement (argument in Recalibration), solo strip club. Point values: not found.",
-   "effects": "Tier names: Running on Empty 1/4, Partners In Crime (VGR) or Not So Hot (KGR/KGE/OL) 2/4, Crazy in Love 3/4, Hot Together 4/4. Display: Jason-and-Lucia menu, D-pad right; heart icons. Effect: Hot Together = intimate scenes; low tier = split-up prompt (Split Up), closes Bridge endings; ending condition Together = 3 or 4, best ending 4/4. No stat bonuses. PPT: does not count toward trophies. VGR: the couple cannot be permanently separated (contradicts the split-up prompt).",
+   "name": "Relationship between Jason and Lucia",
+   "howItChanges": "It rises when you spend time together and make caring choices in missions. It falls when you ignore, abandon or hurt your partner.",
+   "effects": "There are four levels, from Running on Empty to Hot Together, and you check them in the Jason and Lucia menu with D-pad right. Hot Together unlocks intimate scenes, while a low level brings a split-up prompt that closes the Bridge endings. The best ending needs 4 of 4 hearts, and the relationship gives no stat bonuses or trophies.",
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
@@ -13,12 +13,42 @@
     "https://www.keengamer.com/articles/guides/gta-6-relationship-guide-how-to-raise-jason-and-lucias-bond/",
     "https://www.powerpyx.com/gta-6-grand-theft-auto-vI-trophy-guide-roadmap/",
     "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ],
+   "summary": "Your bond with your partner, shown as hearts. It unlocks intimate scenes, can trigger a split-up and decides which endings you can reach.",
+   "raises": [
+    "Playing joint story missions",
+    "Holding hands",
+    "Replying to texts",
+    "Sleeping next to each other",
+    "Kissing",
+    "Heists",
+    "Sports, pool, mini golf, diving, kayaking and the gym",
+    "Playing as Lucia",
+    "Doing the house repairs before “Coming Home”",
+    "Riding the jet ski together in “Day Release”",
+    "Telling Lucia about Brian's retirement",
+    "Ordering Surf and Turf in “Meet the Heders”",
+    "Giving Lorena $5,000",
+    "Declining to join in “Safe Word”",
+    "Getting help in “Hidden Charges”",
+    "Bringing Lucia a Tequila Sunrise at the pool",
+    "Staying in the club in “Headliners”"
+   ],
+   "lowers": [
+    "Ignoring texts and calls",
+    "Abandoning your partner",
+    "Spending long stretches alone",
+    "Running over your partner",
+    "Joining in on “Safe Word”",
+    "Leaving your partner standing in “Bricked Up”",
+    "Keeping Brian's retirement secret in “Swamped”",
+    "Visiting a strip club alone"
    ]
   },
   {
-   "name": "Criminal Profile (per character)",
-   "howItChanges": "Tiers: Professional, Hardened, Violent, Psycho, Irredeemable (VGP, VCH). Professional through stealth/non-lethal play; Violent through unnecessary killing of cops/civilians and shooting downed enemies; Psycho through regularly killing pets/civilians/police; Irredeemable beyond that, permanent. Mission markers: Restrained (stop Arnold, Halifax, Felipe, Omar, Mattia/Giorgio weapon, Bush, help with VC Baby) and Ruthless (shoot Mattia, leave Yago per OL). Points/thresholds: not found.",
-   "effects": "Focus buffs per tier (VGP); Psycho loses Surrender/negotiation; Violent+ = death on the bridge in Swim For It (KGE); Professional (both) for the best ending; trophy Actions Speak Louder (500 profile actions, PPT); police behavior (PPT). Tiers 1-4 reversible. Early reports (web search snippet): 4 tiers + Shattered.",
+   "name": "Criminal profile",
+   "howItChanges": "Professional comes from stealth and non-lethal play, Violent from needless killing, and Psycho from regular killing of pets, civilians or police. Irredeemable lies beyond Psycho and is permanent, while the lower tiers can be reversed. Some mission choices are marked as Restrained or Ruthless.",
+   "effects": "Each tier gives a different Focus buff, and Psycho loses Surrender and negotiation. Violent or worse can mean death on the bridge in “The End of the Road”. The best ending needs both characters to be Professional, and 500 profile actions earn the “Actions Speak Louder” trophy.",
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
@@ -28,39 +58,65 @@
     "https://www.powerpyx.com/gta-6-grand-theft-auto-vI-trophy-guide-roadmap/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
     "https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/"
+   ],
+   "summary": "Each character has a profile from Professional to Irredeemable. It changes how police react and decides which ending you can get.",
+   "raises": [
+    "Stealth and non-lethal play",
+    "Sparing targets when a mission offers it",
+    "Stopping when a mission lets you hold back"
+   ],
+   "lowers": [
+    "Killing cops or civilians without need",
+    "Shooting enemies who are already down",
+    "Regularly killing pets, civilians or police",
+    "Choosing the ruthless option in missions"
    ]
   },
   {
-   "name": "Family Savings (BuckMe)",
-   "howItChanges": "Deposits into the Family Savings account, not withdrawable; Cartel Heist cut counts; only this account counts.",
-   "effects": "$2M: best ending / Lorena credits; $500k-$1M: Rocco ending; Abe's fee $150,000 in Checking before Protective Custody (KGE). Paying in after the credits is possible (KGE, VCH).",
+   "name": "Family Savings",
+   "howItChanges": "You can only pay money in, never withdraw it. Your cut of “The Cartel Heist” counts, but only this account counts, not Checking.",
+   "effects": "The best ending needs $2,000,000, and a total of $500,000 to $1,000,000 leads to the Rocco ending. Keep $150,000 in Checking for Abe's fee before “Protective Custody”. After the credits you return to just before it, so you can still pay in then.",
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
+   ],
+   "summary": "A bank account for the endgame. Money you pay in cannot be taken out again, and the total decides which ending you get.",
+   "raises": [
+    "Paying money into the account",
+    "Your cut of “The Cartel Heist”"
    ]
   },
   {
-   "name": "Professional Bonuses / Perfect Heist",
-   "howItChanges": "Missing Link (interrogate Monty fully), Company Property (all crates), Bricked Up (red bag), VCIA Takedown (incapacitate Omar). Cartel Heist: all 10 big stacks.",
-   "effects": "Company Property -> explosive charges -> Hidden Charges -> up to approx. 11 min heist time (VGH). Perfect Heist: Nicole lives, $150,000; otherwise $100,000, Nicole dies scripted. Long-term consequences: not found.",
+   "name": "Professional bonuses and Perfect Heist",
+   "howItChanges": "Each of the four missions hides a bonus for playing cleanly. “The Cartel Heist” has its own goal, which is to collect all 10 big stacks.",
+   "effects": "Protecting every crate in “Company Property” gives you explosive charges for “Hidden Charges”, which can stretch the heist to about 11 minutes. A Perfect Heist pays $150,000 and Nicole lives. Otherwise you get $100,000 and Nicole dies in a scripted scene.",
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+   ],
+   "summary": "Playing four missions cleanly earns bonuses that make the heist easier, and a clean heist decides whether Nicole survives.",
+   "raises": [
+    "Interrogating Monty fully in “The Missing Link”",
+    "Protecting all crates in “Company Property”",
+    "Taking the red bag in “Bricked Up”",
+    "Incapacitating Omar in “VCIA Takedown”",
+    "Collecting all 10 big stacks in “The Cartel Heist”"
    ]
   },
   {
-   "name": "Wanted Level / Cash (mission-local)",
-   "howItChanges": "Declining Afternoon Delight and getting caught in Steal the Scooter = Wanted; Welcome to Vice City take/spend money.",
-   "effects": "Only within the mission. Crew/loyalty/reputation system: not found.",
+   "name": "Wanted level and cash in missions",
+   "howItChanges": "Declining to help in “Afternoon Delight” or getting caught in “Steal the Scooter” leads to a wanted level. In “Welcome to Vice City” you can take money, and you must spend it.",
+   "effects": "These choices have no lasting effect beyond the mission.",
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://gamerant.com/gta-6-all-choices-consequences/"
-   ]
+   ],
+   "summary": "Some choices only matter inside one mission, such as police attention or cash you can take and spend."
   }
  ],
  "relationshipLevels": [
@@ -74,8 +130,7 @@
   },
   {
    "level": 2,
-   "name": "Not So Hot",
-   "note": "Disputed: VGC says \"Partners in Crime\"; meowdb/KeenGamer say \"Not So Hot\""
+   "name": "Not So Hot"
   },
   {
    "level": 1,
@@ -89,7 +144,7 @@
   "Psycho",
   "Irredeemable"
  ],
- "profileNote": "Tracked per character. View: Pause > Options > Jason & Lucia, or hold D-pad right. Collateral damage counts; a wanted level alone does not. Irredeemable is permanent. Point values/thresholds unpublished.",
+ "profileNote": "Each character has a separate profile. Open it with D-pad right, or under Pause, then Options. Collateral damage counts, a wanted level alone does not. Irredeemable is permanent.",
  "decisions": [
   {
    "mission": "Hey Arnold!",
@@ -97,13 +152,22 @@
    "options": [
     {
      "choice": "Kill Arnold",
-     "immediate": "no payout",
-     "longTerm": "Hardened (BB/KGC) or Violent (OL)"
+     "immediate": "You get no payout.",
+     "longTerm": "Your profile drops. Guides disagree on how far, so spare him to stay Professional.",
+     "effects": [
+      "profileRuthless"
+     ]
     },
     {
      "choice": "Spare Arnold",
-     "immediate": "Restrained",
-     "longTerm": "Arnold may return; $10,000 from Brian in Ch. 4 (KGC/GR; VCH: single source)"
+     "immediate": "This counts as a restrained choice.",
+     "longTerm": "Arnold may return, and Brian may pay you $10,000 in Chapter 4.",
+     "effects": [
+      "profileRestrained",
+      "money",
+      "story"
+     ],
+     "best": true
     }
    ],
    "sources": [
@@ -112,7 +176,8 @@
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
-   ]
+   ],
+   "missionId": "m08-hey-arnold"
   },
   {
    "mission": "Island Dreams",
@@ -120,109 +185,154 @@
    "options": [
     {
      "choice": "Harpoon the shark",
-     "immediate": "Dobbs lives",
-     "longTerm": "not found"
+     "immediate": "Dobbs survives.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     },
     {
-     "choice": "do nothing",
-     "immediate": "Dobbs dies",
-     "longTerm": "not found"
+     "choice": "Do nothing",
+     "immediate": "Dobbs dies.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m09-island-dreams"
   },
   {
-   "mission": "House repairs / preparations before Coming Home",
+   "mission": "Coming Home",
    "chapter": 1,
    "options": [
     {
-     "choice": "do them (repairs, Groceries, Flowers, Necklace, Haircut, clothes)",
-     "immediate": "heart per task",
-     "longTerm": "Relationship +"
+     "choice": "Finish the house tasks",
+     "immediate": "Each task earns a heart: repairs, groceries, flowers, necklace, haircut and clothes.",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "ignore",
-     "immediate": "house unfinished",
-     "longTerm": "Relationship -"
+     "choice": "Skip the tasks",
+     "immediate": "The house stays unfinished.",
+     "longTerm": "Your relationship suffers.",
+     "effects": [
+      "relationshipDown"
+     ]
     },
     {
-     "choice": "Wall color Stormy Blue/Pastel Peach/Tropical Green",
-     "immediate": "cosmetic",
-     "longTerm": "none"
+     "choice": "Pick any wall color",
+     "immediate": "Stormy Blue, Pastel Peach and Tropical Green only change the look.",
+     "longTerm": "",
+     "effects": [
+      "cosmetic"
+     ]
     }
    ],
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m11-coming-home",
+   "title": "House repairs before Coming Home"
   },
   {
-   "mission": "Coming Home (Donnie's offer)",
+   "mission": "Coming Home",
    "chapter": 1,
    "options": [
     {
-     "choice": "accept",
-     "immediate": "scene",
-     "longTerm": "R- (BB) / scene only (KGC)"
+     "choice": "Accept Donnie's offer",
+     "immediate": "An extra scene plays.",
+     "longTerm": "Guides disagree on whether this hurts your relationship, so decline to be safe.",
+     "effects": [
+      "story"
+     ]
     },
     {
-     "choice": "decline",
-     "immediate": "-",
-     "longTerm": "R+ (BB)"
+     "choice": "Decline Donnie's offer",
+     "immediate": "",
+     "longTerm": "Your relationship may improve.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     }
    ],
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m11-coming-home",
+   "title": "Donnie's offer in the bathroom"
   },
   {
    "mission": "Down to Earth",
    "chapter": 1,
    "options": [
     {
-     "choice": "Take out smuggler",
-     "immediate": "-",
-     "longTerm": "Professional"
+     "choice": "Take out the smuggler without killing him",
+     "immediate": "",
+     "longTerm": "This counts toward your Professional profile.",
+     "effects": [
+      "profileRestrained"
+     ],
+     "best": true
     },
     {
-     "choice": "kill",
-     "immediate": "-",
-     "longTerm": "Violent"
+     "choice": "Kill the smuggler",
+     "immediate": "",
+     "longTerm": "This counts toward your Violent profile.",
+     "effects": [
+      "profileRuthless"
+     ]
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m14-down-to-earth"
   },
   {
    "mission": "Day Release",
    "chapter": 1,
    "options": [
     {
-     "choice": "Jet ski together / hold hands (NINE1NINE, balcony)",
-     "immediate": "heart",
-     "longTerm": "Relationship +"
+     "choice": "Ride the jet ski together and hold hands",
+     "immediate": "You earn a heart.",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "solo / ignore",
-     "immediate": "no gain",
-     "longTerm": "-"
+     "choice": "Go solo or ignore your partner",
+     "immediate": "You gain nothing.",
+     "longTerm": "",
+     "effects": []
     },
     {
-     "choice": "Dress, Mattia's handshake/drugs, champagne",
-     "immediate": "cosmetic",
-     "longTerm": "none"
+     "choice": "Choose the dress, Mattia's handshake, drugs or champagne",
+     "immediate": "These only change the scene.",
+     "longTerm": "",
+     "effects": [
+      "cosmetic"
+     ]
     }
    ],
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m16-day-release"
   },
   {
    "mission": "Swamped",
@@ -230,13 +340,20 @@
    "options": [
     {
      "choice": "Mention Brian's retirement",
-     "immediate": "Lucia supportive",
-     "longTerm": "Relationship +"
+     "immediate": "Lucia is supportive.",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "stay silent",
-     "immediate": "-",
-     "longTerm": "Argument in Recalibration, Relationship -"
+     "choice": "Stay silent",
+     "immediate": "",
+     "longTerm": "You argue in “Recalibration”, and your relationship suffers.",
+     "effects": [
+      "relationshipDown"
+     ]
     }
    ],
    "sources": [
@@ -244,60 +361,80 @@
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m17-swamped"
   },
   {
    "mission": "Home Sweet Home",
    "chapter": 1,
    "options": [
     {
-     "choice": "Contact Andy undetected",
-     "immediate": "-",
-     "longTerm": "Andy's jacket for Lucia"
+     "choice": "Reach Andy undetected",
+     "immediate": "",
+     "longTerm": "Lucia gets Andy's jacket.",
+     "effects": [
+      "item"
+     ]
     },
     {
-     "choice": "flee alone",
-     "immediate": "-",
-     "longTerm": "no jacket"
+     "choice": "Flee alone",
+     "immediate": "",
+     "longTerm": "You do not get the jacket.",
+     "effects": []
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m21-home-sweet-home"
   },
   {
    "mission": "Girls' Trip",
    "chapter": 2,
    "options": [
     {
-     "choice": "Defuse Kolts (2x)",
-     "immediate": "no fight",
-     "longTerm": "Lucia Professional (KGC)"
+     "choice": "Defuse the Kolts twice",
+     "immediate": "No fight breaks out.",
+     "longTerm": "This counts toward Lucia's Professional profile.",
+     "effects": [
+      "profileRestrained"
+     ],
+     "best": true
     },
     {
-     "choice": "provoke",
-     "immediate": "fistfight",
-     "longTerm": "-"
+     "choice": "Provoke the Kolts",
+     "immediate": "A fistfight starts.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m26-girls-trip"
   },
   {
    "mission": "Afternoon Delight",
    "chapter": 2,
    "options": [
     {
-     "choice": "help Frankie",
-     "immediate": "Jason dances, quiet robbery",
-     "longTerm": "no Wanted"
+     "choice": "Help Frankie",
+     "immediate": "Jason dances and the robbery stays quiet.",
+     "longTerm": "You avoid a wanted level.",
+     "effects": [
+      "story"
+     ]
     },
     {
-     "choice": "decline",
-     "immediate": "loud robbery, 3 stars",
-     "longTerm": "-"
+     "choice": "Decline to help",
+     "immediate": "The robbery turns loud and you get 3 stars.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -305,42 +442,62 @@
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m32-afternoon-delight"
   },
   {
    "mission": "What's in the Bag?",
    "chapter": 2,
    "options": [
     {
-     "choice": "Give / keep necklace",
-     "immediate": "-",
-     "longTerm": "becomes collateral on a rent problem, recovered by paying the debt"
+     "choice": "Give Linda the necklace",
+     "immediate": "",
+     "longTerm": "Either way, it becomes collateral if you cannot pay the rent, and paying the debt returns it.",
+     "effects": [
+      "item"
+     ]
+    },
+    {
+     "choice": "Keep the necklace",
+     "immediate": "",
+     "longTerm": "Either way, it becomes collateral if you cannot pay the rent, and paying the debt returns it.",
+     "effects": [
+      "item"
+     ]
     }
    ],
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m23-what-s-in-the-bag"
   },
   {
    "mission": "Dealer's Choice",
    "chapter": 3,
    "options": [
     {
-     "choice": "Pure",
-     "immediate": "peaceful",
-     "longTerm": "-"
+     "choice": "Sell it pure",
+     "immediate": "The deal stays peaceful.",
+     "longTerm": "",
+     "effects": []
     },
     {
-     "choice": "Cut + Half Price",
-     "immediate": "peaceful",
-     "longTerm": "-"
+     "choice": "Cut the drugs and take half price",
+     "immediate": "The deal stays peaceful.",
+     "longTerm": "",
+     "effects": [
+      "money"
+     ]
     },
     {
-     "choice": "Cut + Full Price",
-     "immediate": "shootout, police",
-     "longTerm": "-"
+     "choice": "Cut the drugs and demand full price",
+     "immediate": "A shootout starts and the police arrive.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -348,31 +505,48 @@
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m35-dealer-s-choice"
   },
   {
    "mission": "Dubious Provenance",
    "chapter": 3,
    "options": [
     {
-     "choice": "give statue",
-     "immediate": "Crowex watch",
-     "longTerm": "parts 2-3 open"
+     "choice": "Give the statue away",
+     "immediate": "You get a Crowex watch.",
+     "longTerm": "Parts 2 and 3 of the mission open up.",
+     "effects": [
+      "item",
+      "story"
+     ]
     },
     {
-     "choice": "decline without callback",
-     "immediate": "-",
-     "longTerm": "parts 2-3 + watch missed"
+     "choice": "Decline and never call back",
+     "immediate": "",
+     "longTerm": "You miss parts 2 and 3 and the watch. Contact Halifax again before Chapter 3 ends to avoid this.",
+     "effects": [
+      "item",
+      "story"
+     ]
     },
     {
-     "choice": "shoot Halifax",
-     "immediate": "-",
-     "longTerm": "negative profile"
+     "choice": "Shoot Halifax",
+     "immediate": "",
+     "longTerm": "Your profile suffers.",
+     "effects": [
+      "profileRuthless"
+     ]
     },
     {
-     "choice": "spare Halifax",
-     "immediate": "Loot + 32 Hustler",
-     "longTerm": "positive profile"
+     "choice": "Spare Halifax",
+     "immediate": "You get loot and a 32 Hustler.",
+     "longTerm": "Your profile improves.",
+     "effects": [
+      "item",
+      "profileRestrained"
+     ],
+     "best": true
     }
    ],
    "sources": [
@@ -380,21 +554,28 @@
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
-   ]
+   ],
+   "missionId": "m37-dubious-provenance",
+   "title": "Statue and Halifax"
   },
   {
    "mission": "Meet the Heders",
    "chapter": 3,
    "options": [
     {
-     "choice": "Surf and Turf",
-     "immediate": "-",
-     "longTerm": "Relationship +"
+     "choice": "Order Surf and Turf",
+     "immediate": "",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m36-meet-the-heders"
   },
   {
    "mission": "Mami Knows Best",
@@ -402,112 +583,179 @@
    "options": [
     {
      "choice": "Give Lorena $5,000",
-     "immediate": "-",
-     "longTerm": "Relationship +"
+     "immediate": "You pay $5,000.",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "money",
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "destroy M7 house",
-     "immediate": "-",
-     "longTerm": "house permanently changed"
+     "choice": "Destroy the M7 house",
+     "immediate": "",
+     "longTerm": "The house changes for good.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m38-mami-knows-best"
   },
   {
    "mission": "Safe Word",
    "chapter": 3,
    "options": [
     {
-     "choice": "decline pool shooting",
-     "immediate": "-",
-     "longTerm": "Relationship +"
+     "choice": "Decline to join the pool shooting",
+     "immediate": "",
+     "longTerm": "Your relationship improves.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "participate",
-     "immediate": "Lucia distracts",
-     "longTerm": "Relationship -"
+     "choice": "Join the pool shooting",
+     "immediate": "Lucia distracts the guards.",
+     "longTerm": "Your relationship suffers.",
+     "effects": [
+      "relationshipDown"
+     ]
     }
    ],
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m55-safe-word"
   },
   {
    "mission": "The Missing Link",
    "chapter": 3,
    "options": [
     {
-     "choice": "interrogate Monty fully",
-     "immediate": "-",
-     "longTerm": "Professional bonus, helps Cartel Heist"
+     "choice": "Interrogate Monty fully",
+     "immediate": "You earn a Professional bonus.",
+     "longTerm": "It helps you in “The Cartel Heist”.",
+     "effects": [
+      "story"
+     ]
     },
     {
-     "choice": "kill early",
-     "immediate": "-",
-     "longTerm": "info missing"
+     "choice": "Kill Monty early",
+     "immediate": "",
+     "longTerm": "You miss information that would have helped later.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m54-the-missing-link"
   },
   {
-   "mission": "Company Property / Hidden Charges",
+   "mission": "Company Property",
    "chapter": 3,
    "options": [
     {
-     "choice": "protect all crates",
-     "immediate": "Professional bonus",
-     "longTerm": "3 charges for Hidden Charges"
+     "choice": "Protect all 3 crates",
+     "immediate": "You earn a Professional bonus.",
+     "longTerm": "You get 3 charges for “Hidden Charges”.",
+     "effects": [
+      "item",
+      "story"
+     ]
     },
     {
-     "choice": "Hidden Charges with help",
-     "immediate": "-",
-     "longTerm": "R+, more towers, up to approx. 11 min heist time"
+     "choice": "Let the crates be destroyed",
+     "immediate": "",
+     "longTerm": "You get less explosive for “Hidden Charges”.",
+     "effects": [
+      "item"
+     ]
+    },
+    {
+     "choice": "Get help in “Hidden Charges”",
+     "immediate": "",
+     "longTerm": "Your relationship improves, and the heist gets more towers and up to about 11 minutes of time.",
+     "effects": [
+      "relationshipUp",
+      "story"
+     ],
+     "best": true
+    },
+    {
+     "choice": "Do “Hidden Charges” alone",
+     "immediate": "",
+     "longTerm": "You get less heist time.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
-   ]
+   ],
+   "missionId": "m53-company-property",
+   "title": "Crates and help in Hidden Charges"
   },
   {
    "mission": "Bricked Up",
    "chapter": 3,
    "options": [
     {
-     "choice": "take red bag",
-     "immediate": "$3,500",
-     "longTerm": "Professional bonus"
+     "choice": "Take the red bag",
+     "immediate": "You get $3,500.",
+     "longTerm": "You earn a Professional bonus.",
+     "effects": [
+      "money",
+      "story"
+     ]
     },
     {
-     "choice": "leave partner standing",
-     "immediate": "-",
-     "longTerm": "Relationship -"
+     "choice": "Leave your partner standing",
+     "immediate": "",
+     "longTerm": "Your relationship suffers.",
+     "effects": [
+      "relationshipDown"
+     ]
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m57-bricked-up"
   },
   {
    "mission": "The Cartel Heist",
    "chapter": 3,
    "options": [
     {
-     "choice": "all 10 big stacks (Perfect Heist)",
-     "immediate": "$150,000, Nicole lives",
-     "longTerm": "Effect on later missions: not found"
+     "choice": "Collect all 10 big stacks",
+     "immediate": "You earn $150,000 and Nicole lives.",
+     "longTerm": "This is the Perfect Heist.",
+     "effects": [
+      "money",
+      "story"
+     ]
     },
     {
-     "choice": "not all (Emergency Escape)",
-     "immediate": "$100,000, Nicole dies scripted",
-     "longTerm": "not found"
+     "choice": "Leave some stacks behind",
+     "immediate": "You earn $100,000 and Nicole dies in a scripted scene.",
+     "longTerm": "This is the Emergency Escape.",
+     "effects": [
+      "money",
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -516,21 +764,32 @@
     "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
-   ]
+   ],
+   "missionId": "m59-the-cartel-heist",
+   "title": "All 10 big stacks before the alarm"
   },
   {
-   "mission": "Bad Driver! (optional, before Power Play)",
+   "mission": "Bad Driver!",
    "chapter": 4,
    "options": [
     {
-     "choice": "kill Felipe",
-     "immediate": "$20,000 from Andrea",
-     "longTerm": "negative profile (implicit)"
+     "choice": "Kill Felipe",
+     "immediate": "Andrea pays you $20,000.",
+     "longTerm": "Your profile suffers.",
+     "effects": [
+      "money",
+      "profileRuthless"
+     ]
     },
     {
-     "choice": "spare",
-     "immediate": "Collect Felipe's Gift, Impaler",
-     "longTerm": "positive profile"
+     "choice": "Spare Felipe",
+     "immediate": "You collect Felipe's Gift and the Impaler.",
+     "longTerm": "Your profile improves.",
+     "effects": [
+      "item",
+      "profileRestrained"
+     ],
+     "best": true
     }
    ],
    "sources": [
@@ -538,165 +797,241 @@
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
-   ]
+   ],
+   "title": "Optional, before Power Play"
   },
   {
    "mission": "Making Gainz",
    "chapter": 4,
    "options": [
     {
-     "choice": "Steroids",
-     "immediate": "-",
-     "longTerm": "Lucia Strength 5/5"
+     "choice": "Take the steroids",
+     "immediate": "",
+     "longTerm": "Lucia's Strength rises to 5 of 5.",
+     "effects": []
     },
     {
-     "choice": "decline",
-     "immediate": "-",
-     "longTerm": "4/4"
+     "choice": "Decline the steroids",
+     "immediate": "",
+     "longTerm": "Lucia's Strength stays at 4 of 4.",
+     "effects": []
     }
    ],
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
-   ]
+   ],
+   "missionId": "m67-making-gainz"
   },
   {
    "mission": "Headliners",
    "chapter": 4,
    "options": [
     {
-     "choice": "keep hitting Bush",
-     "immediate": "-",
-     "longTerm": "Violent"
+     "choice": "Keep hitting Bush",
+     "immediate": "",
+     "longTerm": "This counts toward your Violent profile.",
+     "effects": [
+      "profileRuthless"
+     ]
     },
     {
-     "choice": "stop",
-     "immediate": "-",
-     "longTerm": "Restrained"
+     "choice": "Stop hitting Bush",
+     "immediate": "This counts as a restrained choice.",
+     "longTerm": "",
+     "effects": [
+      "profileRestrained"
+     ],
+     "best": true
     },
     {
-     "choice": "stay in the club",
-     "immediate": "-",
-     "longTerm": "R+, K17 pistol chance"
+     "choice": "Stay in the club",
+     "immediate": "",
+     "longTerm": "Your relationship improves, and you may get the K17 pistol.",
+     "effects": [
+      "relationshipUp",
+      "item"
+     ],
+     "best": true
     }
    ],
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m77-headliners"
   },
   {
    "mission": "VCIA Takedown",
    "chapter": 4,
    "options": [
     {
-     "choice": "kill Omar",
-     "immediate": "no reward",
-     "longTerm": "negative profile"
+     "choice": "Kill Omar",
+     "immediate": "You get no reward.",
+     "longTerm": "Your profile suffers.",
+     "effects": [
+      "profileRuthless"
+     ]
     },
     {
-     "choice": "incapacitate Omar",
-     "immediate": "Professional bonus / Restrained",
-     "longTerm": "Payout stays $250,000 (PO)"
+     "choice": "Incapacitate Omar",
+     "immediate": "You earn a Professional bonus and a restrained mark.",
+     "longTerm": "The payout stays $250,000.",
+     "effects": [
+      "profileRestrained",
+      "money"
+     ],
+     "best": true
     },
     {
-     "choice": "Wein: Overly Ripe Grapes / Old Term",
-     "immediate": "no suspicion / manager suspicious",
-     "longTerm": "Nate saves"
+     "choice": "Pick Overly Ripe Grapes with Wein",
+     "immediate": "Nobody gets suspicious.",
+     "longTerm": "",
+     "effects": []
+    },
+    {
+     "choice": "Pick Old Term with Wein",
+     "immediate": "The manager becomes suspicious.",
+     "longTerm": "Nate helps you out.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.player.one/gta-6-should-jason-kill-spare-omar-vcia-takedown-mission-164700"
-   ]
+   ],
+   "missionId": "m82-vcia-takedown",
+   "title": "Omar and the Wein order"
   },
   {
    "mission": "Starting From Zero",
    "chapter": 4,
    "options": [
     {
-     "choice": "stay together (only at low R)",
-     "immediate": "-",
-     "longTerm": "R+"
+     "choice": "Stay together",
+     "immediate": "",
+     "longTerm": "Your relationship improves. This choice only appears at a low relationship level.",
+     "effects": [
+      "relationshipUp"
+     ],
+     "best": true
     },
     {
-     "choice": "break up",
-     "immediate": "-",
-     "longTerm": "Tower path, Bridge endings locked"
+     "choice": "Break up",
+     "immediate": "",
+     "longTerm": "You are locked into the Tower path, and the Bridge endings close.",
+     "effects": [
+      "story"
+     ]
     },
     {
-     "choice": "shoot Mattia/Giorgio with an empty gun",
-     "immediate": "Ruthless",
-     "longTerm": "Profile -"
+     "choice": "Shoot Mattia or Giorgio with the empty gun",
+     "immediate": "This counts as a ruthless choice.",
+     "longTerm": "Your profile suffers.",
+     "effects": [
+      "profileRuthless"
+     ]
     },
     {
-     "choice": "don't shoot",
-     "immediate": "Restrained",
-     "longTerm": "Profile +"
+     "choice": "Do not shoot",
+     "immediate": "This counts as a restrained choice.",
+     "longTerm": "Your profile improves.",
+     "effects": [
+      "profileRestrained"
+     ],
+     "best": true
     }
    ],
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
+   ],
+   "missionId": "m84-starting-from-zero",
+   "title": "Breakup and the empty gun"
   },
   {
    "mission": "VC Baby",
    "chapter": 5,
    "options": [
     {
-     "choice": "help Mattia",
-     "immediate": "approx. 9 min drive",
-     "longTerm": "positive profile (GR)"
+     "choice": "Help Mattia",
+     "immediate": "You drive him to the hospital, about 9 minutes.",
+     "longTerm": "Your profile improves.",
+     "effects": [
+      "profileRestrained"
+     ],
+     "best": true
     },
     {
-     "choice": "decline",
-     "immediate": "broken leg",
-     "longTerm": "Mattia survives"
+     "choice": "Decline to help",
+     "immediate": "Mattia breaks his leg.",
+     "longTerm": "Mattia survives.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
-   ]
-  },
-  {
-   "mission": "Before Protective Custody",
-   "chapter": 5,
-   "options": [
-    {
-     "choice": "Deposit $2M into Family Savings",
-     "immediate": "not withdrawable",
-     "longTerm": "best ending"
-    },
-    {
-     "choice": "break up (only at R 1-2/4)",
-     "immediate": "-",
-     "longTerm": "Tower endings"
-    }
    ],
-   "sources": [
-    "https://outputlag.com/guides/gta-6-choices-and-consequences/",
-    "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
-    "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
-   ]
+   "missionId": "m87-vc-baby"
   },
   {
    "mission": "Protective Custody",
    "chapter": 5,
    "options": [
     {
-     "choice": "shoot Mendez",
-     "immediate": "Bridge path",
-     "longTerm": "good endings possible"
+     "choice": "Deposit $2,000,000 into Family Savings",
+     "immediate": "The money cannot be withdrawn.",
+     "longTerm": "You meet the savings requirement for the best ending.",
+     "effects": [
+      "money"
+     ],
+     "best": true
     },
     {
-     "choice": "wait + Take Deal",
-     "immediate": "Penthouse/Swamp",
-     "longTerm": "Betrayal, bad/worst endings"
+     "choice": "Break up when your relationship is low",
+     "immediate": "",
+     "longTerm": "You are locked into the Tower endings. This only works at 1 or 2 of 4 hearts.",
+     "effects": [
+      "story"
+     ]
+    }
+   ],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-choices-and-consequences/",
+    "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
+    "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
+   ],
+   "missionId": "m90-protective-custody",
+   "title": "Before Protective Custody"
+  },
+  {
+   "mission": "Protective Custody",
+   "chapter": 5,
+   "options": [
+    {
+     "choice": "Shoot Mendez",
+     "immediate": "You take the Bridge path.",
+     "longTerm": "Good endings become possible.",
+     "effects": [
+      "story"
+     ],
+     "best": true
+    },
+    {
+     "choice": "Wait and take Mendez's deal",
+     "immediate": "You end up in the Penthouse or the Swamp.",
+     "longTerm": "A betrayal follows, and you get one of the worst endings.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -706,21 +1041,30 @@
     "https://www.powerpyx.com/gta-6-all-endings/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
     "https://xboxplay.games/gta-6/gta-6-all-endings-explained-how-to-get-the-best-ending-77657"
-   ]
+   ],
+   "missionId": "m90-protective-custody",
+   "title": "Shoot Mendez or take the deal"
   },
   {
    "mission": "The End of the Road",
    "chapter": 5,
    "options": [
     {
-     "choice": "Swim For It (+Exit)",
-     "immediate": "-",
-     "longTerm": "depends on profile, relationship, savings"
+     "choice": "Choose Swim For It, then Exit",
+     "immediate": "",
+     "longTerm": "Your ending depends on your profile, relationship and savings.",
+     "effects": [
+      "story"
+     ],
+     "best": true
     },
     {
-     "choice": "No Surrender",
-     "immediate": "both die",
-     "longTerm": "independent of meter (KGE/KGC); credits differ (PPE)"
+     "choice": "Choose No Surrender",
+     "immediate": "Both characters die.",
+     "longTerm": "Your relationship level does not change this. The credits may differ if you have $2,000,000 saved.",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -730,21 +1074,28 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
+   ],
+   "missionId": "m91-the-end-of-the-road"
   },
   {
-   "mission": "Tower (Split-Up path)",
+   "mission": "Tower path",
    "chapter": 5,
    "options": [
     {
      "choice": "Stay Down",
-     "immediate": "Jason dies",
-     "longTerm": "Lucia lives"
+     "immediate": "Jason dies.",
+     "longTerm": "Lucia lives.",
+     "effects": [
+      "story"
+     ]
     },
     {
      "choice": "Defend Jason",
-     "immediate": "both die",
-     "longTerm": "-"
+     "immediate": "Both characters die.",
+     "longTerm": "",
+     "effects": [
+      "story"
+     ]
     }
    ],
    "sources": [
@@ -752,100 +1103,107 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
+   ],
+   "title": "Stay down or defend Jason"
   }
  ],
  "endings": [
   {
-   "name": "Best: Everyone survives / Two Years Later",
-   "requirements": "Both Professional, Hot Together 4/4, $2M Family Savings, shoot Mendez, Swim For It, then Exit",
-   "trophies": "Only the completion Gold 'You Gotta Know When to Get Off' (every ending); no ending-specific trophy found",
+   "name": "Best ending: everyone survives",
+   "requirements": "Both characters are Professional, you have Hot Together (4 of 4) and $2,000,000 in Family Savings. Shoot Mendez, choose Swim For It, then Exit.",
+   "trophies": "No ending has its own trophy. The Gold trophy “You Gotta Know When to Get Off” unlocks with the final mission, whatever ending you get.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
     "https://xboxplay.games/gta-6/gta-6-all-endings-explained-how-to-get-the-best-ending-77657"
-   ]
+   ],
+   "outcome": "The family is reunited, and the epilogue is Two Years Later."
   },
   {
-   "name": "Jason Takes the Fall / Jason Imprisoned",
-   "requirements": "Hardened (PPE/GL) or Professional/Hardened (KGE), 4/4, under $2M, shoot Mendez, Swim For It",
-   "trophies": "Completion Gold",
+   "name": "Jason takes the fall",
+   "requirements": "Jason is Hardened or Professional, you have Hot Together (4 of 4) and less than $2,000,000 saved. Shoot Mendez and choose Swim For It.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/",
     "https://xboxplay.games/gta-6/gta-6-all-endings-explained-how-to-get-the-best-ending-77657"
-   ]
+   ],
+   "outcome": "Jason goes to prison and Lucia goes free."
   },
   {
-   "name": "Failed Escape (Swim For It, Violent+/Exit missed)",
-   "requirements": "Psycho/Irredeemable (GL/PPE) or Violent+ (KGE)",
-   "trophies": "Completion Gold",
+   "name": "Failed Escape",
+   "requirements": "Choose Swim For It with a Psycho or Irredeemable profile, or miss the Exit. Guides disagree on whether Violent is already enough, so stay below Violent to be safe.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
+   ],
+   "outcome": "Both characters die."
   },
   {
    "name": "No Surrender",
-   "requirements": "Choose No Surrender; meter irrelevant (KGE) or Together (GL/PPE), with $2M different credits",
-   "trophies": "Completion Gold",
+   "requirements": "Choose No Surrender. Guides disagree on whether you also need a good relationship level, so keep it at Crazy in Love or higher to be safe. Having $2,000,000 saved changes the credits.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
-    "PCG-teilweise",
+    "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+    "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
+    "https://www.powerpyx.com/gta-6-all-endings/"
+   ],
+   "outcome": "Both characters die."
+  },
+  {
+   "name": "Jason escapes with Rocco",
+   "requirements": "You and Lucia are separated, both characters are Professional, and Family Savings holds $500,000 to $1,000,000.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
+   "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
    ]
   },
   {
-   "name": "Jason Escapes with Rocco",
-   "requirements": "Separated, both Professional, $500k to $1M savings (GL/PPE) / at least $500k (KGE)",
-   "trophies": "Completion Gold",
+   "name": "The Sacrifice: Stay Down",
+   "requirements": "Break up to take the Tower path, then choose Stay Down.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
-  },
-  {
-   "name": "The Sacrifice / Stay Down",
-   "requirements": "Tower path, Stay Down",
-   "trophies": "Completion Gold",
-   "sources": [
-    "https://www.gameleap.com/articles/gta-6-endings-best-ending",
-    "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
-    "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
+   ],
+   "outcome": "Jason dies and Lucia lives."
   },
   {
    "name": "Defend Jason",
-   "requirements": "Tower path, Defend Jason",
-   "trophies": "Completion Gold",
+   "requirements": "Break up to take the Tower path, then choose Defend Jason.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/"
-   ]
+   ],
+   "outcome": "Both characters die."
   },
   {
-   "name": "Mendez's Deal / Swamp / Buried in the Swamp",
-   "requirements": "Don't shoot Mendez, Take Deal",
-   "trophies": "Completion Gold",
+   "name": "Mendez's deal: buried in the Swamp",
+   "requirements": "Do not shoot Mendez in “Protective Custody”, and take his deal instead.",
+   "trophies": "Unlocks the Gold trophy “You Gotta Know When to Get Off”, like every ending.",
    "sources": [
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
     "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/",
     "https://www.powerpyx.com/gta-6-all-endings/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
     "https://xboxplay.games/gta-6/gta-6-all-endings-explained-how-to-get-the-best-ending-77657"
-   ]
+   ],
+   "outcome": "A betrayal follows, and the ending is bad."
   },
   {
-   "name": "Count/replay",
-   "requirements": "Count disputed: 8 (KGE), 9 (XPE), 12 listed/13+ (GL, PPE). After the credits you return to before Protective Custody (KGE, XPE note, VCH) or to the last two missions (PPE/GL); PNR = confirming Protective Custody at Abe's door",
-   "trophies": "'You Gotta Know When to Get Off' (Gold, final mission) cannot be missed (PPT, GW)",
+   "name": "How many endings there are",
+   "requirements": "Guides count between 7 and 13 endings, depending on whether credits variants count. After the credits you return to just before “Protective Custody” or to the last two missions, so you can replay for another ending.",
+   "trophies": "The Gold trophy “You Gotta Know When to Get Off” unlocks with the final mission and cannot be missed.",
    "sources": [
     "https://gta.wiki/w/You_Gotta_Know_When_to_Get_Off",
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
@@ -855,16 +1213,16 @@
    ]
   }
  ],
- "endingsNote": "Count disputed: Push Square 7 main endings + 9 credits variants; PowerPyx 12 numbered/13+; meowdb/VGC 8. Point of no return: \"Protective Custody\" at Abe's door; after the credits the game returns you to just before it.",
+ "endingsNote": "Guides count between 7 and 13 endings. The point of no return is “Protective Custody”, when you confirm at Abe's door. After the credits the game returns you to just before it.",
  "bestEnding": {
-  "jason": "Professional",
-  "lucia": "Professional",
-  "relationship": "Hot Together (4/4)",
-  "mendez": "shoot",
-  "bridge": "Swim For It",
+  "jason": "Keep Jason's profile at Professional.",
+  "lucia": "Keep Lucia's profile at Professional.",
+  "relationship": "Raise your relationship to Hot Together, 4 of 4 hearts.",
+  "mendez": "Shoot Mendez.",
+  "bridge": "Choose Swim For It, then Exit.",
   "savings": 2000000,
-  "deadline": "Before \"Protective Custody\" starts",
-  "note": "Per PowerPyx. Push Square says Hardened / Crazy in Love suffice for the main path; whether the same epilogue follows is unconfirmed. A $500k threshold changes a post-breakup epilogue (gtanswers).",
+  "deadline": "Finish before “Protective Custody” starts.",
+  "note": "Aim for the full list. Lower profiles or relationship may still reach the main path, but the same epilogue is not guaranteed. After a breakup, having $500,000 saved changes the epilogue.",
   "sources": [
    "https://www.powerpyx.com/gta-6-all-endings-guide/",
    "https://www.pushsquare.com/guides/gta-6-endings-and-point-of-no-return",
@@ -892,12 +1250,12 @@
     },
     {
      "id": "D3",
-     "label": "Weapon: Shotgun or Tactical Rifle",
+     "label": "Weapon: shotgun or tactical rifle",
      "kind": "decision"
     },
     {
      "id": "M5",
-     "label": "Lab Fees / Just a Scratch / ...",
+     "label": "Lab Fees and Just a Scratch",
      "kind": "step"
     },
     {
@@ -907,7 +1265,7 @@
     },
     {
      "id": "D7",
-     "label": "Mandy: Interrupt / Provoke / Defuse",
+     "label": "Mandy: interrupt, provoke or defuse",
      "kind": "decision"
     },
     {
@@ -922,12 +1280,12 @@
     },
     {
      "id": "P8A",
-     "label": "P-: Hardened per BB/KGC, Violent per OL; no bonus",
+     "label": "Profile drops, no bonus",
      "kind": "step"
     },
     {
      "id": "P8B",
-     "label": "P+: Restrained; Arnold may return; $10,000 from Brian in Ch. 4 per KGC/GR",
+     "label": "Restrained, Arnold may return",
      "kind": "step"
     },
     {
@@ -947,37 +1305,37 @@
     },
     {
      "id": "R9B",
-     "label": "Dobbs dies - consequence ?",
+     "label": "Dobbs dies",
      "kind": "step"
     },
     {
      "id": "HOUSE",
-     "label": "Before Coming Home: house repairs + Lucia preparations",
+     "label": "House repairs before Coming Home",
      "kind": "step"
     },
     {
      "id": "DH",
-     "label": "do them?",
+     "label": "Do the house tasks?",
      "kind": "decision"
     },
     {
      "id": "RH1",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "RH2",
-     "label": "R-",
+     "label": "Relationship suffers",
      "kind": "step"
     },
     {
      "id": "DPAINT",
-     "label": "Wall color",
+     "label": "Pick a wall color",
      "kind": "decision"
     },
     {
      "id": "RC",
-     "label": "cosmetic only",
+     "label": "Cosmetic only",
      "kind": "step"
     },
     {
@@ -992,12 +1350,12 @@
     },
     {
      "id": "R11A",
-     "label": "R- per BB; KGC only an extra scene",
+     "label": "Extra scene, may hurt relationship",
      "kind": "step"
     },
     {
      "id": "R11B",
-     "label": "R+ per BB",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
@@ -1007,7 +1365,7 @@
     },
     {
      "id": "D12",
-     "label": "Say Nothing / Saved Cash",
+     "label": "Say nothing or pick Saved Cash",
      "kind": "decision"
     },
     {
@@ -1017,7 +1375,7 @@
     },
     {
      "id": "D13",
-     "label": "Kingfishers: Reason / Threaten",
+     "label": "Kingfishers: reason or threaten",
      "kind": "decision"
     },
     {
@@ -1027,17 +1385,17 @@
     },
     {
      "id": "D14",
-     "label": "Smuggler: take out or kill",
+     "label": "Take out or kill the smuggler",
      "kind": "decision"
     },
     {
      "id": "P14A",
-     "label": "P+: Professional",
+     "label": "Profile improves: Professional",
      "kind": "step"
     },
     {
      "id": "P14B",
-     "label": "P-: Violent",
+     "label": "Profile drops: Violent",
      "kind": "step"
     },
     {
@@ -1047,22 +1405,22 @@
     },
     {
      "id": "D16",
-     "label": "Jet ski together / hold hands NINE1NINE + balcony",
+     "label": "Jet ski together, hold hands",
      "kind": "decision"
     },
     {
      "id": "R16A",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "R16B",
-     "label": "no gain",
+     "label": "No gain",
      "kind": "step"
     },
     {
      "id": "D16b",
-     "label": "Dress, Mattia handshake, drugs, champagne",
+     "label": "Dress, handshake, drugs, champagne",
      "kind": "decision"
     },
     {
@@ -1077,12 +1435,12 @@
     },
     {
      "id": "R17A",
-     "label": "R+ / Lucia supportive",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "R17B",
-     "label": "R- argument in Recalibration",
+     "label": "Argument in Recalibration",
      "kind": "step"
     },
     {
@@ -1092,7 +1450,7 @@
     },
     {
      "id": "M20",
-     "label": "Tourist Trap - PNR Ch.1",
+     "label": "Point of no return: Tourist Trap",
      "kind": "step"
     },
     {
@@ -1102,12 +1460,12 @@
     },
     {
      "id": "D21",
-     "label": "flee alone or contact Andy",
+     "label": "Reach Andy or flee alone",
      "kind": "decision"
     },
     {
      "id": "R21",
-     "label": "Andy's jacket for Lucia",
+     "label": "Lucia gets Andy's jacket",
      "kind": "step"
     },
     {
@@ -1132,7 +1490,7 @@
     {
      "from": "D3",
      "to": "M5",
-     "label": "mission weapon only, no long-term effect"
+     "label": "No lasting effect"
     },
     {
      "from": "M5",
@@ -1145,7 +1503,7 @@
     {
      "from": "D7",
      "to": "M8",
-     "label": "dialogue only, Mandy always asks to leave"
+     "label": "Dialogue only"
     },
     {
      "from": "M8",
@@ -1154,12 +1512,12 @@
     {
      "from": "D8",
      "to": "P8A",
-     "label": "kill"
+     "label": "Kill"
     },
     {
      "from": "D8",
      "to": "P8B",
-     "label": "spare"
+     "label": "Spare"
     },
     {
      "from": "P8A",
@@ -1176,12 +1534,12 @@
     {
      "from": "D9",
      "to": "R9A",
-     "label": "harpoon"
+     "label": "Harpoon"
     },
     {
      "from": "D9",
      "to": "R9B",
-     "label": "nothing"
+     "label": "Do nothing"
     },
     {
      "from": "R9A",
@@ -1198,12 +1556,12 @@
     {
      "from": "DH",
      "to": "RH1",
-     "label": "yes: repairs, Groceries, Flowers, Necklace, Haircut, clothes"
+     "label": "Do them"
     },
     {
      "from": "DH",
      "to": "RH2",
-     "label": "no / walls unfinished"
+     "label": "Skip them"
     },
     {
      "from": "DH",
@@ -1212,7 +1570,7 @@
     {
      "from": "DPAINT",
      "to": "RC",
-     "label": "Stormy Blue / Pastel Peach / Tropical Green"
+     "label": "Any color"
     },
     {
      "from": "RH1",
@@ -1229,12 +1587,12 @@
     {
      "from": "D11",
      "to": "R11A",
-     "label": "accept"
+     "label": "Accept"
     },
     {
      "from": "D11",
      "to": "R11B",
-     "label": "decline"
+     "label": "Decline"
     },
     {
      "from": "R11A",
@@ -1251,7 +1609,7 @@
     {
      "from": "D12",
      "to": "M13",
-     "label": "both: bank denies the loan"
+     "label": "Bank denies the loan"
     },
     {
      "from": "M13",
@@ -1260,7 +1618,7 @@
     {
      "from": "D13",
      "to": "M14",
-     "label": "dialogue only, fight always happens, counts toward profile"
+     "label": "Fight always happens"
     },
     {
      "from": "M14",
@@ -1269,12 +1627,12 @@
     {
      "from": "D14",
      "to": "P14A",
-     "label": "take out"
+     "label": "Take out"
     },
     {
      "from": "D14",
      "to": "P14B",
-     "label": "kill"
+     "label": "Kill"
     },
     {
      "from": "P14A",
@@ -1291,12 +1649,12 @@
     {
      "from": "D16",
      "to": "R16A",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "D16",
      "to": "R16B",
-     "label": "solo / ignore"
+     "label": "Solo or ignore"
     },
     {
      "from": "M16",
@@ -1305,7 +1663,7 @@
     {
      "from": "D16b",
      "to": "M17",
-     "label": "no long-term effect"
+     "label": "No lasting effect"
     },
     {
      "from": "R16A",
@@ -1322,12 +1680,12 @@
     {
      "from": "D17",
      "to": "R17A",
-     "label": "tell"
+     "label": "Tell"
     },
     {
      "from": "D17",
      "to": "R17B",
-     "label": "stay silent"
+     "label": "Stay silent"
     },
     {
      "from": "R17A",
@@ -1352,12 +1710,12 @@
     {
      "from": "D21",
      "to": "R21",
-     "label": "reach Andy undetected"
+     "label": "Reach Andy unseen"
     },
     {
      "from": "D21",
      "to": "M22",
-     "label": "alone"
+     "label": "Flee alone"
     },
     {
      "from": "R21",
@@ -1380,27 +1738,27 @@
     },
     {
      "id": "R23",
-     "label": "If the rent can't be paid it becomes collateral anyway; paying the debt = returned",
+     "label": "Collateral if rent is unpaid",
      "kind": "step"
     },
     {
      "id": "CARE",
-     "label": "Taking Care of Jason / Slam Dunk / Breakfast Run / Thrillbillies",
+     "label": "Taking Care of Jason and Slam Dunk",
      "kind": "step"
     },
     {
      "id": "DC",
-     "label": "Sleep next to Jason, medication, breakfast, clothes + hold hands",
+     "label": "Care for Jason and hold hands",
      "kind": "decision"
     },
     {
      "id": "RC1",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "RC2",
-     "label": "no gain",
+     "label": "No gain",
      "kind": "step"
     },
     {
@@ -1410,17 +1768,17 @@
     },
     {
      "id": "D26",
-     "label": "Kolts: Defuse twice / Provoke",
+     "label": "Kolts: defuse twice or provoke",
      "kind": "decision"
     },
     {
      "id": "P26A",
-     "label": "no fight; P+ Lucia Professional",
+     "label": "No fight, Lucia's profile improves",
      "kind": "step"
     },
     {
      "id": "P26B",
-     "label": "fistfight",
+     "label": "Fistfight",
      "kind": "step"
     },
     {
@@ -1430,7 +1788,7 @@
     },
     {
      "id": "D31",
-     "label": "Order: Bowling / Pawn shop / Mud Club",
+     "label": "Order: bowling, pawn shop, Mud Club",
      "kind": "decision"
     },
     {
@@ -1440,27 +1798,27 @@
     },
     {
      "id": "D32",
-     "label": "help Frankie",
+     "label": "Help Frankie?",
      "kind": "decision"
     },
     {
      "id": "R32A",
-     "label": "Jason dances, quiet robbery, no Wanted per BB",
+     "label": "Quiet robbery, no wanted level",
      "kind": "step"
     },
     {
      "id": "R32B",
-     "label": "loud, 3 stars, hard escape",
+     "label": "Loud robbery, 3 stars",
      "kind": "step"
     },
     {
      "id": "M33",
-     "label": "Checking Out - PNR Ch.2",
+     "label": "Point of no return: Checking Out",
      "kind": "step"
     },
     {
      "id": "OPT",
-     "label": "Optional Twist Wrist Smash Grab: guard calm/threaten/leave - same $2,000",
+     "label": "Twist Wrist Smash Grab: same $2,000",
      "kind": "step"
     }
    ],
@@ -1472,7 +1830,7 @@
     {
      "from": "D23",
      "to": "R23",
-     "label": "both"
+     "label": "Either way"
     },
     {
      "from": "R23",
@@ -1485,12 +1843,12 @@
     {
      "from": "DC",
      "to": "RC1",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "DC",
      "to": "RC2",
-     "label": "skip"
+     "label": "Skip"
     },
     {
      "from": "RC1",
@@ -1507,12 +1865,12 @@
     {
      "from": "D26",
      "to": "P26A",
-     "label": "defuse"
+     "label": "Defuse"
     },
     {
      "from": "D26",
      "to": "P26B",
-     "label": "provoke"
+     "label": "Provoke"
     },
     {
      "from": "P26A",
@@ -1529,7 +1887,7 @@
     {
      "from": "D31",
      "to": "M32",
-     "label": "order only"
+     "label": "Order does not matter"
     },
     {
      "from": "M32",
@@ -1538,12 +1896,12 @@
     {
      "from": "D32",
      "to": "R32A",
-     "label": "help"
+     "label": "Help"
     },
     {
      "from": "D32",
      "to": "R32B",
-     "label": "decline"
+     "label": "Decline"
     },
     {
      "from": "R32A",
@@ -1570,12 +1928,12 @@
     },
     {
      "id": "R34A",
-     "label": "$500 each, must be spent; extra dancers",
+     "label": "$500 each to spend, extra dancers",
      "kind": "step"
     },
     {
      "id": "R34B",
-     "label": "on to Boobie",
+     "label": "Move on to Boobie",
      "kind": "step"
     },
     {
@@ -1585,27 +1943,27 @@
     },
     {
      "id": "D35",
-     "label": "Pure or Cut",
+     "label": "Sell it pure or cut",
      "kind": "decision"
     },
     {
      "id": "R35A",
-     "label": "peaceful",
+     "label": "Peaceful deal",
      "kind": "step"
     },
     {
      "id": "D35b",
-     "label": "Half Price or Take it or leave it",
+     "label": "Half price or full price",
      "kind": "decision"
     },
     {
      "id": "R35B",
-     "label": "peaceful, half price per BB",
+     "label": "Peaceful, at half price",
      "kind": "step"
     },
     {
      "id": "R35C",
-     "label": "Shootout + police",
+     "label": "Shootout and police",
      "kind": "step"
     },
     {
@@ -1615,12 +1973,12 @@
     },
     {
      "id": "D36",
-     "label": "Surf and Turf",
+     "label": "Order Surf and Turf",
      "kind": "decision"
     },
     {
      "id": "R36",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
@@ -1630,17 +1988,17 @@
     },
     {
      "id": "D37",
-     "label": "Give or decline statue",
+     "label": "Give or decline the statue",
      "kind": "decision"
     },
     {
      "id": "R37A",
-     "label": "Crowex Bobby Ambrose Uhr",
+     "label": "Crowex Bobby Ambrose watch",
      "kind": "step"
     },
     {
      "id": "R37B",
-     "label": "Re-contact Halifax before the end of Ch. 3 or it is missed; watch gone",
+     "label": "Call Halifax again or miss out",
      "kind": "step"
     },
     {
@@ -1650,12 +2008,12 @@
     },
     {
      "id": "R37C",
-     "label": "Confrontation later; part 3 open per VCH",
+     "label": "Confrontation later, part 3 open",
      "kind": "step"
     },
     {
      "id": "R37D",
-     "label": "Alternative route to the statue",
+     "label": "Another route to the statue",
      "kind": "step"
     },
     {
@@ -1665,12 +2023,12 @@
     },
     {
      "id": "P37A",
-     "label": "P-",
+     "label": "Profile drops",
      "kind": "step"
     },
     {
      "id": "P37B",
-     "label": "P+; Loot + 32 Hustler",
+     "label": "Profile improves, loot and 32 Hustler",
      "kind": "step"
     },
     {
@@ -1685,37 +2043,37 @@
     },
     {
      "id": "R38",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "D38b",
-     "label": "destroy M7 house",
+     "label": "Destroy the M7 house",
      "kind": "decision"
     },
     {
      "id": "R38b",
-     "label": "house permanently changed",
+     "label": "House changed for good",
      "kind": "step"
     },
     {
      "id": "M41",
-     "label": "Here Kitty Kitty / Credit Check",
+     "label": "Here, Kitty Kitty and Credit Check",
      "kind": "step"
     },
     {
      "id": "D41",
-     "label": "Credit Check: tenderness",
+     "label": "Credit Check: show tenderness",
      "kind": "decision"
     },
     {
      "id": "R41",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "M52",
-     "label": "Ride or Die: pay $1,580 for sneakers or basketball",
+     "label": "Ride or Die: sneakers or basketball",
      "kind": "step"
     },
     {
@@ -1725,22 +2083,22 @@
     },
     {
      "id": "D55",
-     "label": "Take part in the pool shooting",
+     "label": "Join the pool shooting?",
      "kind": "decision"
     },
     {
      "id": "R55A",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "R55B",
-     "label": "R-; Lucia distracts",
+     "label": "Relationship suffers, Lucia distracts",
      "kind": "step"
     },
     {
      "id": "PREP",
-     "label": "Heist-Prep: Company Property, Hidden Charges, The Missing Link, Sinfrontera, Security Expert",
+     "label": "Heist prep missions",
      "kind": "step"
     },
     {
@@ -1750,12 +2108,12 @@
     },
     {
      "id": "R53A",
-     "label": "P+; 3 charges for Hidden Charges",
+     "label": "Professional bonus, 3 charges",
      "kind": "step"
     },
     {
      "id": "R53B",
-     "label": "less explosive",
+     "label": "Less explosive for the heist",
      "kind": "step"
     },
     {
@@ -1765,12 +2123,12 @@
     },
     {
      "id": "R54A",
-     "label": "P+ bonus; helps Cartel Heist",
+     "label": "Bonus, helps the Cartel Heist",
      "kind": "step"
     },
     {
      "id": "R54B",
-     "label": "info missing",
+     "label": "Information missing",
      "kind": "step"
     },
     {
@@ -1780,37 +2138,37 @@
     },
     {
      "id": "R58A",
-     "label": "R+; more towers, more heist time",
+     "label": "Relationship up, more heist time",
      "kind": "step"
     },
     {
      "id": "R58B",
-     "label": "less time",
+     "label": "Less heist time",
      "kind": "step"
     },
     {
      "id": "BB57",
-     "label": "Bricked Up: red bag / pick up partner",
+     "label": "Bricked Up: red bag, pick up partner",
      "kind": "step"
     },
     {
      "id": "M59",
-     "label": "The Cartel Heist - PNR Ch.3",
+     "label": "Point of no return: Cartel Heist",
      "kind": "step"
     },
     {
      "id": "D59",
-     "label": "all 10 big stacks before the alarm",
+     "label": "All 10 big stacks before the alarm",
      "kind": "decision"
     },
     {
      "id": "R59A",
-     "label": "Nicole lives; $150,000",
+     "label": "Nicole lives, $150,000",
      "kind": "step"
     },
     {
      "id": "R59B",
-     "label": "Nicole dies, $100,000; later consequences ?",
+     "label": "Nicole dies, $100,000",
      "kind": "step"
     }
    ],
@@ -1822,12 +2180,12 @@
     {
      "from": "D34",
      "to": "R34A",
-     "label": "take"
+     "label": "Take"
     },
     {
      "from": "D34",
      "to": "R34B",
-     "label": "no"
+     "label": "Decline"
     },
     {
      "from": "R34A",
@@ -1854,12 +2212,12 @@
     {
      "from": "D35b",
      "to": "R35B",
-     "label": "Half Price"
+     "label": "Half price"
     },
     {
      "from": "D35b",
      "to": "R35C",
-     "label": "Full Price"
+     "label": "Full price"
     },
     {
      "from": "R35A",
@@ -1880,7 +2238,7 @@
     {
      "from": "D36",
      "to": "R36",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "M36",
@@ -1893,12 +2251,12 @@
     {
      "from": "D37",
      "to": "R37A",
-     "label": "give"
+     "label": "Give"
     },
     {
      "from": "D37",
      "to": "R37B",
-     "label": "decline"
+     "label": "Decline"
     },
     {
      "from": "R37A",
@@ -1907,12 +2265,12 @@
     {
      "from": "D37b",
      "to": "R37C",
-     "label": "trust"
+     "label": "Trust"
     },
     {
      "from": "D37b",
      "to": "R37D",
-     "label": "distrust"
+     "label": "Distrust"
     },
     {
      "from": "R37C",
@@ -1925,12 +2283,12 @@
     {
      "from": "D37c",
      "to": "P37A",
-     "label": "shoot"
+     "label": "Shoot"
     },
     {
      "from": "D37c",
      "to": "P37B",
-     "label": "spare"
+     "label": "Spare"
     },
     {
      "from": "P37A",
@@ -1947,7 +2305,7 @@
     {
      "from": "D38",
      "to": "R38",
-     "label": "give"
+     "label": "Give"
     },
     {
      "from": "M38",
@@ -1956,7 +2314,7 @@
     {
      "from": "D38b",
      "to": "R38b",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "R38",
@@ -1973,7 +2331,7 @@
     {
      "from": "D41",
      "to": "R41",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "R41",
@@ -1990,12 +2348,12 @@
     {
      "from": "D55",
      "to": "R55A",
-     "label": "decline"
+     "label": "Decline"
     },
     {
      "from": "D55",
      "to": "R55B",
-     "label": "participate"
+     "label": "Join in"
     },
     {
      "from": "R55A",
@@ -2012,12 +2370,12 @@
     {
      "from": "D53",
      "to": "R53A",
-     "label": "all 3 crates"
+     "label": "All 3 crates"
     },
     {
      "from": "D53",
      "to": "R53B",
-     "label": "destroyed"
+     "label": "Destroyed"
     },
     {
      "from": "R53A",
@@ -2030,12 +2388,12 @@
     {
      "from": "D54",
      "to": "R54A",
-     "label": "full"
+     "label": "Full"
     },
     {
      "from": "D54",
      "to": "R54B",
-     "label": "kill early"
+     "label": "Kill early"
     },
     {
      "from": "R54A",
@@ -2048,12 +2406,12 @@
     {
      "from": "D58",
      "to": "R58A",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "D58",
      "to": "R58B",
-     "label": "alone"
+     "label": "Alone"
     },
     {
      "from": "R58A",
@@ -2074,12 +2432,12 @@
     {
      "from": "D59",
      "to": "R59A",
-     "label": "yes, Perfect Heist"
+     "label": "Yes, Perfect Heist"
     },
     {
      "from": "D59",
      "to": "R59B",
-     "label": "no, Emergency Escape"
+     "label": "No, Emergency Escape"
     }
    ]
   },
@@ -2093,12 +2451,12 @@
     },
     {
      "id": "D62",
-     "label": "Vehicle per character",
+     "label": "Vehicle for each character",
      "kind": "decision"
     },
     {
      "id": "R62",
-     "label": "both keep their car",
+     "label": "Both keep their car",
      "kind": "step"
     },
     {
@@ -2108,22 +2466,22 @@
     },
     {
      "id": "D64",
-     "label": "Tequila Sunrise for Lucia",
+     "label": "Bring Lucia a Tequila Sunrise",
      "kind": "decision"
     },
     {
      "id": "R64",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "D64b",
-     "label": "Eddie Acosta invitation",
+     "label": "Eddie Acosta's invitation",
      "kind": "decision"
     },
     {
      "id": "R64b",
-     "label": "Rooftop party open; paying with NFT = loss of money",
+     "label": "Rooftop party, NFT payment loses money",
      "kind": "step"
     },
     {
@@ -2133,22 +2491,22 @@
     },
     {
      "id": "D67",
-     "label": "Steroids",
+     "label": "Take the steroids",
      "kind": "decision"
     },
     {
      "id": "R67A",
-     "label": "Lucia Muscle 5/5",
+     "label": "Lucia's Strength 5 of 5",
      "kind": "step"
     },
     {
      "id": "R67B",
-     "label": "4/4",
+     "label": "Strength stays 4 of 4",
      "kind": "step"
     },
     {
      "id": "M68",
-     "label": "Watch It: outfit Nola Relaxed / Refined",
+     "label": "Watch It: Nola Relaxed or Refined",
      "kind": "step"
     },
     {
@@ -2158,7 +2516,7 @@
     },
     {
      "id": "M74",
-     "label": "Fresh Evidence: Rock Paper Scissors is only the puzzle path",
+     "label": "Fresh Evidence, Rock Paper Scissors",
      "kind": "step"
     },
     {
@@ -2168,7 +2526,7 @@
     },
     {
      "id": "BD",
-     "label": "Bad Driver! - do it before Power Play; kill Felipe = $20,000, spare = Impaler + P+",
+     "label": "Bad Driver!: do before Power Play",
      "kind": "step"
     },
     {
@@ -2178,7 +2536,7 @@
     },
     {
      "id": "D76",
-     "label": "shoot Gustavo",
+     "label": "Shoot Gustavo",
      "kind": "decision"
     },
     {
@@ -2193,17 +2551,17 @@
     },
     {
      "id": "D77",
-     "label": "keep hitting Bush",
+     "label": "Keep hitting Bush",
      "kind": "decision"
     },
     {
      "id": "P77A",
-     "label": "P-: Violent",
+     "label": "Profile drops: Violent",
      "kind": "step"
     },
     {
      "id": "P77B",
-     "label": "P+: Restrained",
+     "label": "Profile improves: Restrained",
      "kind": "step"
     },
     {
@@ -2213,7 +2571,7 @@
     },
     {
      "id": "R77",
-     "label": "R+ extra, K17 pistol chance",
+     "label": "Relationship up, K17 pistol chance",
      "kind": "step"
     },
     {
@@ -2228,27 +2586,27 @@
     },
     {
      "id": "P82A",
-     "label": "P+ Professional",
+     "label": "Profile improves: Professional",
      "kind": "step"
     },
     {
      "id": "P82B",
-     "label": "P-",
+     "label": "Profile drops",
      "kind": "step"
     },
     {
      "id": "M83",
-     "label": "Sunset - PNR Ch.4",
+     "label": "Point of no return: Sunset",
      "kind": "step"
     },
     {
      "id": "D83",
-     "label": "shoot Raul",
+     "label": "Shoot Raul",
      "kind": "decision"
     },
     {
      "id": "R83",
-     "label": "Raul dies; otherwise the partner shoots",
+     "label": "Raul dies, or your partner shoots",
      "kind": "step"
     },
     {
@@ -2258,32 +2616,32 @@
     },
     {
      "id": "D84",
-     "label": "Relationship: stay together or break up - only at low R",
+     "label": "Stay or break up (low relationship)",
      "kind": "decision"
     },
     {
      "id": "R84A",
-     "label": "R+",
+     "label": "Relationship improves",
      "kind": "step"
     },
     {
      "id": "R84B",
-     "label": "Endings restricted: Tower path",
+     "label": "Tower path only",
      "kind": "step"
     },
     {
      "id": "D84b",
-     "label": "Mattia/Giorgio with an empty gun",
+     "label": "Empty gun: shoot Mattia or Giorgio",
      "kind": "decision"
     },
     {
      "id": "P84A",
-     "label": "Ruthless, P-",
+     "label": "Ruthless, profile drops",
      "kind": "step"
     },
     {
      "id": "P84B",
-     "label": "Restrained, P+",
+     "label": "Restrained, profile improves",
      "kind": "step"
     }
    ],
@@ -2295,7 +2653,7 @@
     {
      "from": "D62",
      "to": "R62",
-     "label": "Choice"
+     "label": "Your choice"
     },
     {
      "from": "R62",
@@ -2308,7 +2666,7 @@
     {
      "from": "D64",
      "to": "R64",
-     "label": "bring"
+     "label": "Bring it"
     },
     {
      "from": "M64",
@@ -2317,7 +2675,7 @@
     {
      "from": "D64b",
      "to": "R64b",
-     "label": "both"
+     "label": "Either way"
     },
     {
      "from": "R64",
@@ -2334,12 +2692,12 @@
     {
      "from": "D67",
      "to": "R67A",
-     "label": "yes"
+     "label": "Yes"
     },
     {
      "from": "D67",
      "to": "R67B",
-     "label": "no"
+     "label": "No"
     },
     {
      "from": "R67A",
@@ -2376,7 +2734,7 @@
     {
      "from": "D76",
      "to": "R76",
-     "label": "both"
+     "label": "Either way"
     },
     {
      "from": "R76",
@@ -2389,12 +2747,12 @@
     {
      "from": "D77",
      "to": "P77A",
-     "label": "continue"
+     "label": "Continue"
     },
     {
      "from": "D77",
      "to": "P77B",
-     "label": "stop"
+     "label": "Stop"
     },
     {
      "from": "P77A",
@@ -2407,7 +2765,7 @@
     {
      "from": "D77b",
      "to": "R77",
-     "label": "stay"
+     "label": "Stay"
     },
     {
      "from": "D77b",
@@ -2420,12 +2778,12 @@
     {
      "from": "D82",
      "to": "P82A",
-     "label": "incapacitate / let go"
+     "label": "Incapacitate or let go"
     },
     {
      "from": "D82",
      "to": "P82B",
-     "label": "kill"
+     "label": "Kill"
     },
     {
      "from": "P82A",
@@ -2442,7 +2800,7 @@
     {
      "from": "D83",
      "to": "R83",
-     "label": "both"
+     "label": "Either way"
     },
     {
      "from": "R83",
@@ -2455,12 +2813,12 @@
     {
      "from": "D84",
      "to": "R84A",
-     "label": "stay"
+     "label": "Stay"
     },
     {
      "from": "D84",
      "to": "R84B",
-     "label": "break up"
+     "label": "Break up"
     },
     {
      "from": "R84A",
@@ -2473,12 +2831,12 @@
     {
      "from": "D84b",
      "to": "P84A",
-     "label": "shoot"
+     "label": "Shoot"
     },
     {
      "from": "D84b",
      "to": "P84B",
-     "label": "not"
+     "label": "Do not shoot"
     }
    ]
   },
@@ -2502,42 +2860,42 @@
     },
     {
      "id": "D87",
-     "label": "help Mattia",
+     "label": "Help Mattia",
      "kind": "decision"
     },
     {
      "id": "R87A",
-     "label": "Hospital drive; P+ per GR",
+     "label": "Hospital drive, profile improves",
      "kind": "step"
     },
     {
      "id": "R87B",
-     "label": "Mattia breaks his leg; survives",
+     "label": "Mattia breaks his leg, survives",
      "kind": "step"
     },
     {
      "id": "PRE",
-     "label": "Before Protective Custody: Family Savings at $2M, $150,000 in Checking for Abe's fee, manual save",
+     "label": "Prepare: savings, fee, manual save",
      "kind": "step"
     },
     {
      "id": "DB",
-     "label": "Relationship low: break up",
+     "label": "Break up if relationship is low",
      "kind": "decision"
     },
     {
      "id": "TOWER",
-     "label": "Tower/Penthouse path",
+     "label": "Tower path",
      "kind": "step"
     },
     {
      "id": "M90",
-     "label": "Protective Custody - PNR Ch.5, Proceed at Abe's door",
+     "label": "Point of no return: Protective Custody",
      "kind": "step"
     },
     {
      "id": "DM",
-     "label": "Shoot Mendez or wait and Take Deal",
+     "label": "Shoot Mendez or take the deal",
      "kind": "decision"
     },
     {
@@ -2547,7 +2905,7 @@
     },
     {
      "id": "SW",
-     "label": "Swamp/Penthouse ending, bad/death per sources",
+     "label": "Swamp or Penthouse, bad ending",
      "kind": "step"
     },
     {
@@ -2562,12 +2920,12 @@
     },
     {
      "id": "E1",
-     "label": "both die",
+     "label": "Both die",
      "kind": "step"
     },
     {
      "id": "E2",
-     "label": "Profile + relationship + savings",
+     "label": "Profile, relationship and savings",
      "kind": "decision"
     },
     {
@@ -2582,7 +2940,7 @@
     },
     {
      "id": "EF",
-     "label": "both die",
+     "label": "Both die",
      "kind": "step"
     },
     {
@@ -2597,7 +2955,7 @@
     },
     {
      "id": "ET2",
-     "label": "both die",
+     "label": "Both die",
      "kind": "step"
     }
    ],
@@ -2617,12 +2975,12 @@
     {
      "from": "D87",
      "to": "R87A",
-     "label": "help"
+     "label": "Help"
     },
     {
      "from": "D87",
      "to": "R87B",
-     "label": "no"
+     "label": "Decline"
     },
     {
      "from": "R87A",
@@ -2639,12 +2997,12 @@
     {
      "from": "DB",
      "to": "TOWER",
-     "label": "break up"
+     "label": "Break up"
     },
     {
      "from": "DB",
      "to": "M90",
-     "label": "together"
+     "label": "Stay together"
     },
     {
      "from": "M90",
@@ -2653,12 +3011,12 @@
     {
      "from": "DM",
      "to": "BR",
-     "label": "shoot"
+     "label": "Shoot"
     },
     {
      "from": "DM",
      "to": "SW",
-     "label": "Take Deal"
+     "label": "Take deal"
     },
     {
      "from": "BR",
@@ -2676,17 +3034,17 @@
     {
      "from": "DS",
      "to": "E2",
-     "label": "Swim For It + Exit"
+     "label": "Swim, then Exit"
     },
     {
      "from": "E2",
      "to": "EB",
-     "label": "Professional, 4/4, $2M"
+     "label": "All requirements met"
     },
     {
      "from": "E2",
      "to": "EG",
-     "label": "clean, 4/4, under $2M"
+     "label": "Under $2,000,000"
     },
     {
      "from": "E2",
