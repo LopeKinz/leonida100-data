@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22T02:02:31Z",
+ "updated": "2026-12-22T03:07:33Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -94,6 +94,8 @@
   "map/native-vehicle-variants.json",
   "map/native-world-activities.json",
   "map/native-yellow-loot-boxes.json",
+  "map/open-gta6-map.json",
+  "map/own-places.json",
   "map/wildlife.json"
  ]
 }

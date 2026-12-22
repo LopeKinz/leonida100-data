@@ -66,6 +66,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stealth+Sniping+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-stealth-sniping"
    ]
   },
   {
@@ -99,6 +102,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Long-Range+Sniping+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-long-range-sniping"
    ]
   },
   {
@@ -132,6 +138,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Ups+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_region_convenience_stores",
+    "native_region_liquor_stores",
+    "native_region_fast_food"
    ]
   },
   {
@@ -143,6 +154,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_pay_n_spray"
    ]
   },
   {
@@ -176,6 +190,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cop+Weapon+Theft+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "ogm_police_stations"
    ]
   },
   {
@@ -187,6 +204,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Up+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_region_convenience_stores",
+    "native_region_liquor_stores",
+    "native_region_fast_food"
    ]
   },
   {
@@ -209,6 +231,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_pay_n_spray"
    ]
   },
   {
@@ -220,6 +245,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Carjacking+Pro+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_pay_n_spray",
+    "randy_dropoff"
    ]
   },
   {
@@ -328,6 +357,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Underwater+Treasures+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_kenton_relics",
+    "native_kentons_treasures",
+    "native_doubloons"
    ]
   },
   {
@@ -422,6 +456,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Balanced+Workout+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-balanced-workout-1",
+    "map-challenge-balanced-workout-2"
    ]
   },
   {
@@ -477,6 +515,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Southwind+Cycle+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-southwind-cycle-1",
+    "map-challenge-southwind-cycle-2"
    ]
   },
   {
@@ -559,6 +601,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Well+Dressed+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-well-dressed-1",
+    "map-challenge-well-dressed-2"
    ]
   },
   {
@@ -570,6 +616,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Custom+Ride+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_mod_shops"
    ]
   },
   {
@@ -620,6 +669,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Rookie+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_basketball_hoops"
    ]
   },
   {
@@ -644,6 +696,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_basketball_hoops"
    ]
   },
   {
@@ -655,6 +710,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pool+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_pool_tables"
    ]
   },
   {
@@ -666,6 +724,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Basketball+Tour+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_basketball_hoops"
    ]
   },
   {
@@ -691,6 +752,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Triple+Bank+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_pool_tables"
    ]
   },
   {
@@ -716,6 +780,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+8-Ball+Break+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_world_pool_tables"
    ]
   },
   {
@@ -727,6 +794,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Double+Hole+In+One+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-double-hole-in-one-1",
+    "map-challenge-double-hole-in-one-2"
    ]
   },
   {
@@ -738,6 +809,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alligator+Kills+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "wildlife_alligator_american"
    ]
   },
   {
@@ -807,6 +881,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Marksman+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_region_shooting_ranges"
    ]
   },
   {
@@ -818,6 +895,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hunting+Spree+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "wildlife_boar_wild",
+    "wildlife_snake_easterndiamondbackrattle",
+    "wildlife_panther_florida"
    ]
   },
   {
@@ -829,6 +911,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pro+Angler+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_fishing_hotspots"
    ]
   },
   {
@@ -840,6 +925,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Legendary+Hunter+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "wildlife_alligator_legendary",
+    "wildlife_bear_black_legendary",
+    "wildlife_boar_legendary",
+    "wildlife_coyote_legendary",
+    "wildlife_crocodile_legendary",
+    "wildlife_deer_legendary",
+    "wildlife_fox_legendary",
+    "wildlife_panther_legendary"
    ]
   },
   {
@@ -873,6 +968,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Winning+Streak+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "hit_n_run_vc",
+    "animal_crackers",
+    "native_racing_venue_gellhorn_raceway"
    ]
   },
   {
@@ -928,6 +1028,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Oceanarium+Jump+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "points": [
+    "map-challenge-oceanarium-jump"
    ]
   },
   {
@@ -939,6 +1042,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rally+Winner+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-challenges-guide"
+   ],
+   "layers": [
+    "native_racing_venue_thrillbilly_mud_club",
+    "native_racing_venue_gellhorn_raceway",
+    "native_racing_venue_hamlet_boone_speedway"
    ]
   },
   {

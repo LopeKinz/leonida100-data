@@ -6,8 +6,7 @@
    "id": "races-little-cuba-run",
    "title": "Little Cuba Run",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "La Perle, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -16,14 +15,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Little+Cuba+Run+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_la_perle"
    ]
   },
   {
    "id": "races-mural-tour",
    "title": "Mural Tour",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "La Perle, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -32,14 +33,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mural+Tour+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_la_perle"
    ]
   },
   {
    "id": "races-beach-blast",
    "title": "Beach Blast",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Ocean Beach, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -48,14 +51,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Beach+Blast+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_ocean_beach"
    ]
   },
   {
    "id": "races-rialto-run",
    "title": "Rialto Run",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Ocean Beach, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -64,14 +69,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rialto+Run+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_ocean_beach"
    ]
   },
   {
    "id": "races-airport-run",
    "title": "Airport Run",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Salton, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -80,14 +87,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Airport+Run+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_salton"
    ]
   },
   {
    "id": "races-freeway-run",
    "title": "Freeway Run",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Salton, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -96,14 +105,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Freeway+Run+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_salton"
    ]
   },
   {
    "id": "races-shoreline",
    "title": "Shoreline",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Salton, Vice City",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -112,14 +123,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shoreline+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_salton"
    ]
   },
   {
    "id": "races-the-tunnel",
    "title": "The Tunnel",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Gloriana Key",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -128,14 +141,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Tunnel+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_gloriana_key"
    ]
   },
   {
    "id": "races-port-cruise",
    "title": "Port Cruise",
    "group": "Hit 'N Run VC",
-   "region": "Vice City and Gloriana Key",
-   "location": "Salton, La Perle, Ocean Beach or Gloriana Key",
+   "region": "Gloriana Key",
    "chapter": 3,
    "chapterNote": "Chapter 3, after “Dealer's Choice”.",
    "unlockedBy": "m35-dealer-s-choice",
@@ -144,109 +159,136 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Port+Cruise+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-hit_n_run_vc-race_meet_gloriana_key"
    ]
   },
   {
    "id": "races-mountainside",
    "title": "Mountainside",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Redshaw's",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mountainside+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_redshaws"
    ]
   },
   {
    "id": "races-strip-mine",
    "title": "Strip Mine",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Redshaw's",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Strip+Mine+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_redshaws"
    ]
   },
   {
    "id": "races-red-canyon-run",
    "title": "Red Canyon Run",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Grayson",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Red+Canyon+Run+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_grayson"
    ]
   },
   {
    "id": "races-farm-tour",
    "title": "Farm Tour",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Grayson",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Farm+Tour+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_grayson"
    ]
   },
   {
    "id": "races-log-jam",
    "title": "Log Jam",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Ranchers",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Log+Jam+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_ranchers"
    ]
   },
   {
    "id": "races-golf-tour",
    "title": "Golf Tour",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Ranchers",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Tour+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_ranchers"
    ]
   },
   {
    "id": "races-wetlands-circuit",
    "title": "Wetlands Circuit",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Big Pine",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wetlands+Circuit+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_big_pine"
    ]
   },
   {
    "id": "races-landfill",
    "title": "Landfill",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Big Pine",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Landfill+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-animal_crackers-race_meet_big_pine"
    ]
   },
   {
    "id": "races-grayson",
    "title": "Grayson",
    "group": "Animal Crackers",
-   "region": "Grayson, Redshaw's, Ranchers and Big Pine",
+   "region": "Grayson",
    "trigger": "Find the venue and drive to its blue race icon.",
    "goal": "Finish in first place.",
    "points": [
@@ -263,66 +305,66 @@
    "id": "races-gellhorn-introduction",
    "title": "Introduction",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Drive to the raceway and start the Introduction race.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Introduction+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
    ],
    "amount": 0,
-   "tip": "It opens the other races here. Guides count 11 races at this raceway without the introduction, so this entry does not count."
+   "tip": "It opens the other races here. Guides count 11 races at this raceway without the introduction, so this entry does not count.",
+   "points": [
+    "map-racing_introductions-native_race_a14a79ca"
+   ]
   },
   {
    "id": "races-gellhorn-basic-loop",
    "title": "Basic Loop",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Basic+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_keep_it_pg_races"
    ]
   },
   {
    "id": "races-gellhorn-basic-loop-ccw",
    "title": "Basic Loop CCW",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Basic+Loop+CCW+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_supercar_races"
    ]
   },
   {
    "id": "races-gellhorn-short-loop",
    "title": "Short Loop",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Short+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_keep_it_pg_races"
    ]
   },
   {
@@ -345,96 +387,96 @@
    "id": "races-gellhorn-intermediate-loop",
    "title": "Intermediate Loop",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Intermediate+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_supercar_races"
    ]
   },
   {
    "id": "races-gellhorn-intermediate-loop-ccw",
    "title": "Intermediate Loop CCW",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Intermediate+Loop+CCW+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_keep_it_pg_races"
    ]
   },
   {
    "id": "races-gellhorn-long-loop",
    "title": "Long Loop",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Long+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_keep_it_pg_races"
    ]
   },
   {
    "id": "races-gellhorn-long-loop-ccw",
    "title": "Long Loop CCW",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Long+Loop+CCW+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_superbike_races"
    ]
   },
   {
    "id": "races-gellhorn-full-loop",
    "title": "Full Loop",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Full+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_supercar_races"
    ]
   },
   {
    "id": "races-gellhorn-full-loop-ccw",
    "title": "Full Loop CCW",
    "group": "Gellhorn International Raceway",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "South of Port Gellhorn",
    "trigger": "Win earlier Gellhorn races to reveal this one.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_gellhorn_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gellhorn%3A+Full+Loop+CCW+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_gellhorn_raceway-race_meet_superbike_races"
    ]
   },
   {
@@ -457,183 +499,183 @@
    "id": "races-mud-club-skid-loop",
    "title": "Skid Loop",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Skid+Loop+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_oval_track_races"
    ]
   },
   {
    "id": "races-mud-club-figure-8-blitz",
    "title": "Figure 8 Blitz",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Figure+8+Blitz+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_oval_track_races"
    ]
   },
   {
    "id": "races-mud-club-big-mud",
    "title": "Big Mud",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Big+Mud+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-mud-club-hog-hustle",
    "title": "Hog Hustle",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Hog+Hustle+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-mud-club-muck-scramble",
    "title": "Muck Scramble",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Muck+Scramble+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-mud-club-dirt-slam",
    "title": "Dirt Slam",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Dirt+Slam+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-mud-club-sludge-rush",
    "title": "Sludge Rush",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Sludge+Rush+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-mud-club-trash-dash",
    "title": "Trash Dash",
    "group": "Thrillbilly Mud Club",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "location": "Thrillbilly Mud Club, north Kelly County",
    "chapter": 2,
    "chapterNote": "Chapter 2, through Billy's quest “Thrillbillies”.",
    "trigger": "Finish Billy's optional quest “Thrillbillies”, then drive to the club's race icon.",
    "goal": "Finish in first place.",
-   "layers": [
-    "native_racing_venue_thrillbilly_mud_club"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mud+Club%3A+Trash+Dash+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_thrillbilly_mud_club-race_meet_dirt_track_races"
    ]
   },
   {
    "id": "races-ambrosia-raceway-oval",
    "title": "Oval",
    "group": "Ambrosia Raceway",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Ambrosia Raceway, north Ambrosia",
    "trigger": "The race icon appears on the map as you approach the track.",
    "goal": "Win the demolition race.",
-   "layers": [
-    "native_racing_venue_ambrosia_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Raceway%3A+Oval+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_ambrosia_raceway-race_meet_demolition_races"
    ]
   },
   {
    "id": "races-ambrosia-raceway-figure-8",
    "title": "Figure 8",
    "group": "Ambrosia Raceway",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Ambrosia Raceway, north Ambrosia",
    "trigger": "The race icon appears on the map as you approach the track.",
    "goal": "Win the demolition race.",
-   "layers": [
-    "native_racing_venue_ambrosia_raceway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Raceway%3A+Figure+8+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_ambrosia_raceway-race_meet_demolition_races"
    ]
   },
   {
    "id": "races-boone-speedway-speedway-trial",
    "title": "Speedway Trial",
    "group": "Boone Speedway",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Boone Speedway, Hamlet",
    "trigger": "Drive to the speedway and start the race at its icon.",
    "goal": "Beat the gold time.",
@@ -642,38 +684,41 @@
     "https://gta.wiki/w/Unique_Races"
    ],
    "amount": 0,
-   "tip": "This is a time trial, not a unique race, so it does not count here. Its Gold counts under Race Challenges."
+   "tip": "This is a time trial, not a unique race, so it does not count here. Its Gold counts under Race Challenges.",
+   "points": [
+    "map-racing_challenges-native_race_fbc2fc24"
+   ]
   },
   {
    "id": "races-boone-speedway-oval",
    "title": "Oval",
    "group": "Boone Speedway",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Boone Speedway, Hamlet",
    "trigger": "Drive to the speedway and start the race at its icon.",
    "goal": "Win the elimination race.",
-   "layers": [
-    "native_racing_venue_hamlet_boone_speedway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway%3A+Oval+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_hamlet_boone_speedway-race_meet_elimination_races"
    ]
   },
   {
    "id": "races-boone-speedway-figure-8",
    "title": "Figure 8",
    "group": "Boone Speedway",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Boone Speedway, Hamlet",
    "trigger": "Drive to the speedway and start the race at its icon.",
    "goal": "Win the elimination race.",
-   "layers": [
-    "native_racing_venue_hamlet_boone_speedway"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Boone+Speedway%3A+Figure+8+location",
    "sources": [
     "https://gta.wiki/w/Unique_Races"
+   ],
+   "points": [
+    "map-native_racing_venue_hamlet_boone_speedway-race_meet_elimination_races"
    ]
   }
  ]

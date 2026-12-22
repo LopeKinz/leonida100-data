@@ -23,6 +23,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/get-shirleys-rum"
+   ],
+   "points": [
+    "map-quest-get-shirley-s-rum"
    ]
   },
   {
@@ -48,6 +51,9 @@
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/steal-the-scooter"
+   ],
+   "points": [
+    "map-quest-steal-the-scooter"
    ]
   },
   {
@@ -94,6 +100,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/ring-the-bell"
+   ],
+   "points": [
+    "map-quest-ring-the-bell"
    ]
   },
   {
@@ -116,6 +125,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/coming-home"
+   ],
+   "points": [
+    "map-quest-repair-jason-s-house"
    ]
   },
   {
@@ -183,6 +195,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/donnies-lost-drugs"
+   ],
+   "points": [
+    "map-quest-donnie-s-lost-drugs"
    ]
   },
   {
@@ -243,7 +258,7 @@
    "tip": "It costs $475. Worth buying, because in Chapter 2 Lucia can offer the necklace as collateral for an easier outcome in a later mission.",
    "status": "unverified",
    "points": [
-    "map-native_low_end_jewelry_stores-native_shop_region_f887f000_719118033"
+    "map-quest-buy-lucia-a-necklace"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buy+Lucia+a+Necklace",
    "sources": [
@@ -270,6 +285,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/get-the-chop"
+   ],
+   "points": [
+    "map-quest-get-the-chop"
    ]
   },
   {
@@ -291,6 +309,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/get-lucias-clothes"
+   ],
+   "points": [
+    "map-quest-get-lucia-s-clothes"
    ]
   },
   {
@@ -342,6 +363,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/search-the-dive-sites"
+   ],
+   "points": [
+    "map-quest-check-in-with-kenton"
    ]
   },
   {
@@ -367,6 +391,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/maritime-disputes"
+   ],
+   "points": [
+    "map-quest-maritime-dispute"
    ]
   },
   {
@@ -466,6 +493,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
+   ],
+   "points": [
+    "map-quest-check-out-mckittrick-farm"
    ]
   },
   {
@@ -516,6 +546,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/buddy",
     "https://allthings.how/gta-6-buddy-check-on-kyle-walkthrough/"
+   ],
+   "points": [
+    "map-quest-buddy"
    ]
   },
   {
@@ -537,6 +570,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/strangers/gellhorns-missing-tourists"
+   ],
+   "points": [
+    "map-quest-gellhorn-s-missing-tourists"
    ]
   },
   {
@@ -558,6 +594,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/missing-person"
+   ],
+   "points": [
+    "map-quest-missing-person"
    ]
   },
   {
@@ -606,6 +645,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/collect-moses-gift"
+   ],
+   "points": [
+    "map-quest-collect-moses-gift"
    ]
   },
   {
@@ -613,7 +655,7 @@
    "title": "Veteran Hunted",
    "group": "Bret Vogel",
    "character": "Jason",
-   "region": "Lummox County",
+   "region": "Near Moreau, Lummox County",
    "location": "Killtelligence Provisions, near Mount Kalaga",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 some time after “Coffee Break”.",
@@ -631,13 +673,16 @@
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gtabase.com/gta-6/strangers/veteran-hunted",
     "https://allthings.how/gta-6-meet-bret-walkthrough/"
+   ],
+   "points": [
+    "map-quest-veteran-hunted"
    ]
   },
   {
    "id": "optional-thrillbillies",
    "title": "Thrillbillies",
    "group": "Billy",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Thrillbilly Mud Club, Kelly County",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 after “Coffee Break”, when Wyman points you to the mud club.",
@@ -655,6 +700,9 @@
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gtabase.com/gta-6/missions/thrillbillies",
     "https://allthings.how/gta-6-race-billys-crew-walkthrough/"
+   ],
+   "points": [
+    "map-quest-thrillbillies"
    ]
   },
   {
@@ -729,7 +777,7 @@
    "title": "Hometown Heroes",
    "group": "Billy",
    "character": "Jason & Lucia",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Thrillbilly Mud Club, Kelly County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3, a few in-game days after “The Impaler”.",
@@ -746,6 +794,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gtabase.com/gta-6/strangers/hometown-heroes"
+   ],
+   "points": [
+    "map-quest-hometown-heroes"
    ]
   },
   {
@@ -793,6 +844,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://games.gg/grand-theft-auto-vi/guides/missable-missions-cutoff-points-grand-theft-auto-6/",
     "https://gtabase.com/gta-6/missions/pick-up-a-gun"
+   ],
+   "points": [
+    "map-quest-pick-up-a-gun"
    ]
   },
   {
@@ -809,7 +863,7 @@
    "tip": "The police come once you break a case or a door, so grab what you can and leave. Sell the loot at Dunk's trailer.",
    "status": "confirmed",
    "points": [
-    "map-native_region_pawn_shops-native_shop_region_f8886000_1821899339"
+    "map-quest-hit-avery-pawn"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hit+Avery+Pawn",
    "sources": [
@@ -833,7 +887,7 @@
    "tip": "The safe code is 0300. Bring body armor and sticky bombs. Anything you miss comes back later in Chapter 3.",
    "status": "confirmed",
    "points": [
-    "map-native_operation_kolt_associates-native_operation_region_f875e000_4077901332"
+    "map-quest-hit-kingpin-bowling"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hit+Kingpin+Bowling",
    "sources": [
@@ -860,6 +914,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/impounded-vehicle"
+   ],
+   "points": [
+    "map-quest-impounded-vehicle"
    ]
   },
   {
@@ -927,6 +984,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/join-a-street-race",
     "https://allthings.how/gta-6-street-races/"
+   ],
+   "points": [
+    "map-quest-join-a-street-race"
    ]
   },
   {
@@ -951,6 +1011,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/bumper-to-bumper"
+   ],
+   "points": [
+    "map-quest-bumper-to-bumper"
    ]
   },
   {
@@ -976,6 +1039,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/race-against-yago"
+   ],
+   "points": [
+    "map-quest-race-against-yago"
    ]
   },
   {
@@ -1001,6 +1067,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/brother-to-brother",
     "https://allthings.how/gta-6-brother-to-brother-walkthrough/"
+   ],
+   "points": [
+    "map-quest-brother-to-brother"
    ]
   },
   {
@@ -1123,6 +1192,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/puff-puff-pass",
     "https://allthings.how/gta-6-deliver-cellerica-products/"
+   ],
+   "points": [
+    "map-quest-puff-puff-pass"
    ]
   },
   {
@@ -1144,6 +1216,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+   ],
+   "points": [
+    "map-quest-steal-the-gold-blammer"
    ]
   },
   {
@@ -1166,6 +1241,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/tail-the-security-van"
+   ],
+   "points": [
+    "map-quest-tail-the-security-van"
    ]
   },
   {
@@ -1210,6 +1288,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/randys-wish-list"
+   ],
+   "points": [
+    "map-quest-steal-the-coquette-d10"
    ]
   },
   {
@@ -1232,6 +1313,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/dale-mamba"
+   ],
+   "points": [
+    "map-quest-dale-mamba"
    ]
   },
   {
@@ -1254,6 +1338,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/mansion-thrax"
+   ],
+   "points": [
+    "map-quest-mansion-thrax"
    ]
   },
   {
@@ -1276,6 +1363,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/delivery-day"
+   ],
+   "points": [
+    "map-quest-delivery-day"
    ]
   },
   {
@@ -1298,6 +1388,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/collect-the-tempesta"
+   ],
+   "points": [
+    "map-quest-collect-the-tempesta"
    ]
   },
   {
@@ -1332,7 +1425,7 @@
    "title": "Spin On This",
    "group": "Tyrone",
    "character": "Jason",
-   "region": "Lummox County",
+   "region": "Near Grayson, Lummox County",
    "location": "Diner outside Grayson, Lummox County",
    "chapter": 3,
    "chapterNote": "Opens after you destroy enough Kitty Litter labs.",
@@ -1349,6 +1442,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/spin-on-this"
+   ],
+   "points": [
+    "map-quest-spin-on-this"
    ]
   },
   {
@@ -1371,6 +1467,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/dunks-robbery-tips"
+   ],
+   "points": [
+    "map-quest-dunk-s-robbery-tips"
    ]
   },
   {
@@ -1394,6 +1493,9 @@
     "https://gtabase.com/gta-6/strangers/the-unknown-stuntman",
     "https://allthings.how/gta-6-unknown-stuntman-walkthrough/",
     "https://allthings.how/gta-6-exploration-list/"
+   ],
+   "points": [
+    "map-quest-the-unknown-stuntman"
    ]
   },
   {
@@ -1442,6 +1544,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
     "https://allthings.how/gta-6-quit-your-job-sell-your-house-walkthrough/"
+   ],
+   "points": [
+    "map-quest-quit-your-job-sell-your-house"
    ]
   },
   {
@@ -1483,6 +1588,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/catching-a-whale"
+   ],
+   "points": [
+    "map-quest-catching-a-whale"
    ]
   },
   {
@@ -1505,6 +1613,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/the-audacity"
+   ],
+   "points": [
+    "map-quest-the-audacity"
    ]
   },
   {
@@ -1528,6 +1639,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/bring-out-the-chimp",
     "https://allthings.how/gta-6-help-save-the-chimps-walkthrough/"
+   ],
+   "points": [
+    "map-quest-bring-out-the-chimp"
    ]
   },
   {
@@ -1551,6 +1665,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/sisters-of-the-sea",
     "https://allthings.how/gta-6-help-free-the-orca-walkthrough/"
+   ],
+   "points": [
+    "map-quest-sisters-of-the-sea"
    ]
   },
   {
@@ -1575,6 +1692,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/twin-flames",
     "https://allthings.how/gta-6-twin-flames-walkthrough/"
+   ],
+   "points": [
+    "map-quest-twin-flames"
    ]
   },
   {
@@ -1638,6 +1758,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+   ],
+   "points": [
+    "map-quest-project-rumba-brainwashing"
    ]
   },
   {
@@ -1658,7 +1781,10 @@
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/dubious-provenance"
    ],
-   "availableUntil": "m59-the-cartel-heist"
+   "availableUntil": "m59-the-cartel-heist",
+   "points": [
+    "map-quest-dubious-provenance-parts-2-and-3-halifax"
+   ]
   },
   {
    "id": "optional-bad-driver",
@@ -1679,6 +1805,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/bad-driver"
+   ],
+   "points": [
+    "map-quest-bad-driver"
    ]
   },
   {
@@ -1699,6 +1828,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/bad-driver"
+   ],
+   "points": [
+    "map-quest-collect-felipe-s-gift"
    ]
   },
   {
@@ -1719,6 +1851,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gtabase.com/gta-6/missions/its-a-date"
+   ],
+   "points": [
+    "map-quest-it-s-a-date"
    ]
   },
   {
@@ -1749,7 +1884,7 @@
    "group": "Pilot Pete",
    "strand": "Strangers & Freaks",
    "character": "Jason",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Sundown Private Airfield, Leonard County",
    "chapter": 4,
    "chapterNote": "Opens early in Chapter 4, shortly after “Pool Day”.",
@@ -1767,6 +1902,9 @@
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
     "https://allthings.how/gta-6-last-mile-passing-the-torch-walkthrough/"
+   ],
+   "points": [
+    "map-quest-the-last-mile-passing-the-torch"
    ]
   },
   {
@@ -1791,6 +1929,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
+   ],
+   "points": [
+    "map-quest-the-last-mile-backseat-pilot"
    ]
   },
   {
@@ -1799,7 +1940,7 @@
    "group": "Pilot Pete",
    "strand": "Strangers & Freaks",
    "character": "Jason",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Southpoint Airfield, Mariana County",
    "chapter": 4,
    "chapterNote": "Opens after “Backseat Pilot”, at the same time as the Avery Allen delivery run.",
@@ -1815,6 +1956,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield"
+   ],
+   "points": [
+    "map-quest-the-last-mile-hostile-takeover"
    ]
   },
   {
@@ -1911,6 +2055,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/missions/thats-where-the-money-is"
+   ],
+   "points": [
+    "map-quest-that-s-where-the-money-is"
    ]
   },
   {
@@ -1947,7 +2094,7 @@
    "tip": "Posters hang in public restrooms. It counts toward the trophy.",
    "status": "confirmed",
    "points": [
-    "map-native_region_fast_food-native_shop_region_f8821000_2955938443"
+    "map-quest-the-final-flush"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Final+Flush",
    "sources": [
@@ -1972,7 +2119,7 @@
    "tip": "Avoid the mines and explosive drones. It counts toward the trophy.",
    "status": "confirmed",
    "points": [
-    "map-easter_eggs_bunkers-native_freddie_bunker_door"
+    "map-quest-retest-freddie-s-defenses"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Retest+Freddie%27s+Defenses",
    "sources": [
@@ -2021,6 +2168,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://www.giga.de/games/gta-6-alans-frau-janet-roten-truck-finden-loesung--01M822JRGP04FVBGBS0X89J8NJ"
+   ],
+   "points": [
+    "map-quest-alan-s-request-find-janet"
    ]
   },
   {
@@ -2048,7 +2198,7 @@
    "id": "optional-manhunt",
    "title": "Manhunt",
    "group": "Hidden encounters",
-   "region": "Lummox County",
+   "region": "Near Bonanza, Lummox County",
    "location": "Hyde Island, north Lummox County",
    "chapter": null,
    "chapterNote": "Available from Chapter 2.",
@@ -2058,7 +2208,7 @@
    "tip": "Either character can play it.",
    "status": "unverified",
    "points": [
-    "map-easter_eggs_misc-easter_egg_hyde_island_manhunt"
+    "map-quest-manhunt"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Manhunt",
    "sources": [
@@ -2118,6 +2268,9 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://gtabase.com/gta-6/strangers/no-paws-clause"
+   ],
+   "points": [
+    "map-quest-no-paws-clause"
    ]
   }
  ]

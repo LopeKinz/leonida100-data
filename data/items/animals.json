@@ -422,6 +422,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mosaic+Mottled+Duck+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-ogm-hunting-045",
+    "map-ogm-hunting-050",
+    "map-ogm-hunting-056",
+    "map-ogm-hunting-069",
+    "map-ogm-hunting-081",
+    "map-ogm-hunting-094"
    ]
   },
   {
@@ -619,6 +627,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Soot-Spotted+Cottontail+Rabbit+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_rabbit_rare_whiteblack"
    ]
   },
   {
@@ -656,6 +667,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Super+Red+Iguana+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-ogm-hunting-066",
+    "map-ogm-hunting-067",
+    "map-ogm-hunting-068",
+    "map-ogm-hunting-071",
+    "map-ogm-hunting-085",
+    "map-ogm-hunting-097"
    ]
   },
   {
@@ -1018,6 +1037,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sperm+Whale+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-ogm-easter-egg-187",
+    "map-ogm-random-event-824"
    ]
   },
   {
@@ -1468,6 +1491,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gloriana+Dog+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_carolina"
    ]
   },
   {
@@ -1982,6 +2008,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+New+World+Oriole+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_oriole_baltimore"
    ]
   },
   {
@@ -2444,6 +2473,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Candy+Fish+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-native_fishing_hotspots-native_fishing_hotspot_e862ce05"
    ]
   },
   {
@@ -3043,6 +3075,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alien+Frenchie+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_discoufohp"
    ]
   },
   {
@@ -3052,6 +3087,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Baby+Bonnet+Cat+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_cat_poi_baby"
    ]
   },
   {
@@ -3061,6 +3099,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bob-Cut+Maltese+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_badgroom"
    ]
   },
   {
@@ -3084,6 +3125,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cartoon+Labrador+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_doodled"
    ]
   },
   {
@@ -3093,6 +3137,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Diva+Poodle+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_salon"
    ]
   },
   {
@@ -3112,6 +3159,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Festive+Poodle+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_discohh"
    ]
   },
   {
@@ -3130,6 +3180,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gomez+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-ogm-hunting-058"
    ]
   },
   {
@@ -3139,6 +3192,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Karkinos+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_crab_mutated"
    ]
   },
   {
@@ -3196,6 +3252,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Patriot+Cat+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_cat_poi_discocp"
    ]
   },
   {
@@ -3218,6 +3277,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Police+Poodle+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_policedressup"
    ]
   },
   {
@@ -3227,6 +3289,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pretty+Pig+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_pig_poi_dress"
    ]
   },
   {
@@ -3236,6 +3301,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rainbow+Poodle+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_rainbow"
    ]
   },
   {
@@ -3245,6 +3313,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ride+%27Em+Chihuahua+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_dog_poi_cowboy"
    ]
   },
   {
@@ -3254,6 +3325,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Snowbird+Raccoon+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "points": [
+    "map-ogm-random-event-488"
    ]
   },
   {
@@ -3263,6 +3337,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Star-Spangled+Raccoon+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-animals-known-locations-checklist/"
+   ],
+   "layers": [
+    "wildlife_raccoon_poi_patriotic"
    ]
   }
  ]

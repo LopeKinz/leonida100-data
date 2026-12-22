@@ -15,7 +15,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-prologue"
-   ]
+   ],
+   "location": {
+    "x": 0.536672,
+    "y": 0.661721,
+    "label": "Hamlet Correctional",
+    "anchor": "map-ogm-landmark-006"
+   }
   },
   {
    "number": 2,
@@ -71,7 +77,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-gear-up"
-   ]
+   ],
+   "location": {
+    "x": 0.558824,
+    "y": 0.766893,
+    "label": "Chuck's Tackle & Shot",
+    "anchor": "map-native_gun_stores-native_script_rpf_e1000_3"
+   }
   },
   {
    "number": 4,
@@ -101,7 +113,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-a-scratch"
-   ]
+   ],
+   "location": {
+    "x": 0.520191,
+    "y": 0.810616,
+    "label": "Coastal Auto Care",
+    "anchor": "map-native_mod_shops-native_service_364000_3"
+   }
   },
   {
    "number": 5,
@@ -115,7 +133,7 @@
     "x": 0.548681,
     "y": 0.780049,
     "label": "Billie's Key Lento Gift Shop",
-    "anchor": "native_classified_souvenir_swimwear: Billie's Key Lento Gift Shop"
+    "anchor": "map-native_classified_souvenir_swimwear-native_script_rpf_3cc000_3"
    },
    "giver": "Brian",
    "trigger": "Follow the waypoint to The Boutique gift shop to collect Brian's rent. Call Brian on your phone before you go inside.",
@@ -186,7 +204,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-pipework"
-   ]
+   ],
+   "location": {
+    "x": 0.555732,
+    "y": 0.76347,
+    "label": "Mandy's house",
+    "anchor": "map-ogm-landmark-068"
+   }
   },
   {
    "number": 8,
@@ -200,7 +224,7 @@
     "x": 0.534324,
     "y": 0.802543,
     "label": "Crastenburg Hotel pool bar",
-    "anchor": "native_region_bars: Crastenburg Hotel Poolside Bar"
+    "anchor": "map-native_region_bars-native_shop_region_f887f000_4032586111"
    },
    "giver": "Brian",
    "trigger": "Go to the Crastenburg Hotel pool bar in south Key Lento to meet Brian.",
@@ -235,7 +259,7 @@
     "x": 0.564224,
     "y": 0.773937,
     "label": "Islanddreams Boatcharter",
-    "anchor": "native_shops: Islanddreams Boatcharter"
+    "anchor": "map-native_shops-native_script_rpf_3ca000_3"
    },
    "giver": "Kenton",
    "trigger": "Go into Kenton's shop, Island Dreams, to meet him and begin the dive trip.",
@@ -268,7 +292,7 @@
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
-    "anchor": "native_meditations: Meditation (Jason's House)"
+    "anchor": "map-native_meditations-meditation_jasons_house"
    },
    "giver": "Cal",
    "trigger": "Cal texts you to come over. Go to Jason's house to begin.",
@@ -297,10 +321,10 @@
    "region": "Hamlet Correctional Institution",
    "area": "Hamlet",
    "location": {
-    "x": 0.525997,
-    "y": 0.649754,
+    "x": 0.535346,
+    "y": 0.662518,
     "label": "Hamlet Correctional",
-    "anchor": "additional_illegal_operations: Prison Contraband"
+    "anchor": "map-ogm-random-event-849"
    },
    "giver": "Lucia",
    "trigger": "Pass time until Lucia calls from Hamlet Correctional Institution asking for a pickup, then drive there.",
@@ -333,7 +357,7 @@
     "x": 0.536406,
     "y": 0.791899,
     "label": "Fleeca Bank, Key Lento",
-    "anchor": "native_region_banks: Fleeca - Key Lento"
+    "anchor": "map-native_region_banks-native_shop_region_f887f000_301143331"
    },
    "trigger": "Go to the Fleeca bank in Key Lento and talk to the teller, who sends you to the manager. Lucia joins you in his office.",
    "needs": "$100 in your checking account to move into Family Savings.",
@@ -411,7 +435,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-down-to-earth"
-   ]
+   ],
+   "location": {
+    "x": 0.54162,
+    "y": 0.78021,
+    "label": "Brian's Boat Works & Marina",
+    "anchor": "map-ogm-landmark-002"
+   }
   },
   {
    "number": 15,
@@ -437,7 +467,13 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-clear-skies",
     "https://finalboss.io/gta-6-chapter-1-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.385972,
+    "y": 0.814984,
+    "label": "Sherwin Boatworks, Southwind",
+    "anchor": "map-ogm-hidden-package-138"
+   }
   },
   {
    "number": 16,
@@ -451,7 +487,7 @@
     "x": 0.554423,
     "y": 0.756258,
     "label": "The Rusty Anchor",
-    "anchor": "native_region_clubs: The Rusty Anchor"
+    "anchor": "map-native_region_clubs-native_catalog_4d228969"
    },
    "giver": "Mattia",
    "trigger": "Go to The Rusty Anchor, marked Meet Mattia & Kat on the map, and order a drink to begin.",
@@ -506,7 +542,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-swamped"
-   ]
+   ],
+   "location": {
+    "x": 0.54162,
+    "y": 0.78021,
+    "label": "Brian's Boat Works & Marina",
+    "anchor": "map-ogm-landmark-002"
+   }
   },
   {
    "number": 18,
@@ -520,7 +562,7 @@
     "x": 0.536969,
     "y": 0.78796,
     "label": "Donnie's trailer",
-    "anchor": "donnie_dropoff: Donnie's Trailer"
+    "anchor": "map-donnie_dropoff-native_activity_location_f6c7bf3c"
    },
    "giver": "Brian",
    "trigger": "Drive to Donnie's trailer on Key Lento. Arriving starts a phone call with Brian, then you break open the door.",
@@ -568,7 +610,13 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-recalibration"
-   ]
+   ],
+   "location": {
+    "x": 0.550293,
+    "y": 0.766162,
+    "label": "Jason's house",
+    "anchor": "map-native_meditations-meditation_jasons_house"
+   }
   },
   {
    "number": 20,
@@ -582,7 +630,7 @@
     "x": 0.535685,
     "y": 0.733865,
     "label": "Grassrivers Visitor Center",
-    "anchor": "native_waink_sculptures: Grassrivers Visitor Center Statue"
+    "anchor": "map-native_waink_sculptures-waink_grassrivers_visitor_center_statue"
    },
    "giver": "Mattia",
    "trigger": "After Mattia and Kat call about the job, pick Lucia up from work on the south side of Key Lento to begin.",
@@ -629,7 +677,7 @@
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
-    "anchor": "native_meditations: Meditation (Jason's House)"
+    "anchor": "map-native_meditations-meditation_jasons_house"
    },
    "trigger": "Starts on its own right after “Tourist Trap”. Lucia heads into Jason's stilt house from the yard.",
    "triggerType": "auto",
@@ -673,7 +721,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-discharge-time"
-   ]
+   ],
+   "location": {
+    "x": 0.602118,
+    "y": 0.502565,
+    "label": "Vice City Hospital",
+    "anchor": "map-ogm-clothing-pickups-060"
+   }
   },
   {
    "number": 23,
@@ -684,10 +738,10 @@
    "region": "Starlet Motel",
    "area": "Port Gellhorn",
    "location": {
-    "x": 0.428554,
-    "y": 0.398645,
+    "x": 0.427818,
+    "y": 0.400783,
     "label": "Starlet Motel",
-    "anchor": "easter_eggs_misc: Vercetti Gnome"
+    "anchor": "map-ogm-safehouse-003"
    },
    "trigger": "Starts by itself right after “Discharge Time”. Talk to the manager, Linda, at the front desk of the Starlet Motel.",
    "triggerType": "auto",
@@ -742,7 +796,7 @@
     "x": 0.430937,
     "y": 0.395981,
     "label": "Alpha Convenience Store, Port Gellhorn",
-    "anchor": "native_region_convenience_stores: Alpha Convenience Store - Gellhorn"
+    "anchor": "map-native_region_convenience_stores-native_catalog_b1b87b00"
    },
    "trigger": "Walk across the road from the Starlet Motel to the Alpha Convenience Store and enter the marker. Lucia buys supplies for Jason.",
    "triggerType": "marker",
@@ -791,7 +845,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-girls-trip"
-   ]
+   ],
+   "location": {
+    "x": 0.427818,
+    "y": 0.400783,
+    "label": "Starlet Motel",
+    "anchor": "map-ogm-safehouse-003"
+   }
   },
   {
    "number": 27,
@@ -805,7 +865,7 @@
     "x": 0.383657,
     "y": 0.40802,
     "label": "Moses' garage",
-    "anchor": "moses_dropoff: Moses"
+    "anchor": "map-moses_dropoff-native_activity_location_505c423a"
    },
    "giver": "Moses",
    "trigger": "Steal a low-key car, drive it to Watkins Auto Parts and enter the marker at the yard.",
@@ -892,7 +952,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-slam-dunk"
-   ]
+   ],
+   "location": {
+    "x": 0.384103,
+    "y": 0.391154,
+    "label": "Dunk's trailer",
+    "anchor": "map-dunk_dropoff-native_activity_location_f2202f3c"
+   }
   },
   {
    "number": 30,
@@ -903,10 +969,10 @@
    "region": "Starlet Motel",
    "area": "Port Gellhorn",
    "location": {
-    "x": 0.394122,
-    "y": 0.35782,
-    "label": "Hank's Waffles",
-    "anchor": "native_region_fast_food: Hank's Waffles"
+    "x": 0.427818,
+    "y": 0.400783,
+    "label": "Starlet Motel",
+    "anchor": "map-ogm-safehouse-003"
    },
    "trigger": "Wait for Jason's call, then go to your room at the Starlet Motel. After the scene, drive to Hank's Waffles.",
    "triggerType": "call",
@@ -938,10 +1004,10 @@
    "region": "Starlet Motel kitchen",
    "area": "Port Gellhorn",
    "location": {
-    "x": 0.428554,
-    "y": 0.398645,
+    "x": 0.427818,
+    "y": 0.400783,
     "label": "Starlet Motel",
-    "anchor": "easter_eggs_misc: Vercetti Gnome"
+    "anchor": "map-ogm-safehouse-003"
    },
    "trigger": "Starts at the Starlet Motel right after “Breakfast Run”. Walk with Lucia to the motel kitchen and buy her a coffee from the machine.",
    "triggerType": "auto",
@@ -978,7 +1044,7 @@
     "x": 0.386982,
     "y": 0.395635,
     "label": "Delights Cabaret",
-    "anchor": "native_region_clubs: Delights Cabaret"
+    "anchor": "map-native_region_clubs-native_catalog_263e0d6a"
    },
    "giver": "Vicki",
    "trigger": "Wait for Vicki to call about the job after “Coffee Break”, then go to Delights, the strip club in Port Gellhorn.",
@@ -1006,10 +1072,10 @@
    "region": "Starlet Motel",
    "area": "Port Gellhorn",
    "location": {
-    "x": 0.428554,
-    "y": 0.398645,
+    "x": 0.427818,
+    "y": 0.400783,
     "label": "Starlet Motel",
-    "anchor": "easter_eggs_misc: Vercetti Gnome"
+    "anchor": "map-ogm-safehouse-003"
    },
    "trigger": "Once the needs below are met, your partner calls about the article Cal sent. Then interact with the bathroom door in your motel room.",
    "triggerType": "call",
@@ -1055,7 +1121,7 @@
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
-    "anchor": "native_region_clubs: Jack of Hearts"
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
    },
    "giver": "Dre'Quan",
    "trigger": "Starts by itself when “Checking Out” ends. You drive to the Jack of Hearts at night with Lucia, and you cannot switch characters.",
@@ -1106,7 +1172,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dealers-choice"
-   ]
+   ],
+   "location": {
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
+   }
   },
   {
    "number": 36,
@@ -1139,7 +1211,13 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-meet-the-heders"
-   ]
+   ],
+   "location": {
+    "x": 0.626386,
+    "y": 0.492059,
+    "label": "Bayside Apartments 201",
+    "anchor": "map-ogm-safehouse-002"
+   }
   },
   {
    "number": 37,
@@ -1166,7 +1244,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance"
-   ]
+   ],
+   "location": {
+    "x": 0.366841,
+    "y": 0.533695,
+    "label": "Andrews Antiques, Capri",
+    "anchor": "map-native_vehicle_spawns-native_vehicle_f555c1e5e432bfb6"
+   }
   },
   {
    "number": 38,
@@ -1193,7 +1277,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-mami-knows-best"
-   ]
+   ],
+   "location": {
+    "x": 0.596287,
+    "y": 0.615669,
+    "label": "Los Bollos, Peacock Bay",
+    "anchor": "map-native_region_cafes_takeout-native_shop_region_f8821000_4276996129"
+   }
   },
   {
    "number": 39,
@@ -1245,7 +1335,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.612754,
+    "y": 0.483865,
+    "label": "Tyrone's apartment",
+    "anchor": "map-tyrone_dropoff-native_activity_location_8038d457"
+   }
   },
   {
    "number": 41,
@@ -1274,7 +1370,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-here-kitty-kitty"
-   ]
+   ],
+   "location": {
+    "x": 0.612754,
+    "y": 0.483865,
+    "label": "Tyrone's apartment",
+    "anchor": "map-tyrone_dropoff-native_activity_location_8038d457"
+   }
   },
   {
    "number": 42,
@@ -1320,7 +1422,7 @@
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
-    "anchor": "native_region_clubs: Jack of Hearts"
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
    },
    "giver": "Dre'Quan",
    "trigger": "Dre'Quan invites you to watch the Real Dimez perform. Go to the Jack of Hearts nightclub and enter the marker.",
@@ -1363,7 +1465,13 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-boobie-time"
-   ]
+   ],
+   "location": {
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
+   }
   },
   {
    "number": 45,
@@ -1416,7 +1524,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-caught-slipping"
-   ]
+   ],
+   "location": {
+    "x": 0.626386,
+    "y": 0.492059,
+    "label": "Bayside Apartments 201",
+    "anchor": "map-ogm-safehouse-002"
+   }
   },
   {
    "number": 47,
@@ -1445,7 +1559,13 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-crosstown-traffic",
     "https://finalboss.io/gta-6-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.63109,
+    "y": 0.471049,
+    "label": "Courtyard Bar (start as Lucia)",
+    "anchor": "map-native_region_bars-native_shop_region_f885a000_1242535484"
+   }
   },
   {
    "number": 48,
@@ -1475,7 +1595,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check"
-   ]
+   ],
+   "location": {
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
+   }
   },
   {
    "number": 49,
@@ -1511,7 +1637,13 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.727651,
+    "y": 0.536709,
+    "label": "Hathaway Apartments garage",
+    "anchor": "map-randy_vehicles-native_contact_vehicle_61dd8cd9"
+   }
   },
   {
    "number": 50,
@@ -1525,7 +1657,7 @@
     "x": 0.606727,
     "y": 0.592158,
     "label": "Sinfrontera National Bank",
-    "anchor": "native_region_banks: Sinfrontera National Bank"
+    "anchor": "map-native_region_banks-native_shop_region_f8821000_3581918073"
    },
    "giver": "Raul",
    "trigger": "After “Credit Check”, Raul calls and asks you to meet him at Sinfrontera National Bank in Tequesta.",
@@ -1576,7 +1708,7 @@
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
-    "anchor": "native_region_clubs: Jack of Hearts"
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
    },
    "giver": "Dre'Quan",
    "trigger": "Finish “Credit Check”, then sit on the ledge outside the Jack of Hearts nightclub in Crosstown and wait for Dre'Quan to come out.",
@@ -1620,7 +1752,13 @@
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-company-property",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
-   ]
+   ],
+   "location": {
+    "x": 0.539964,
+    "y": 0.699911,
+    "label": "Skeeter's bar",
+    "anchor": "map-native_region_bars-native_catalog_697fac4f"
+   }
   },
   {
    "number": 54,
@@ -1674,7 +1812,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word"
-   ]
+   ],
+   "location": {
+    "x": 0.632147,
+    "y": 0.473606,
+    "label": "Raul's planning room",
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
+   }
   },
   {
    "number": 56,
@@ -1761,7 +1905,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    }
   },
   {
@@ -1776,7 +1920,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    },
    "giver": "Raul",
    "trigger": "Finish every other Chapter 3 story mission, then meet Raul at the planning room in Stockyard when he gets in touch.",
@@ -1830,10 +1974,10 @@
    "region": "Bayside apartment",
    "area": "Bayside",
    "location": {
-    "x": 0.726807,
-    "y": 0.477225,
-    "label": "Y Hotel",
-    "anchor": "native_region_bars: Y Hotel Indoor Bar"
+    "x": 0.626386,
+    "y": 0.492059,
+    "label": "Bayside Apartments 201",
+    "anchor": "map-ogm-safehouse-002"
    },
    "trigger": "Go back into the Bayside apartment after “The Cartel Heist”, then drive to the Y Hotel in Ocean Beach and leave the car with the concierge.",
    "triggerType": "marker",
@@ -1907,7 +2051,13 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
-   ]
+   ],
+   "location": {
+    "x": 0.726807,
+    "y": 0.477225,
+    "label": "Y Hotel lobby",
+    "anchor": "map-native_region_bars-native_shop_region_f8863000_1889919084"
+   }
   },
   {
    "number": 63,
@@ -2030,7 +2180,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    },
    "giver": "Raul",
    "trigger": "After “Heavy Lifting”, Raul contacts Lucia. Meet him at the planning room in Stockyard, then train with Nate at Ajax Gym.",
@@ -2102,7 +2252,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.727906,
+    "y": 0.525185,
+    "label": "Muscle Beach gym",
+    "anchor": "map-native_region_gyms-native_shop_region_f8867000_3230340046"
+   }
   },
   {
    "number": 70,
@@ -2128,7 +2284,13 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-amateur-hour-mission-walkthrough-and-payout/"
-   ]
+   ],
+   "location": {
+    "x": 0.703139,
+    "y": 0.469862,
+    "label": "Ajax Gym",
+    "anchor": "map-native_region_gyms-native_catalog_e4458b5b"
+   }
   },
   {
    "number": 71,
@@ -2158,7 +2320,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    }
   },
   {
@@ -2169,12 +2331,6 @@
    "character": "Jason",
    "region": "VCIA north gate",
    "area": "VCIA",
-   "location": {
-    "x": 0.567913,
-    "y": 0.57899,
-    "label": "VCIA",
-    "anchor": "native_stunt_jumps: VCIA Concourse"
-   },
    "giver": "Andrea",
    "trigger": "As Jason, go to the “Scope Out the Airport” marker at the airport's north gate, talk to the guard, then follow the marker to Andrea.",
    "triggerType": "marker",
@@ -2244,7 +2400,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.618293,
+    "y": 0.491556,
+    "label": "Jack of Hearts",
+    "anchor": "map-native_region_clubs-native_catalog_f3cca870"
+   }
   },
   {
    "number": 75,
@@ -2303,7 +2465,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.626516,
+    "y": 0.553778,
+    "label": "Megamundo HQ",
+    "anchor": "map-ogm-landmark-012"
+   }
   },
   {
    "number": 77,
@@ -2316,7 +2484,7 @@
     "x": 0.727215,
     "y": 0.494054,
     "label": "VYB club",
-    "anchor": "native_region_bars: VYB Bar"
+    "anchor": "map-native_region_bars-native_shop_region_f8867000_358142775"
    },
    "giver": "Dre'Quan",
    "trigger": "Dre'Quan calls about helping with the launch party. Meet him inside Club VYB near the entrance.",
@@ -2399,7 +2567,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    }
   },
   {
@@ -2423,7 +2591,13 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.703139,
+    "y": 0.469862,
+    "label": "Ajax Gym",
+    "anchor": "map-native_region_gyms-native_catalog_e4458b5b"
+   }
   },
   {
    "number": 81,
@@ -2462,7 +2636,7 @@
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
-    "anchor": "native_unique_weapons: Raul's 1922"
+    "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    },
    "giver": "Raul",
    "trigger": "Walk into the planning room as Jason or Lucia and start the “Airport Heist” marker once every prep mission and “Headliners” are done.",
@@ -2500,7 +2674,7 @@
     "x": 0.726807,
     "y": 0.477225,
     "label": "Y Hotel",
-    "anchor": "native_region_bars: Y Hotel Indoor Bar"
+    "anchor": "map-native_region_bars-native_shop_region_f8863000_1889919084"
    },
    "trigger": "After “VCIA Takedown”, go to the Y Hotel front desk marker and pick up the waiting message. Do not use Santino's concierge desk.",
    "triggerType": "marker",
@@ -2573,7 +2747,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.645658,
+    "y": 0.5809,
+    "label": "Giorgio's penthouse",
+    "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
+   }
   },
   {
    "number": 86,
@@ -2596,7 +2776,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.645658,
+    "y": 0.5809,
+    "label": "Giorgio's spa (penthouse)",
+    "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
+   }
   },
   {
    "number": 87,
@@ -2621,7 +2807,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.645658,
+    "y": 0.5809,
+    "label": "Giorgio's penthouse",
+    "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
+   }
   },
   {
    "number": 88,
@@ -2646,7 +2838,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.645658,
+    "y": 0.5809,
+    "label": "Giorgio's penthouse",
+    "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
+   }
   },
   {
    "number": 89,
@@ -2679,7 +2877,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/"
-   ]
+   ],
+   "location": {
+    "x": 0.645658,
+    "y": 0.5809,
+    "label": "Giorgio's penthouse",
+    "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
+   }
   },
   {
    "number": 90,

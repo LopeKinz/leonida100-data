@@ -6,17 +6,20 @@
    "id": "styles-square-goatee",
    "title": "Square Goatee",
    "group": "Jason's styles",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Square+Goatee+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_12"
    ]
   },
   {
    "id": "styles-red-braided-cornrows-top-knot",
    "title": "Red Braided Cornrows Top Knot",
    "group": "Jason's styles",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "On the roof.",
    "points": [
     "map-native_style_magazines-style_magazine_jason_02"
@@ -30,109 +33,139 @@
    "id": "styles-cowboy-horseshoe-moustache",
    "title": "Cowboy Horseshoe Moustache",
    "group": "Jason's styles",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cowboy+Horseshoe+Moustache+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_13"
    ]
   },
   {
    "id": "styles-mutton-chops",
    "title": "Mutton Chops",
    "group": "Jason's styles",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mutton+Chops+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_09"
    ]
   },
   {
    "id": "styles-green-red-shards-buzz-cut",
    "title": "Green & Red Shards Buzz Cut",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Southside, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Green+%26+Red+Shards+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_03"
    ]
   },
   {
    "id": "styles-rainbow-leopard-buzz-cut",
    "title": "Rainbow Leopard Buzz Cut",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Bayside, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rainbow+Leopard+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_06"
    ]
   },
   {
    "id": "styles-hipster-mustache",
    "title": "Hipster Mustache",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Bay, Vice-Dale County",
    "location": "Hotel terrace.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hipster+Mustache+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_08"
    ]
   },
   {
    "id": "styles-light-blonde-wave-spikes",
    "title": "Light Blonde Wave Spikes",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Estates, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Light+Blonde+Wave+Spikes+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_05"
    ]
   },
   {
    "id": "styles-lumberjack",
    "title": "Lumberjack",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lumberjack+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_11"
    ]
   },
   {
    "id": "styles-rose-buzz-cut",
    "title": "Rose Buzz Cut",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rose+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_07"
    ]
   },
   {
    "id": "styles-van-dyke",
    "title": "Van Dyke",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Decor District, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Van+Dyke+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_10"
    ]
   },
   {
    "id": "styles-blonde-brown-side-part-curtains",
    "title": "Blonde-Brown Side Part Curtains",
    "group": "Jason's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Ocean Beach, Vice-Dale County",
    "location": "Emerald Hotel, elevator to the pool.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blonde-Brown+Side+Part+Curtains+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-jasons-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_jason_04"
    ]
   },
   {
    "id": "styles-platinum-undercut-mullet",
    "title": "Platinum Undercut Mullet",
    "group": "Jason's styles",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "points": [
     "map-native_style_magazines-style_magazine_jason_01"
    ],
@@ -145,27 +178,33 @@
    "id": "styles-pop-star",
    "title": "Pop Star",
    "group": "Lucia's styles",
-   "region": "Mariana County",
+   "region": "Near Southwind, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pop+Star+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_15"
    ]
   },
   {
    "id": "styles-sunset-beach",
    "title": "Sunset Beach",
    "group": "Lucia's styles",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sunset+Beach+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_12"
    ]
   },
   {
    "id": "styles-high-bun-mymy-clip",
    "title": "High Bun & Mymy Clip",
    "group": "Lucia's styles",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_01"
    ],
@@ -178,67 +217,85 @@
    "id": "styles-gothic-garnet",
    "title": "Gothic Garnet",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Gothic+Garnet+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_13"
    ]
   },
   {
    "id": "styles-ear-web-buzz-cut",
    "title": "Ear Web Buzz Cut",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ear+Web+Buzz+Cut+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_06"
    ]
   },
   {
    "id": "styles-80-s-pop-shimmer",
    "title": "80's Pop Shimmer",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+80%27s+Pop+Shimmer+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_08"
    ]
   },
   {
    "id": "styles-rose-high-twin-buns-room-05",
    "title": "Rose High Twin Buns - Room 05",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near La Perle, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rose+High+Twin+Buns+-+Room+05+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_05"
    ]
   },
   {
    "id": "styles-floral-bun-wavy-framing",
    "title": "Floral Bun & Wavy Framing",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Stockyard, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Floral+Bun+%26+Wavy+Framing+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_03"
    ]
   },
   {
    "id": "styles-tiger-eyes",
    "title": "Tiger Eyes",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Stockyard, Vice-Dale County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tiger+Eyes+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_14"
    ]
   },
   {
    "id": "styles-pixie-cut",
    "title": "Pixie Cut",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Washington Beach, Vice-Dale County",
    "location": "Albany Hotel roof: southwest side entrance, elevator and stairs, two ladders, drop onto the spa terrace.",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_04"
@@ -252,18 +309,21 @@
    "id": "styles-orange-purple-neon-cat-eye",
    "title": "Orange-Purple Neon Cat Eye",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Hotel penthouse via the east elevator.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Orange-Purple+Neon+Cat+Eye+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-lucias-magazine-styles-locations/"
+   ],
+   "points": [
+    "map-native_style_magazines-style_magazine_lucia_11"
    ]
   },
   {
    "id": "styles-spiky-bun-framing",
    "title": "Spiky Bun & Framing",
    "group": "Lucia's styles",
-   "region": "Vice-Dale County",
+   "region": "Near Ocean Beach, Vice-Dale County",
    "location": "Annabelle Hotel, Thompson Avenue service entrance, elevator to the roof.",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_02"
@@ -277,7 +337,7 @@
    "id": "styles-diamond-adorned-pink-cat-eye",
    "title": "Diamond Adorned Pink Cat Eye",
    "group": "Lucia's styles",
-   "region": "Leonard County",
+   "region": "Near Belville, Leonard County",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_10"
    ],
@@ -290,7 +350,7 @@
    "id": "styles-smokey-blue",
    "title": "Smokey Blue",
    "group": "Lucia's styles",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_09"
    ],
@@ -303,7 +363,7 @@
    "id": "styles-lila-brown-90s-beachy-wave",
    "title": "Lila-Brown 90s Beachy Wave",
    "group": "Lucia's styles",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "points": [
     "map-native_style_magazines-style_magazine_lucia_07"
    ],
@@ -316,17 +376,20 @@
    "id": "styles-the-freedom-raft",
    "title": "The Freedom Raft",
    "group": "Tattoos",
-   "region": "Mariana County",
+   "region": "Near Southwind, Mariana County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Freedom+Raft+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_permit_keys"
    ]
   },
   {
    "id": "styles-backyard-wrestler-belt-luchadora",
    "title": "Backyard Wrestler Belt & Luchadora",
    "group": "Tattoos",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_backyard_wrestler_belt_luchadora"
    ],
@@ -339,7 +402,7 @@
    "id": "styles-humanatee-and-seductive-mermaid",
    "title": "Humanatee and Seductive Mermaid",
    "group": "Tattoos",
-   "region": "Vice-Dale County",
+   "region": "Near Catalan Key, Vice-Dale County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_humanatee_seductive_mermaid"
    ],
@@ -352,7 +415,7 @@
    "id": "styles-vice-city-monster-sculpture",
    "title": "Vice City Monster Sculpture",
    "group": "Tattoos",
-   "region": "Vice-Dale County",
+   "region": "Near Leaf Links, Vice-Dale County",
    "location": "Under a bridge, at the base of the Neptune statue.",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_washington_beach"
@@ -366,7 +429,7 @@
    "id": "styles-the-tower-tarot-the-high-priestess",
    "title": "The Tower Tarot & the High Priestess",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_the_tower_tarot_the_high_priestess_tarot"
    ],
@@ -379,7 +442,7 @@
    "id": "styles-men-are-from-mars-women-are-from-venus",
    "title": "Men Are From Mars & Women Are From Venus",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_men_from_mars_women_from_venus"
    ],
@@ -392,40 +455,52 @@
    "id": "styles-tee-d-off-dino",
    "title": "Tee'd Off Dino",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tee%27d+Off+Dino+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_frogswater"
    ]
   },
   {
    "id": "styles-bridge-to-enlightenment",
    "title": "Bridge to Enlightenment",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Frogswater, Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bridge+to+Enlightenment+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_kelly_river"
    ]
   },
   {
    "id": "styles-circle-of-hell-skull",
    "title": "Circle of Hell Skull",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Circle+of+Hell+Skull+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_port_gellhorn"
    ]
   },
   {
    "id": "styles-home-sweet-home",
    "title": "Home Sweet Home",
    "group": "Tattoos",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Home+Sweet+Home+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_gellhorn"
    ]
   },
   {
@@ -436,23 +511,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Glide+or+Die+Hovercraft+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_sandbars"
    ]
   },
   {
    "id": "styles-beached-cargo",
    "title": "Beached Cargo",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Bonanza, Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Beached+Cargo+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_okchiloha_bay"
    ]
   },
   {
    "id": "styles-wandering-cowboy-wandering-cowgirl",
    "title": "Wandering Cowboy & Wandering Cowgirl",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Bonanza, Lummox County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_wandering_cowboy_wandering_cowgirl"
    ],
@@ -465,39 +546,48 @@
    "id": "styles-zombie-deer",
    "title": "Zombie Deer",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Grayson, Lummox County",
    "location": "Inside a building.",
    "tip": "The building opens through the Pet Cemetery easter egg.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zombie+Deer+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_grayson"
    ]
   },
   {
    "id": "styles-fairyland-forest-gnome",
    "title": "Fairyland Forest Gnome",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Grayson, Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairyland+Forest+Gnome+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_south_west_lummox_county"
    ]
   },
   {
    "id": "styles-graffiti-point",
    "title": "Graffiti Point",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Moreau, Lummox County",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Graffiti+Point+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazine-tattoos-locations/"
+   ],
+   "points": [
+    "map-native_tattoo_magazines-tattoo_magazine_mount_kalaga_national_park"
    ]
   },
   {
    "id": "styles-even-death-can-t-part-us-one-life-one-love",
    "title": "Even Death Can't Part Us & One Life, One Love",
    "group": "Tattoos",
-   "region": "Lummox County",
+   "region": "Near Moreau, Lummox County",
    "points": [
     "map-native_tattoo_magazines-tattoo_magazine_even_death_cant_part_us_one_life_one_love"
    ],
@@ -510,7 +600,7 @@
    "id": "styles-novak-laurent-alcazar-steel-opaline-salmon",
    "title": "Novak Laurent Alcazar (Steel & Opaline Salmon)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Upper floor of a house.",
    "tip": "The locked door can only be forced from Chapter 3 on.",
    "points": [
@@ -525,29 +615,35 @@
    "id": "styles-b-g-ark-royal-quantum-black",
    "title": "B&G Ark Royal Quantum (Black)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "location": "Gang hideout, upstairs.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Quantum+%28Black%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_b_g_ark_royal_quantum"
    ]
   },
   {
    "id": "styles-crowex-octane-elite-bobby-ambrose-gold",
-   "title": "Crowex Octane 'Elite' (Bobby Ambrose Gold)",
+   "title": "Crowex Octane 'Elite'",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "location": "Gang hideout, upstairs, small table.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+%27Elite%27+%28Bobby+Ambrose+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_crowex_octane_elite"
    ]
   },
   {
    "id": "styles-b-g-royal-ashore-chrono-navy",
    "title": "B&G Royal Ashore Chrono (Navy)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Villa upper floor, small white table between two black chairs.",
    "points": [
     "map-native_luxury_watches-watch_ark_royal_ashore_chrono_navy"
@@ -561,7 +657,7 @@
    "id": "styles-novak-laurent-argonaut-steel",
    "title": "Novak Laurent Argonaut (Steel)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Bedroom of a house.",
    "points": [
     "map-native_luxury_watches-watch_novak_laurent_argonaut_steel"
@@ -575,7 +671,7 @@
    "id": "styles-b-g-royal-ashore-croc-o-dial-seafoam",
    "title": "B&G Royal Ashore (Croc-O-Dial Seafoam)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Villa upper floor, next to the bed.",
    "points": [
     "map-native_luxury_watches-watch_ark_royal_ashore_croc_o_dial"
@@ -589,7 +685,7 @@
    "id": "styles-crowex-ambassador-diamonds-platinum",
    "title": "Crowex Ambassador (Diamonds & Platinum)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Villa upper floor, under the TV.",
    "points": [
     "map-native_luxury_watches-watch_crowex_ambassador_diamonds_platinum"
@@ -603,52 +699,64 @@
    "id": "styles-b-g-ark-royal-ashore-lucia",
    "title": "B&G Ark Royal Ashore (Lucia)",
    "group": "Luxury watches",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Floor safe in a stranded yacht.",
    "tip": "Safe code 731997, behind a painting. The code may differ in your game.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Lucia%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_b_g_ark_royal_ashore_03"
    ]
   },
   {
    "id": "styles-b-g-ark-royal-ashore-rose",
    "title": "B&G Ark Royal Ashore (Rose)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Southside, Vice-Dale County",
    "location": "Gang hideout, kitchen.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Rose%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_b_g_ark_royal_ashore_02"
    ]
   },
   {
    "id": "styles-novak-laurent-argonaut-bijoux-fantaisie",
    "title": "Novak Laurent Argonaut (Bijoux Fantaisie)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Southside, Vice-Dale County",
    "location": "Gang hideout, table.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Bijoux+Fantaisie%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_novak_laurent_argonaut"
    ]
   },
   {
    "id": "styles-b-g-ark-royal-ashore-black-ceramic",
    "title": "B&G Ark Royal Ashore (Black Ceramic)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Vice City International Airport, Vice-Dale County",
    "location": "Airport, Lost & Found room.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28Black+Ceramic%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_ashore_commodore"
    ]
   },
   {
    "id": "styles-crowex-octane-plutus",
    "title": "Crowex Octane Plutus",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Salton, Vice-Dale County",
    "location": "Top floor, bedroom.",
    "points": [
     "map-native_luxury_watches-watch_crowex_octane_plutus"
@@ -662,7 +770,7 @@
    "id": "styles-novak-laurent-argonaut-haute-fantaisie",
    "title": "Novak Laurent Argonaut (Haute Fantaisie)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Estates, Vice-Dale County",
    "location": "Balcony.",
    "tip": "Climb onto the roof and drop onto the balcony.",
    "points": [
@@ -677,7 +785,7 @@
    "id": "styles-crowex-ambassador-rose-gold",
    "title": "Crowex Ambassador (Rose Gold)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Port Vice City, Vice-Dale County",
    "location": "Port Terminal E, shelf with gift bags.",
    "points": [
     "map-native_luxury_watches-watch_crowex_ambassador_rose_gold"
@@ -702,7 +810,7 @@
    "id": "styles-crowex-ambassador-gold",
    "title": "Crowex Ambassador (Gold)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "location": "Casa Guardia gang operation, top floor.",
    "tip": "Take the stairs inside the building.",
    "points": [
@@ -717,18 +825,21 @@
    "id": "styles-b-g-ark-royal-ashore-white-gold-sapphire-pave",
    "title": "B&G Ark Royal Ashore (White Gold & Sapphire Pave)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Rockridge, Vice-Dale County",
    "location": "Gang hideout, upstairs office.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+B%26G+Ark+Royal+Ashore+%28White+Gold+%26+Sapphire+Pave%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_b_g_ark_royal_ashore_01"
    ]
   },
   {
    "id": "styles-crowex-submerge-yellow-gold-green",
    "title": "Crowex Submerge (Yellow Gold & Green)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Salton, Vice-Dale County",
    "location": "White building, robot room.",
    "tip": "Force the southeast door, go through two white doors and use the robot combo L2+R1 (LT+RB on Xbox).",
    "points": [
@@ -743,7 +854,7 @@
    "id": "styles-crowex-octane-midas-diamonds-gold",
    "title": "Crowex Octane Midas (Diamonds & Gold)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "location": "Gang hideout, desk.",
    "points": [
     "map-native_luxury_watches-watch_crowex_octane_midas"
@@ -768,7 +879,7 @@
    "id": "styles-crowex-ambassador-breakfast-platinum",
    "title": "Crowex Ambassador Breakfast (Platinum)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Crosstown, Vice-Dale County",
    "location": "Building, ground floor.",
    "tip": "Safe code 955214, written on the roof. The code may differ in your game.",
    "points": [
@@ -783,7 +894,7 @@
    "id": "styles-crowex-ambassador-diamonds-gold",
    "title": "Crowex Ambassador (Diamonds & Gold)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Upper floor, in front of the TV.",
    "points": [
     "map-native_luxury_watches-watch_crowex_ambassador_diamonds_gold"
@@ -797,7 +908,7 @@
    "id": "styles-b-g-ark-royal-ashore-chrono-rose",
    "title": "B&G Ark Royal Ashore Chrono (Rose)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Villa upper floor, small table.",
    "points": [
     "map-native_luxury_watches-watch_ark_royal_ashore_chrono_rose"
@@ -811,7 +922,7 @@
    "id": "styles-crowex-octane-kaleidoscope-gold-sapphire",
    "title": "Crowex Octane Kaleidoscope (Gold & Sapphire)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Villa upper floor, table.",
    "points": [
     "map-native_luxury_watches-watch_crowex_octane_kaleidoscope"
@@ -825,7 +936,7 @@
    "id": "styles-b-g-ark-royal-quantum-navy",
    "title": "B&G Ark Royal Quantum (Navy)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Leaf Links, Vice-Dale County",
    "location": "Garage.",
    "points": [
     "map-native_luxury_watches-watch_ark_royal_quantum_navy"
@@ -839,7 +950,7 @@
    "id": "styles-crowex-submerge-ratface",
    "title": "Crowex Submerge Ratface",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Hotel roof.",
    "tip": "Take the west elevator to the penthouse, then the southwest door.",
    "points": [
@@ -854,7 +965,7 @@
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered-",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Green)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Roof south of Ocean Beach.",
    "tip": "Land a helicopter. It lies on the couch by the flamingo pool.",
    "points": [
@@ -869,7 +980,7 @@
    "id": "styles-b-g-ark-royal-ashore-silver",
    "title": "B&G Ark Royal Ashore (Silver)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Ocean Beach, Vice-Dale County",
    "location": "Beach.",
    "tip": "A random event that only appears in the morning when you are alone. Follow the barking dog.",
    "points": [
@@ -884,7 +995,7 @@
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered--2",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red)",
    "group": "Luxury watches",
-   "region": "Vice-Dale County",
+   "region": "Near Tequesta, Vice-Dale County",
    "location": "Ocean Beach / Rialto Island.",
    "tip": "Reward for the random encounter with Gene: drive him home and give his wife an alibi.",
    "points": [
@@ -899,7 +1010,7 @@
    "id": "styles-b-g-ark-royal-ashore-titanic-black-rose",
    "title": "B&G Ark Royal Ashore Titanic (Black Rose)",
    "group": "Luxury watches",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Villa bedroom.",
    "points": [
     "map-native_luxury_watches-watch_ark_royal_ashore_titanic"
@@ -913,7 +1024,7 @@
    "id": "styles-crowex-octane-orca-platinum",
    "title": "Crowex Octane Orca (Platinum)",
    "group": "Luxury watches",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "location": "Bowling alley gang hideout, back office, table.",
    "points": [
     "map-native_luxury_watches-watch_crowex_octane_orca"
@@ -927,7 +1038,7 @@
    "id": "styles-crowex-ambassador-sprunk-platinum",
    "title": "Crowex Ambassador Sprunk (Platinum)",
    "group": "Luxury watches",
-   "region": "Lummox County",
+   "region": "Near Millport, Lummox County",
    "location": "House upper floor, next to a table.",
    "points": [
     "map-native_luxury_watches-watch_crowex_ambassador_sprunk"
@@ -941,7 +1052,7 @@
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered--3",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue)",
    "group": "Luxury watches",
-   "region": "Lummox County",
+   "region": "Near Millport, Lummox County",
    "location": "Yellow container on top of the container stack.",
    "tip": "You need a helicopter and the cut-off tool from the Chapter 3 mission “Meet the Heders”.",
    "points": [

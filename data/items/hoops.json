@@ -5,77 +5,98 @@
   {
    "id": "hoops-hoop-1",
    "title": "Hoop 1",
-   "region": "Mariana County",
+   "region": "Near Southwind, Mariana County",
    "location": "Driveway edge, in front of a small blue beach house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%231+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_b7769b07"
    ]
   },
   {
    "id": "hoops-hoop-2",
    "title": "Hoop 2",
-   "region": "Mariana County",
+   "region": "Near Southwind, Mariana County",
    "location": "Driveway edge, in front of a small yellow beach house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%232+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_1c5364c3"
    ]
   },
   {
    "id": "hoops-hoop-3",
    "title": "Hoop 3",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Back courtyard, corner by a fence gap.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%233+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_b36945d9"
    ]
   },
   {
    "id": "hoops-hoop-4",
    "title": "Hoop 4",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Behind a resort, next to a swimming pool.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%234+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_69f1116d48af3dfd"
    ]
   },
   {
    "id": "hoops-hoop-5",
    "title": "Hoop 5",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "At a house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%235+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_d32f5278"
    ]
   },
   {
    "id": "hoops-hoop-6",
    "title": "Hoop 6",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Beach-side basketball court.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%236+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_5b46a82571a03855"
    ]
   },
   {
    "id": "hoops-hoop-7",
    "title": "Hoop 7",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Above a garage door at the last corner house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%237+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_ee53e0326adc9006"
    ]
   },
   {
    "id": "hoops-hoop-8",
    "title": "Hoop 8",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Jason's house, at the bottom of the stairs.",
    "points": [
     "map-native_world_basketball_hoops-native_world_entity_963cd5d4b283572a",
@@ -89,369 +110,483 @@
   {
    "id": "hoops-hoop-9",
    "title": "Hoop 9",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Above garage door at end of a driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%239+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_856570fde106b9f0"
    ]
   },
   {
    "id": "hoops-hoop-10",
    "title": "Hoop 10",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "End of a driveway, next to a garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2310+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_d21a5052"
    ]
   },
   {
    "id": "hoops-hoop-11",
    "title": "Hoop 11",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Off the main road before the bridge.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2311+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_535cd2d9"
    ]
   },
   {
    "id": "hoops-hoop-12",
    "title": "Hoop 12",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "location": "Above a white garage door next to a building with parked vehicle and trailer.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2312+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_1129cc44f7d87ab2"
    ]
   },
   {
    "id": "hoops-hoop-13",
    "title": "Hoop 13",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "location": "Above a garage door.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2313+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_6d62bf88578e2340"
    ]
   },
   {
    "id": "hoops-hoop-14",
    "title": "Hoop 14",
-   "region": "Mariana County",
+   "region": "Near Big Pine, Mariana County",
    "location": "Small dirt track, first left pillar of a small shack.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2314+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_468fea69facde33b"
    ]
   },
   {
    "id": "hoops-hoop-15",
    "title": "Hoop 15",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Next to Jackal's Track and Football Field, by a white pickup.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2315+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_5a4b139e"
    ]
   },
   {
    "id": "hoops-hoop-16",
    "title": "Hoop 16",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Driveway, next to a garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2316+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_0d604791"
    ]
   },
   {
    "id": "hoops-hoop-17",
    "title": "Hoop 17",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Right of the garage at a yellow house with open door.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2317+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_a292a42c"
    ]
   },
   {
    "id": "hoops-hoop-18",
    "title": "Hoop 18",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "End of a drive, left of a white-door garage, next to tall trees.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2318+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_ebb63672"
    ]
   },
   {
    "id": "hoops-hoop-19",
    "title": "Hoop 19",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Courtyard in Hamlet.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2319+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_11ca2708145198e4"
    ]
   },
   {
    "id": "hoops-hoop-20",
    "title": "Hoop 20",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Hamlet Prison, east courtyard (helicopter).",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2320+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_b8a0899191e8841f"
    ]
   },
   {
    "id": "hoops-hoop-21",
    "title": "Hoop 21",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Hamlet Prison, east courtyard (helicopter).",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2321+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_e7c9494608fb6438"
    ]
   },
   {
    "id": "hoops-hoop-22",
    "title": "Hoop 22",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Hamlet Prison, west courtyard (helicopter).",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2322+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_28192cd99a4c87a3"
    ]
   },
   {
    "id": "hoops-hoop-23",
    "title": "Hoop 23",
-   "region": "Vice-Dale County",
+   "region": "Near Hamlet, Vice-Dale County",
    "location": "Hamlet Prison, west courtyard (helicopter).",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2323+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_79ba62912c11a02b"
    ]
   },
   {
    "id": "hoops-hoop-24",
    "title": "Hoop 24",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Estates, Vice-Dale County",
    "location": "Between two brown garage doors by a large mansion.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2324+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_dccde7f9"
    ]
   },
   {
    "id": "hoops-hoop-25",
    "title": "Hoop 25",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Estates, Vice-Dale County",
    "location": "Basketball court on mansion grounds.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2325+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_7f992599"
    ]
   },
   {
    "id": "hoops-hoop-26",
    "title": "Hoop 26",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Estates, Vice-Dale County",
    "location": "Far right of the mansion driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2326+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_051f389b"
    ]
   },
   {
    "id": "hoops-hoop-27",
    "title": "Hoop 27",
-   "region": "Vice-Dale County",
+   "region": "Near Southside, Vice-Dale County",
    "location": "Back courtyard against graffiti-covered wall.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2327+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_ab878209"
    ]
   },
   {
    "id": "hoops-hoop-28",
    "title": "Hoop 28",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Bay, Vice-Dale County",
    "location": "Enemy hideout, on a pillar supporting an open car garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2328+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_7cf6f0c5f6092583"
    ]
   },
   {
    "id": "hoops-hoop-29",
    "title": "Hoop 29",
-   "region": "Vice-Dale County",
+   "region": "Near Peacock Bay, Vice-Dale County",
    "location": "Wall of City of Vice Fire Station.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2329+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_78af71d16dfc2027"
    ]
   },
   {
    "id": "hoops-hoop-30",
    "title": "Hoop 30",
-   "region": "Vice-Dale County",
+   "region": "Near Catalan Key, Vice-Dale County",
    "location": "Courtyard in front of metal gates and fencing.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2330+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_f3a71003"
    ]
   },
   {
    "id": "hoops-hoop-31",
    "title": "Hoop 31",
-   "region": "Vice-Dale County",
+   "region": "Near Gloriana Key, Vice-Dale County",
    "location": "Far end of a yellow building, next to a kayak.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2331+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_3986a17d"
    ]
   },
   {
    "id": "hoops-hoop-32",
    "title": "Hoop 32",
-   "region": "Vice-Dale County",
+   "region": "Near Port Vice City, Vice-Dale County",
    "location": "Outside Vice-Dale County Fire Rescue Station, between garage doors beside a fire truck.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2332+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_c73219eebdfc6e6f"
    ]
   },
   {
    "id": "hoops-hoop-33",
    "title": "Hoop 33",
-   "region": "Vice-Dale County",
-   "location": "Basketball court, northeastern side.",
+   "region": "Near Port Vice City, Vice-Dale County",
+   "location": "Basketball court, eastern side.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2333+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_673651a62cb247b2"
    ]
   },
   {
    "id": "hoops-hoop-34",
    "title": "Hoop 34",
-   "region": "Vice-Dale County",
-   "location": "Basketball court, northeastern side.",
+   "region": "Near Port Vice City, Vice-Dale County",
+   "location": "Basketball court, western side.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2334+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_ecaa80ad8f538e79"
    ]
   },
   {
    "id": "hoops-hoop-35-38",
    "title": "Hoop 35 to 38",
-   "region": "Vice-Dale County",
+   "region": "Near Tequesta, Vice-Dale County",
    "location": "Under the highway, two courts, one hoop at each end.",
    "amount": 4,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2335-38+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_722039203276dac8",
+    "map-native_world_basketball_hoops-native_world_entity_01e606197d477e1a",
+    "map-native_world_basketball_hoops-native_world_entity_eab01ee6748f0183",
+    "map-native_world_basketball_hoops-native_world_entity_ff49221fe778d660"
    ]
   },
   {
    "id": "hoops-hoop-39",
    "title": "Hoop 39",
-   "region": "Vice-Dale County",
+   "region": "Near Tequesta, Vice-Dale County",
    "location": "Left of a small blue house, end of a driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2339+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_c60f38f8"
    ]
   },
   {
    "id": "hoops-hoop-40",
    "title": "Hoop 40",
-   "region": "Vice-Dale County",
+   "region": "Near Salton, Vice-Dale County",
    "location": "Outside a yellow house, end of driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2340+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_500a4afc"
    ]
   },
   {
    "id": "hoops-hoop-41",
    "title": "Hoop 41",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "location": "Next to a small blue house, driveway corner.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2341+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_05ad382b"
    ]
   },
   {
    "id": "hoops-hoop-42",
    "title": "Hoop 42",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "location": "Bare With Me Gentleman's Club. up car park stairs, through doorway, far corner.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2342+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_37211822"
    ]
   },
   {
    "id": "hoops-hoop-43",
    "title": "Hoop 43",
-   "region": "Vice-Dale County",
+   "region": "Near Rockridge, Vice-Dale County",
    "location": "Courtyard entered from the road.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2343+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_ee388402"
    ]
   },
   {
    "id": "hoops-hoop-44-47",
    "title": "Hoop 44 to 47",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "location": "Under the highway, two courts, one hoop at each end.",
    "amount": 4,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2344-47+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_603f6950d0ae6a65",
+    "map-native_world_basketball_hoops-native_world_entity_8c88c6140ad2e3e2",
+    "map-native_world_basketball_hoops-native_world_entity_7d4bd2376cb34146",
+    "map-native_world_basketball_hoops-native_world_entity_fd50cda06d43e26a"
    ]
   },
   {
    "id": "hoops-hoop-48",
    "title": "Hoop 48",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "location": "Post in apartment parking area, on a grass patch.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2348+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_50154e8a"
    ]
   },
   {
    "id": "hoops-hoop-49",
    "title": "Hoop 49",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "location": "Post in green house's backyard next to lawnmower and gazebo.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2349+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_59db6216"
    ]
   },
   {
    "id": "hoops-hoop-50",
    "title": "Hoop 50",
-   "region": "Vice-Dale County",
+   "region": "Near Little Cuba, Vice-Dale County",
    "location": "Apartment courtyard near a picnic table.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2350+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_880fef27"
    ]
   },
   {
    "id": "hoops-hoop-51",
    "title": "Hoop 51",
-   "region": "Vice-Dale County",
+   "region": "Near Panos Plaza, Vice-Dale County",
    "location": "Inside Eris Store, small court ringed by red uplighters.",
    "points": [
     "map-native_world_basketball_hoops-native_world_entity_db764ab5bf1da534"
@@ -464,387 +599,512 @@
   {
    "id": "hoops-hoop-52",
    "title": "Hoop 52",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Outside a stone-colored villa.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2352+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_51a14c12"
    ]
   },
   {
    "id": "hoops-hoop-53",
    "title": "Hoop 53",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Near a garage on a brick driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2353+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_688c7780"
    ]
   },
   {
    "id": "hoops-hoop-54",
    "title": "Hoop 54",
-   "region": "Vice-Dale County",
+   "region": "Near Starfish Island, Vice-Dale County",
    "location": "Mansion grounds, at the hedgerows, small court.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2354+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_dbdd040ab89c506a"
    ]
   },
   {
    "id": "hoops-hoop-55-57",
    "title": "Hoop 55 to 57",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Roof courts of a building. side stairwell or helicopter landing.",
    "amount": 3,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2355-57+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_c3495377e66fdd1c",
+    "map-native_world_basketball_hoops-native_world_entity_ecb4408eb949d9d5",
+    "map-native_world_basketball_hoops-native_world_entity_468ae8ec037d1903"
    ]
   },
   {
    "id": "hoops-hoop-58",
    "title": "Hoop 58",
-   "region": "Vice-Dale County",
+   "region": "Near Ocean Beach, Vice-Dale County",
    "location": "Ocean Beach park, under a large tree.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2358+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_04dcc4e4f77abd22"
    ]
   },
   {
    "id": "hoops-hoop-59",
    "title": "Hoop 59",
-   "region": "Vice-Dale County",
+   "region": "Near Washington Beach, Vice-Dale County",
    "location": "End of a road, end of walkway across from welfare facilities.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2359+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_9efe777dca3e49a7"
    ]
   },
   {
    "id": "hoops-hoop-60-61",
    "title": "Hoop 60 to 61",
-   "region": "Vice-Dale County",
+   "region": "Near Washington Beach, Vice-Dale County",
    "location": "Roof of large building at Washington Beach, one hoop each end (helicopter).",
    "amount": 2,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2360-61+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_efb906ba915d431d",
+    "map-native_world_basketball_hoops-native_world_entity_a568e3cfd476c6d2"
    ]
   },
   {
    "id": "hoops-hoop-62",
    "title": "Hoop 62",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Villa backyard, beside the garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2362+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_9517d70e"
    ]
   },
   {
    "id": "hoops-hoop-63",
    "title": "Hoop 63",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Villa backyard, above large brown garage door.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2363+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_561cfabb5b347c76"
    ]
   },
   {
    "id": "hoops-hoop-64",
    "title": "Hoop 64",
-   "region": "Vice-Dale County",
+   "region": "Near Bayside, Vice-Dale County",
    "location": "Villa backyard, driveway corner.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2364+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_de631bcc"
    ]
   },
   {
    "id": "hoops-hoop-65-66",
    "title": "Hoop 65 to 66",
-   "region": "Vice-Dale County",
+   "region": "Near Leaf Links, Vice-Dale County",
    "location": "Mansion front garden court, one hoop each end.",
    "amount": 2,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2365-66+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_4ba1bedb",
+    "map-native_world_basketball_hoops-native_catalog_360f93b7"
    ]
   },
   {
    "id": "hoops-hoop-67",
    "title": "Hoop 67",
-   "region": "Vice-Dale County",
+   "region": "Near Decor District, Vice-Dale County",
    "location": "Side of mansion's front driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2367+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_62ab61c5bb50fd39"
    ]
   },
   {
    "id": "hoops-hoop-68",
    "title": "Hoop 68",
-   "region": "Leonard County",
+   "region": "Near Belville, Leonard County",
    "location": "Outside blue-and-white house next to a large garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2368+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_68f57bb6"
    ]
   },
   {
    "id": "hoops-hoop-69",
    "title": "Hoop 69",
-   "region": "Leonard County",
+   "region": "Near Belville, Leonard County",
    "location": "Above garage door of a light blue house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2369+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_490c6a3a02833eb7"
    ]
   },
   {
    "id": "hoops-hoop-70-73",
    "title": "Hoop 70 to 73",
-   "region": "Leonard County",
+   "region": "Near Belville, Leonard County",
    "location": "Park with small lake, two courts, one hoop each end.",
    "amount": 4,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2370-73+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_3dbd90a7d426fc55",
+    "map-native_world_basketball_hoops-native_world_entity_ce0d8878993bfaf4",
+    "map-native_world_basketball_hoops-native_world_entity_ffc1ee5fbaa2bbc0",
+    "map-native_world_basketball_hoops-native_world_entity_848d99607a791384"
    ]
   },
   {
    "id": "hoops-hoop-74",
    "title": "Hoop 74",
-   "region": "Leonard County",
+   "region": "Near Leaf Links, Leonard County",
    "location": "Court in front of pink gated villa next to a driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2374+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_371016f0"
    ]
   },
   {
    "id": "hoops-hoop-75",
    "title": "Hoop 75",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Courtyard of yellow villa across from the garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2375+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_567dd363"
    ]
   },
   {
    "id": "hoops-hoop-76",
    "title": "Hoop 76",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Outside a white house, on the driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2376+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_ea0d7cd0"
    ]
   },
   {
    "id": "hoops-hoop-77",
    "title": "Hoop 77",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Edge of driveway outside white villa with arched openings.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2377+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_00ebadf4"
    ]
   },
   {
    "id": "hoops-hoop-78",
    "title": "Hoop 78",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Outside Baller World, right of entrance (hanging hoop).",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2378+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_74f49858"
    ]
   },
   {
    "id": "hoops-hoop-79",
    "title": "Hoop 79",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Between two brick driveways at a road's end beside large potted plant.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2379+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_1b20e312"
    ]
   },
   {
    "id": "hoops-hoop-80",
    "title": "Hoop 80",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "End of driveway at a white house.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2380+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_0f36c966"
    ]
   },
   {
    "id": "hoops-hoop-81",
    "title": "Hoop 81",
-   "region": "Leonard County",
+   "region": "Near Belville, Leonard County",
    "location": "Next to a golf caddy in front of a mansion.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2381+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_20dd4363aba077f4"
    ]
   },
   {
    "id": "hoops-hoop-82",
    "title": "Hoop 82",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Right of house at road's end, outside large white garage door.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2382+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_c129e15a"
    ]
   },
   {
    "id": "hoops-hoop-83",
    "title": "Hoop 83",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Backboard above white garage door with American flag.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2383+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_ef211dc144f70ed8"
    ]
   },
   {
    "id": "hoops-hoop-84-85",
    "title": "Hoop 84 to 85",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Basketball court, one hoop each end.",
    "amount": 2,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2384-85+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_00dbb32b4a4988bf",
+    "map-native_world_basketball_hoops-native_world_entity_2971011d675ada22"
    ]
   },
   {
    "id": "hoops-hoop-86",
    "title": "Hoop 86",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Outside a two-story house, on the driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2386+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_94cd88a2"
    ]
   },
   {
    "id": "hoops-hoop-87",
    "title": "Hoop 87",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Down the side of a house, on the driveway.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2387+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_45ef35be"
    ]
   },
   {
    "id": "hoops-hoop-88",
    "title": "Hoop 88",
-   "region": "Kelly County",
+   "region": "Near Grayson, Kelly County",
    "location": "Airfield, outside Avery Allen & Co. Aviation Services, by a large door.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2388+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_6e848370"
    ]
   },
   {
    "id": "hoops-hoop-89-92",
    "title": "Hoop 89 to 92",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "location": "Two basketball courts.",
    "amount": 4,
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2389-92+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_023dfd5c914d6ecb",
+    "map-native_world_basketball_hoops-native_world_entity_a96a05a58ff07a24",
+    "map-native_world_basketball_hoops-native_world_entity_4b9f9fe08919cee2",
+    "map-native_world_basketball_hoops-native_world_entity_8c8bbe0fb39aa022"
    ]
   },
   {
    "id": "hoops-hoop-93",
    "title": "Hoop 93",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "location": "Outside a motor home on rough terrain, on a dedicated post.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2393+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_635cef89"
    ]
   },
   {
    "id": "hoops-hoop-94",
    "title": "Hoop 94",
-   "region": "Kelly County",
+   "region": "Near Port Gellhorn, Kelly County",
    "location": "South of Port Gellhorn.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2394+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_a943fb56"
    ]
   },
   {
    "id": "hoops-hoop-95",
    "title": "Hoop 95",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "Yard of Leonida State Prison.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2395+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_89d97090c1f05c87"
    ]
   },
   {
    "id": "hoops-hoop-96",
    "title": "Hoop 96",
-   "region": "Lummox County",
+   "region": "Near Millport, Lummox County",
    "location": "Greenhouse yard, far corner across from the garage.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2396+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_6a4db3a3"
    ]
   },
   {
    "id": "hoops-hoop-97",
    "title": "Hoop 97",
-   "region": "Lummox County",
+   "region": "Near Millport, Lummox County",
    "location": "Front of a house in a yard full of dogs.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2397+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_catalog_f0878aec"
    ]
   },
   {
    "id": "hoops-hoop-98",
    "title": "Hoop 98",
-   "region": "Lummox County",
+   "region": "Near Millport, Lummox County",
    "location": "Boatyard, wall of a white building behind a white truck.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2398+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_256b4f53f56a532c"
    ]
   },
   {
    "id": "hoops-hoop-99",
    "title": "Hoop 99",
-   "region": "Lummox County",
+   "region": "Near Moreau, Lummox County",
    "location": "Inside a red shed by the road, left wall on entering.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%2399+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_faf060d3a2098448"
    ]
   },
   {
    "id": "hoops-hoop-100",
    "title": "Hoop 100",
-   "region": "Lummox County",
+   "region": "Near Moreau, Lummox County",
    "location": "Wall of a sawmill building.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hoop+%23100+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-basketball-hoop-locations"
+   ],
+   "points": [
+    "map-native_world_basketball_hoops-native_world_entity_fd9abb9496bbf7b8"
    ]
   }
  ]

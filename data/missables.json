@@ -12,7 +12,7 @@
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house balcony",
-    "anchor": "native_meditations: Meditation (Jason's House)"
+    "anchor": "map-native_meditations-meditation_jasons_house"
    },
    "consequence": "This meditation spot is gone for good, and the trophy may need it.",
    "blocks100": false,
@@ -211,7 +211,7 @@
     "x": 0.537215,
     "y": 0.78756,
     "label": "Donnie's trailer",
-    "anchor": "native_unique_weapons: Donnie's H&L .38"
+    "anchor": "map-native_unique_weapons-weapon_donnies_h_l_38"
    },
    "consequence": "The unique weapon is lost for good.",
    "status": "confirmed",
@@ -242,7 +242,7 @@
     "x": 0.614785,
     "y": 0.363561,
     "label": "Pete's hangar",
-    "anchor": "native_unique_weapons: Pete's KZ-59"
+    "anchor": "map-native_unique_weapons-weapon_petes_kz_59"
    },
    "consequence": "The weapon may be lost, though no permanent cutoff is confirmed.",
    "status": "disputed",
@@ -263,7 +263,7 @@
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
-    "anchor": "native_meditations: Meditation (Jason's House)"
+    "anchor": "map-native_meditations-meditation_jasons_house"
    },
    "consequence": "You can only read them there in Chapter 1, so those copies are lost afterward.",
    "blocks100": false,

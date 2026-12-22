@@ -15,6 +15,12 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tenebrae+Lux+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-video-game-locations"
+   ],
+   "points": [
+    "map-ogm-safehouse-001",
+    "map-ogm-safehouse-002",
+    "map-ogm-safehouse-005",
+    "map-ogm-safehouse-006"
    ]
   },
   {
@@ -28,7 +34,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Street+Trash+III+%28Dezombifier%29+location",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-arcade-video-games-locations/"
-   ]
+   ],
+   "points": [
+    "map-ogm-safehouse-001",
+    "map-ogm-safehouse-002",
+    "map-ogm-safehouse-005",
+    "map-ogm-safehouse-006"
+   ],
+   "tip": "Arcade machines have it too. Whether starting it there counts is not confirmed."
   },
   {
    "id": "videogames-time-jackers-rewind",
@@ -41,16 +54,22 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Time+Jackers+Rewind+location",
    "sources": [
     "https://powerpyx.com/gta-6-all-video-game-locations"
+   ],
+   "points": [
+    "map-ogm-safehouse-001",
+    "map-ogm-safehouse-002",
+    "map-ogm-safehouse-005",
+    "map-ogm-safehouse-006"
    ]
   },
   {
    "id": "videogames-bang-for-your-buck",
    "title": "Bang For Your Buck",
    "group": "Arcade",
-   "region": "Kelly County",
+   "region": "Near Gellhorn International Raceway, Kelly County",
    "location": "In front of Bargain World, Port Gellhorn",
    "goal": "Start the game once at an arcade machine.",
-   "tip": "The only game not played on the home console. More machines are scattered around, so any one will do.",
+   "tip": "It is not on the home console. More machines are scattered around, so any one will do.",
    "points": [
     "map-native_world_arcade_machines-native_world_entity_c8f418d5cc30c1cb"
    ],

@@ -6,22 +6,78 @@
    "id": "weapons-scorpio-nipper-38",
    "title": "Scorpio Nipper .38",
    "group": "Pistols",
-   "location": "Sold at Ammu-Nation with Standard or Expanded inventory.",
+   "location": "Sold at Ammu-Nation with Standard or Expanded inventory. Free copies lie around as well, see the map.",
    "price": "$550",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Scorpio+Nipper+.38+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-031",
+    "map-ogm-weapon-spawn-119",
+    "map-ogm-weapon-spawn-134",
+    "map-ogm-weapon-spawn-206",
+    "map-ogm-weapon-spawn-220",
+    "map-ogm-weapon-spawn-260",
+    "map-ogm-weapon-spawn-263",
+    "map-ogm-weapon-spawn-277"
    ]
   },
   {
    "id": "weapons-girardi-es9",
    "title": "Girardi ES9",
    "group": "Pistols",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$700",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+ES9+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-142",
+    "map-ogm-weapon-spawn-205"
    ]
   },
   {
@@ -33,17 +89,64 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Klose+K17+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
    "id": "weapons-duke-1922",
    "title": "Duke 1922",
    "group": "Pistols",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,050",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+1922+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-280"
    ]
   },
   {
@@ -55,6 +158,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+ES18+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
@@ -66,6 +177,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Klose+K17+MCD+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
@@ -77,50 +196,160 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Schlamm+DRX+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
    "id": "weapons-fairview-kalinga-50",
    "title": "Fairview Kalinga .50",
    "group": "Pistols",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$3,100",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+Kalinga+.50+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-213"
    ]
   },
   {
    "id": "weapons-wortham-wcr1",
    "title": "Wortham WCR1",
    "group": "Revolvers",
-   "location": "Sold at Ammu-Nation after unlocking additional gun store inventory.",
+   "location": "Sold at Ammu-Nation after unlocking additional gun store inventory. Free copies lie around as well, see the map.",
    "price": "$600",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+WCR1+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-079",
+    "map-ogm-weapon-spawn-156",
+    "map-ogm-weapon-spawn-160",
+    "map-ogm-weapon-spawn-242",
+    "map-ogm-weapon-spawn-264",
+    "map-ogm-weapon-spawn-270"
    ]
   },
   {
    "id": "weapons-hawk-little-38",
    "title": "Hawk & Little .38",
    "group": "Revolvers",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,075",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hawk+%26+Little+.38+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-097"
    ]
   },
   {
    "id": "weapons-duke-mustang-357",
    "title": "Duke Mustang .357",
    "group": "Revolvers",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,800",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+Mustang+.357+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-087",
+    "map-ogm-weapon-spawn-214"
    ]
   },
   {
@@ -132,6 +361,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Scorpio+Akulus+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_109000_3",
+    "map-native_gun_stores-native_script_rpf_db000_3"
    ]
   },
   {
@@ -148,55 +387,177 @@
    "id": "weapons-wortham-w-10",
    "title": "Wortham W-10",
    "group": "SMGs",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$825",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-10+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-120",
+    "map-ogm-weapon-spawn-215"
    ]
   },
   {
    "id": "weapons-zhang-wu-type-9",
    "title": "Zhang Wu Type 9",
    "group": "SMGs",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,100",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zhang+Wu+Type+9+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-276"
    ]
   },
   {
    "id": "weapons-bzi-vatra",
    "title": "BZI Vatra",
    "group": "SMGs",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,200",
    "video": "https://www.youtube.com/results?search_query=GTA+6+BZI+Vatra+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-146",
+    "map-ogm-weapon-spawn-183"
    ]
   },
   {
    "id": "weapons-deever-tech-dsg",
    "title": "Deever Tech DSG",
    "group": "SMGs",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,350",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Deever+Tech+DSG+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-022"
    ]
   },
   {
    "id": "weapons-schlamm-dw-9",
    "title": "Schlamm DW-9",
    "group": "SMGs",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,750",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Schlamm+DW-9+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-186"
    ]
   },
   {
@@ -208,6 +569,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF5+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
@@ -219,6 +603,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF5C+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
@@ -230,28 +622,86 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+PD-90+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
    "id": "weapons-fortune-son-moreland-850",
    "title": "Fortune & Son Moreland 850",
    "group": "Shotguns",
-   "location": "Sold at Ammu-Nation. Cheaper during “Gear Up” in Chapter 1.",
+   "location": "Sold at Ammu-Nation. Cheaper during “Gear Up” in Chapter 1. Free copies lie around as well, see the map.",
    "price": "$700",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Moreland+850+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-182"
    ]
   },
   {
    "id": "weapons-fortune-son-gorse-425",
    "title": "Fortune & Son Gorse 425",
    "group": "Shotguns",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$850",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Gorse+425+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-145",
+    "map-ogm-weapon-spawn-188",
+    "map-ogm-weapon-spawn-231"
    ]
   },
   {
@@ -263,28 +713,102 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+Drifter+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
    "id": "weapons-shrewsbury-hobo",
    "title": "Shrewsbury Hobo",
    "group": "Shotguns",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,325",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+Hobo+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-006",
+    "map-ogm-weapon-spawn-007",
+    "map-ogm-weapon-spawn-204",
+    "map-ogm-weapon-spawn-217"
    ]
   },
   {
    "id": "weapons-mason-keen-longshot",
    "title": "Mason & Keen Longshot",
    "group": "Shotguns",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,425",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mason+%26+Keen+Longshot+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-237"
    ]
   },
   {
@@ -296,6 +820,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mason+%26+Keen+Shortstraw+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
@@ -307,6 +854,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+AZ1200+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
@@ -318,17 +888,64 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+Verro+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
    "id": "weapons-girardi-super400",
    "title": "Girardi Super400",
    "group": "Shotguns",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$2,825",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Girardi+Super400+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-022"
    ]
   },
   {
@@ -340,39 +957,110 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+KVGA-12+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
    "id": "weapons-goodwin-comshot-12",
    "title": "Goodwin Comshot 12",
    "group": "Shotguns",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$3,825",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Goodwin+Comshot+12+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-012"
    ]
   },
   {
    "id": "weapons-kozlov-kz-59",
    "title": "Kozlov KZ-59",
    "group": "Assault rifles",
-   "location": "Sold at Ammu-Nation after unlocking additional inventory.",
+   "location": "Sold at Ammu-Nation after unlocking additional inventory. Free copies lie around as well, see the map.",
    "price": "$1,250",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+KZ-59+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-017",
+    "map-ogm-weapon-spawn-184",
+    "map-ogm-weapon-spawn-227",
+    "map-ogm-weapon-spawn-233",
+    "map-ogm-weapon-spawn-254",
+    "map-ogm-weapon-spawn-278"
    ]
   },
   {
    "id": "weapons-duke-556",
    "title": "Duke 556",
    "group": "Assault rifles",
-   "location": "Sold at Ammu-Nation, including Chuck's Tackle & Shot.",
+   "location": "Sold at Ammu-Nation, including Chuck's Tackle & Shot. Free copies lie around as well, see the map.",
    "price": "$1,450",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Duke+556+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-032",
+    "map-ogm-weapon-spawn-282"
    ]
   },
   {
@@ -384,6 +1072,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Kozlov+Hind+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
@@ -395,6 +1106,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+Heathen+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
@@ -406,6 +1125,29 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+FRA+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
@@ -417,28 +1159,84 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vom+Feuer+VF-G1+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
    "id": "weapons-hawk-little-mediator",
    "title": "Hawk & Little Mediator",
    "group": "Tactical rifles",
-   "location": "Sold at Ammu-Nation. Cheaper during “Gear Up” in Chapter 1.",
+   "location": "Sold at Ammu-Nation. Cheaper during “Gear Up” in Chapter 1. Free copies lie around as well, see the map.",
    "price": "$900",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hawk+%26+Little+Mediator+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-131"
    ]
   },
   {
    "id": "weapons-wortham-w-14",
    "title": "Wortham W-14",
    "group": "Tactical rifles",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$1,400",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-14+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-230"
    ]
   },
   {
@@ -450,6 +1248,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+M306+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_109000_3",
+    "map-native_gun_stores-native_script_rpf_db000_3"
    ]
   },
   {
@@ -461,38 +1269,101 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+M306+TMR+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_unique_weapons-weapon_black_eagle_import_m306_tmr",
+    "map-ogm-weapon-spawn-108"
    ]
   },
   {
    "id": "weapons-wortham-w-22",
    "title": "Wortham W-22",
    "group": "Hunting rifles",
-   "location": "Progress through Bret Vogel's hunting activities as Jason.",
+   "location": "Lies around in a few houses. Bret Vogel's hunting activities as Jason lead to it as well.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wortham+W-22+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-100",
+    "map-ogm-weapon-spawn-115",
+    "map-ogm-weapon-spawn-154",
+    "map-ogm-weapon-spawn-197",
+    "map-ogm-weapon-spawn-232"
    ]
   },
   {
    "id": "weapons-fortune-son-laird-350",
    "title": "Fortune & Son Laird 350",
    "group": "Sniper rifles",
-   "location": "Sold at Ammu-Nation, including hunting gun stores.",
+   "location": "Sold at Ammu-Nation, including hunting gun stores. Free copies lie around as well, see the map.",
    "price": "$950",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fortune+%26+Son+Laird+350+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-native_gun_stores-native_script_rpf_109000_3",
+    "map-native_gun_stores-native_script_rpf_db000_3",
+    "map-ogm-weapon-spawn-011",
+    "map-ogm-weapon-spawn-022",
+    "map-ogm-weapon-spawn-061",
+    "map-ogm-weapon-spawn-083",
+    "map-ogm-weapon-spawn-101",
+    "map-ogm-weapon-spawn-118",
+    "map-ogm-weapon-spawn-170",
+    "map-ogm-weapon-spawn-176",
+    "map-ogm-weapon-spawn-181",
+    "map-ogm-weapon-spawn-226"
    ]
   },
   {
    "id": "weapons-shrewsbury-sm-69",
    "title": "Shrewsbury SM-69",
    "group": "Sniper rifles",
-   "location": "Sold at expanded and hunting Ammu-Nation stores after unlocking additional inventory.",
+   "location": "Sold at expanded and hunting Ammu-Nation stores after unlocking additional inventory. Free copies lie around as well, see the map.",
    "price": "$1,850",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+SM-69+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_109000_3",
+    "map-native_gun_stores-native_script_rpf_db000_3",
+    "map-ogm-weapon-spawn-005",
+    "map-ogm-weapon-spawn-030",
+    "map-ogm-weapon-spawn-106",
+    "map-ogm-weapon-spawn-127",
+    "map-ogm-weapon-spawn-239",
+    "map-ogm-weapon-spawn-243",
+    "map-ogm-weapon-spawn-275"
    ]
   },
   {
@@ -504,17 +1375,32 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Shrewsbury+SMS-01+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_unique_weapons-weapon_gun_nut_sms_01_02",
+    "map-native_unique_weapons-weapon_gun_nut_sms_01"
    ]
   },
   {
    "id": "weapons-fairview-ff-sr",
    "title": "Fairview FF-SR",
    "group": "Sniper rifles",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$2,950",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+FF-SR+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-124",
+    "map-ogm-weapon-spawn-166",
+    "map-ogm-weapon-spawn-265"
    ]
   },
   {
@@ -526,82 +1412,187 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Fairview+FF-50+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3"
    ]
   },
   {
    "id": "weapons-adb-m350",
    "title": "ADB M350",
    "group": "Machine guns",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$10,000",
    "video": "https://www.youtube.com/results?search_query=GTA+6+ADB+M350+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-128"
    ]
   },
   {
    "id": "weapons-goodwin-lmg-6",
    "title": "Goodwin LMG 6",
    "group": "Machine guns",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$15,250",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Goodwin+LMG+6+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-085"
    ]
   },
   {
    "id": "weapons-hillinger-boomer",
    "title": "Hillinger Boomer",
    "group": "Launchers",
-   "location": "Sold at expanded Ammu-Nation stores.",
+   "location": "Sold at expanded Ammu-Nation stores. Free copies lie around as well, see the map.",
    "price": "$12,000",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hillinger+Boomer+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-053"
    ]
   },
   {
    "id": "weapons-deever-tech-glr40",
    "title": "Deever Tech GLR40",
    "group": "Launchers",
-   "location": "Sold at expanded Ammu-Nation stores or collect it from the garage at Sunrise Motel in Tequesta.",
+   "location": "Sold at expanded Ammu-Nation stores or collect it from the garage at Sunrise Motel in Tequesta. Free copies lie around as well, see the map.",
    "price": "$15,500",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Deever+Tech+GLR40+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-unique-weapon-017",
+    "map-ogm-weapon-spawn-029",
+    "map-ogm-weapon-spawn-094"
    ]
   },
   {
    "id": "weapons-hauners-h-at",
    "title": "Hauners H-AT",
    "group": "Launchers",
-   "location": "Sold at expanded Ammu-Nation stores or find an unowned copy inside the underground armory near Griffin Shooting Range in Balsero.",
+   "location": "Sold at expanded Ammu-Nation stores or find an unowned copy inside the underground armory near Griffin Shooting Range in Balsero. Free copies lie around as well, see the map.",
    "price": "$16,000",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hauners+H-AT+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-ogm-weapon-spawn-129",
+    "map-ogm-weapon-spawn-095",
+    "map-ogm-weapon-spawn-111",
+    "map-ogm-weapon-spawn-114",
+    "map-ogm-weapon-spawn-228",
+    "map-ogm-weapon-spawn-250",
+    "map-ogm-weapon-spawn-283"
    ]
   },
   {
    "id": "weapons-baseball-bat",
    "title": "Baseball Bat",
    "group": "Melee",
-   "location": "Find one leaning against the railing of a wooden beachfront deck in Key Lento.",
+   "location": "Several lie around, for example against the railing of a wooden beachfront deck in the Keys.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Baseball+Bat+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-027",
+    "map-ogm-weapon-spawn-086",
+    "map-ogm-weapon-spawn-116",
+    "map-ogm-weapon-spawn-137",
+    "map-ogm-weapon-spawn-164",
+    "map-ogm-weapon-spawn-165",
+    "map-ogm-weapon-spawn-167",
+    "map-ogm-weapon-spawn-168",
+    "map-ogm-weapon-spawn-194",
+    "map-ogm-weapon-spawn-203",
+    "map-ogm-weapon-spawn-209",
+    "map-ogm-weapon-spawn-212",
+    "map-ogm-weapon-spawn-219",
+    "map-ogm-weapon-spawn-240",
+    "map-ogm-weapon-spawn-273",
+    "map-ogm-weapon-spawn-279"
    ]
   },
   {
    "id": "weapons-brass-knuckles",
    "title": "Brass Knuckles",
    "group": "Melee",
-   "location": "Sold at Ammu-Nation for $95.",
+   "location": "Sold at Ammu-Nation for $95. Free copies lie around as well, see the map.",
    "price": "$95",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brass+Knuckles+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-229",
+    "map-ogm-weapon-spawn-268",
+    "map-ogm-weapon-spawn-281"
    ]
   },
   {
@@ -612,6 +1603,17 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hammer+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-210",
+    "map-ogm-weapon-spawn-185",
+    "map-ogm-weapon-spawn-080",
+    "map-ogm-weapon-spawn-088",
+    "map-ogm-weapon-spawn-141",
+    "map-ogm-weapon-spawn-161",
+    "map-ogm-weapon-spawn-201",
+    "map-ogm-weapon-spawn-234",
+    "map-ogm-weapon-spawn-247"
    ]
   },
   {
@@ -622,6 +1624,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Golf+Club+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-113",
+    "map-ogm-weapon-spawn-018",
+    "map-ogm-weapon-spawn-109",
+    "map-ogm-weapon-spawn-139",
+    "map-ogm-weapon-spawn-143",
+    "map-ogm-weapon-spawn-208",
+    "map-ogm-weapon-spawn-244",
+    "map-ogm-weapon-spawn-266"
    ]
   },
   {
@@ -632,6 +1644,30 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Knife+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-241"
    ]
   },
   {
@@ -641,6 +1677,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Heavy-Duty+Blade+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-198"
    ]
   },
   {
@@ -651,6 +1690,18 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wrench+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-112",
+    "map-ogm-weapon-spawn-090",
+    "map-ogm-weapon-spawn-107",
+    "map-ogm-weapon-spawn-138",
+    "map-ogm-weapon-spawn-144",
+    "map-ogm-weapon-spawn-147",
+    "map-ogm-weapon-spawn-159",
+    "map-ogm-weapon-spawn-175",
+    "map-ogm-weapon-spawn-249",
+    "map-ogm-weapon-spawn-272"
    ]
   },
   {
@@ -660,6 +1711,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pool+Cue+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-ogm-weapon-spawn-192",
+    "map-ogm-weapon-spawn-136"
    ]
   },
   {
@@ -671,48 +1726,196 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Switchblade+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016"
    ]
   },
   {
    "id": "weapons-flash-grenade",
    "title": "Flash Grenade",
    "group": "Throwables",
-   "location": "Sold in the explosives section of Ammu-Nation.",
+   "location": "Sold in the explosives section of Ammu-Nation. Free copies lie around as well, see the map.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Flash+Grenade+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-256"
    ]
   },
   {
    "id": "weapons-frag-grenade",
    "title": "Frag Grenade",
    "group": "Throwables",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$140",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Frag+Grenade+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-041",
+    "map-ogm-weapon-spawn-045",
+    "map-ogm-weapon-spawn-267"
    ]
   },
   {
    "id": "weapons-molotov",
    "title": "Molotov",
    "group": "Throwables",
-   "location": "Sold in the explosives section of Ammu-Nation.",
+   "location": "Sold in the explosives section of Ammu-Nation. Free copies lie around as well, see the map.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Molotov+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-008",
+    "map-ogm-weapon-spawn-023",
+    "map-ogm-weapon-spawn-049",
+    "map-ogm-weapon-spawn-052",
+    "map-ogm-weapon-spawn-080",
+    "map-ogm-weapon-spawn-091",
+    "map-ogm-weapon-spawn-092",
+    "map-ogm-weapon-spawn-103",
+    "map-ogm-weapon-spawn-150",
+    "map-ogm-weapon-spawn-151",
+    "map-ogm-weapon-spawn-179",
+    "map-ogm-weapon-spawn-189",
+    "map-ogm-weapon-spawn-216",
+    "map-ogm-weapon-spawn-235",
+    "map-ogm-weapon-spawn-248",
+    "map-ogm-weapon-spawn-257"
    ]
   },
   {
    "id": "weapons-sticky-bomb",
    "title": "Sticky Bomb",
    "group": "Throwables",
-   "location": "Sold at Ammu-Nation.",
+   "location": "Sold at Ammu-Nation. Free copies lie around as well, see the map.",
    "price": "$185",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sticky+Bomb+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/"
+   ],
+   "points": [
+    "map-native_gun_stores-native_script_rpf_ee000_3",
+    "map-native_gun_stores-native_script_rpf_107000_3",
+    "map-native_gun_stores-native_script_rpf_101000_3",
+    "map-native_gun_stores-native_script_rpf_df000_3",
+    "map-native_gun_stores-native_script_rpf_f1000_3",
+    "map-native_gun_stores-native_script_rpf_f8000_3",
+    "map-native_gun_stores-native_script_rpf_fd000_3",
+    "map-native_gun_stores-native_script_rpf_f4000_3",
+    "map-native_gun_stores-native_script_rpf_fb000_3",
+    "map-native_gun_stores-native_script_rpf_e6000_3",
+    "map-native_gun_stores-native_script_rpf_100000_3",
+    "map-native_gun_stores-native_script_rpf_d9000_3",
+    "map-native_gun_stores-native_script_rpf_f6000_3",
+    "map-native_gun_stores-native_script_rpf_f5000_3",
+    "map-native_gun_stores-native_script_rpf_dd000_3",
+    "map-native_gun_stores-native_script_rpf_d7000_3",
+    "map-native_gun_stores-native_script_rpf_f3000_3",
+    "map-native_gun_stores-native_script_rpf_e4000_3",
+    "map-native_gun_stores-native_script_rpf_fe000_3",
+    "map-native_gun_stores-native_script_rpf_106000_3",
+    "map-ogm-ammu-nation-016",
+    "map-ogm-weapon-spawn-010",
+    "map-ogm-weapon-spawn-042",
+    "map-ogm-weapon-spawn-043",
+    "map-ogm-weapon-spawn-046",
+    "map-ogm-weapon-spawn-058",
+    "map-ogm-weapon-spawn-084",
+    "map-ogm-weapon-spawn-104",
+    "map-ogm-weapon-spawn-117",
+    "map-ogm-weapon-spawn-122",
+    "map-ogm-weapon-spawn-171",
+    "map-ogm-weapon-spawn-191",
+    "map-ogm-weapon-spawn-236",
+    "map-ogm-weapon-spawn-267"
    ]
   }
  ]

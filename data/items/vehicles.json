@@ -1,6 +1,6 @@
 {
  "category": "vehicles",
- "found": 264,
+ "found": 263,
  "status": "unverified",
  "items": [
   {
@@ -70,6 +70,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blista+Compact+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "layers": [
+    "native_vehicle_model_3dee5eda"
    ]
   },
   {
@@ -199,6 +202,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2755+Stanier+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-004"
    ]
   },
   {
@@ -424,6 +430,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Albany+Hermes+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-361",
+    "map-ogm-vehicle-spawn-497"
    ]
   },
   {
@@ -502,6 +512,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2772+Schyster+Deviant+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-528"
    ]
   },
   {
@@ -511,6 +524,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2767+Sirius+Transgressor+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-527"
    ]
   },
   {
@@ -520,6 +536,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2764+Mamba+GT+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-512"
    ]
   },
   {
@@ -1048,6 +1067,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stanier+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "layers": [
+    "native_vehicle_model_a7ede74d"
    ]
   },
   {
@@ -1576,6 +1598,13 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Riata+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-113",
+    "map-ogm-vehicle-spawn-288",
+    "map-ogm-vehicle-spawn-295",
+    "map-ogm-vehicle-spawn-577",
+    "map-ogm-vehicle-spawn-579"
    ]
   },
   {
@@ -1657,6 +1686,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2767+Dominator+Buggy+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-515",
+    "map-ogm-vehicle-spawn-595"
    ]
   },
   {
@@ -1678,6 +1711,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%2777+Bandito+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-moses_vehicles-native_contact_vehicle_b9c704b2",
+    "map-ogm-vehicle-spawn-332"
    ]
   },
   {
@@ -2209,6 +2246,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ubermacht+FCR+1000+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-035",
+    "map-ogm-vehicle-spawn-594"
    ]
   },
   {
@@ -2503,15 +2544,6 @@
    ]
   },
   {
-   "id": "vehicles-lure-predator-l208",
-   "title": "Lure Predator L208",
-   "group": "Watercraft",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Lure+Predator+L208+location",
-   "sources": [
-    "https://www.theclick.gg/?p=126375"
-   ]
-  },
-  {
    "id": "vehicles-buzzard",
    "title": "Buzzard",
    "group": "Aircraft",
@@ -2626,6 +2658,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+SuperVolito+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-025",
+    "map-ogm-vehicle-spawn-147",
+    "map-ogm-vehicle-spawn-630"
    ]
   },
   {
@@ -2654,12 +2691,12 @@
   },
   {
    "id": "vehicles-botticher-015a",
-   "title": "Botticher 015A",
+   "title": "Bottcher 015A",
    "group": "Aircraft",
    "layers": [
     "native_vehicle_model_8e6971d3"
    ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Botticher+015A+location",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Bottcher+015A+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
    ]
@@ -2671,6 +2708,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lapwing+300-H+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-standout-vehicle-066"
    ]
   },
   {
@@ -2722,6 +2762,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Decker+Crake+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-085",
+    "map-ogm-vehicle-spawn-407",
+    "map-ogm-vehicle-spawn-649"
    ]
   },
   {
@@ -2800,6 +2845,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brigade+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-388"
    ]
   },
   {
@@ -2989,6 +3037,10 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Taxi+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "points": [
+    "map-ogm-vehicle-spawn-241",
+    "map-ogm-vehicle-spawn-261"
    ]
   },
   {
@@ -3022,6 +3074,9 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+MTL+Dump+location",
    "sources": [
     "https://www.theclick.gg/?p=126375"
+   ],
+   "layers": [
+    "native_vehicle_model_810369e2"
    ]
   },
   {

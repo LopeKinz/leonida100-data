@@ -13,7 +13,8 @@
     "map-native_reading_collectibles-readable_orca_01",
     "map-native_reading_collectibles-readable_orca_02",
     "map-native_reading_collectibles-readable_orca_03",
-    "map-native_reading_collectibles-readable_orca_04"
+    "map-native_reading_collectibles-readable_orca_04",
+    "map-ogm-magazine-035"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Orca+A+Whole+Different+Animal+location",
    "sources": [
@@ -32,7 +33,8 @@
     "map-native_reading_collectibles-readable_remote_strike_01",
     "map-native_reading_collectibles-readable_remote_strike_02",
     "map-native_reading_collectibles-readable_remote_strike_03",
-    "map-native_reading_collectibles-readable_remote_strike_04"
+    "map-native_reading_collectibles-readable_remote_strike_04",
+    "map-ogm-magazine-032"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Remote+Strike+location",
    "sources": [
@@ -48,7 +50,12 @@
    "goal": "Pick it up and read it.",
    "tip": "On a table.",
    "points": [
-    "map-native_reading_collectibles-readable_deep_space_05"
+    "map-native_reading_collectibles-readable_deep_space_05",
+    "map-native_reading_collectibles-readable_deep_space_01",
+    "map-native_reading_collectibles-readable_deep_space_02",
+    "map-native_reading_collectibles-readable_deep_space_03",
+    "map-native_reading_collectibles-readable_deep_space_04",
+    "map-ogm-magazine-104"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dicked+Down+in+Deep+Space+location",
    "sources": [
@@ -63,7 +70,9 @@
    "location": "247 store in Key Lento",
    "goal": "Read the magazine from the rack.",
    "points": [
-    "map-native_reading_collectibles-readable_rx_men_01"
+    "map-native_reading_collectibles-readable_rx_men_01",
+    "map-ogm-comics-010",
+    "map-ogm-comics-011"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+RX+Men+location",
    "sources": [
@@ -78,7 +87,13 @@
    "location": "247 store in Key Lento",
    "goal": "Read the magazine from the rack.",
    "points": [
-    "map-native_reading_collectibles-readable_off_the_hook_01"
+    "map-native_reading_collectibles-readable_off_the_hook_01",
+    "map-native_reading_collectibles-readable_off_the_hook_02",
+    "map-native_reading_collectibles-readable_off_the_hook_03",
+    "map-ogm-magazine-068",
+    "map-ogm-magazine-138",
+    "map-ogm-magazine-150",
+    "map-ogm-magazine-152"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Off+the+Hook+location",
    "sources": [
@@ -95,6 +110,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+%C2%A1BOMBAZO%21+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-063",
+    "map-native_reading_collectibles-readable_bombazo_01",
+    "map-native_reading_collectibles-readable_bombazo_02",
+    "map-native_reading_collectibles-readable_bombazo_03",
+    "map-ogm-magazine-094",
+    "map-ogm-magazine-125",
+    "map-ogm-magazine-161",
+    "map-ogm-magazine-164"
    ]
   },
   {
@@ -107,6 +132,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Special+Friends+Force+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-comics-009",
+    "map-native_reading_collectibles-readable_special_friends_force_01",
+    "map-ogm-comics-003"
    ]
   },
   {
@@ -119,6 +149,15 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Body+Copy+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-166",
+    "map-native_reading_collectibles-readable_body_copy_01",
+    "map-native_reading_collectibles-readable_body_copy_02",
+    "map-native_reading_collectibles-readable_body_copy_03",
+    "map-ogm-magazine-120",
+    "map-ogm-magazine-144",
+    "map-ogm-magazine-159"
    ]
   },
   {
@@ -130,7 +169,9 @@
    "goal": "Pick it up and read it.",
    "tip": "Second floor, left apartment. You have to break in. It is on the table behind the door.",
    "points": [
-    "map-native_reading_collectibles-readable_law_leonida_02"
+    "map-native_reading_collectibles-readable_law_leonida_02",
+    "map-native_reading_collectibles-readable_law_leonida_01",
+    "map-ogm-magazine-088"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Law+and+Litigation+in+Leonida+location",
    "sources": [
@@ -149,7 +190,8 @@
     "map-native_reading_collectibles-readable_two_pricks_01",
     "map-native_reading_collectibles-readable_two_pricks_02",
     "map-native_reading_collectibles-readable_two_pricks_03",
-    "map-native_reading_collectibles-readable_two_pricks_04"
+    "map-native_reading_collectibles-readable_two_pricks_04",
+    "map-ogm-magazine-099"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Two+Pricks+in+the+Bush+location",
    "sources": [
@@ -166,6 +208,15 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Driveshaft+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-070",
+    "map-native_reading_collectibles-readable_drive_shaft_01",
+    "map-native_reading_collectibles-readable_drive_shaft_02",
+    "map-native_reading_collectibles-readable_drive_shaft_03",
+    "map-native_reading_collectibles-readable_drive_shaft_04",
+    "map-ogm-magazine-093",
+    "map-ogm-magazine-132"
    ]
   },
   {
@@ -178,6 +229,16 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+P%C3%8ACHE+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-145",
+    "map-native_reading_collectibles-readable_peche_01",
+    "map-native_reading_collectibles-readable_peche_02",
+    "map-native_reading_collectibles-readable_peche_03",
+    "map-native_reading_collectibles-readable_peche_04",
+    "map-ogm-magazine-098",
+    "map-ogm-magazine-162",
+    "map-ogm-magazine-178"
    ]
   },
   {
@@ -189,7 +250,12 @@
    "goal": "Pick it up and read it.",
    "tip": "On a table. A collectible card is nearby.",
    "points": [
-    "map-native_reading_collectibles-readable_high_rollerz_02"
+    "map-native_reading_collectibles-readable_high_rollerz_02",
+    "map-native_reading_collectibles-readable_high_rollerz_01",
+    "map-native_reading_collectibles-readable_high_rollerz_03",
+    "map-ogm-magazine-113",
+    "map-ogm-magazine-121",
+    "map-ogm-magazine-133"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+High+Rollerz+location",
    "sources": [
@@ -225,6 +291,11 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ratface+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-160",
+    "map-native_reading_collectibles-readable_ratface_01",
+    "map-ogm-magazine-105"
    ]
   },
   {
@@ -281,7 +352,8 @@
     "map-native_reading_collectibles-readable_wizard_wang_01",
     "map-native_reading_collectibles-readable_wizard_wang_02",
     "map-native_reading_collectibles-readable_wizard_wang_03",
-    "map-native_reading_collectibles-readable_wizard_wang_04"
+    "map-native_reading_collectibles-readable_wizard_wang_04",
+    "map-ogm-magazine-151"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Children+of+Wizard+Wang+location",
    "sources": [
@@ -301,7 +373,8 @@
     "map-native_reading_collectibles-readable_lethal_by_design_02",
     "map-native_reading_collectibles-readable_lethal_by_design_03",
     "map-native_reading_collectibles-readable_lethal_by_design_04",
-    "map-native_reading_collectibles-readable_lethal_by_design_05"
+    "map-native_reading_collectibles-readable_lethal_by_design_05",
+    "map-ogm-magazine-109"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Lethal+By+Design+location",
    "sources": [
@@ -317,7 +390,9 @@
    "goal": "Pick it up and read it.",
    "tip": "On the couch. One guard is in back, so grab it quickly and leave.",
    "points": [
-    "map-native_reading_collectibles-readable_endowed_03"
+    "map-native_reading_collectibles-readable_endowed_03",
+    "map-native_reading_collectibles-readable_endowed_01",
+    "map-native_reading_collectibles-readable_endowed_02"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Endowed+location",
    "sources": [
@@ -355,7 +430,9 @@
    "location": "Alpha Convenience Store in Gellhorn",
    "goal": "Read the magazine from the rack.",
    "points": [
-    "map-native_reading_collectibles-readable_johnsons_01"
+    "map-native_reading_collectibles-readable_johnsons_01",
+    "map-ogm-comics-004",
+    "map-ogm-comics-012"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Johnsons+location",
    "sources": [
@@ -372,6 +449,12 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+11%3A59+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-037",
+    "map-native_reading_collectibles-readable_11_59_01",
+    "map-native_reading_collectibles-readable_11_59_02",
+    "map-ogm-magazine-087"
    ]
   },
   {
@@ -384,6 +467,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Foiled+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/"
+   ],
+   "points": [
+    "map-ogm-magazine-038",
+    "map-native_reading_collectibles-readable_foiled_01",
+    "map-native_reading_collectibles-readable_foiled_02",
+    "map-ogm-magazine-048",
+    "map-ogm-magazine-077",
+    "map-ogm-magazine-167"
    ]
   },
   {
@@ -415,7 +506,10 @@
     "map-native_reading_collectibles-readable_cowboys_prayer_02",
     "map-native_reading_collectibles-readable_cowboys_prayer_03",
     "map-native_reading_collectibles-readable_cowboys_prayer_04",
-    "map-native_reading_collectibles-readable_cowboys_prayer_05"
+    "map-native_reading_collectibles-readable_cowboys_prayer_05",
+    "map-ogm-magazine-139",
+    "map-ogm-magazine-148",
+    "map-ogm-magazine-158"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Cowboy%27s+Prayer+is+to+Die+Young+location",
    "sources": [
@@ -431,7 +525,12 @@
    "goal": "Pick it up and read it.",
    "tip": "In the small construction office, on the counter.",
    "points": [
-    "map-native_reading_collectibles-readable_trigger_happy_01"
+    "map-native_reading_collectibles-readable_trigger_happy_01",
+    "map-native_reading_collectibles-readable_trigger_happy_02",
+    "map-native_reading_collectibles-readable_trigger_happy_03",
+    "map-ogm-magazine-117",
+    "map-ogm-magazine-118",
+    "map-ogm-magazine-131"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Trigger+Happy+location",
    "sources": [
@@ -442,7 +541,7 @@
    "id": "mags-book-swap-the-wizard-s-ruin-loud-clap-of-the-nig",
    "title": "The Wizard's Ruin: Loud Clap of the Night",
    "group": "Book Swaps",
-   "region": "Mariana County",
+   "region": "Near Watson Bay, Mariana County",
    "location": "Little Library in Watson Bay",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -457,7 +556,7 @@
    "id": "mags-book-swap-killer-prom",
    "title": "Killer Prom",
    "group": "Book Swaps",
-   "region": "Mariana County",
+   "region": "Near Key Lento, Mariana County",
    "location": "Little Library in Key Lento",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -472,7 +571,7 @@
    "id": "mags-book-swap-thighlander-a-tale-of-true-scotsmen",
    "title": "Thighlander: A Tale of True Scotsmen",
    "group": "Book Swaps",
-   "region": "Vice-Dale County",
+   "region": "Near Southside, Vice-Dale County",
    "location": "Little Library in Southside",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -487,7 +586,7 @@
    "id": "mags-book-swap-goodnight-dollface-goodnight",
    "title": "Goodnight, Dollface, Goodnight",
    "group": "Book Swaps",
-   "region": "Vice-Dale County",
+   "region": "Near Salton Memorial Island, Vice-Dale County",
    "location": "Little Library on Vespucci Island",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -502,7 +601,7 @@
    "id": "mags-book-swap-outback-gas-junkie",
    "title": "Outback Gas Junkie",
    "group": "Book Swaps",
-   "region": "Leonard County",
+   "region": "Near Waning Sands, Leonard County",
    "location": "Little Library in Waning Sands",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -517,7 +616,7 @@
    "id": "mags-book-swap-humanity-vs-space",
    "title": "Humanity vs Space",
    "group": "Book Swaps",
-   "region": "Kelly County",
+   "region": "Near Ambrosia, Kelly County",
    "location": "Little Library in Ambrosia",
    "goal": "Swap for this book at the Little Library.",
    "points": [
@@ -532,7 +631,7 @@
    "id": "mags-book-swap-badlands-revenge-ride-like-hell",
    "title": "Badlands Revenge: Ride Like Hell",
    "group": "Book Swaps",
-   "region": "Mariana County",
+   "region": "Near Capri, Mariana County",
    "location": "Little Library in Capri",
    "goal": "Swap for this book at the Little Library.",
    "points": [

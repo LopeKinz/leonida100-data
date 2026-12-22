@@ -16,6 +16,10 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-001",
+    "map-ogm-target-deck-001-2"
    ]
   },
   {
@@ -28,15 +32,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Leonida Wild White Tom, an Eastern Spotted Skunk and a Wild Boar.",
    "tip": "Use the W-22 for the turkey and skunk, the SM-69 for the boar. Turkey in the grass by day, skunk in the woods after 8 PM. The boar shows a photo prompt.",
-   "layers": [
-    "wildlife_turkey_wild_male_rare_white",
-    "wildlife_skunk_easternspotted",
-    "wildlife_boar_wild"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+2%3A+Leonida+Wild+White+Tom%2C+Eastern+Spotted+Skunk%2C+Wild+Boar+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-002",
+    "map-ogm-target-deck-002-2",
+    "map-ogm-target-deck-002-3"
    ]
   },
   {
@@ -49,15 +53,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Cane Toad, a Nutria and a Nile Monitor.",
    "tip": "Use the W-22. Toads sit on mud by day, and Focus shows nutria tracks. Watch out for alligators.",
-   "layers": [
-    "wildlife_toad_cane",
-    "wildlife_nutria",
-    "wildlife_monitor_nile"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+3%3A+Cane+Toad%2C+Nutria%2C+Nile+Monitor+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-003",
+    "map-ogm-target-deck-003-2",
+    "map-ogm-target-deck-003-3"
    ]
   },
   {
@@ -71,15 +75,14 @@
    "goal": "Hunt a Golden Fox, an Eastern Diamondback Rattlesnake and a Nine-Banded Armadillo.",
    "reward": "Camo Hunting Outfit",
    "tip": "Use the Mediator for the fox, the W-22 for the snake and armadillo. Listen for the rattlesnake.",
-   "layers": [
-    "wildlife_fox_americanred_rare_golden",
-    "wildlife_snake_easterndiamondbackrattle",
-    "wildlife_armadillo_ninebanded"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+4%3A+Golden+Fox%2C+Eastern+Diamondback+Rattlesnake%2C+Nine-Banded+Armadillo+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-004",
+    "map-ogm-target-deck-004-2"
    ]
   },
   {
@@ -92,15 +95,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Northern Black Coyote, a Black Fox and a Leonida Black Panther.",
    "tip": "Use the Mediator for the coyote and fox, the SM-69 for the panther. Normal animals do not count, so check names. Keep your distance from the panther.",
-   "layers": [
-    "wildlife_coyote_rare_black",
-    "wildlife_fox_gray_rare_black",
-    "wildlife_panther_florida_rare_black"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+5%3A+Northern+Black+Coyote%2C+Black+Fox%2C+Leonida+Black+Panther+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-005",
+    "map-ogm-target-deck-005-2",
+    "map-ogm-target-deck-005-3"
    ]
   },
   {
@@ -113,15 +116,14 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt an American Crocodile, a Leonida Cottonmouth Snake and a Marsh Rabbit.",
    "tip": "Use the SM-69 for the crocodile, the W-22 for the snake and rabbit. Photograph the crocodile for pickup. Carry the snake and rabbit yourself.",
-   "layers": [
-    "wildlife_crocodile_american",
-    "wildlife_snake_cottonmouth",
-    "wildlife_rabbit_marsh"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+6%3A+American+Crocodile%2C+Leonida+Cottonmouth+Snake%2C+Marsh+Rabbit+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-006",
+    "map-ogm-target-deck-006-2"
    ]
   },
   {
@@ -134,15 +136,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Northern Albino Raccoon, a Canada Goose and a North American White River Otter.",
    "tip": "Use the W-22. The albino raccoon only appears at night.",
-   "layers": [
-    "wildlife_raccoon_northern_rare_albino",
-    "wildlife_goose_canada",
-    "wildlife_otter_river_rare_white"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+7%3A+Northern+Albino+Raccoon%2C+Canada+Goose%2C+North+American+White+River+Otter+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-007",
+    "map-ogm-target-deck-007-2",
+    "map-ogm-target-deck-007-3"
    ]
   },
   {
@@ -154,15 +156,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Gloriana Opossum, a Spotted Wild Boar and an American Black Bear.",
    "tip": "Hunt at night. Use the W-22 for the opossum, the SM-69 for the boar and bear. Look for the spotted boar among normal ones. Boar and bear show a photo prompt.",
-   "layers": [
-    "wildlife_opossum_virginia",
-    "wildlife_boar_rare_spotted",
-    "wildlife_bear_americanblack"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+8%3A+Gloriana+Opossum%2C+Spotted+Wild+Boar%2C+American+Black+Bear+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-008",
+    "map-ogm-target-deck-008-2",
+    "map-ogm-target-deck-008-3"
    ]
   },
   {
@@ -176,15 +178,15 @@
    "goal": "Hunt a Gulf Coast Box Turtle, a Blue Axanthic Iguana and a Leonida Black Bobcat.",
    "reward": "SMS-01 and Killtelligence Provisions Shirt",
    "tip": "Use the W-22 for the turtle and iguana, the Mediator for the bobcat. The bobcat is the hardest to find.",
-   "layers": [
-    "wildlife_turtle_rare_gulfcoast",
-    "wildlife_iguana_green_rare_blue",
-    "wildlife_bobcat_florida_rare_black"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+9%3A+Gulf+Coast+Box+Turtle%2C+Blue+Axanthic+Iguana%2C+Leonida+Black+Bobcat+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-009",
+    "map-ogm-target-deck-009-2",
+    "map-ogm-target-deck-009-3"
    ]
   },
   {
@@ -201,6 +203,13 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-010",
+    "map-ogm-target-deck-010-2",
+    "map-ogm-target-deck-010-3",
+    "map-ogm-hunting-050",
+    "map-ogm-hunting-056"
    ]
   },
   {
@@ -216,6 +225,12 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-011",
+    "map-ogm-target-deck-011-2",
+    "map-ogm-target-deck-011-3",
+    "map-ogm-hunting-071"
    ]
   },
   {
@@ -228,15 +243,15 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt a Northern Silver Coyote, a Soot-Spotted Cottontail Rabbit and an Albino Spectacled Caiman.",
    "tip": "Use the Mediator for the coyote, the W-22 for the rabbit, the SM-69 for the caiman. The rabbit comes out at night in the Gullet Marsh woods or along Pelican River roads.",
-   "layers": [
-    "wildlife_coyote_rare_northernsilver",
-    "wildlife_rabbit_rare_whiteblack",
-    "wildlife_caiman_spectacled_rare_albino"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+12%3A+Northern+Silver+Coyote%2C+Soot-Spotted+Cottontail+Rabbit%2C+Albino+Spectacled+Caiman+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-target-deck-012",
+    "map-ogm-target-deck-012-2",
+    "map-ogm-target-deck-012-3"
    ]
   },
   {
@@ -249,13 +264,13 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt the unique panther.",
    "tip": "Use the SM-69. Take a boat or helicopter to the island, follow the central road, and use Focus for tracks. Photograph the carcass. It may be the unique animal for the Fair Game trophy.",
-   "layers": [
-    "wildlife_panther_legendary"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+13%3A+Unique+Panther+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-hunting-091"
    ]
   },
   {
@@ -268,13 +283,13 @@
    "unlockedBy": "m31-coffee-break",
    "goal": "Hunt the unique golden-brown coyote.",
    "tip": "Use the Hawk & Little Mediator. Bring the carcass to the cabin yourself.",
-   "layers": [
-    "wildlife_coyote_legendary"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+14%3A+Unique+Coyote+%28goldbraun%29+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-hunting-062"
    ]
   },
   {
@@ -288,13 +303,13 @@
    "goal": "Hunt the unique white fox.",
    "reward": "Bret's Rebel Truck",
    "tip": "Use the Hawk & Little Mediator and Focus to locate it.",
-   "layers": [
-    "wildlife_fox_legendary"
-   ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Target+Deck+15%3A+Unique+White+Fox+location",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/",
     "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/"
+   ],
+   "points": [
+    "map-ogm-hunting-063"
    ]
   }
  ]
