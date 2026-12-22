@@ -14,7 +14,9 @@ known state stays, marked "kept", and the workflow opens an issue about it.
 Run: python tools/sync_gtavimap.py   (stdlib only; used by .github/workflows/sync-map.yml)
      python tools/sync_gtavimap.py --test   (checks what happens to markers that vanish or move, touches nothing)
 """
+import collections
 import datetime
+import http.client
 import json
 import math
 import os
@@ -95,7 +97,7 @@ def request(url, method="GET"):
         except urllib.error.HTTPError as e:
             if e.code < 500 or wait is None:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError):
             if wait is None:
                 raise
         time.sleep(wait)
@@ -128,6 +130,15 @@ def flatten(d, prefix=""):
 
 def norm(x, y):
     return round((x - LEFT) / SIZE, 6), round((TOP - y) / SIZE, 6)
+
+
+def spot(place):
+    """Where a marker is on our map; nothing if it has no coordinates or lies beside the map."""
+    x, y = (place.get("x"), place.get("y")) if isinstance(place, dict) else (None, None)
+    if type(x) in (int, float) and type(y) in (int, float):
+        x, y = norm(x, y)
+        if 0 <= x <= 1 and 0 <= y <= 1:
+            return x, y
 
 
 def category_for(key):
@@ -169,9 +180,26 @@ def previous():
 def kept(ids, owners):
     """An entry must not lose its place because a source dropped a marker: the last known one stays."""
     old, today = previous(), datetime.date.today().isoformat()
-    found = {pid: (old[pid][0], {**old[pid][1], "kept": old[pid][1].get("kept", today)}) for pid in ids if pid in old}
+    # Sorted, or the file would differ every day and every app download it again.
+    found = {pid: (old[pid][0], {**old[pid][1], "kept": old[pid][1].get("kept", today)}) for pid in sorted(ids) if pid in old}
     report([f"- `{pid}` ({p['title']}), used by {', '.join(owners[pid])}, is gone from its source" for pid, (_, p) in found.items() if "kept" not in old[pid][1]])
     return found
+
+
+def refuse_losses(old, now):
+    """A source that is broken by half must not wipe markers: stops if a layer has lost a fifth of them since the last sync.
+    old: id -> (index entry of the layer, marker) as they are here, now: the ids the source has today."""
+    had = collections.Counter(info["key"] for info, _ in old.values())
+    lost = collections.Counter(info["key"] for pid, (info, p) in old.items() if pid not in now and "kept" not in p)
+    broken = [f"{key} ({n} of {had[key]})" for key, n in lost.items() if n >= 20 and n > had[key] / 5]
+    if broken:
+        sys.exit(f"Refusing to sync, too many markers are gone: {', '.join(broken)}")
+
+
+def report_jumps(owners, old, now):
+    """An entry follows its marker. More than 500 m is no correction, so somebody should look."""
+    ways = {pid: math.hypot(now[pid]["x"] - old[pid][1]["x"], now[pid]["y"] - old[pid][1]["y"]) * SIZE for pid in owners if pid in old and pid in now}
+    report([f"- `{pid}` ({now[pid]['title']}), used by {', '.join(owners[pid])}, moved {way:.0f} m" for pid, way in sorted(ways.items()) if way > 500])
 
 
 def report(lines):
@@ -183,23 +211,27 @@ def report(lines):
             f.write("\n".join(lines) + "\n")
 
 
-def follow(today):
+def follow(today, is_mine):
     """Pins of missions, missables and our own places are copies of a marker (its id is their "anchor") and move with it.
-    A jump of more than 500 m means the source now uses the id for something else: the pin stays, a human looks."""
-    changed, jumps = False, []
+    A jump of more than 500 m means the source now uses the id for something else: the pin stays, a human looks.
+    is_mine: tells the ids of this source, to notice those that are gone."""
+    changed, notes = False, set()
     for name in ("missions.json", "missables.json", OWN):
         d = json.loads((DATA / name).read_text(encoding="utf-8"))
         pins = [r["location"] for r in d.get("missions", []) + d.get("missables", []) if r.get("location")] + [p for l in d.get("layers", []) for p in l["points"]]
         for pin in pins:
-            p = today.get(pin.get("anchor"))
+            anchor = pin.get("anchor") or ""
+            p = today.get(anchor)
             if not p:
+                if is_mine(anchor):
+                    notes.add(f"- `{anchor}` is gone from its source, the pin in {name} stays")
                 continue
             if (way := math.hypot(p["x"] - pin["x"], p["y"] - pin["y"]) * SIZE) > 500:
-                jumps.append(f"- `{pin['anchor']}` moved {way:.0f} m, the pin in {name} stays where it was")
+                notes.add(f"- `{anchor}` moved {way:.0f} m, the pin in {name} stays where it was")
             else:
                 pin["x"], pin["y"] = p["x"], p["y"]
         changed |= write(DATA / name, d)
-    report(sorted(set(jumps)))
+    report(sorted(notes))
     return changed
 
 
@@ -214,11 +246,14 @@ def main():
     latest = tiles["versions"][tiles["latest"]]
 
     owners = item_links()
+    before = {pid: found for pid, found in previous().items() if not pid.startswith(FOREIGN_IDS)}
     linked = 0
     layers, seen = [], set()
     for ds in datasets:
         groups = fetch_json(ds["path"])
         if not isinstance(groups, list):
+            if (OUT / f"{ds['id']}.json").exists():
+                sys.exit(f"Refusing to sync: {ds['path']} is no list of layers any more")
             continue
         for g in groups:
             if not isinstance(g, dict) or not g.get("markers"):
@@ -227,16 +262,16 @@ def main():
             points = []
             for m in g["markers"]:
                 pid = f"map-{key}-{m['key']}"
-                if pid in seen:
+                place = spot(m.get("mapAnchor") or m)
+                if pid in seen or not place:
                     continue
                 seen.add(pid)
-                anchor = m.get("mapAnchor") or m
-                x, y = norm(anchor["x"], anchor["y"])
+                x, y = place
                 p = {"id": pid, "title": name(m["key"]), "x": x, "y": y}
                 desc = text.get(f"base.{m['descriptionI18nKey']}") if m.get("descriptionI18nKey") else None
                 desc = desc or text.get(f"base.{m['key']}.desc") or text.get(f"base.{m['key']}.description")
                 if desc:
-                    p["desc"] = desc
+                    p["desc"] = re.sub(r"\[\[(.+?)\]\]", r"\1", desc)  # links to other markers of the site
                 if m.get("doorCode"):
                     p["code"] = str(m["doorCode"])
                 # Only app versions before the redesign read this; newer ones use the entry's "points".
@@ -261,6 +296,8 @@ def main():
                     "points": points,
                 })
 
+    refuse_losses(before, seen)
+    report_jumps(owners, before, {p["id"]: p for l in layers for p in l["points"]})
     where = {(l["file"], l["key"]): l for l in layers}
     for info, p in kept([p for p in owners.keys() - seen if not p.startswith(FOREIGN_IDS)], owners).values():
         if (info["file"], info["key"]) not in where:
@@ -272,13 +309,15 @@ def main():
     html = fetch("").decode("utf-8")
     bundle = re.search(r'src="\./(assets/index-[^"]+\.js)"', html).group(1)
     species = sorted(set(re.findall(r"data/gtavi/wildlife/([a-z0-9_]+)\.json", fetch(bundle).decode("utf-8"))))
+    wildlife = OUT / "wildlife.json"
+    yesterday = {l["key"]: l["points"] for l in json.loads(wildlife.read_text(encoding="utf-8"))["layers"]} if wildlife.exists() else {}
     for sp in species:
         try:
-            w = fetch_json(f"data/gtavi/wildlife/{sp}.json")
-        except Exception as e:  # one missing species must not kill the daily sync
-            print("skip wildlife", sp, e)
-            continue
-        pts = [{"x": norm(px, py)[0], "y": norm(px, py)[1]} for px, py, *_ in w.get("positions", [])]
+            spots = [spot({"x": px, "y": py}) for px, py, *_ in fetch_json(f"data/gtavi/wildlife/{sp}.json")["positions"]]
+            pts = [{"x": s[0], "y": s[1]} for s in spots if s]
+        except Exception as e:  # one broken species must not stop the daily sync, and entries need its layer
+            print("WARN wildlife", sp, "as before:", e)
+            pts = yesterday.get(f"wildlife_{sp}", [])
         if pts:
             layers.append({
                 "key": f"wildlife_{sp}",
@@ -316,11 +355,9 @@ def main():
         "layers": [{"key": l["key"], "name": l["name"], "group": l["group"], "groupName": name(l["group"]), "category": l["category"],
                     "icon": l["icon"] if l["icon"] in ok else None, "color": l["color"], "collectible": l["collectible"], "file": l["file"], "count": len(l["points"])} for l in layers],
     }
-    index["layers"] += [l for l in old["layers"] if l["file"] in OTHERS]
     own = {l["key"]: len(l["points"]) for l in json.loads((DATA / OWN).read_text(encoding="utf-8"))["layers"]}
-    for l in index["layers"]:
-        if l["file"] == OWN:
-            l["count"] = own[l["key"]]
+    index["layers"] += [{**l, "count": own[l["key"]]} if l["file"] == OWN else l for l in old["layers"]
+                        if l["file"] in OTHERS and (l["file"] != OWN or l["key"] in own)]
     for text in ("source", "license"):
         if old[text].startswith(index[text]):  # with the credit of the other source behind it
             index[text] = old[text]
@@ -331,7 +368,7 @@ def main():
     for stale in set(p.relative_to(DATA).as_posix() for p in OUT.glob("*.json")) - set(files) - OTHERS - {"map/index.json"}:
         (DATA / stale).unlink()
         changed = True
-    changed |= follow({p["id"]: p for l in layers for p in l["points"] if "id" in p})
+    changed |= follow({p["id"]: p for l in layers for p in l["points"] if "id" in p and "kept" not in p}, lambda pid: not pid.startswith(FOREIGN_IDS))
 
     manifest_path = DATA / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -370,9 +407,19 @@ def test():
         assert kept([gone["id"], "map-a-new"], {})[gone["id"]][1]["kept"] == "2020-01-01"
         # 100 m: the pin moves along. 10 km: it stays. No marker any more: it stays.
         today = {near["id"]: {"x": 0.5 + 100 / SIZE, "y": 0.5}, far["id"]: {"x": 0.9, "y": 0.5}}
-        assert follow(today) and not follow(today)
+        assert follow(today, lambda pid: True) and not follow(today, lambda pid: True)
         pins = [m.get("location") for m in json.loads((DATA / "missions.json").read_text(encoding="utf-8"))["missions"]]
         assert pins[0]["x"] == today[near["id"]]["x"] and pins[1]["x"] == 0.5 and pins[2] is None
+        # Half of a layer gone: stop. A few, or a small layer: go on.
+        many = {f"map-b-{n}": ({"key": "b"}, {}) for n in range(100)} | {f"map-c-{n}": ({"key": "c"}, {}) for n in range(10)}
+        refuse_losses(many, set(list(many)[:85]))
+        try:
+            refuse_losses(many, set(list(many)[:50]))
+        except SystemExit as stop:
+            assert "b (50 of 100)" in str(stop) and "c (" not in str(stop)
+        else:
+            raise AssertionError("a lost half must stop the sync")
+        assert spot({"x": LEFT, "y": TOP}) == (0, 0) and spot({"x": 9000, "y": 0}) is None and spot({"x": None, "y": 0}) is None and spot("x") is None
     print("ok")
 
 

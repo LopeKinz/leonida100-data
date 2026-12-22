@@ -181,7 +181,8 @@ def pin_ok(pin, where):
     anchor = pin.get("anchor") or ""
     marker = points.get(anchor)
     if not re.fullmatch(r"map-[\w.-]+", anchor): err(f"{where}: needs 'anchor', the id of the marker it was copied from")
-    elif marker and math.hypot(pin["x"] - marker["x"], pin["y"] - marker["y"]) > 0.0204: err(f"{where}: more than 500 m from its marker {anchor}")
+    # No error, or a marker that jumps at its source would stop the daily sync (which keeps the pin and opens an issue).
+    elif marker and math.hypot(pin["x"] - marker["x"], pin["y"] - marker["y"]) > 0.0204: warnings.append(f"{where}: more than 500 m from its marker {anchor}")
     elif not marker and not anchor.startswith("map-ogm-"): warnings.append(f"{where}: its marker {anchor} is gone from the map")
 
 STATUS = {"confirmed", "disputed", "unverified"}
@@ -324,7 +325,7 @@ in_file = {(f, l["key"]): len(l["points"]) for f, d in map_files.items() for l i
 in_index = {(l["file"], l["key"]): l["count"] for l in index["layers"]}
 for k in in_file.keys() ^ in_index.keys(): err(f"map: {k} is only in one of map/index.json and its file")
 for k in in_file.keys() & in_index.keys():
-    if in_file[k] != in_index[k]: err(f"map: {k} has {in_file[k]} points, the index says {in_index[k]}")
+    if in_file[k] != in_index[k] and k[0] != "map/own-places.json": err(f"map: {k} has {in_file[k]} points, the index says {in_index[k]}")
 for l in index["layers"]:
     known(l.get("category"), cat_ids, f"map/index.json:{l['key']}.category")
     if l.get("color") and not re.fullmatch(r"#[0-9a-fA-F]{6}", l["color"]): err(f"map/index.json:{l['key']}: bad color {l['color']}")

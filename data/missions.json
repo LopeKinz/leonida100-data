@@ -624,14 +624,8 @@
    "name": "Tourist Trap",
    "chapter": 1,
    "character": "Jason & Lucia",
-   "region": "Grassrivers Visitor Center",
-   "area": "Grassrivers",
-   "location": {
-    "x": 0.535685,
-    "y": 0.733865,
-    "label": "Grassrivers Visitor Center",
-    "anchor": "map-native_waink_sculptures-waink_grassrivers_visitor_center_statue"
-   },
+   "region": "Lucia's work, south side of Key Lento",
+   "area": "Key Lento",
    "giver": "Mattia",
    "trigger": "After Mattia and Kat call about the job, pick Lucia up from work on the south side of Key Lento to begin.",
    "requires": [
@@ -1867,10 +1861,10 @@
     "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
    ],
    "location": {
-    "x": 0.59175,
-    "y": 0.512632,
+    "x": 0.592598,
+    "y": 0.514532,
     "label": "Venture Apartments",
-    "anchor": "map-ogm-place-L192"
+    "anchor": "map-native_ahol_street_art-trash_armchairs_06"
    },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",

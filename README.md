@@ -7,7 +7,7 @@ here updates every installed app, without a server or an app release. **Keep thi
 | Path | What |
 |---|---|
 | `data/` | Canonical app content: checklist, items, chapters, missions, missables, trophies, choices, place names, map. Editing rules: [`data/README.md`](data/README.md) |
-| `data/map/` | Map markers, **generated** — do not edit by hand (overwritten daily). The one exception is `own-places.json` |
+| `data/map/` | Map markers, **generated** — do not edit by hand (overwritten daily). The one exception is `own-places.json`; a new layer there also needs its entry in `index.json` |
 | `research/` | Raw research notes the content was compiled from |
 | `tools/check_data.py` | Validator: field types the app decodes, links between files, map points, hosts, leftovers in texts. Runs on every push (`validate-data` workflow) |
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
@@ -22,11 +22,12 @@ it downloads the current markers from [GTAVIMap](https://jeanropke.github.io/GTA
 commits only if something changed (bumping `manifest.json` → `updated`, which tells the apps to download).
 The commit message counts what is new, gone and corrected.
 
-- **A source is down or returns far fewer markers than before:** its markers stay as they were, the other source is
-  still published, and the run ends red so that you get a mail.
+- **A source is down, or a layer has lost more than a fifth of its markers:** its markers stay as they were, the other
+  source is still published, and the run ends red so that you get a mail.
 - **A marker moves:** entries follow it by themselves. Pins of missions, missables and `own-places.json` move along
   with the marker named in their `anchor`.
-- **A marker that an entry uses vanishes, or jumps by more than 500 m:** the last known place stays and the workflow opens an issue.
+- **A marker that an entry or pin uses vanishes:** the last known place stays and the workflow opens an issue.
+- **It jumps by more than 500 m:** entries follow, pins stay, and the workflow opens an issue so that somebody looks.
 - **Something does not pass `check_data.py`:** nothing is published.
 
 Which marker belongs to which checklist entry is decided by hand in `data/items/` (`points`, `layers`), and place

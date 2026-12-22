@@ -631,7 +631,7 @@
    "group": "Luxury watches",
    "region": "Near Watson Bay, Mariana County",
    "location": "Gang hideout, upstairs, small table.",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+%27Elite%27+%28Bobby+Ambrose+Gold%29+location",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+Crowex+Octane+%27Elite%27+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
    ],
@@ -1005,11 +1005,12 @@
    "id": "styles-novak-laurent-haute-grandeur-platinum-lacquered--2",
    "title": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red)",
    "group": "Luxury watches",
-   "region": "Near Tequesta, Vice-Dale County",
+   "region": "Vice-Dale County",
    "location": "Ocean Beach / Rialto Island.",
    "tip": "Reward for the random encounter with Gene: drive him home and give his wife an alibi.",
    "points": [
-    "map-native_luxury_watches-watch_novak_laurent_haute_grandeur_gene"
+    "map-native_luxury_watches-watch_novak_laurent_haute_grandeur_gene",
+    "map-ogm-luxury-watch-046"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Platinum+%26+Lacquered+Red%29+location",
    "sources": [

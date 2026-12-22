@@ -312,8 +312,8 @@
    "id": "underwater-selfie-circle",
    "title": "Selfie Circle",
    "group": "Landmarks",
-   "region": "Near Gellhorn International Raceway, Vice-Dale County",
-   "location": "Off Vice Beach and Ocean Drive",
+   "region": "Near Gellhorn International Raceway, Kelly County",
+   "location": "Open sea about 1.5 km west of the raceway",
    "unlockedBy": "m09-island-dreams",
    "goal": "Dive down and find the ring of sunken statues.",
    "points": [
@@ -364,7 +364,7 @@
    "title": "Downed Private Jet",
    "group": "Wrecks",
    "region": "Near Key Lento, Mariana County",
-   "location": "Southwest of Mile Zero Air Station",
+   "location": "South of Key Lento, east of Abismo Key",
    "unlockedBy": "m09-island-dreams",
    "goal": "Dive down and find the jet.",
    "points": [

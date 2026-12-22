@@ -94,12 +94,14 @@ LAYERS = [
 REST = layer("linked", "More places", "points_of_interest", "landmarks_blip", None, [], collectible=False)
 # Markers with a mistake: 913 m from the memorial that its text names.
 WRONG = {"map-ogm-strangers-012"}
+# Texts in another language.
+TEXTS = {"map-ogm-weapon-spawn-151": "In a crate at the far end of the garden."}
 COMMON_WORDS = set("the and with for box magazine book comic comics issue pistol rifle shotgun revolver sniper longarm smg assault weapon".split())
 
 
 def tidy(text):
     """"Set: Retro; Aging Slamvan.; Unlocked: Chapter 3" reads as sentences."""
-    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    text = re.sub(r"\s*\bFound by u/\S+", "", re.sub(r"\s+", " ", str(text or ""))).strip()
     return re.sub(r"[.;]*\s*;\s+(?=[A-Z'\d])", ". ", text)
 
 
@@ -145,7 +147,7 @@ def convert(raw):
             continue
         kind = str(r.get("type") or "")
         p = {"id": f"map-ogm-{r['id']}", "title": re.sub(r"^Easter Egg: ", "", tidy(r.get("name"))) or kind, "x": x, "y": y}
-        desc = tidy(r.get("description"))
+        desc = TEXTS.get(p["id"]) or tidy(r.get("description"))
         if r.get("edition") == "ultimate" and "ltimate" not in desc:
             desc = f"{desc} Ultimate Edition only.".strip()
         if desc and desc != p["title"]:
@@ -185,6 +187,11 @@ def main(path=None):
     if len(places) < 5000:
         sys.exit(f"Refusing to sync: only {len(places)} places (source outage or new format?)")
 
+    owners = {p: items for p, items in base.item_links().items() if p.startswith("map-ogm-")}
+    before, today = {pid: found for pid, found in base.previous().items() if pid.startswith("map-ogm-")}, {p["id"]: p for _, p in places}
+    base.refuse_losses(before, today)
+    base.report_jumps(owners, before, today)
+
     index = json.loads((base.OUT / "index.json").read_text(encoding="utf-8"))
     own = [l for l in index["layers"] if l["file"] == FILE]
     index["layers"] = [l for l in index["layers"] if l["file"] != FILE]
@@ -192,22 +199,23 @@ def main(path=None):
     theirs = {}
     for f in {l["file"] for l in index["layers"]}:
         for l in json.loads((base.DATA / f).read_text(encoding="utf-8"))["layers"]:
+            if l["key"] not in info:  # a new one in own-places.json, check_data.py will say so
+                continue
             group, name = info[l["key"]]["group"], info[l["key"]]["name"]
             # Animals have no title and unique vehicles are called "Vehicle 0a90..."; their layer has the name.
             points = [{**p, "title": name} for p in l["points"]] if group in ("wildlife", "native_vehicle_unique") else l["points"]
             theirs.setdefault(f"{group}/{l['key']}", []).extend(points)
 
-    owners = {p: items for p, items in base.item_links().items() if p.startswith("map-ogm-")}
     linked = set(owners)
-    dropped = base.kept(linked - {p["id"] for _, p in places}, owners)
+    dropped = base.kept(linked - set(today), owners)
     layers = build(places + [("kept", p) for _, p in dropped.values()], theirs, linked)
     total = sum(len(points) for _, points in layers)
-    if total < sum(l["count"] for l in own) * 0.5:
-        sys.exit(f"Refusing to sync: {total} points vs {sum(l['count'] for l in own)} before")
 
     groups = {l["group"]: l["groupName"] for l in index["layers"]}
     icons = {l["icon"] for l in index["layers"]}
     key = {r["key"]: r["into"] if r["into"] in info else f"ogm_{r['key']}" for r, _ in layers}
+    if empty := [l["key"] for l in own if l["count"] >= 20 and l["key"] not in key.values()]:
+        sys.exit(f"Refusing to sync: nothing left in {', '.join(empty)}. Has the source renamed a type?")
     index["layers"] += [{**info[r["into"]], "file": FILE, "count": len(points)} if r["into"] in info else
                         {"key": key[r["key"]], "name": r["name"], "group": r["group"], "groupName": groups.get(r["group"], base.pretty(r["group"])),
                          "category": r["category"], "icon": r["icon"] if r["icon"] in icons else None, "color": r["color"],
@@ -219,7 +227,7 @@ def main(path=None):
 
     changed = base.write(base.DATA / FILE, {"source": SITE, "license": CREDIT, "layers": [{"key": key[r["key"]], "points": points} for r, points in layers]})
     changed |= base.write(base.OUT / "index.json", index)
-    changed |= base.follow({p["id"]: p for _, p in places})
+    changed |= base.follow(today, lambda pid: pid.startswith("map-ogm-"))
     manifest = json.loads((base.DATA / "manifest.json").read_text(encoding="utf-8"))
     maps = {f for f in manifest["files"] if f.startswith("map/")} - {"map/index.json"} | {FILE}
     listed = [f for f in manifest["files"] if not f.startswith("map/")] + ["map/index.json"] + sorted(maps)
@@ -241,6 +249,7 @@ def test():
     assert len(missing([at("Hammer", 3)], [at("Dumpster K17 MCD", 0)], names="always")) == 1
     assert missing([at("EJ's K17", 42)], [at("EJ's K17", 0)], names="always") == []
     assert tidy("Set: Retro; Aging van.; Unlocked: Chapter 3") == "Set: Retro. Aging van. Unlocked: Chapter 3"
+    assert tidy("A rare spawn. Found by u/Some-body123") == "A rare spawn."
     raw = {"id": "safe-1", "type": "Safe", "name": "Safe", "x": 512, "y": 480}
     (kind, p), = convert([raw, {**raw, "id": "../x"}, {**raw, "x": None}, {**raw, "x": 5}, "?"])
     assert (kind, p["id"], p["x"], p["y"]) == ("Safe", "map-ogm-safe-1", 0.645657, 0.500002) and "images" not in p

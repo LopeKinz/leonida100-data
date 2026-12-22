@@ -19,10 +19,10 @@ Run the same check locally with `python tools/check_data.py`.
 - `sources`: list of `https://` URLs you actually checked.
 - All text is English, finished copy: no source names, links, notes to self or dashes as separators in texts. The validator rejects them.
 - `amount`: how many an entry counts for. Missing means 1, `3` is a roof with three hoops, `0` is an entry that is worth listing but does not count.
-- `points`: ids of the map markers that show this entry (from `map/*.json`). A marker used by one entry shares its tick; a marker used by several does not.
+- `points`: ids of the map markers that show this entry (from `map/*.json`). A marker shares its tick with the entry it stands for: the only one that lists it, or the only one of its layer's category. Any other marker offers the entries it hosts one by one (the races of a meet). If a marker is only the place where an entry starts and something else itself (a bar), give the entry a marker of its own in `map/own-places.json`.
 - `layers`: keys of whole map layers (from `map/index.json`), for sets, species and vehicle models.
 - `unlockedBy` / `availableUntil`: id of the story mission that opens or ends an entry. `after`: id of the previous part of its quest chain, in the same file.
-- `location` of a mission or missable: `x`, `y` copied exactly from an existing map marker (`anchor` says which), at the place where it starts. Leave it out if there is no such marker.
+- `location` of a mission or missable: `x`, `y` copied from an existing map marker at the place where it starts, `anchor` is the id of that marker. The daily sync moves the pin along with it. Leave it out if there is no such marker.
 - `requires` of a mission: ids of the missions needed first. Missing means the mission before it. All 91 must stay reachable.
 - A new file must be added to `manifest.json` → `files`.
 
@@ -46,4 +46,6 @@ Raw research notes (German, with every source and conflict) live in `../research
 
 ## Map (`data/map/`)
 
-Generated daily by `tools/sync_gtavimap.py` from GTAVIMap. Do not edit these files by hand; changes are overwritten by the next sync. Links to checklist entries live in `items/` (`points`, `layers`) and survive every sync. To link a map layer to a checklist category, edit the `CATEGORY` / `PREFIX_CATEGORY` tables in the script.
+Generated daily from GTAVIMap (`tools/sync_gtavimap.py`) and the Open GTA 6 Map (`tools/sync_open_gta6_map.py`: `open-gta6-map.json`). Do not edit these files by hand; changes are overwritten by the next sync. Links to checklist entries live in `items/` (`points`, `layers`) and survive every sync. To link a map layer to a checklist category, edit the `CATEGORY` / `PREFIX_CATEGORY` tables in the first script or `LAYERS` in the second.
+
+`own-places.json` is ours: where side quests start and where challenges can be done, one marker per entry. A marker has an id (`map-quest-<slug>` or `map-challenge-<slug>`), the title of its entry, `x`, `y` and the `anchor` they were copied from, and its entry lists the id under `points`. The next sync corrects `count` in `map/index.json`; a new layer needs its own entry there.

@@ -62,6 +62,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -s "$SYNC_REPORT" ] || exit 0
+          head -c 60000 "$SYNC_REPORT" > short.md && mv short.md "$SYNC_REPORT"  # GitHub takes 65,536 characters
           number=$(gh issue list --state open --search "in:title Map sync" --json number --jq '.[0].number')
           if [ -z "$number" ]; then
             { echo "The daily map sync kept these places as they were. Please check whether the entry is still right."; echo; cat "$SYNC_REPORT"; } > issue.md
