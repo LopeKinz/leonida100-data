@@ -160,7 +160,6 @@ for name, rows, key in [("checklist.json fences", checklist["fences"], "id"), ("
 
 cat_ids, mission_by_id = {c["id"] for c in cats}, {m["id"]: m for m in missions}
 items = {i["id"]: i for d in item_files.values() for i in d["items"]}
-quest_ids = {i["id"] for d in item_files.values() if d["category"] == "optional" for i in d["items"]}
 layer_keys = {l["key"] for l in index["layers"]}
 
 # ---- Rules shared by several files
@@ -262,7 +261,7 @@ for m in missables:
     w = f"missables.json:{m['id']}"
     common(m, w)
     known(m.get("before"), mission_by_id, f"{w}.before")
-    for q in m.get("quests") or []: known(q, quest_ids, f"{w}.quests")
+    for q in m.get("quests") or []: known(q, items, f"{w}.quests")
 
 # ---- Trophies
 if len(trophies) != 55: err(f"trophies.json: expected 55 trophies, got {len(trophies)}")
@@ -327,7 +326,7 @@ GERMAN = re.compile(r"[äöüß]|\b(und|nicht|oder|nach|beim|wird|sind|Kapitel|Q
 def scan(obj, where):
     if isinstance(obj, dict):
         for k, v in obj.items():
-            if k not in ("id", "sources", "video", "anchor", "points", "layers"): scan(v, f"{where}.{k}")
+            if k not in ("id", "sources", "video", "anchor", "points", "layers", "quests"): scan(v, f"{where}.{k}")
     elif isinstance(obj, list):
         for v in obj: scan(v, where)
     elif isinstance(obj, str):

@@ -2062,7 +2062,7 @@
      "kind": "step"
     },
     {
-     "id": "D41",
+     "id": "D48",
      "label": "Credit Check: show tenderness",
      "kind": "decision"
     },
@@ -2326,10 +2326,10 @@
     },
     {
      "from": "M41",
-     "to": "D41"
+     "to": "D48"
     },
     {
-     "from": "D41",
+     "from": "D48",
      "to": "R41",
      "label": "Yes"
     },

@@ -1657,7 +1657,8 @@
    "sources": [
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/dubious-provenance"
-   ]
+   ],
+   "availableUntil": "m59-the-cartel-heist"
   },
   {
    "id": "optional-bad-driver",

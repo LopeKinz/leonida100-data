@@ -534,7 +534,6 @@
     "Donnie's H&L .38 revolver, from the car trunk"
    ],
    "missables": [
-    "Take Donnie's H&L .38 revolver from the car trunk before you destroy the car.",
     "Grab Donnie's aviator sunglasses in the trailer bathroom."
    ],
    "sources": [
@@ -595,8 +594,7 @@
     "Move up to $5,000 into Family Savings first, because checking and carried cash are lost.",
     "Empty the stash in Jason's bedroom into your bank before you start.",
     "Spend leftover cash on guns, which wait in a locker in Chapter 2.",
-    "Skip vehicle mods, because Jason's cars are lost.",
-    "Read the books and magazines at Jason's house, such as Off the Hook and Body Copy."
+    "Skip vehicle mods, because Jason's cars are lost."
    ],
    "loses": [
     "Jason's Key Lento house",
@@ -1801,8 +1799,7 @@
    "missables": [
     "Finish Yago's timed race before you start, or you lose his storyline.",
     "Claim the free garage and 1010 Cheetah from the Snapmatic post on your phone first.",
-    "Use the laptop in your Bayside apartment first to unlock the Del Rio Boulevard garage.",
-    "Choose “Hang Out” after the heist to keep free roam until you enter the apartment."
+    "Use the laptop in your Bayside apartment first to unlock the Del Rio Boulevard garage."
    ],
    "loses": [
     "Your Bayside apartment, its laptop and two magazines",
@@ -1811,7 +1808,8 @@
    "keeps": [
     "Unique weapons you picked up",
     "Registered vehicles",
-    "Vanessa's Growler and the Del Rio Boulevard garage, once unlocked"
+    "Vanessa's Growler and the Del Rio Boulevard garage, once unlocked",
+    "Free roam until you enter the apartment, if you choose “Hang Out” after the heist"
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
@@ -2480,9 +2478,6 @@
    ],
    "unlocks": [
     "Yasmani's bank job, an optional follow-up"
-   ],
-   "missables": [
-    "Grab Francisco's LMG-6 from the ground in the Defend Andrea section, before the van."
    ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
