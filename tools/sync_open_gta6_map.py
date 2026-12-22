@@ -94,8 +94,19 @@ LAYERS = [
 REST = layer("linked", "More places", "points_of_interest", "landmarks_blip", None, [], collectible=False)
 # Markers with a mistake: 913 m from the memorial that its text names.
 WRONG = {"map-ogm-strangers-012"}
-# Texts in another language.
-TEXTS = {"map-ogm-weapon-spawn-151": "In a crate at the far end of the garden."}
+# Texts in another language, and texts and names that tell the story before the player gets there.
+TEXTS = {
+    "map-ogm-weapon-spawn-151": "In a crate at the far end of the garden.",
+    "map-ogm-clothing-pickups-003": "The hat lies in the pig pen.",
+    "map-ogm-clothing-pickups-004": "In the desk of the warehouse office, once “Sunset” is done.",
+    "map-ogm-easter-egg-068": "Look inside after “The Final Flush”.",
+    "map-ogm-easter-egg-227": "A small memorial that only appears later in the game.",
+    "map-ogm-safehouse-001": "Jason's stilt house in Key Lento, lent to him by Brian. The first safehouse, for Chapter 1.",
+    "map-ogm-unique-weapon-093": "Unique machine gun, missable: pick it up from the ground next to the crashed truck during the Chapter 4 mission VCIA Takedown, before you finish Jason's part of it.",
+    "map-ogm-unique-weapon-098": "Unique rifle from the main mission Sunset (Chapter 4): Jason takes it from the gun locker on the houseboat, together with Raul's Heist 556.",
+    "map-ogm-unique-weapon-099": "Unique rifle from the main mission Sunset (Chapter 4): Jason takes it from the gun locker on the houseboat, together with Raul's CQB 556.",
+}
+NAMES = {"map-ogm-clothing-pickups-003": "Hat in a pig pen", "map-ogm-easter-egg-068": "Strange Bunker", "map-ogm-easter-egg-227": "Memorial"}
 COMMON_WORDS = set("the and with for box magazine book comic comics issue pistol rifle shotgun revolver sniper longarm smg assault weapon".split())
 
 
@@ -147,6 +158,7 @@ def convert(raw):
             continue
         kind = str(r.get("type") or "")
         p = {"id": f"map-ogm-{r['id']}", "title": re.sub(r"^Easter Egg: ", "", tidy(r.get("name"))) or kind, "x": x, "y": y}
+        p["title"] = NAMES.get(p["id"], p["title"])
         desc = TEXTS.get(p["id"]) or tidy(r.get("description"))
         if r.get("edition") == "ultimate" and "ltimate" not in desc:
             desc = f"{desc} Ultimate Edition only.".strip()
@@ -253,6 +265,8 @@ def test():
     raw = {"id": "safe-1", "type": "Safe", "name": "Safe", "x": 512, "y": 480}
     (kind, p), = convert([raw, {**raw, "id": "../x"}, {**raw, "x": None}, {**raw, "x": 5}, "?"])
     assert (kind, p["id"], p["x"], p["y"]) == ("Safe", "map-ogm-safe-1", 0.645657, 0.500002) and "images" not in p
+    (_, p), = convert([{**raw, "id": "easter-egg-227", "name": "Easter Egg: Who died", "description": "How"}])
+    assert (p["title"], p["desc"]) == (NAMES[p["id"]], TEXTS[p["id"]])
     deck = convert([{**raw, "id": "deck", "description": "Two deer.", "areas": [[512, 480, 12], [600, 480, 12]]}])
     assert [p["id"] for _, p in deck] == ["map-ogm-deck", "map-ogm-deck-2"] and "area 2 of 2, about 400 m" in deck[1][1]["desc"]
     # A linked marker stays although GTAVIMap has it, also if no layer takes its type.

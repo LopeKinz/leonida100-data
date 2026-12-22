@@ -43,7 +43,7 @@ SCHEMA = {
     "Decision": "mission:str missionId:str? title:str? chapter:int options:Option* sources:str*",
     "Ending": "name:str outcome:str? requirements:str trophies:str sources:str*",
     "BestEnding": "jason:str lucia:str relationship:str mendez:str bridge:str savings:int deadline:str note:str sources:str*",
-    "Node": "id:str label:str kind:str",
+    "Node": "id:str label:str kind:str mission:str?",
     "Edge": "from:str to:str label:str?",
     "Flowchart": "chapter:int nodes:Node* edges:Edge*",
     "Choices": "systems:System* relationshipLevels:Level* criminalProfiles:str* profileNote:str decisions:Decision* endings:Ending* "
@@ -303,7 +303,13 @@ for fc in choices["flowcharts"]:
     w, nodes = f"choices.json: flowchart {fc['chapter']}", [n["id"] for n in fc["nodes"]]
     chapter_ok(fc["chapter"], w)
     if len(set(nodes)) != len(nodes): err(f"{w}: duplicate node id")
-    for n in fc["nodes"]: known(n["kind"], {"step", "decision"}, f"{w}.kind")
+    for n in fc["nodes"]:
+        known(n["kind"], {"step", "decision"}, f"{w}.kind")
+        known(n.get("mission"), mission_by_id, f"{w}: {n['id']}")
+        # The app covers what is still ahead, so it has to know when a sign may be read.
+        number = re.match(r"[MDRP](\d+)", n["id"])
+        if number and int(number[1]) not in {m["number"] for m in missions}: err(f"{w}: {n['id']} names no mission")
+        if not number and not n.get("mission"): err(f"{w}: {n['id']} needs 'mission', its id has no mission number")
     for e in fc["edges"]:
         known(e["from"], nodes, f"{w} edge")
         known(e["to"], nodes, f"{w} edge")

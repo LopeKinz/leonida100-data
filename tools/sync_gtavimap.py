@@ -38,6 +38,8 @@ LEFT, TOP, SIZE = -15872, 13312, 24576
 OWN = "map/own-places.json"
 # Not from this source: their files, layers and credit stay as they are here (sync_open_gta6_map.py runs next).
 OTHERS = {"map/open-gta6-map.json", OWN}
+# Texts that tell the story before the player gets there.
+TEXTS = {"map-native_unique_weapons-weapon_donnies_knife": "Sharp multipurpose knife that once belonged to Donnie, at the Big Pine farm."}
 FOREIGN_IDS = ("map-ogm-", "map-quest-", "map-challenge-")
 
 # GTAVIMap layer key -> our checklist category (None = not part of the 100% checklist, or only some of its markers are).
@@ -269,7 +271,7 @@ def main():
                 x, y = place
                 p = {"id": pid, "title": name(m["key"]), "x": x, "y": y}
                 desc = text.get(f"base.{m['descriptionI18nKey']}") if m.get("descriptionI18nKey") else None
-                desc = desc or text.get(f"base.{m['key']}.desc") or text.get(f"base.{m['key']}.description")
+                desc = TEXTS.get(pid) or desc or text.get(f"base.{m['key']}.desc") or text.get(f"base.{m['key']}.description")
                 if desc:
                     p["desc"] = re.sub(r"\[\[(.+?)\]\]", r"\1", desc)  # links to other markers of the site
                 if m.get("doorCode"):

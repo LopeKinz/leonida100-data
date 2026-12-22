@@ -387,6 +387,10 @@
    "tips": "The 100% checklist needs about 300 stunts, and 397 exist in total.",
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "category": "stunts",
+    "count": 250
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -802,6 +806,10 @@
    "tips": "The 100% checklist needs 200 of the 277 base models, so scan every vehicle from the start.",
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "category": "vehicles",
+    "count": 100
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
@@ -1125,6 +1133,10 @@
    "chapterNote": "Possible from Chapter 3, after “Credit Check”.",
    "missable": false,
    "comesWith100": true,
+   "autoEarn": {
+    "category": "fence-bills",
+    "count": 250000
+   },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",

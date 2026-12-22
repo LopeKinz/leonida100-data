@@ -3,7 +3,7 @@
   {
    "name": "Relationship between Jason and Lucia",
    "howItChanges": "It rises when you spend time together and make caring choices in missions. It falls when you ignore, abandon or hurt your partner.",
-   "effects": "There are four levels, from Running on Empty to Hot Together, and you check them in the Jason and Lucia menu with D-pad right. Hot Together unlocks intimate scenes, while a low level brings a split-up prompt that closes the Bridge endings. The best ending needs 4 of 4 hearts, and the relationship gives no stat bonuses or trophies.",
+   "effects": "There are four levels, from Running on Empty to Hot Together, and you check them in the Jason and Lucia menu with D-pad right. Hot Together unlocks intimate scenes, while a low level brings a split-up prompt that rules out the best ending. That one needs 4 of 4 hearts. The relationship gives no stat bonuses or trophies.",
    "sources": [
     "https://beebom.com/gta-6-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
@@ -26,7 +26,7 @@
     "Playing as Lucia",
     "Doing the house repairs before “Coming Home”",
     "Riding the jet ski together in “Day Release”",
-    "Telling Lucia about Brian's retirement",
+    "Being open with Lucia in “Swamped”",
     "Ordering Surf and Turf in “Meet the Heders”",
     "Giving Lorena $5,000",
     "Declining to join in “Safe Word”",
@@ -41,14 +41,14 @@
     "Running over your partner",
     "Joining in on “Safe Word”",
     "Leaving your partner standing in “Bricked Up”",
-    "Keeping Brian's retirement secret in “Swamped”",
+    "Keeping something from Lucia in “Swamped”",
     "Visiting a strip club alone"
    ]
   },
   {
    "name": "Criminal profile",
    "howItChanges": "Professional comes from stealth and non-lethal play, Violent from needless killing, and Psycho from regular killing of pets, civilians or police. Irredeemable lies beyond Psycho and is permanent, while the lower tiers can be reversed. Some mission choices are marked as Restrained or Ruthless.",
-   "effects": "Each tier gives a different Focus buff, and Psycho loses Surrender and negotiation. Violent or worse can mean death on the bridge in “The End of the Road”. The best ending needs both characters to be Professional, and 500 profile actions earn the “Actions Speak Louder” trophy.",
+   "effects": "Each tier gives a different Focus buff, and Psycho loses Surrender and negotiation. Violent or worse can have a high price in the last mission. The best ending needs both characters to be Professional, and 500 profile actions earn the “Actions Speak Louder” trophy.",
    "sources": [
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
@@ -75,7 +75,7 @@
   {
    "name": "Family Savings",
    "howItChanges": "You can only pay money in, never withdraw it. Your cut of “The Cartel Heist” counts, but only this account counts, not Checking.",
-   "effects": "The best ending needs $2,000,000, and a total of $500,000 to $1,000,000 leads to the Rocco ending. Keep $150,000 in Checking for Abe's fee before “Protective Custody”. After the credits you return to just before it, so you can still pay in then.",
+   "effects": "The best ending needs $2,000,000, and smaller totals lead to other endings. Keep $150,000 in Checking for Abe's fee before “Protective Custody”. After the credits you return to just before it, so you can still pay in then.",
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.gameleap.com/articles/gta-6-endings-best-ending",
@@ -92,14 +92,14 @@
   {
    "name": "Professional bonuses and Perfect Heist",
    "howItChanges": "Each of the four missions hides a bonus for playing cleanly. “The Cartel Heist” has its own goal, which is to collect all 10 big stacks.",
-   "effects": "Protecting every crate in “Company Property” gives you explosive charges for “Hidden Charges”, which can stretch the heist to about 11 minutes. A Perfect Heist pays $150,000 and Nicole lives. Otherwise you get $100,000 and Nicole dies in a scripted scene.",
+   "effects": "Protecting every crate in “Company Property” gives you explosive charges for “Hidden Charges”, which can stretch the heist to about 11 minutes. A Perfect Heist pays $150,000 instead of $100,000 and also ends better for the crew. The page of “The Cartel Heist” tells you how once you get there.",
    "sources": [
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://thetab.com/2026/12/09/people-are-realising-gta-6s-chapter-3-has-multiple-endings-and-nicole-doesnt-have-to-die",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
    ],
-   "summary": "Playing four missions cleanly earns bonuses that make the heist easier, and a clean heist decides whether Nicole survives.",
+   "summary": "Playing four missions cleanly earns bonuses that make the heist easier, and a clean heist pays more and changes what comes after it.",
    "raises": [
     "Interrogating Monty fully in “The Missing Link”",
     "Protecting all crates in “Company Property”",
@@ -681,9 +681,20 @@
      "effects": [
       "item"
      ]
-    },
+    }
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
+    "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+   ],
+   "missionId": "m53-company-property"
+  },
+  {
+   "mission": "Hidden Charges",
+   "chapter": 3,
+   "options": [
     {
-     "choice": "Get help in “Hidden Charges”",
+     "choice": "Get help",
      "immediate": "",
      "longTerm": "Your relationship improves, and the heist gets more towers and up to about 11 minutes of time.",
      "effects": [
@@ -693,7 +704,7 @@
      "best": true
     },
     {
-     "choice": "Do “Hidden Charges” alone",
+     "choice": "Do it alone",
      "immediate": "",
      "longTerm": "You get less heist time.",
      "effects": [
@@ -705,8 +716,7 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
    ],
-   "missionId": "m53-company-property",
-   "title": "Crates and help in Hidden Charges"
+   "missionId": "m58-hidden-charges"
   },
   {
    "mission": "Bricked Up",
@@ -1311,32 +1321,38 @@
     {
      "id": "HOUSE",
      "label": "House repairs before Coming Home",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m11-coming-home"
     },
     {
      "id": "DH",
      "label": "Do the house tasks?",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m11-coming-home"
     },
     {
      "id": "RH1",
      "label": "Relationship improves",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m11-coming-home"
     },
     {
      "id": "RH2",
      "label": "Relationship suffers",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m11-coming-home"
     },
     {
      "id": "DPAINT",
      "label": "Pick a wall color",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m11-coming-home"
     },
     {
      "id": "RC",
      "label": "Cosmetic only",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m11-coming-home"
     },
     {
      "id": "M11",
@@ -1744,22 +1760,26 @@
     {
      "id": "CARE",
      "label": "Taking Care of Jason and Slam Dunk",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m26-girls-trip"
     },
     {
      "id": "DC",
      "label": "Care for Jason and hold hands",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m26-girls-trip"
     },
     {
      "id": "RC1",
      "label": "Relationship improves",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m26-girls-trip"
     },
     {
      "id": "RC2",
      "label": "No gain",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m26-girls-trip"
     },
     {
      "id": "M26",
@@ -1819,7 +1839,8 @@
     {
      "id": "OPT",
      "label": "Twist Wrist Smash Grab: same $2,000",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m23-what-s-in-the-bag"
     }
    ],
    "edges": [
@@ -2069,7 +2090,8 @@
     {
      "id": "R41",
      "label": "Relationship improves",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m48-credit-check"
     },
     {
      "id": "M52",
@@ -2099,7 +2121,8 @@
     {
      "id": "PREP",
      "label": "Heist prep missions",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m51-security-expert"
     },
     {
      "id": "D53",
@@ -2149,7 +2172,8 @@
     {
      "id": "BB57",
      "label": "Bricked Up: red bag, pick up partner",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m57-bricked-up"
     },
     {
      "id": "M59",
@@ -2460,29 +2484,34 @@
      "kind": "step"
     },
     {
-     "id": "M64",
+     "id": "POOL",
      "label": "Pool Day",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m62-company-cars"
     },
     {
      "id": "D64",
      "label": "Bring Lucia a Tequila Sunrise",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m62-company-cars"
     },
     {
      "id": "R64",
      "label": "Relationship improves",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m62-company-cars"
     },
     {
      "id": "D64b",
      "label": "Eddie Acosta's invitation",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m62-company-cars"
     },
     {
      "id": "R64b",
      "label": "Rooftop party, NFT payment loses money",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m62-company-cars"
     },
     {
      "id": "M67",
@@ -2527,7 +2556,8 @@
     {
      "id": "BD",
      "label": "Bad Driver!: do before Power Play",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m60-ocean-beach"
     },
     {
      "id": "M76",
@@ -2657,10 +2687,10 @@
     },
     {
      "from": "R62",
-     "to": "M64"
+     "to": "POOL"
     },
     {
-     "from": "M64",
+     "from": "POOL",
      "to": "D64"
     },
     {
@@ -2669,7 +2699,7 @@
      "label": "Bring it"
     },
     {
-     "from": "M64",
+     "from": "POOL",
      "to": "D64b"
     },
     {
@@ -2876,17 +2906,20 @@
     {
      "id": "PRE",
      "label": "Prepare: savings, fee, manual save",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m90-protective-custody"
     },
     {
      "id": "DB",
      "label": "Break up if relationship is low",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m90-protective-custody"
     },
     {
      "id": "TOWER",
      "label": "Tower path",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "M90",
@@ -2896,17 +2929,20 @@
     {
      "id": "DM",
      "label": "Shoot Mendez or take the deal",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m90-protective-custody"
     },
     {
      "id": "BR",
      "label": "Bridge",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m90-protective-custody"
     },
     {
      "id": "SW",
      "label": "Swamp or Penthouse, bad ending",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m90-protective-custody"
     },
     {
      "id": "M91",
@@ -2916,47 +2952,56 @@
     {
      "id": "DS",
      "label": "Swim For It or No Surrender",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "E1",
      "label": "Both die",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "E2",
      "label": "Profile, relationship and savings",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "EB",
      "label": "Best ending: family reunited",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "EG",
      "label": "Jason in prison, Lucia free",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "EF",
      "label": "Both die",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "DT",
      "label": "Stay Down or Defend Jason",
-     "kind": "decision"
+     "kind": "decision",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "ET1",
      "label": "Jason dies, Lucia lives",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     },
     {
      "id": "ET2",
      "label": "Both die",
-     "kind": "step"
+     "kind": "step",
+     "mission": "m91-the-end-of-the-road"
     }
    ],
    "edges": [

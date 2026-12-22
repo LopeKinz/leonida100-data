@@ -24,6 +24,7 @@ Run the same check locally with `python tools/check_data.py`.
 - `unlockedBy` / `availableUntil`: id of the story mission that opens or ends an entry. `after`: id of the previous part of its quest chain, in the same file.
 - `location` of a mission or missable: `x`, `y` copied from an existing map marker at the place where it starts, `anchor` is the id of that marker. The daily sync moves the pin along with it. Leave it out if there is no such marker.
 - `requires` of a mission: ids of the missions needed first. Missing means the mission before it. All 91 must stay reachable.
+- Signs of a flowchart in `choices.json`: the id names the mission (`M8` the mission, `D8` its decision, `R8A` or `P8B` what comes of it). Any other id needs `mission`. The app covers a sign until the player has reached that mission. Texts of `systems` are never covered, so they must not tell how something ends.
 - A new file must be added to `manifest.json` → `files`.
 
 ## Files
