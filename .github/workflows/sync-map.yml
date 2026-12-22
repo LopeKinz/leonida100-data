@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: sync-map
@@ -20,18 +21,59 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test the tools
+        run: |
+          python tools/sync_gtavimap.py --test
+          python tools/sync_open_gta6_map.py --test
+          echo "SYNC_REPORT=$RUNNER_TEMP/report.md" >> "$GITHUB_ENV"
+
+      # One source may be down without holding back the other: its markers stay as they were yesterday.
       - name: Pull GTAVIMap data
-        run: python tools/sync_gtavimap.py
+        id: gtavimap
+        continue-on-error: true
+        run: python tools/sync_gtavimap.py || { git checkout -- data; git clean -fdq data; exit 1; }
+      # Second, because it leaves out what GTAVIMap has.
+      - name: Pull Open GTA 6 Map data
+        id: opengta6
+        continue-on-error: true
+        run: |
+          git add data
+          python tools/sync_open_gta6_map.py || { git checkout -- data; git clean -fdq data; exit 1; }
+
       - name: Validate
         run: python tools/check_data.py
-      - name: Commit if changed
+      - name: Publish if changed
         run: |
-          if git diff --quiet -- data; then
+          git add data
+          if git diff --cached --quiet -- data; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "data: sync map markers from GTAVIMap"
+          git commit -m "$(python tools/map_changes.py)"
+          git pull --rebase --quiet origin main
           git push
+
+      # Markers that entries use and that vanished or jumped at their source: a human should look once.
+      - name: Open an issue about linked markers
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s "$SYNC_REPORT" ] || exit 0
+          number=$(gh issue list --state open --search "in:title Map sync" --json number --jq '.[0].number')
+          if [ -z "$number" ]; then
+            { echo "The daily map sync kept these places as they were. Please check whether the entry is still right."; echo; cat "$SYNC_REPORT"; } > issue.md
+            gh issue create --title "Map sync: linked markers changed at their source" --body-file issue.md
+          else
+            gh issue view "$number" --json body,comments --jq '.body, .comments[].body' > known.txt
+            if grep -vxFf known.txt "$SYNC_REPORT" > new.md; then gh issue comment "$number" --body-file new.md; fi
+          fi
+
+      # A red run sends a mail, a silent one would leave the data ageing.
+      - name: Tell if a source was down
+        if: steps.gtavimap.outcome == 'failure' || steps.opengta6.outcome == 'failure'
+        run: |
+          echo "::error::GTAVIMap: ${{ steps.gtavimap.outcome }}, Open GTA 6 Map: ${{ steps.opengta6.outcome }}. What worked is published, the rest is as of the last good day."
+          exit 1

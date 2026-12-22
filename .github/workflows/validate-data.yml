@@ -2,9 +2,9 @@ name: Validate data
 
 on:
   push:
-    paths: ["data/**", "tools/check_data.py"]
+    paths: ["data/**", "tools/**"]
   pull_request:
-    paths: ["data/**", "tools/check_data.py"]
+    paths: ["data/**", "tools/**"]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,10 @@ jobs:
           python-version: "3.12"
       - name: Check data
         run: python tools/check_data.py
+      - name: Test the sync tools
+        run: |
+          python tools/sync_gtavimap.py --test
+          python tools/sync_open_gta6_map.py --test
       # Apps only download when manifest.json "updated" changes, so stamp every content
       # change on main (hand edits on GitHub included). Bot pushes don't retrigger workflows.
       - name: Stamp manifest

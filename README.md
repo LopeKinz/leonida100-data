@@ -7,27 +7,39 @@ here updates every installed app, without a server or an app release. **Keep thi
 | Path | What |
 |---|---|
 | `data/` | Canonical app content: checklist, items, chapters, missions, missables, trophies, choices, place names, map. Editing rules: [`data/README.md`](data/README.md) |
-| `data/map/` | Map markers, **generated** — do not edit by hand (overwritten daily) |
+| `data/map/` | Map markers, **generated** — do not edit by hand (overwritten daily). The one exception is `own-places.json` |
 | `research/` | Raw research notes the content was compiled from |
 | `tools/check_data.py` | Validator: field types the app decodes, links between files, map points, hosts, leftovers in texts. Runs on every push (`validate-data` workflow) |
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
+| `tools/sync_open_gta6_map.py` | Adds what only the Open GTA 6 Map has |
+| `tools/map_changes.py` | Counts what a sync changed, for its commit message |
 
 ## Daily map sync
 
 `.github/workflows/sync-map.yml` runs every day at 04:17 UTC (and on demand via *Run workflow*):
-it downloads the current marker data from [GTAVIMap](https://jeanropke.github.io/GTAVIMap/),
-converts it to `data/map/`, validates everything and commits only if something changed
-(bumping `manifest.json` → `updated`, which tells the apps to download). If the source returns
-far fewer markers than before, the sync aborts instead of wiping data.
+it downloads the current markers from [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) and from the
+[Open GTA 6 Map](https://gta6.fbritoferreira.com/), converts them to `data/map/`, validates everything and
+commits only if something changed (bumping `manifest.json` → `updated`, which tells the apps to download).
+The commit message counts what is new, gone and corrected.
 
-The sync writes only `data/map/` and the file list in `manifest.json`. Which marker belongs to which
-checklist entry is decided by hand in `data/items/` (`points`, `layers`), and place names are kept in
-`data/places.json`; the sync never touches either. If the source removes or moves a marker that an entry
-or mission uses, the validator names it, the workflow fails and nothing is published until the link is fixed.
+- **A source is down or returns far fewer markers than before:** its markers stay as they were, the other source is
+  still published, and the run ends red so that you get a mail.
+- **A marker moves:** entries follow it by themselves. Pins of missions, missables and `own-places.json` move along
+  with the marker named in their `anchor`.
+- **A marker that an entry uses vanishes, or jumps by more than 500 m:** the last known place stays and the workflow opens an issue.
+- **Something does not pass `check_data.py`:** nothing is published.
 
-Map data © GTAVIMap by Jean Ropke, reused under its terms: *"You may reuse the data collected by
-GTAVIMap, subject to the rights of the game's owners."* Map tiles and screenshots are not copied;
-the app loads them from GTAVIMap's CDN.
+Which marker belongs to which checklist entry is decided by hand in `data/items/` (`points`, `layers`), and place
+names are kept in `data/places.json`; the sync touches neither. GitHub pauses a schedule after 60 days without
+any commit; *Enable workflow* on the Actions page starts it again.
+
+## Sources
+
+- **GTAVIMap** by Jean Ropke, reused under its terms: *"You may reuse the data collected by GTAVIMap, subject to the
+  rights of the game's owners."* Map tiles and screenshots are not copied; the app loads them from GTAVIMap's CDN.
+- **[Open GTA 6 Map](https://github.com/fbritoferreira/gta6)** by fbritoferreira, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: coordinates converted, markers that GTAVIMap has
+  left out, texts tidied. Its screenshots are not used.
 
 GTA VI is © Rockstar Games / Take-Two Interactive. This project is fan-made and not affiliated with them.
 
@@ -36,4 +48,5 @@ GTA VI is © Rockstar Games / Take-Two Interactive. This project is fan-made and
 ```
 python tools/check_data.py
 python tools/sync_gtavimap.py
+python tools/sync_open_gta6_map.py      # always second: it leaves out what GTAVIMap has
 ```

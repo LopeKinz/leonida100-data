@@ -1,6 +1,6 @@
 """Validate data/ before it reaches the app. Run: python tools/check_data.py
 Exit code 1 on errors (CI blocks the push); warnings are only printed."""
-import collections, json, pathlib, re, sys
+import collections, json, math, pathlib, re, sys
 from urllib.parse import urlparse
 
 DATA = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "data")
@@ -23,7 +23,7 @@ SCHEMA = {
             "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? "
             "points:str*? layers:str*?",
     "Items": "category:str items:Item*",
-    "Spot": "x:num y:num label:str",
+    "Spot": "x:num y:num label:str anchor:str?",
     "Chapter": "number:int name:str pointOfNoReturn:str? note:str? place:Spot? route:xy*?",
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
@@ -53,7 +53,7 @@ SCHEMA = {
     "Tiles": "day:str night:str",
     "Layer": "key:str name:str group:str groupName:str icon:str? color:str? category:str? collectible:bool file:str count:int",
     "MapIndex": "source:str sourceUrl:str license:str iconBase:str? tiles:Tiles layers:Layer*",
-    "Point": "id:str? title:str? x:num y:num desc:str? code:str? images:str*?",
+    "Point": "id:str? title:str? x:num y:num desc:str? code:str? images:str*? anchor:str? kept:str?",
     "PointLayer": "key:str points:Point*",
     "MapFile": "layers:PointLayer*",
     "Manifest": "schemaVersion:int updated:str files:str*",
@@ -140,12 +140,11 @@ def unique(i, where):
 for where, rows in [("checklist.json", cats), ("missions.json", missions), ("missables.json", missables), ("trophies.json", trophies),
                     *((f, d["items"]) for f, d in item_files.items())]:
     for row in rows: unique(row["id"], where)
-points, spots = {}, set()
+points = {}
 for f, d in map_files.items():
     for layer in d["layers"]:
         for p in layer["points"]:
             if not (0 <= p["x"] <= 1 and 0 <= p["y"] <= 1): err(f"{f}: point outside the map {p}")
-            spots.add((p["x"], p["y"]))
             if p.get("id"):
                 if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
                 unique(p["id"], f)
@@ -177,15 +176,21 @@ def link_ok(url, where, hosts=None):
 def inside(x, y, where):
     if not (0 <= x <= 1 and 0 <= y <= 1): err(f"{where}: outside the map")
 
+def pin_ok(pin, where):
+    """Pins are copied from a marker of a map source, never invented; the daily sync moves them along with it."""
+    anchor = pin.get("anchor") or ""
+    marker = points.get(anchor)
+    if not re.fullmatch(r"map-[\w.-]+", anchor): err(f"{where}: needs 'anchor', the id of the marker it was copied from")
+    elif marker and math.hypot(pin["x"] - marker["x"], pin["y"] - marker["y"]) > 0.0204: err(f"{where}: more than 500 m from its marker {anchor}")
+    elif not marker and not anchor.startswith("map-ogm-"): warnings.append(f"{where}: its marker {anchor} is gone from the map")
+
 STATUS = {"confirmed", "disputed", "unverified"}
 def common(row, where):
     for u in row["sources"]: link_ok(u, f"{where}.sources")
     if row.get("video"): link_ok(row["video"], f"{where}.video")
     chapter_ok(row.get("chapter"), where)
     known(row.get("status"), STATUS, f"{where}.status")
-    spot = row.get("location")
-    # Pins are copied from a real map point, never invented.
-    if isinstance(spot, dict) and (spot["x"], spot["y"]) not in spots: err(f"{where}: location is not an existing map point")
+    if isinstance(row.get("location"), dict): pin_ok(row["location"], f"{where}.location")
 
 # ---- Checklist and entries
 if len(cats) != 35: err(f"checklist.json: expected 35 categories, got {len(cats)}")
@@ -206,6 +211,7 @@ for c in cats:
 for f in checklist["fences"]: common(f, f"checklist.json:{f['id']}")
 
 listed_amount = collections.Counter()
+linked = {p for d in item_files.values() for i in d["items"] for p in i.get("points") or []}
 for f, d in item_files.items():
     known(d["category"], cat_ids, f"{f}: category")
     if f != f"items/{d['category']}.json": err(f"{f}: file name and category differ")
@@ -310,6 +316,10 @@ for url in [index["iconBase"] or "", *index["tiles"].values()]: link_ok(url, "ma
 link_ok(index["sourceUrl"], "map/index.json")
 for p in points.values():
     for u in p.get("images") or []: link_ok(u, p["id"], HOSTS)
+for l in map_files.get("map/own-places.json", {"layers": []})["layers"]:
+    for p in l["points"]:
+        pin_ok(p, f"map/own-places.json:{p.get('id')}")
+        if p.get("id") not in linked: err(f"map/own-places.json:{p.get('id')}: no entry lists it under 'points'")
 in_file = {(f, l["key"]): len(l["points"]) for f, d in map_files.items() for l in d["layers"]}
 in_index = {(l["file"], l["key"]): l["count"] for l in index["layers"]}
 for k in in_file.keys() ^ in_index.keys(): err(f"map: {k} is only in one of map/index.json and its file")
