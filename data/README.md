@@ -35,7 +35,7 @@ Run the same check locally with `python tools/check_data.py`.
 | `items/<category>.json` | Individual items of a category (locations, triggers, tips, sources) |
 | `chapters.json` | Prologue + 5 chapters, points of no return, base (`place`) and road to the next chapter (`route`, map coordinates 0 to 1) |
 | `missions.json` | 91 main missions: chapter, character, giver, location, trigger, unlocks |
-| `missables.json` | Time-limited / missable content: `before` is the mission that ends it, `quests` the side quests that are the same thing |
+| `missables.json` | Time-limited / missable content: `before` is the mission that ends it, `quests` the entries that are the same thing (side quests, a meditation spot) |
 | `trophies.json` | All 55 trophies/achievements |
 | `places.json` | Names printed on the map: position, kind and the zoom level they appear at |
 | `choices.json` | Story decisions, relationship/criminal profile systems, endings, per-chapter flowcharts |

@@ -52,18 +52,20 @@
    "title": "Ring the Bell!",
    "chapter": 1,
    "character": "Jason",
-   "deadline": "Before you start “Swamped”, to be safe",
+   "deadline": "Before you start “Swamped”",
    "before": "m17-swamped",
    "trigger": "Cal texts you to meet at the Rusty Anchor. Go there before you start “Swamped”.",
-   "consequence": "You may miss the side task and its Rusty Anchor merch, which shops do not sell.",
+   "consequence": "The side task is most likely gone. Without it you can never buy the Rusty Anchor shirt and cap.",
    "blocks100": false,
    "status": "disputed",
-   "note": "Guides disagree on whether it stays open until “Tourist Trap”, so finish it before “Swamped” to be safe.",
+   "note": "Most guides say it is gone once you meet Brian for “Swamped”. A few players got another text from Cal later, so watch your phone until “Tourist Trap”.",
    "quests": [
     "optional-ring-the-bell"
    ],
    "sources": [
-    "https://gta6briefing.com/guides/gta-6-missables"
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtafieldguide.com/missions/chapter-1/ring-the-bell/",
+    "https://heistatlas.com/en/database/missions/ring-the-bell/"
    ]
   },
   {
