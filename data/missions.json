@@ -1866,6 +1866,12 @@
    "missables": [
     "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
    ],
+   "location": {
+    "x": 0.59175,
+    "y": 0.512632,
+    "label": "Venture Apartments",
+    "anchor": "map-ogm-place-L192"
+   },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
