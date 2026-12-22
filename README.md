@@ -16,7 +16,7 @@ here updates every installed app, without a server or an app release. **Keep thi
 
 ## Daily map sync
 
-`.github/workflows/sync-map.yml` runs every day at 04:17 UTC, with two later attempts if that one did not succeed (and on demand via *Run workflow*):
+`.github/workflows/sync-map.yml` runs once a day (and on demand via *Run workflow*). It is due at 04:17 UTC, but GitHub usually starts scheduled runs several hours late. Two later attempts step in if no run has succeeded that day:
 it downloads the current markers from [GTAVIMap](https://jeanropke.github.io/GTAVIMap/) and from the
 [Open GTA 6 Map](https://gta6.fbritoferreira.com/), converts them to `data/map/`, validates everything and
 commits only if something changed (bumping `manifest.json` → `updated`, which tells the apps to download).
