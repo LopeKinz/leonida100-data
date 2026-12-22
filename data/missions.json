@@ -27,6 +27,7 @@
    "giver": "Cal",
    "region": "Pelican Valley, Brian's Marina (GW, RD)",
    "trigger": "Start: Mariana County, directly after Prologue",
+   "triggerType": "auto",
    "description": "Fish drug packages out of the water by boat, then infiltrate the Kingfishers' swamp camp to free a captive, choosing between stealth and a loud approach. Finish by flying a seaplane out and driving home.",
    "unlocks": [
     "Jason's house in Key Lento",
@@ -51,6 +52,7 @@
    "character": "Jason",
    "region": "Ammu-Nation, Key Lento",
    "trigger": "self-started",
+   "triggerType": "marker",
    "description": "Buy a longarm at a tackle shop's gun counter, picking between a rifle and a shotgun and optionally adding attachments. Then fight off a few attackers outside and phone Donnie to wrap up.",
    "unlocks": [
     "Longarm (RD)"
@@ -69,6 +71,7 @@
    "character": "Jason",
    "region": "Coastal Auto Care, Key Lento",
    "trigger": "self",
+   "triggerType": "marker",
    "description": "Drive Jason's car to a repair shop on Key Lento and get the engine fixed. You pick the engine option and paint colour, with optional custom styling.",
    "unlocks": [
     "Free Ganado Retro Build at Coastal Auto Care (Pro Builds menu)",
@@ -90,6 +93,7 @@
    "giver": "Brian (title: Collect Brian's Rent)",
    "region": "Moonstone Boutique, Key Lento (RD); gift shop lab (GW)",
    "trigger": "self (Brian's rent)",
+   "triggerType": "marker",
    "description": "Collect rent at a gift shop, with dialogue options to defuse the situation or lean on the clerk. Then grab the chemicals from the hidden lab behind the counter and deliver them to a lockup.",
    "location": {
     "x": 0.548681,
@@ -212,6 +216,7 @@
    "giver": "Cal (title: Meet Cal)",
    "region": "Jason's house",
    "trigger": "Cal via text",
+   "triggerType": "text",
    "description": "Help Cal rearrange furniture in Jason's house, then play a couple of console games together. A short dialogue choice comes up when he asks to move the table again.",
    "location": {
     "x": 0.550293,
@@ -496,6 +501,7 @@
    "character": "Lucia",
    "region": "Jason's house, Key Lento",
    "trigger": "directly after Tourist Trap",
+   "triggerType": "auto",
    "description": "As Lucia, fight off intruders and escape a burning stilt house, then evade a police search. You choose between calling for a ride or sneaking out alone by car or boat.",
    "location": {
     "x": 0.550293,
@@ -604,6 +610,7 @@
    "character": "Lucia",
    "region": "Port Gellhorn, Delights, Dunks Trailer",
    "trigger": "Motel reception",
+   "triggerType": "marker",
    "description": "Travel around Port Gellhorn with Vicki to find a pill dealer, with driving and conversation. A confrontation at a car wash offers a choice of tone, then you chase the dealer down in a vehicle.",
    "missables": [
     "Vicki's special dance at Delight's: visit promptly after this mission (XboxPlay)"
@@ -766,6 +773,20 @@
    "character": "Jason+Lucia",
    "region": "Starlet Motel",
    "trigger": "Trigger per XboxPlay: bathroom door in motel room",
+   "requires": [
+    "m23-what-s-in-the-bag",
+    "m24-ambulance-chaser",
+    "m25-just-moved-in",
+    "m26-girls-trip",
+    "m27-moses",
+    "m28-daily-driver",
+    "m29-slam-dunk",
+    "m30-breakfast-run",
+    "m31-coffee-break",
+    "m32-afternoon-delight"
+   ],
+   "needs": "All Chapter 2 story jobs done and $15,000 saved; your partner calls, then use the motel bathroom door. Point of no return: the Starlet Motel is lost.",
+   "triggerType": "marker",
    "description": "Fight through gunmen at the motel and hold the office with gunfire, switching between Jason and Lucia. Then steal a dirt bike, catch Jason's car and shoot at pursuers from the passenger seat.",
    "location": {
     "x": 0.428554,
@@ -786,7 +807,8 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out",
+    "https://finalboss.io/gta-6-walkthrough"
    ]
   },
   {
@@ -798,6 +820,7 @@
    "giver": "Dre'Quan (KeenGamer)",
    "region": "Jack of Hearts, Bayside Apartment 201",
    "trigger": "automatic",
+   "triggerType": "auto",
    "description": "Drive to the Jack of Hearts, meet Dre'Quan at the back entrance and choose whether to throw money at the dancers or skip ahead. Then drive to the Bayside apartment to finish.",
    "location": {
     "x": 0.618293,
@@ -1078,6 +1101,7 @@
    "giver": "Raul (Lucia) / Karim (Jason)",
    "region": "Stockyard/La Perle, Vice River (GW)",
    "trigger": "Raul (L) / Karim (J)",
+   "needs": "Starts at the Courtyard Bar as Lucia or at the La Perle boatyard as Jason.",
    "description": "Chase a convoy of boats along the Vice River, board a train to pressure someone into making a call and seize a shipment. Then escape by boat through gunfights. You choose whether to start as Jason or Lucia.",
    "unlocks": [
     "$3,000 (RD)"
@@ -1086,7 +1110,8 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-crosstown-traffic"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-crosstown-traffic",
+    "https://finalboss.io/gta-6-walkthrough"
    ]
   },
   {
@@ -1875,6 +1900,7 @@
    "character": "both",
    "region": "Y Hotel, leaving the houseboat",
    "trigger": "Y Hotel front desk, read note (XboxPlay)",
+   "triggerType": "marker",
    "description": "Fight along a marina dock, take out a police helicopter, then escape by boat and through a canal while defending the boat from pursuit.",
    "location": {
     "x": 0.726807,

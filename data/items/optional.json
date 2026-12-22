@@ -28,6 +28,7 @@
    "location": "Key Lento",
    "chapter": 1,
    "chapterNote": "Ch. 1, second Shirley errand; gone once 'Tourist Trap' starts",
+   "after": "optional-get-shirley-s-rum",
    "availableUntil": "m20-tourist-trap",
    "trigger": "Follows the rum errand; return to Shirley later",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+the+Scooter",
@@ -234,6 +235,7 @@
    "group": "Strangers & Freaks: Kenton",
    "chapter": 1,
    "chapterNote": "Ch. 1, after 'Island Dreams'; strand continues into later chapters",
+   "after": "optional-search-the-dive-sites",
    "unlockedBy": "m09-island-dreams",
    "tip": "Overlaps with the Kenton treasure sets category (items/kenton.json); counts toward the Strangers & Freaks trophy.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Check+in+with+Kenton",
@@ -250,6 +252,7 @@
    "group": "Strangers & Freaks: Kenton",
    "chapter": 1,
    "chapterNote": "Ch. 1, after 'Island Dreams'; strand continues into later chapters",
+   "after": "optional-check-in-with-kenton",
    "unlockedBy": "m09-island-dreams",
    "tip": "Overlaps with the Kenton treasure sets category (items/kenton.json); counts toward the Strangers & Freaks trophy.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Maritime+Dispute",
@@ -285,6 +288,7 @@
    "location": "Swamp",
    "chapter": 1,
    "chapterNote": "Ch. 1, after the first Kirk mission",
+   "after": "optional-search-for-the-skunk-ape",
    "trigger": "Continues Kirk's strand",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Search+for+Tree+Effigies",
    "sources": [
@@ -301,6 +305,7 @@
    "location": "Swamp",
    "chapter": 2,
    "chapterNote": "Ch. 2 (final mission of the strand), night only, as Lucia",
+   "after": "optional-search-for-tree-effigies",
    "trigger": "Continues Kirk's strand",
    "tip": "Per KeenGamer it needs Lucia at night.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Help+Kirk+Find+Mr.+Mangrove",
@@ -334,6 +339,7 @@
    "group": "Strangers & Freaks: Kyle McKittrick",
    "chapter": 2,
    "chapterNote": "Ch. 2 (strand finishes in Ch. 3); some sources show later parts in Ch. 4-5",
+   "after": "optional-check-out-mckittrick-farm",
    "trigger": "Kyle's group text",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Chemicals+for+Kyle",
    "sources": [
@@ -350,6 +356,7 @@
    "group": "Strangers & Freaks: Kyle McKittrick",
    "chapter": 2,
    "chapterNote": "Ch. 2 (strand finishes in Ch. 3); some sources show later parts in Ch. 4-5",
+   "after": "optional-collect-chemicals-for-kyle",
    "trigger": "Kyle's group text ('Check out my McKittrick Berry!')",
    "tip": "Pause menu shows 'Check on Kyle'. Counts toward the trophy.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Buddy%3F",
@@ -385,6 +392,7 @@
    "location": "Abandoned mine (final encounter)",
    "chapter": 2,
    "chapterNote": "Ch. 2, after the first Alvan West mission",
+   "after": "optional-gellhorn-s-missing-tourists",
    "trigger": "Continues the missing-persons case",
    "tip": "Pause menu name: 'Return to the Trophy Room'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Missing+Person",
@@ -418,6 +426,7 @@
    "location": "Moses's garage, Port Gellhorn",
    "chapter": 2,
    "chapterNote": "Ch. 2, after the vehicle deliveries",
+   "after": "optional-steal-vehicles-for-moses",
    "unlockedBy": "m27-moses",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Moses%27+Gift",
    "sources": [
@@ -472,6 +481,7 @@
    "location": "Behind the Malibu, Ocean Beach (later)",
    "chapter": 2,
    "chapterNote": "Ch. 2, follows Thrillbillies",
+   "after": "optional-thrillbillies",
    "trigger": "Billy's jobs",
    "tip": "Sources disagree whether this is one mission or three ('Twist Wrist', 'Smash', 'Grab').",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Twist+Wrist%2C+Smash%2C+Grab",
@@ -489,6 +499,7 @@
    "location": "Jewelry store at the Ocean Beach mall",
    "chapter": 2,
    "chapterNote": "Ch. 2 onwards, after Join Billy on a Job; solo only",
+   "after": "optional-twist-wrist-smash-grab",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mall+Rats",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
@@ -504,6 +515,7 @@
    "group": "Billy (Thrillbillies)",
    "chapter": 2,
    "chapterNote": "Ch. 2 onwards, in Billy's chain",
+   "after": "optional-mall-rats",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Impaler",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
@@ -518,6 +530,7 @@
    "group": "Billy (Thrillbillies)",
    "chapter": 2,
    "chapterNote": "Ch. 2 onwards, final Billy mission",
+   "after": "optional-the-impaler",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hometown+Heroes",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
@@ -552,9 +565,12 @@
    "chapterNote": "Ch. 2",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pick+Up+a+Gun",
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/"
+    "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/missable-missions-cutoff-points-grand-theft-auto-6/"
    ],
-   "status": "unverified"
+   "status": "unverified",
+   "unlockedBy": "m26-girls-trip",
+   "availableUntil": "m33-checking-out"
   },
   {
    "id": "optional-hit-avery-pawn",
@@ -652,6 +668,7 @@
    "location": "Yago's restaurant, Little Cuba",
    "chapter": 3,
    "chapterNote": "Ch. 3, after the first street race (Jason only)",
+   "after": "optional-join-a-street-race",
    "trigger": "Pause menu name: 'Mentor Yago'",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bumper+to+Bumper",
    "sources": [
@@ -668,6 +685,7 @@
    "location": "Little Cuba",
    "chapter": 3,
    "chapterNote": "Ch. 3, a few in-game days after 'Bumper to Bumper'; hourglass marker",
+   "after": "optional-bumper-to-bumper",
    "trigger": "Text from Yago",
    "tip": "Timed: expires a few in-game days after it appears; no story mission named as deadline. Whether Yago counts for the trophy is disputed in other sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Race+Against+Yago",
@@ -686,6 +704,7 @@
    "location": "Yago's restaurant",
    "chapter": 3,
    "chapterNote": "Ch. 3 (Jason only); one source shows it as 'Back Up Yago' in Ch. 5",
+   "after": "optional-race-against-yago",
    "trigger": "After the race",
    "tip": "Chapter disputed: lists put it in Ch. 3, allthings.how shows 'Back Up Yago' in Ch. 5.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Brother+to+Brother",
@@ -722,6 +741,7 @@
    "location": "BuckMe payment",
    "chapter": 3,
    "chapterNote": "Ch. 3, Lucia only",
+   "after": "optional-climbing-the-cellerichain",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pay+the+Cellerica+Fee",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
@@ -729,7 +749,8 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/"
    ],
-   "status": "confirmed"
+   "status": "confirmed",
+   "unlockedBy": "m42-car-service"
   },
   {
    "id": "optional-peach",
@@ -737,6 +758,7 @@
    "group": "Andy (Cellerica)",
    "chapter": 3,
    "chapterNote": "Ch. 3, Lucia only",
+   "after": "optional-pay-the-cellerica-fee",
    "tip": "Pause menu name: 'Join the Cellerica Initiation'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Peach%21",
    "sources": [
@@ -744,7 +766,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
    ],
-   "status": "confirmed"
+   "status": "confirmed",
+   "unlockedBy": "m42-car-service"
   },
   {
    "id": "optional-read-the-label",
@@ -753,6 +776,7 @@
    "location": "Cellerica warehouse",
    "chapter": 3,
    "chapterNote": "Ch. 3, Lucia only",
+   "after": "optional-peach",
    "tip": "Pause menu name: 'Retrieve the Cellerica Van'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Read+the+Label",
    "sources": [
@@ -761,7 +785,8 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/"
    ],
-   "status": "confirmed"
+   "status": "confirmed",
+   "unlockedBy": "m42-car-service"
   },
   {
    "id": "optional-puff-puff-pass",
@@ -769,13 +794,15 @@
    "group": "Andy (Cellerica)",
    "chapter": 3,
    "chapterNote": "Ch. 3, Lucia only; last Andy mission",
+   "after": "optional-read-the-label",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Puff+Puff+Pass",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/"
    ],
-   "status": "confirmed"
+   "status": "confirmed",
+   "unlockedBy": "m42-car-service"
   },
   {
    "id": "optional-steal-the-gold-blammer",
@@ -798,6 +825,7 @@
    "group": "Yasmani",
    "chapter": 3,
    "chapterNote": "Ch. 3-4, in Yasmani's chain",
+   "after": "optional-steal-the-gold-blammer",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tail+the+Security+Van",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
@@ -831,6 +859,7 @@
    "group": "Randy",
    "chapter": 3,
    "chapterNote": "Ch. 3, in Randy's wish-list chain",
+   "after": "optional-randy-s-wish-list",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Steal+the+Coquette+D10",
    "sources": [
@@ -845,6 +874,7 @@
    "group": "Randy",
    "chapter": 3,
    "chapterNote": "Ch. 3, in Randy's wish-list chain",
+   "after": "optional-steal-the-coquette-d10",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "tip": "Mission name 'Dale Mamba' is written with an inverted exclamation mark on games.gg.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dale+Mamba",
@@ -860,6 +890,7 @@
    "group": "Randy",
    "chapter": 3,
    "chapterNote": "Ch. 3, in Randy's wish-list chain",
+   "after": "optional-dale-mamba",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mansion+Thrax",
    "sources": [
@@ -874,6 +905,7 @@
    "group": "Randy",
    "chapter": 3,
    "chapterNote": "Ch. 3, in Randy's wish-list chain",
+   "after": "optional-mansion-thrax",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Delivery+Day",
    "sources": [
@@ -888,6 +920,7 @@
    "group": "Randy",
    "chapter": 3,
    "chapterNote": "Ch. 3, in Randy's wish-list chain",
+   "after": "optional-delivery-day",
    "unlockedBy": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+the+Tempesta",
    "sources": [
@@ -919,6 +952,7 @@
    "group": "Tyrone",
    "chapter": 3,
    "chapterNote": "Ch. 3, after Kitty Litter (Jason only)",
+   "after": "optional-take-out-kitty-litter",
    "unlockedBy": "m41-here-kitty-kitty",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Spin+On+This",
    "sources": [
@@ -966,6 +1000,7 @@
    "group": "Strangers & Freaks: Papa Audacity",
    "chapter": 3,
    "chapterNote": "Ch. 3 chain; allthings.how shows Ch. 5",
+   "after": "optional-the-unknown-stuntman",
    "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Trial+by+Tire",
    "sources": [
@@ -981,6 +1016,7 @@
    "group": "Strangers & Freaks: Papa Audacity",
    "chapter": 3,
    "chapterNote": "Ch. 3 chain; allthings.how shows Ch. 5",
+   "after": "optional-trial-by-tire",
    "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Quit+Your+Job%2C+Sell+Your+House",
    "sources": [
@@ -996,6 +1032,7 @@
    "group": "Strangers & Freaks: Papa Audacity",
    "chapter": 3,
    "chapterNote": "Ch. 3 chain",
+   "after": "optional-quit-your-job-sell-your-house",
    "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+AudaCity+Stunts",
    "sources": [
@@ -1010,6 +1047,7 @@
    "group": "Strangers & Freaks: Papa Audacity",
    "chapter": 3,
    "chapterNote": "Ch. 3 chain",
+   "after": "optional-audacity-stunts",
    "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Catching+a+Whale",
    "sources": [
@@ -1024,6 +1062,7 @@
    "group": "Strangers & Freaks: Papa Audacity",
    "chapter": 3,
    "chapterNote": "Ch. 3 chain, final",
+   "after": "optional-catching-a-whale",
    "tip": "Six-part chain; counts toward the trophy. Chapter placement differs between sources.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Audacity",
    "sources": [
@@ -1055,6 +1094,7 @@
    "group": "Dodos Rising",
    "chapter": 3,
    "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "after": "optional-bring-out-the-chimp",
    "trigger": "Vice City Oceanarium, Catalan Key",
    "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sisters+of+the+Sea",
@@ -1072,6 +1112,7 @@
    "group": "Dodos Rising",
    "chapter": 3,
    "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "after": "optional-sisters-of-the-sea",
    "trigger": "Watson Bay fracking site, daytime only",
    "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Twin+Flames",
@@ -1089,6 +1130,7 @@
    "group": "Dodos Rising",
    "chapter": 3,
    "chapterNote": "Ch. 3 per games.gg/KeenGamer walkthrough; KeenGamer's list calls it free roam, allthings.how shows Ch. 5",
+   "after": "optional-twin-flames",
    "trigger": "Emerald Springs; after Twin Flames",
    "tip": "First two can be done in either order; Jason solo. Optional trophy progress only.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dodo%2C+Rise%21",
@@ -1160,6 +1202,7 @@
    "group": "Felipe",
    "chapter": 4,
    "chapterNote": "Ch. 4, only if you spared Felipe in 'Bad Driver!'",
+   "after": "optional-bad-driver",
    "tip": "Vehicle pickup after his message.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Collect+Felipe%27s+Gift",
    "sources": [
@@ -1223,6 +1266,7 @@
    "group": "Strangers & Freaks: Pilot Pete",
    "chapter": 4,
    "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "after": "optional-the-last-mile-passing-the-torch",
    "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Backseat+Pilot",
    "sources": [
@@ -1239,6 +1283,7 @@
    "location": "Southpoint Airfield",
    "chapter": 4,
    "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "after": "optional-the-last-mile-backseat-pilot",
    "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Hostile+Takeover",
    "sources": [
@@ -1255,6 +1300,7 @@
    "location": "Avery Allen & Co.",
    "chapter": 4,
    "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "after": "optional-the-last-mile-hostile-takeover",
    "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Stormy+Weather",
    "sources": [
@@ -1271,6 +1317,7 @@
    "location": "Delivery stops (Deliver Packages)",
    "chapter": 4,
    "chapterNote": "Ch. 4, Jason only, follows the previous Pete mission",
+   "after": "optional-the-last-mile-stormy-weather",
    "tip": "games.gg lists the deliveries as 'Pete's Deliveries: Southpoint Airfield / Avery Allen & Co.'.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+The+Last+Mile%3A+Over+and+Out",
    "sources": [
@@ -1296,7 +1343,8 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gta6briefing.com/guides/gta-6-missables"
    ],
-   "status": "disputed"
+   "status": "disputed",
+   "unlockedBy": "m63-lawyer-up"
   },
   {
    "id": "optional-that-s-where-the-money-is",
@@ -1305,6 +1353,7 @@
    "location": "Cafe Orquidea",
    "chapter": 4,
    "chapterNote": "Ch. 4, after 'VCIA Takedown'",
+   "after": "optional-tail-the-security-van",
    "unlockedBy": "m82-vcia-takedown",
    "trigger": "Dialogue in the VCIA Takedown pool scene; wait at the cafe",
    "tip": "Leads to the vault/bank robbery content (see vaults).",

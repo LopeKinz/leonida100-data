@@ -81,6 +81,8 @@ for f in sorted(x for x in listed if x.startswith("items/")):
         urls_ok(it.get("sources"), w)
         for k in ("unlockedBy", "availableUntil"):
             if k in it: unlocked_by.append((w, it[k]))
+        if "after" in it and (it["after"] == it["id"] or it["after"] not in {x.get("id") for x in d.get("items", [])}):
+            err(f"{w}: after must name another entry in the same file")
     scan_language(d, f)
 
 missions = (load("missions.json") or {}).get("missions", [])
@@ -92,6 +94,9 @@ for m in missions:
     unique(m.get("id"), "missions.json")
     if "location" in m: located.append((w, m["location"]))
     if "description" in m and not m["description"].strip(): err(f"{w}: empty description")
+    for req in m.get("requires", []):
+        if req not in mission_ids or req == m.get("id"): err(f"{w}: requires unknown mission {req}")
+    if m.get("triggerType") not in (None, "call", "text", "marker", "auto", "time"): err(f"{w}: bad triggerType")
     if not chapter_ok(m.get("chapter")): err(f"{w}: chapter must be 0-5")
     urls_ok(m.get("sources"), w)
 
