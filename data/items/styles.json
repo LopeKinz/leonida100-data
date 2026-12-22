@@ -804,7 +804,12 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Haute+Grandeur+%28Yellow+Gold+%26+Opaline+White%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
-   ]
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_novak_01",
+    "map-native_luxury_watches-watch_novak_02"
+   ],
+   "tip": "It lies in one of these two safes, the other Novak Laurent in the other one."
   },
   {
    "id": "styles-crowex-ambassador-gold",
@@ -873,7 +878,12 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Novak+Laurent+Argonaut+%28Rose+Gold%29+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
-   ]
+   ],
+   "points": [
+    "map-native_luxury_watches-watch_novak_01",
+    "map-native_luxury_watches-watch_novak_02"
+   ],
+   "tip": "It lies in one of these two safes, the other Novak Laurent in the other one."
   },
   {
    "id": "styles-crowex-ambassador-breakfast-platinum",

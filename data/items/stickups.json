@@ -411,24 +411,30 @@
    "id": "stickups-ron-stop-n-snack-balsero-1",
    "title": "Ron Stop'N'Snack - Balsero 1",
    "kind": "Convenience store",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+1+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ],
+   "points": [
+    "map-native_region_convenience_stores-native_shop_region_f882a000_1691196135"
    ]
   },
   {
    "id": "stickups-ron-stop-n-snack-balsero-2",
    "title": "Ron Stop'N'Snack - Balsero 2",
    "kind": "Convenience store",
-   "region": "Vice-Dale County",
+   "region": "Near Balsero, Vice-Dale County",
    "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+2+location",
    "sources": [
     "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+   ],
+   "points": [
+    "map-native_region_convenience_stores-native_shop_region_f882a000_3534139419"
    ]
   },
   {
