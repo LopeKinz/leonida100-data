@@ -10794,7 +10794,7 @@
    "color": "#6A994E",
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 84
+   "count": 97
   },
   {
    "key": "ogm_side_missions",
@@ -10866,7 +10866,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 92
+   "count": 95
   },
   {
    "key": "native_reading_collectibles",
@@ -10914,7 +10914,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 84
+   "count": 85
   },
   {
    "key": "native_scoop_containers",
@@ -10938,7 +10938,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 334
+   "count": 342
   },
   {
    "key": "native_keypad_safes",
@@ -11022,7 +11022,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 255
+   "count": 260
   },
   {
    "key": "native_gun_stores",
