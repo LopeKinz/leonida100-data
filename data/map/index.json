@@ -10794,7 +10794,7 @@
    "color": "#6A994E",
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 97
+   "count": 98
   },
   {
    "key": "ogm_side_missions",
@@ -10806,7 +10806,7 @@
    "color": null,
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 3
+   "count": 4
   },
   {
    "key": "ogm_scuba_gear",
@@ -10818,7 +10818,7 @@
    "color": null,
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 62
+   "count": 68
   },
   {
    "key": "ogm_clothing",
@@ -10830,7 +10830,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 49
+   "count": 58
   },
   {
    "key": "ogm_parachutes",
@@ -10842,7 +10842,7 @@
    "color": null,
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 55
+   "count": 64
   },
   {
    "key": "ogm_weapons",
@@ -10866,7 +10866,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 95
+   "count": 106
   },
   {
    "key": "native_reading_collectibles",
@@ -10878,7 +10878,7 @@
    "color": "#ffd464",
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 57
+   "count": 58
   },
   {
    "key": "native_luxury_watches",
@@ -10890,7 +10890,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 6
+   "count": 7
   },
   {
    "key": "native_meteorites",
@@ -10914,7 +10914,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 85
+   "count": 87
   },
   {
    "key": "native_scoop_containers",
@@ -10926,7 +10926,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 61
+   "count": 65
   },
   {
    "key": "ogm_stashes",
@@ -10938,7 +10938,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 342
+   "count": 360
   },
   {
    "key": "native_keypad_safes",
@@ -11022,7 +11022,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 260
+   "count": 263
   },
   {
    "key": "native_gun_stores",
