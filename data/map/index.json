@@ -4197,6 +4197,42 @@
    "count": 4
   },
   {
+   "key": "native_vehicle_model_28cae880",
+   "name": "GILF Windsor",
+   "group": "native_vehicle_unique",
+   "groupName": "Unique",
+   "category": null,
+   "icon": "standout_vehicles_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/native-vehicle-spawns.json",
+   "count": 1
+  },
+  {
+   "key": "native_vehicle_model_725126e9",
+   "name": "Vanessa's Growler",
+   "group": "native_vehicle_unique",
+   "groupName": "Unique",
+   "category": null,
+   "icon": "standout_vehicles_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/native-vehicle-spawns.json",
+   "count": 1
+  },
+  {
+   "key": "native_vehicle_model_05aad43e",
+   "name": "Beach Candy Bobcat",
+   "group": "native_vehicle_unique",
+   "groupName": "Unique",
+   "category": null,
+   "icon": "standout_vehicles_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/native-vehicle-spawns.json",
+   "count": 1
+  },
+  {
    "key": "randy_vehicles",
    "name": "Randy Vehicle",
    "group": "vehicles",
@@ -5334,7 +5370,7 @@
    "color": null,
    "collectible": false,
    "file": "map/native-easter-eggs.json",
-   "count": 27
+   "count": 33
   },
   {
    "key": "easter_eggs_ghost_ship",
@@ -5359,6 +5395,18 @@
    "collectible": false,
    "file": "map/native-easter-eggs.json",
    "count": 2
+  },
+  {
+   "key": "easter_eggs_four_horsemen",
+   "name": "The Four Horsemen",
+   "group": "easter_eggs",
+   "groupName": "Easter Eggs",
+   "category": null,
+   "icon": "easter_eggs_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/native-easter-eggs.json",
+   "count": 7
   },
   {
    "key": "random_encounter_target_practice",
@@ -10998,7 +11046,7 @@
    "color": null,
    "collectible": false,
    "file": "map/open-gta6-map.json",
-   "count": 83
+   "count": 81
   },
   {
    "key": "ogm_vehicle_spots",
@@ -11022,7 +11070,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 263
+   "count": 257
   },
   {
    "key": "native_gun_stores",
