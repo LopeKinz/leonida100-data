@@ -12,7 +12,28 @@ here updates every installed app, without a server or an app release. **Keep thi
 | `tools/check_data.py` | Validator: field types the app decodes, links between files, map points, hosts, leftovers in texts. Runs on every push (`validate-data` workflow) |
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
 | `tools/sync_open_gta6_map.py` | Adds what only the Open GTA 6 Map has |
+| `tools/safe_notes.json` | Reviewed names, clues and reported combinations for safes shared by both maps |
 | `tools/map_changes.py` | Counts what a sync changed, for its commit message |
+
+## Safe codes
+
+The sync reads the English spoiler attached to each safe in [GTAVIMap](https://jeanropke.github.io/GTAVIMap/locales/en.json).
+It keeps leading zeroes in `code` and separates alternatives with ` / `. Check `codeStatus` before using a combination.
+
+| Status | Meaning |
+|---|---|
+| `fixed` | One configured combination |
+| `possible` | The game can choose from this list |
+| `reported` | Player reports or suggestions, which can differ from your game |
+| `dynamic` | The game supplies the code. Look for clues nearby |
+| `none` | No code configured or needed. Other entry requirements can apply |
+| `unknown` | The sources give no clear answer |
+
+For overlapping markers, `tools/safe_notes.json` keys each reviewed note by its GTAVIMap marker and records
+the corresponding [Open GTA 6 Map](https://gta6.fbritoferreira.com/data/locations.json) IDs in `ogm`.
+Check the room and nearby landmarks before adding a report. Two safes can share a building or even the same map coordinates.
+The notes also draw on nearby GTAVIMap markers and the checklist entries for cards, watches and optional jobs.
+Configured combinations take priority over player reports. Run the GTAVIMap sync after editing these notes.
 
 ## Daily map sync
 

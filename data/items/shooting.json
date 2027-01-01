@@ -305,6 +305,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Finish in 3 seconds for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_df428bda"
@@ -321,6 +322,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Finish in 8 seconds for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_df428bda"
@@ -337,6 +339,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Finish in 12 seconds for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_df428bda"
@@ -353,6 +356,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Finish in 15 seconds for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_df428bda"
@@ -369,6 +373,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "SMG",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 6,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_d9449166"
@@ -385,6 +390,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Shotgun",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 6,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_d9449166"
@@ -401,6 +407,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Assault rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 8,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_d9449166"
@@ -417,6 +424,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Shotgun",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 10,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_d9449166"
@@ -433,6 +441,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 2,500 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_7612350f"
@@ -449,6 +458,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Shotgun",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 5,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_7612350f"
@@ -465,6 +475,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Tactical rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 8,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_7612350f"
@@ -481,6 +492,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "goal": "Score 10,000 points for gold.",
    "points": [
     "map-native_region_shooting_ranges-native_catalog_7612350f"
@@ -497,6 +509,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Revolver",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Hunting Range.",
    "goal": "Score 4,000 points for gold.",
    "points": [
@@ -514,6 +527,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Tactical rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Hunting Range.",
    "goal": "Score 7,500 points for gold.",
    "points": [
@@ -531,6 +545,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Revolver",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Hunting Range.",
    "goal": "Score 6,500 points for gold.",
    "points": [
@@ -548,6 +563,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Tactical rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Hunting Range.",
    "goal": "Score 8,000 points for gold.",
    "points": [
@@ -565,6 +581,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Sniper rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Market Range.",
    "goal": "Score 1,200 points for gold.",
    "points": [
@@ -582,6 +599,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Sniper rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Market Range.",
    "goal": "Score 1,750 points for gold.",
    "points": [
@@ -599,6 +617,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Sniper rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Market Range.",
    "goal": "Score 3,000 points for gold.",
    "points": [
@@ -616,6 +635,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Sniper rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Market Range.",
    "goal": "Score 5,000 points for gold.",
    "points": [
@@ -633,6 +653,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol or revolver",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Zombie Range.",
    "goal": "Score 8,000 points for gold.",
    "points": [
@@ -650,6 +671,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol or revolver",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Zombie Range.",
    "goal": "Score 4,500 points for gold.",
    "points": [
@@ -667,6 +689,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "SMG or assault rifle",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Zombie Range.",
    "goal": "Score 6,000 points for gold.",
    "points": [
@@ -684,6 +707,7 @@
    "group": "Rodgers Ranch & Shooting Range",
    "kind": "Pistol or revolver",
    "region": "Kelly County, northeast of Port Gellhorn",
+   "chapter": 3,
    "trigger": "Opens after you finish the Zombie Range.",
    "goal": "Score 14,000 points for gold.",
    "points": [

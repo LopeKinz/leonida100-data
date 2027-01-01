@@ -4,6 +4,7 @@
  "items": [
   {
    "id": "vaults-fleeca-vcia",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Fleeca, VCIA",
    "group": "Fleeca",
    "region": "Vice City",
@@ -25,6 +26,7 @@
   },
   {
    "id": "vaults-fleeca-tequesta",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Fleeca, Tequesta",
    "group": "Fleeca",
    "region": "Tequesta, Vice City",
@@ -45,6 +47,7 @@
   },
   {
    "id": "vaults-lombank-downtown",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Lombank, Downtown",
    "group": "Lombank",
    "region": "Downtown, Vice City",
@@ -65,6 +68,7 @@
   },
   {
    "id": "vaults-fleeca-downtown",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Fleeca, Downtown",
    "group": "Fleeca",
    "region": "Downtown, Vice City",
@@ -84,6 +88,7 @@
   },
   {
    "id": "vaults-lombank-ocean-beach-1",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Lombank, Ocean Beach (high security)",
    "group": "Lombank",
    "region": "Ocean Beach, Vice City",
@@ -104,6 +109,7 @@
   },
   {
    "id": "vaults-fleeca-ocean-beach",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Fleeca, Ocean Beach",
    "group": "Fleeca",
    "region": "Ocean Beach, Vice City",
@@ -124,6 +130,7 @@
   },
   {
    "id": "vaults-lombank-ocean-beach-2",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Lombank, Ocean Beach (medium security)",
    "group": "Lombank",
    "region": "Ocean Beach, Vice City",
@@ -144,6 +151,7 @@
   },
   {
    "id": "vaults-shorefront-ocean-beach",
+   "after": "optional-that-s-where-the-money-is",
    "title": "Shorefront, Ocean Beach",
    "group": "Shorefront",
    "region": "Ocean Beach, Vice City",

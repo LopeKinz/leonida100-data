@@ -21,13 +21,13 @@ SCHEMA = {
     "Checklist": "groups:Group* quickTips:str* categories:Category* fences:Fence* fencingHowItWorks:str",
     "Item": "id:str title:str group:str? kind:str? region:str? location:str? chapter:int? chapterNote:str? trigger:str? goal:str? reward:str? "
             "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? "
-            "points:str*? layers:str*?",
+            "points:str*? layers:str*? guidePoints:str*? guideCodes:str*? trivia:str*?",
     "Items": "category:str items:Item*",
     "Spot": "x:num y:num label:str anchor:str?",
-    "Chapter": "number:int name:str pointOfNoReturn:str? note:str? place:Spot? route:xy*?",
+    "Chapter": "number:int name:str pointOfNoReturn:str? freeRoamReturnsAfter:str? note:str? place:Spot? route:xy*?",
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
-               "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? location:Spot? requires:str*? sources:str*",
+               "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "Missions": "missions:Mission* countNote:str",
     "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
@@ -53,7 +53,7 @@ SCHEMA = {
     "Tiles": "day:str night:str",
     "Layer": "key:str name:str group:str groupName:str icon:str? color:str? category:str? collectible:bool file:str count:int",
     "MapIndex": "source:str sourceUrl:str license:str iconBase:str? tiles:Tiles layers:Layer*",
-    "Point": "id:str? title:str? x:num y:num desc:str? code:str? images:str*? anchor:str? kept:str?",
+    "Point": "id:str? title:str? x:num y:num desc:str? code:str? codeStatus:str? images:str*? anchor:str? kept:str?",
     "PointLayer": "key:str points:Point*",
     "MapFile": "layers:PointLayer*",
     "Manifest": "schemaVersion:int updated:str files:str*",
@@ -145,6 +145,15 @@ for f, d in map_files.items():
     for layer in d["layers"]:
         for p in layer["points"]:
             if not (0 <= p["x"] <= 1 and 0 <= p["y"] <= 1): err(f"{f}: point outside the map {p}")
+            if layer["key"] in ("native_keypad_safes", "ogm_safes"):
+                status, code = p.get("codeStatus"), p.get("code")
+                if status in ("fixed", "possible", "reported"):
+                    codes = (code or "").split(" / ")
+                    if (not all(re.fullmatch(r"[0-9]{4,6}", c) for c in codes) or len(set(codes)) != len(codes)
+                            or status == "fixed" and len(codes) != 1 or status == "possible" and len(codes) < 2):
+                        err(f"{f}: invalid {status} safe code: {p}")
+                elif status not in ("none", "dynamic", "unknown") or code is not None:
+                    err(f"{f}: invalid safe code status: {p}")
             if p.get("id"):
                 if not p["id"].startswith("map-"): err(f"{f}: map id must start with 'map-': {p['id']}")
                 unique(p["id"], f)
@@ -213,10 +222,15 @@ for f in checklist["fences"]: common(f, f"checklist.json:{f['id']}")
 
 listed_amount = collections.Counter()
 linked = {p for d in item_files.values() for i in d["items"] for p in i.get("points") or []}
+for entry in [*missions, *items.values()]:
+    pins = entry.get("guidePoints") or []
+    for pin in pins: known(pin, points, f"{entry['id']}.guidePoints")
+    if len(set(pins)) != len(pins): err(f"{entry['id']}: duplicate guide point")
+    linked.update(pins)
 for f, d in item_files.items():
     known(d["category"], cat_ids, f"{f}: category")
     if f != f"items/{d['category']}.json": err(f"{f}: file name and category differ")
-    own = {i["id"] for i in d["items"]}
+    own = {i["id"] for i in d["items"]} | {i["id"] for i in item_files["items/optional.json"]["items"]}
     for i in d["items"]:
         w = f"{f}:{i['id']}"
         common(i, w)
@@ -246,8 +260,13 @@ for c in chapters:
     else: inside(c["place"]["x"], c["place"]["y"], f"{w}.place")
     if c["number"] < 5 and len(c.get("route") or []) < 2: err(f"{w}: route to the next chapter is missing")
     for x, y in c.get("route") or []: inside(x, y, f"{w}.route")
-    if c.get("pointOfNoReturn") and c["pointOfNoReturn"] not in {m["name"] for m in missions if m["chapter"] == c["number"]}:
+    gate = next((m for m in missions if m["chapter"] == c["number"] and m["name"] == c.get("pointOfNoReturn")), None)
+    if c.get("pointOfNoReturn") and not gate:
         err(f"{w}: pointOfNoReturn is not a mission of this chapter")
+    if c.get("freeRoamReturnsAfter"):
+        resume = mission_by_id.get(c["freeRoamReturnsAfter"])
+        if not gate or not resume or resume["number"] <= gate["number"]:
+            err(f"{w}: freeRoamReturnsAfter must name a mission after the point of no return")
 
 if sorted(m["number"] for m in missions) != list(range(1, 92)): err("missions.json: expected missions 1 to 91")
 missions.sort(key=lambda m: m["number"])

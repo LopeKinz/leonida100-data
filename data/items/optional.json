@@ -22,10 +22,17 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gta6briefing.com/guides/gta-6-missables",
-    "https://gtabase.com/gta-6/missions/get-shirleys-rum"
+    "https://gtabase.com/gta-6/missions/get-shirleys-rum",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-get-shirley-s-rum"
+   ],
+   "guidePoints": [
+    "map-native_region_liquor_stores-native_shop_region_f887f000_764661487"
+   ],
+   "trivia": [
+    "The rum comes from Three Sheets Liquor. Hand it in before investigating the noises behind the shop."
    ]
   },
   {
@@ -76,7 +83,14 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/missions/catch-a-bigger-fish"
+    "https://gtabase.com/gta-6/missions/catch-a-bigger-fish",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_key_lento_los_santos_gps"
+   ],
+   "trivia": [
+    "Before setting out, zoom in on the GPS beside the wheel of the sailboat in Jason's yard."
    ]
   },
   {
@@ -99,10 +113,19 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gta6briefing.com/guides/gta-6-missables",
-    "https://gtabase.com/gta-6/missions/ring-the-bell"
+    "https://gtabase.com/gta-6/missions/ring-the-bell",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-ring-the-bell"
+   ],
+   "guidePoints": [
+    "map-ogm-clothing-pickups-014",
+    "map-native_world_arcade_machines-native_catalog_2445e53e"
+   ],
+   "trivia": [
+    "Come back to the Rusty Anchor afterward for two shirts and a cap. There is also an arcade machine in the bar."
    ]
   },
   {
@@ -124,10 +147,18 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://gta6briefing.com/guides/gta-6-missables",
-    "https://gtabase.com/gta-6/missions/coming-home"
+    "https://gtabase.com/gta-6/missions/coming-home",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-repair-jason-s-house"
+   ],
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_body_copy_01",
+    "map-easter_eggs_misc-easter_egg_key_lento_los_santos_gps"
+   ],
+   "trivia": [
+    "Look for Body Copy on the patio table by the workout area and check the sailboat's GPS for a familiar map."
    ]
   },
   {
@@ -139,6 +170,7 @@
    "location": "Four search areas in the swamps",
    "chapter": 1,
    "chapterNote": "Opens after “Down to Earth” and closes when “Tourist Trap” starts.",
+   "unlockedBy": "m14-down-to-earth",
    "availableUntil": "m20-tourist-trap",
    "trigger": "Take the call after “Down to Earth”, then pick the task from the Story list.",
    "goal": "Search four swamp areas for drug packages, then sell them to a fence.",
@@ -194,10 +226,18 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Donnie%27s+Lost+Drugs",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gtabase.com/gta-6/missions/donnies-lost-drugs"
+    "https://gtabase.com/gta-6/missions/donnies-lost-drugs",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-donnie-s-lost-drugs"
+   ],
+   "guidePoints": [
+    "map-ogm-hidden-package-118",
+    "map-brian_dropoff-native_activity_location_afb47cad"
+   ],
+   "trivia": [
+    "Check the rearmost deck hatch for the cargo. Brian buys it at the lockup."
    ]
   },
   {
@@ -209,6 +249,7 @@
    "location": "Marked grocery store in Key Lento",
    "chapter": 1,
    "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "unlockedBy": "m10-feng-shui",
    "availableUntil": "m11-coming-home",
    "trigger": "Follow the marker to the grocery store after “Feng Shui”.",
    "goal": "Buy three items at the grocery store and carry them into Jason's house.",
@@ -230,6 +271,7 @@
    "location": "Flower stand in south Key Lento",
    "chapter": 1,
    "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "unlockedBy": "m10-feng-shui",
    "availableUntil": "m11-coming-home",
    "trigger": "Follow the marker to the flower stand after “Feng Shui”.",
    "goal": "Buy flowers for Lucia from the vendor.",
@@ -251,6 +293,7 @@
    "location": "The Siren's Chest, south Key Lento",
    "chapter": 1,
    "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "unlockedBy": "m10-feng-shui",
    "availableUntil": "m11-coming-home",
    "trigger": "Follow the marker to The Siren's Chest after “Feng Shui”.",
    "goal": "Buy a custom gold chain for Lucia at The Siren's Chest.",
@@ -275,6 +318,7 @@
    "location": "Barnacle Beauties, next to The Siren's Chest",
    "chapter": 1,
    "chapterNote": "Opens after “Feng Shui”; finish it before Lucia comes home.",
+   "unlockedBy": "m10-feng-shui",
    "availableUntil": "m11-coming-home",
    "trigger": "Follow the marker to Barnacle Beauties after “Feng Shui”.",
    "goal": "Pay for a new haircut or beard trim at Barnacle Beauties.",
@@ -299,6 +343,7 @@
    "location": "Manatee's Rest bar",
    "chapter": 1,
    "chapterNote": "Opens some time after “Feng Shui”, when Andy calls; finish it before Lucia comes home.",
+   "unlockedBy": "m10-feng-shui",
    "availableUntil": "m11-coming-home",
    "trigger": "Answer Andy's call after “Feng Shui” and go to Manatee's Rest.",
    "goal": "Collect a bag of clothes for Lucia from her friend Andy.",
@@ -308,10 +353,17 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Get+Lucia%27s+Clothes",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gtabase.com/gta-6/missions/get-lucias-clothes"
+    "https://gtabase.com/gta-6/missions/get-lucias-clothes",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-get-lucia-s-clothes"
+   ],
+   "guidePoints": [
+    "map-ogm-hidden-package-471"
+   ],
+   "trivia": [
+    "Look in the back of Manatee's Rest for a cash box while you are there."
    ]
   },
   {
@@ -338,7 +390,19 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/search-the-dive-sites"
+    "https://gtabase.com/gta-6/strangers/search-the-dive-sites",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_kentons_treasures-kenton_treasure_nuestra_senora_de_la_noche",
+    "map-native_kentons_treasures-kenton_treasure_urca_de_cinco_torres",
+    "map-native_kentons_treasures-kenton_treasure_nuestra_senora_lujuriosa",
+    "map-native_kentons_treasures-kenton_treasure_urca_de_santa_sierra",
+    "map-native_kentons_treasures-kenton_treasure_bobcat_dive_site",
+    "map-native_kentons_treasures-kenton_treasure_belpoint_strait"
+   ],
+   "trivia": [
+    "Kenton marks the sites in batches. Use the metal detector on the seabed at each wreck."
    ]
   },
   {
@@ -362,10 +426,17 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/search-the-dive-sites"
+    "https://gtabase.com/gta-6/strangers/search-the-dive-sites",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-check-in-with-kenton"
+   ],
+   "guidePoints": [
+    "map-ogm-clothing-pickups-085"
+   ],
+   "trivia": [
+    "Kenton also sells Island Dreams shirts at the shop."
    ]
   },
   {
@@ -378,7 +449,6 @@
    "location": "Kenton's shop, Key Lento",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3, after you clear three dive sites and see “Check in with Kenton”.",
-   "unlockedBy": "m09-island-dreams",
    "after": "optional-check-in-with-kenton",
    "trigger": "Wait for Kenton's call in Chapter 3, then go to his shop.",
    "goal": "Sail to Gambit Bay and dive for cargo from a sunken plane.",
@@ -390,10 +460,17 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/maritime-disputes"
+    "https://gtabase.com/gta-6/strangers/maritime-disputes",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-maritime-dispute"
+   ],
+   "guidePoints": [
+    "map-ogm-hidden-package-430"
+   ],
+   "trivia": [
+    "After the last job, check the open container on the sunken ship for nine packages and a launcher."
    ]
   },
   {
@@ -420,7 +497,17 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
-    "https://allthings.how/gta-6-optional-missions/"
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_skunk_ape_mystery-native_skunk_ape_mystery_skeeters",
+    "map-ogm-easter-egg-140",
+    "map-ogm-easter-egg-162"
+   ],
+   "trivia": [
+    "Any of these flyers can get you Kirk's number. Look beside the ladies' room for one of them."
    ]
   },
   {
@@ -495,10 +582,17 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/",
-    "https://gtabase.com/gta-6/strangers/check-out-mckittrick-farm"
+    "https://gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-check-out-mckittrick-farm"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vercetti_gnome"
+   ],
+   "trivia": [
+    "Before leaving the motel for the airstrip, look on top of the rooftop air conditioner for the Vercetti gnome."
    ]
   },
   {
@@ -624,7 +718,19 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/steal-vehicles-for-moses"
+    "https://gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guideCodes": [
+    "Grayson Vamos garage: 2727"
+   ],
+   "guidePoints": [
+    "map-moses_vehicles-native_contact_vehicle_cc55096c",
+    "map-ogm-easter-egg-106"
+   ],
+   "trivia": [
+    "The trailer beside the Vamos garage has the combination. At another pickup, a game of fetch can distract a dog."
    ]
   },
   {
@@ -647,10 +753,17 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/collect-moses-gift"
+    "https://gtabase.com/gta-6/strangers/collect-moses-gift",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-collect-moses-gift"
+   ],
+   "guidePoints": [
+    "map-ogm-standout-vehicle-200"
+   ],
+   "trivia": [
+    "The custom Sultan belongs to the Street Racer set."
    ]
   },
   {
@@ -751,7 +864,18 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://allthings.how/gta-6-optional-missions/",
-    "https://gtabase.com/gta-6/strangers/mall-rats"
+    "https://gtabase.com/gta-6/strangers/mall-rats",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guideCodes": [
+    "Legendary Custom Jewelry safe: 4207"
+   ],
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_6a80a289294f57b3"
+   ],
+   "trivia": [
+    "Use this combination during Billy's mall job. A later free-roam robbery can use a different code."
    ]
   },
   {
@@ -810,6 +934,7 @@
    "location": "Wyman's World Auto Salvage Co., east of Capri",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 after “Thrillbillies” and Wyman's Dominator Buggy pickup.",
+   "after": "optional-thrillbillies",
    "trigger": "Collect Wyman's Dominator Buggy from the Paradise RV Park garage, then wait for his texts.",
    "goal": "Scan rusty wrecks around Leonida for Wyman: 15 scans across 5 cars.",
    "reward": "$50 per scan, and each restored car after you pay $1,500.",
@@ -823,7 +948,16 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://gta6briefing.com/guides/gta-6-missables",
-    "https://gtabase.com/gta-6/strangers/wymans-classic-car-collection"
+    "https://gtabase.com/gta-6/strangers/wymans-classic-car-collection",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_wyman_cars-wyman_scrapyard",
+    "map-ogm-standout-vehicle-276"
+   ],
+   "trivia": [
+    "Pick up the Dominator Buggy at Paradise RV Park, then check BuckMe for the labor fee as each kit car is restored."
    ]
   },
   {
@@ -860,6 +994,7 @@
    "location": "Avery Pawn, Port Gellhorn",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
    "trigger": "Pick “Hit Avery Pawn” in the Story list, then invite Lucia to join you.",
    "goal": "Smash the jewelry cases, search the back office and get away from the police.",
    "reward": "Cash from the stolen goods, sold at Dunk's trailer.",
@@ -873,7 +1008,16 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/missions/hit-avery-pawn",
-    "https://allthings.how/gta-6-hit-avery-pawn/"
+    "https://allthings.how/gta-6-hit-avery-pawn/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_beca8990e82941be",
+    "map-dunk_dropoff-native_activity_location_f2202f3c"
+   ],
+   "trivia": [
+    "The safe combination is a player report. If it differs, use Focus to look for clues and check the Notes on your phone."
    ]
   },
   {
@@ -884,6 +1028,7 @@
    "location": "Kingpin Bowling, south Port Gellhorn",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 after “Coffee Break”.",
+   "unlockedBy": "m31-coffee-break",
    "trigger": "Pick “Hit Kingpin Bowling” in the Story list and bring Lucia along.",
    "goal": "Fight through the bowling alley and loot its safe, shotgun and watch.",
    "reward": "The unique Gutterball Moreland 850 shotgun, a luxury watch and cash.",
@@ -897,7 +1042,18 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/missions/hit-kingpin-bowling",
-    "https://allthings.how/gta-6-kingpin-bowling-safe-code/"
+    "https://allthings.how/gta-6-kingpin-bowling-safe-code/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_d093a73b76545ed0",
+    "map-native_unique_weapons-weapon_gutterball_moreland_850",
+    "map-native_luxury_watches-watch_crowex_octane_orca"
+   ],
+   "trivia": [
+    "Look for the Gutterball Moreland 850 in the case on the pool table. The other prize is the Crowex Octane Orca watch."
    ]
   },
   {
@@ -908,6 +1064,7 @@
    "location": "Police impound, Port Gellhorn",
    "chapter": 2,
    "chapterNote": "Opens in Chapter 2 after “Breakfast Run”, when Lucia's car is impounded.",
+   "unlockedBy": "m30-breakfast-run",
    "trigger": "Lucia's car is impounded automatically; follow its marker near the police station.",
    "goal": "Break Lucia's car out of the impound lot and escape the police.",
    "reward": "Lucia's personal car is returned.",
@@ -916,10 +1073,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Impounded+Vehicle",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gtabase.com/gta-6/missions/impounded-vehicle"
+    "https://gtabase.com/gta-6/missions/impounded-vehicle",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "points": [
     "map-quest-impounded-vehicle"
+   ],
+   "guidePoints": [
+    "map-ogm-police-station-018"
    ]
   },
   {
@@ -941,7 +1102,17 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+UFO+Abduction+%28Alien+Dreams%29",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
-    "https://gtabase.com/gta-6/strangers/ufo-abduction"
+    "https://gtabase.com/gta-6/strangers/ufo-abduction",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_ufo_abduction-native_ufo_abduction_abandoned_car",
+    "map-native_ufo_abduction-native_ufo_abduction_gellhorn",
+    "map-native_ufo_abduction-ufo_abduction_hamlet_bunker"
+   ],
+   "trivia": [
+    "Go alone at night. After the encounter, sleep as the same character. The lab keypad can differ between saves."
    ]
   },
   {
@@ -1272,7 +1443,15 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
-    "https://gtabase.com/gta-6/strangers/randys-wish-list"
+    "https://gtabase.com/gta-6/strangers/randys-wish-list",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-vehicle-request-024",
+    "map-ogm-vehicle-request-025"
+   ],
+   "trivia": [
+    "At Status Auto Imports, check the northeast corner for the Windsor Drop and behind the front desk for the Jubilee."
    ]
   },
   {
@@ -1294,6 +1473,13 @@
    ],
    "points": [
     "map-quest-steal-the-coquette-d10"
+   ],
+   "guidePoints": [
+    "map-randy_vehicles-native_contact_vehicle_0d1f3bb2",
+    "map-randy_dropoff-native_activity_location_253458f6"
+   ],
+   "trivia": [
+    "Scan the car with WAiNK before leaving for Randy's showroom."
    ]
   },
   {
@@ -1394,6 +1580,12 @@
    ],
    "points": [
     "map-quest-collect-the-tempesta"
+   ],
+   "guidePoints": [
+    "map-standout_vehicles-native_story_vehicle_144530d7"
+   ],
+   "trivia": [
+    "The reward is Raul's custom Tempesta. Look for it inside the garage."
    ]
   },
   {
@@ -1420,7 +1612,20 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
-    "https://gtabase.com/gta-6/strangers/take-out-kitty-litter"
+    "https://gtabase.com/gta-6/strangers/take-out-kitty-litter",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guideCodes": [
+    "Balsero lab garage: 1999"
+   ],
+   "guidePoints": [
+    "map-ogm-hidden-package-256",
+    "map-ogm-hidden-package-275",
+    "map-ogm-yellow-loot-box-332"
+   ],
+   "trivia": [
+    "Check wall vents at the labs for hidden cash. The garage combination only applies to the Balsero job."
    ]
   },
   {
@@ -1743,7 +1948,25 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+President+Russo%27s+Bunkers",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://gtabase.com/gta-6/strangers/president-russos-bunkers"
+    "https://gtabase.com/gta-6/strangers/president-russos-bunkers",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guideCodes": [
+    "Sharktooth bunker door: 010317",
+    "Big Pine hatch: 085355",
+    "Black Site reception: 090607"
+   ],
+   "guidePoints": [
+    "map-native_presidential_bunkers-native_presidential_bunkers_memorial",
+    "map-native_presidential_bunkers-native_presidential_bunkers_apartment",
+    "map-native_presidential_bunkers-native_presidential_bunkers_sharktooth",
+    "map-native_keypad_safes-native_safe_7b3dda4905f817bd",
+    "map-native_unique_weapons-weapon_russos_1922",
+    "map-native_presidential_bunkers-native_presidential_bunkers_big_pine"
+   ],
+   "trivia": [
+    "At Sharktooth Island, restore power and listen to the recordings. The photo in the desk safe points to the hatch code. At Big Pine, check the tree for the keypad."
    ]
   },
   {
@@ -1754,16 +1977,29 @@
    "location": "Big Pine bunker control room",
    "chapter": 3,
    "chapterNote": "Opens after “President Russo's Bunkers”.",
+   "after": "optional-president-russo-s-bunkers",
    "trigger": "Press the new button in the control room of the Big Pine bunker.",
    "goal": "Run through the bunker's program loop by loop until you break the cycle.",
    "status": "unverified",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Project+Rumba+%28Brainwashing%29",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+    "https://gtabase.com/gta-6/strangers/project-rumba-brainwashing",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-project-rumba-brainwashing"
+   ],
+   "guideCodes": [
+    "Big Pine hatch: 085355",
+    "Black Site reception: 090607"
+   ],
+   "guidePoints": [
+    "map-native_presidential_bunkers-native_presidential_bunkers_big_pine"
+   ],
+   "trivia": [
+    "The entrance keypad is on the tree. Check that you are using the hatch code before trying the reception door."
    ]
   },
   {
@@ -1774,6 +2010,7 @@
    "location": "Evelyn Andrews Antiques, Capri",
    "chapter": 3,
    "chapterNote": "Open in Chapter 3 and lost if you skip the call before the chapter ends.",
+   "unlockedBy": "m37-dubious-provenance",
    "trigger": "Make the optional call to Halifax after the first part of “Dubious Provenance”.",
    "goal": "Call Halifax back, track him down and see his statue deal through.",
    "reward": "Cash, jewelry and a '32 Hustler.",
@@ -1845,6 +2082,7 @@
    "location": "Courtyard Bar, Stockyard, Vice City",
    "chapter": 4,
    "chapterNote": "Opens in Chapter 4 right after “Heavy Lifting”.",
+   "unlockedBy": "m65-heavy-lifting",
    "trigger": "Follow the date marker to the Courtyard Bar with both characters.",
    "goal": "Buy a drink at the bar and enjoy the evening together.",
    "reward": "Your relationship improves.",
@@ -1904,10 +2142,19 @@
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://allthings.how/gta-6-optional-missions/",
     "https://gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
-    "https://allthings.how/gta-6-last-mile-passing-the-torch-walkthrough/"
+    "https://allthings.how/gta-6-last-mile-passing-the-torch-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-quest-the-last-mile-passing-the-torch"
+   ],
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_6c5298fae6a7aca3",
+    "map-native_unique_weapons-weapon_petes_kz_59"
+   ],
+   "trivia": [
+    "Search the office behind the red door in hangar 3 before boarding the plane."
    ]
   },
   {
@@ -2072,6 +2319,7 @@
    "location": "Capri",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 after “Dubious Provenance” and stays on your list into Chapter 5.",
+   "unlockedBy": "m37-dubious-provenance",
    "trigger": "Pick it from the Story list while Jason and Lucia are together.",
    "goal": "Explore Capri and visit a few stores together.",
    "tip": "It needs both characters, so do not split up first.",
@@ -2089,7 +2337,7 @@
    "strand": "Strangers & Freaks",
    "region": "Tequesta",
    "location": "Frank's Waffles, Tequesta",
-   "chapter": null,
+   "chapter": 1,
    "chapterNote": "Available in any chapter once you find a No Flushers poster.",
    "trigger": "Scan a “Stop, Don't Flush!” poster with the WAiNK app and reply with the word “truth”.",
    "goal": "Meet Dr. Merle and follow him through the sewage plant to the chamber below.",
@@ -2104,7 +2352,16 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/the-final-flush"
+    "https://gtabase.com/gta-6/strangers/the-final-flush",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-easter-egg-192",
+    "map-standout_vehicles-native_vehicle_andrew_node_thrax",
+    "map-ogm-easter-egg-268"
+   ],
+   "trivia": [
+    "The restroom poster starts the investigation. Afterward, look for the open garage on Sabal Circle and revisit the Nine1Nine bathroom."
    ]
   },
   {
@@ -2114,7 +2371,7 @@
    "strand": "Strangers & Freaks",
    "region": "Lake Leonida",
    "location": "Freddie's compound, north of Lake Leonida",
-   "chapter": null,
+   "chapter": 1,
    "chapterNote": "Available in any chapter after you break into the compound once.",
    "trigger": "Break into the compound once, then wait a few in-game days for Freddie's text.",
    "goal": "Get past the bunker's upgraded defenses by the water tower route.",
@@ -2129,7 +2386,15 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/",
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
-    "https://gtabase.com/gta-6/strangers/retest-freddies-defenses"
+    "https://gtabase.com/gta-6/strangers/retest-freddies-defenses",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_bunkers-native_freddie_bunker_door",
+    "map-standout_vehicles-native_story_vehicle_bea54383"
+   ],
+   "trivia": [
+    "On the first visit, enter the tunnel under the eastern shipping container and look for the intercom. On the return trip, use the water tower."
    ]
   },
   {
@@ -2138,7 +2403,7 @@
    "group": "Scarlet",
    "region": "Lummox County",
    "location": "Scarlet's roadside stand, usually in Grayson",
-   "chapter": null,
+   "chapter": 1,
    "chapterNote": "Available in free roam once you have had a first aura reading.",
    "trigger": "Get an aura reading from Scarlet Sun, then wait a few in-game days for her text.",
    "goal": "Return for a second aura reading and sit in the chair.",
@@ -2160,7 +2425,7 @@
    "group": "Hidden encounters",
    "region": "Key Lento",
    "location": "Sunbelt Highway by Billie's Key Lento Gift Shop",
-   "chapter": null,
+   "chapter": 1,
    "chapterNote": "A random street event you can find at any time.",
    "trigger": "Stop for the man on the phone blocking traffic on the Sunbelt Highway.",
    "goal": "Drive Alan to La Medusa and follow the trail to his missing wife Janet.",
@@ -2182,7 +2447,7 @@
    "group": "Hidden encounters",
    "region": "Port Gellhorn",
    "location": "Circles of Hell house, north Port Gellhorn",
-   "chapter": null,
+   "chapter": 2,
    "chapterNote": "Available from Chapter 2, late at night.",
    "trigger": "Visit the Circles of Hell house late at night, when its garage is open.",
    "goal": "Join the party, take part in the ritual and fight through to Satan.",
@@ -2194,7 +2459,18 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Defeat+Satan",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://gtabase.com/gta-6/strangers/defeat-satan"
+    "https://gtabase.com/gta-6/strangers/defeat-satan",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_circles_of_hell-easter_egg_hellhouse",
+    "map-easter_eggs_circles_of_hell-easter_egg_circles_of_hell_camp",
+    "map-native_unique_weapons-weapon_hellspawn_comshot_12",
+    "map-ogm-clothing-pickups-048"
+   ],
+   "trivia": [
+    "At the campsite, focus on the bonfire. Check beside the carved throne for the Hellspawn Comshot 12 and look for the shirt."
    ]
   },
   {
@@ -2203,7 +2479,7 @@
    "group": "Hidden encounters",
    "region": "Near Bonanza, Lummox County",
    "location": "Hyde Island, north Lummox County",
-   "chapter": null,
+   "chapter": 2,
    "chapterNote": "Available from Chapter 2.",
    "trigger": "Go to Hyde Island, or help a woman load a couch into her truck in Vice City.",
    "goal": "Survive a masked hunter's deadly game on the island and escape the boathouse.",
@@ -2225,7 +2501,7 @@
    "group": "Hidden encounters",
    "region": "Millport",
    "location": "Southeast shore of Lake Tallaloko",
-   "chapter": null,
+   "chapter": 2,
    "chapterNote": "Available from Chapter 2.",
    "trigger": "Eat the mysterious package in the orange shipping container by the lake.",
    "goal": "Run the strange obstacle course that follows.",
@@ -2233,7 +2509,14 @@
    "video": "https://www.youtube.com/results?search_query=GTA+6+Mushroom+Trip",
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
-    "https://gtabase.com/gta-6/strangers/mushroom-trip"
+    "https://gtabase.com/gta-6/strangers/mushroom-trip",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_mushroom_trip"
+   ],
+   "trivia": [
+    "Check the box on the workbench at the back of the orange container."
    ]
   },
   {
@@ -2242,7 +2525,7 @@
    "group": "Hidden encounters",
    "region": "Capri",
    "location": "Beacon Circle pavilion, Capri",
-   "chapter": null,
+   "chapter": 3,
    "chapterNote": "Available from Chapter 3.",
    "trigger": "Get arrested by the Capri police at the pavilion, or surrender to them at 1 or 2 stars.",
    "goal": "Break out of the cage, take out the crooked cops and free the other prisoners.",
@@ -2260,7 +2543,7 @@
    "group": "Hidden encounters",
    "region": "Crosstown",
    "location": "Miramar Drive, Crosstown, Vice City",
-   "chapter": null,
+   "chapter": 3,
    "chapterNote": "Available from Chapter 3, at night.",
    "trigger": "Find the man in a fox costume cornered by police on Miramar Drive at night and offer him a ride.",
    "goal": "Give him a ride, shake the police and drive him home.",

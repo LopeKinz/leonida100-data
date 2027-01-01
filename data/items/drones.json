@@ -6,6 +6,7 @@
    "id": "drones-hamlet-deep-roots-trial-1",
    "title": "Trial 1: Deep Roots",
    "group": "Hamlet",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:31.",
    "reward": "$750",
    "points": [
@@ -21,6 +22,7 @@
    "id": "drones-hamlet-power-station-south-trial-2",
    "title": "Trial 2: Power Station South",
    "group": "Hamlet",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:26.",
    "reward": "$1,500",
    "points": [
@@ -36,6 +38,7 @@
    "id": "drones-hamlet-power-station-north-trial-3",
    "title": "Trial 3: Power Station North",
    "group": "Hamlet",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -52,6 +55,7 @@
    "id": "drones-watson-bay-leonida-rc-raceway-trial-1",
    "title": "Trial 1: Leonida RC Raceway",
    "group": "Watson Bay",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:27.",
    "reward": "$750",
    "points": [
@@ -67,6 +71,7 @@
    "id": "drones-watson-bay-watson-bay-trial-2",
    "title": "Trial 2: Watson Bay",
    "group": "Watson Bay",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:34.",
    "reward": "$1,500",
    "points": [
@@ -82,6 +87,7 @@
    "id": "drones-watson-bay-marshland-animal-park-trial-3",
    "title": "Trial 3: Marshland Animal Park",
    "group": "Watson Bay",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -98,6 +104,7 @@
    "id": "drones-capri-capri-train-station-trial-1",
    "title": "Trial 1: Capri Train Station",
    "group": "Capri",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:50.",
    "reward": "$750",
    "points": [
@@ -113,6 +120,7 @@
    "id": "drones-capri-ravella-drive-trial-2",
    "title": "Trial 2: Ravella Drive",
    "group": "Capri",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:51.",
    "reward": "$1,500",
    "points": [
@@ -128,6 +136,7 @@
    "id": "drones-capri-capri-lake-trial-3",
    "title": "Trial 3: Capri Lake",
    "group": "Capri",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -144,6 +153,7 @@
    "id": "drones-buckskin-swamp-kowaachobee-village-trial-1",
    "title": "Trial 1: Kowaachobee Village",
    "group": "Buckskin Swamp",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:24.",
    "reward": "$750",
    "points": [
@@ -159,6 +169,7 @@
    "id": "drones-buckskin-swamp-swampy-sal-s-safari-park-trial-2",
    "title": "Trial 2: Swampy Sal's Safari Park",
    "group": "Buckskin Swamp",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:40.",
    "reward": "$1,500",
    "points": [
@@ -174,6 +185,7 @@
    "id": "drones-buckskin-swamp-camp-moonflower-trial-3",
    "title": "Trial 3: Camp Moonflower",
    "group": "Buckskin Swamp",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -190,6 +202,7 @@
    "id": "drones-balsero-navitrak-trial-1",
    "title": "Trial 1: Navitrak",
    "group": "Balsero",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:29.",
    "reward": "$750",
    "points": [
@@ -205,6 +218,7 @@
    "id": "drones-balsero-apollo-aggregates-trial-2",
    "title": "Trial 2: Apollo Aggregates",
    "group": "Balsero",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:27.",
    "reward": "$1,500",
    "points": [
@@ -220,6 +234,7 @@
    "id": "drones-balsero-tisha-wocka-flea-market-trial-3",
    "title": "Trial 3: Tisha-Wocka Flea Market",
    "group": "Balsero",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -236,6 +251,7 @@
    "id": "drones-downtown-future-leonida-art-museum-trial-1",
    "title": "Trial 1: Future Leonida Art Museum",
    "group": "Downtown",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:47.",
    "reward": "$750",
    "points": [
@@ -251,6 +267,7 @@
    "id": "drones-downtown-shoreline-market-trial-2",
    "title": "Trial 2: Shoreline Market",
    "group": "Downtown",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 2:01.",
    "reward": "$1,500",
    "points": [
@@ -266,6 +283,7 @@
    "id": "drones-downtown-wildland-zoo-trial-3",
    "title": "Trial 3: Wildland Zoo",
    "group": "Downtown",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -282,6 +300,7 @@
    "id": "drones-dalton-island-avarice-petroleum-trial-1",
    "title": "Trial 1: Avarice Petroleum",
    "group": "Dalton Island",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:53.",
    "reward": "$750",
    "points": [
@@ -297,6 +316,7 @@
    "id": "drones-dalton-island-the-jamaica-trial-2",
    "title": "Trial 2: The Jamaica",
    "group": "Dalton Island",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:16.",
    "reward": "$1,500",
    "points": [
@@ -312,6 +332,7 @@
    "id": "drones-dalton-island-ivory-towers-trial-3",
    "title": "Trial 3: Ivory Towers",
    "group": "Dalton Island",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -328,6 +349,7 @@
    "id": "drones-vice-beach-leaf-links-trial-1",
    "title": "Trial 1: Leaf Links",
    "group": "Vice Beach",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:30.",
    "reward": "$750",
    "points": [
@@ -343,6 +365,7 @@
    "id": "drones-vice-beach-vice-regal-hotel-trial-2",
    "title": "Trial 2: Vice Regal Hotel",
    "group": "Vice Beach",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:41.",
    "reward": "$1,500",
    "points": [
@@ -358,6 +381,7 @@
    "id": "drones-vice-beach-st-vitus-medical-center-trial-3",
    "title": "Trial 3: St. Vitus Medical Center",
    "group": "Vice Beach",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -374,6 +398,7 @@
    "id": "drones-waning-sands-hot-skidz-trial-1",
    "title": "Trial 1: Hot Skidz",
    "group": "Waning Sands",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:39.",
    "reward": "$750",
    "points": [
@@ -389,6 +414,7 @@
    "id": "drones-waning-sands-thundergolf-trial-2",
    "title": "Trial 2: Thundergolf",
    "group": "Waning Sands",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:57.",
    "reward": "$1,500",
    "points": [
@@ -404,6 +430,7 @@
    "id": "drones-waning-sands-evergreen-mall-trial-3",
    "title": "Trial 3: Evergreen Mall",
    "group": "Waning Sands",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -420,6 +447,7 @@
    "id": "drones-ambrosia-captain-o-malley-marina-trial-1",
    "title": "Trial 1: Captain O'Malley Marina",
    "group": "Ambrosia",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 2:03.",
    "reward": "$750",
    "points": [
@@ -435,6 +463,7 @@
    "id": "drones-ambrosia-allied-crystal-trial-2",
    "title": "Trial 2: Allied Crystal",
    "group": "Ambrosia",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 2:02.",
    "reward": "$1,500",
    "points": [
@@ -450,6 +479,7 @@
    "id": "drones-ambrosia-waste-transfer-services-trial-3",
    "title": "Trial 3: Waste Transfer Services",
    "group": "Ambrosia",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -466,6 +496,7 @@
    "id": "drones-port-gellhorn-manifest-canyon-trial-1",
    "title": "Trial 1: Manifest Canyon",
    "group": "Port Gellhorn",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:28.",
    "reward": "$750",
    "points": [
@@ -481,6 +512,7 @@
    "id": "drones-port-gellhorn-red-apple-orchard-trial-2",
    "title": "Trial 2: Red Apple Orchard",
    "group": "Port Gellhorn",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:12.",
    "reward": "$1,500",
    "points": [
@@ -496,6 +528,7 @@
    "id": "drones-port-gellhorn-port-gellhorn-trial-3",
    "title": "Trial 3: Port Gellhorn",
    "group": "Port Gellhorn",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -512,6 +545,7 @@
    "id": "drones-draper-island-draper-island-terminal-trial-1",
    "title": "Trial 1: Draper Island Terminal",
    "group": "Draper Island",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:49.",
    "reward": "$750",
    "points": [
@@ -527,6 +561,7 @@
    "id": "drones-draper-island-draper-refinery-east-trial-2",
    "title": "Trial 2: Draper Refinery East",
    "group": "Draper Island",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:44.",
    "reward": "$1,500",
    "points": [
@@ -542,6 +577,7 @@
    "id": "drones-draper-island-draper-refinery-west-trial-3",
    "title": "Trial 3: Draper Refinery West",
    "group": "Draper Island",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -558,6 +594,7 @@
    "id": "drones-moreau-sawmill-abandoned-mining-pit-trial-1",
    "title": "Trial 1: Abandoned Mining Pit",
    "group": "Moreau Sawmill",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:03.",
    "reward": "$750",
    "points": [
@@ -573,6 +610,7 @@
    "id": "drones-moreau-sawmill-adler-creek-trial-2",
    "title": "Trial 2: Adler Creek",
    "group": "Moreau Sawmill",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:21.",
    "reward": "$1,500",
    "points": [
@@ -588,6 +626,7 @@
    "id": "drones-moreau-sawmill-macalister-gold-mine-trial-3",
    "title": "Trial 3: Macalister Gold Mine",
    "group": "Moreau Sawmill",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",
@@ -604,6 +643,7 @@
    "id": "drones-millport-millport-trial-1",
    "title": "Trial 1: Millport",
    "group": "Millport",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 1:31.",
    "reward": "$750",
    "points": [
@@ -619,6 +659,7 @@
    "id": "drones-millport-rushwood-logging-trial-2",
    "title": "Trial 2: Rushwood Logging",
    "group": "Millport",
+   "unlockedBy": "m02-gone-fishing",
    "goal": "Beat the par time of 2:08.",
    "reward": "$1,500",
    "points": [
@@ -634,6 +675,7 @@
    "id": "drones-millport-tallaloko-lakeside-resort-trial-3",
    "title": "Trial 3: Tallaloko Lakeside Resort",
    "group": "Millport",
+   "unlockedBy": "m02-gone-fishing",
    "trigger": "Beat the par time in trials 1 and 2 here first.",
    "goal": "Just finish the course. The par time does not matter for 100%.",
    "reward": "$3,000",

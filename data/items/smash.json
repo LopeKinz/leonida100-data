@@ -9,6 +9,7 @@
    "region": "Near Key Lento, Mariana County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$1,000 to $10,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f887f000_719118033"
@@ -42,6 +43,7 @@
    "region": "Near Capri, Mariana County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_jewelry_stores_unclassified-native_shop_region_f8890000_2098234933"
@@ -109,14 +111,17 @@
    "region": "Near Peacock Bay, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f8821000_812716835"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Donovan+Banks+%26+Co.+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "tip": "For Yasmani's amethyst necklace job, the safe code is 0104. In free roam the combination can change. Use Focus to find clues or ask the staff."
   },
   {
    "id": "smash-plush",
@@ -125,6 +130,7 @@
    "region": "Near Tequesta, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f8821000_3200765747"
@@ -158,6 +164,7 @@
    "region": "Near Downtown, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f881c000_940493067"
@@ -174,14 +181,17 @@
    "region": "Near Downtown, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$4,500 to $12,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f881c000_1132372909"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Richardson+Jewelry+%26+Diamonds+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "tip": "For Yasmani's diamond ring job, the safe code is 6815. In free roam the combination can change. Use Focus to find clues or ask the staff."
   },
   {
    "id": "smash-all-that-glitters",
@@ -190,6 +200,7 @@
    "region": "Near Downtown, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f881c000_2091560515"
@@ -206,6 +217,7 @@
    "region": "Near Downtown, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f881c000_307245513"
@@ -239,6 +251,7 @@
    "region": "Near Balsero, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$1,000 to $10,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f882a000_443112575"
@@ -255,6 +268,7 @@
    "region": "Near Balsero, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$1,000 to $10,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f882a000_1088523934"
@@ -356,6 +370,7 @@
    "region": "Near Decor District, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f885a000_3354057884"
@@ -372,6 +387,7 @@
    "region": "Near Decor District, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f885a000_3044918361"
@@ -388,6 +404,7 @@
    "region": "Near Decor District, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f885a000_2847800207"
@@ -404,6 +421,7 @@
    "region": "Near Ocean Beach, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f8867000_3863791906"
@@ -420,6 +438,7 @@
    "region": "Near Ocean Beach, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f8863000_301696521"
@@ -443,8 +462,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Casa+De+Empeno+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "tip": "For Yasmani's buffalo skull chain job, the safe code is 1680. In free roam the combination can change. Use Focus to find clues or ask the staff."
   },
   {
    "id": "smash-rococo-rich",
@@ -453,6 +474,7 @@
    "region": "Near Ocean Beach, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_low_end_jewelry_stores-native_shop_region_f8867000_3311229494"
@@ -469,14 +491,17 @@
    "region": "Near Ocean Beach, Vice-Dale County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_high_end_jewelry_stores-native_shop_region_f886d000_2625603129"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Legendary+Custom+Jewelry+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "tip": "During Mall Rats, the safe code is 4207. In free roam the combination can change. Use Focus to find clues or ask the staff."
   },
   {
    "id": "smash-brilliant-cuts",
@@ -485,6 +510,7 @@
    "region": "Near Belville, Leonard County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$9,000 to $20,000 in loot",
    "points": [
     "map-native_jewelry_stores_unclassified-native_shop_region_f8894000_3709668859"
@@ -501,6 +527,7 @@
    "region": "Near Waning Sands, Leonard County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_jewelry_stores_unclassified-native_shop_region_f8852000_1716988009"
@@ -517,6 +544,7 @@
    "region": "Near Waning Sands, Leonard County",
    "chapter": 3,
    "chapterNote": "Opens in Chapter 3 with Yasmani's jewelry jobs.",
+   "unlockedBy": "m44-boobie-time",
    "reward": "$14,000 to $25,000 in loot",
    "points": [
     "map-native_jewelry_stores_unclassified-native_shop_region_f8852000_798622265"

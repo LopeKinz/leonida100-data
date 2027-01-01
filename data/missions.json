@@ -21,7 +21,10 @@
     "y": 0.661721,
     "label": "Hamlet Correctional",
     "anchor": "map-ogm-landmark-006"
-   }
+   },
+   "trivia": [
+    "You can lose the two stars on foot or in a car. Getting caught during the chase advances the flashback."
+   ]
   },
   {
    "number": 2,
@@ -52,7 +55,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://powerpyx.com/gta-6-gone-fishing-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-gone-fishing"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-gone-fishing",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_key_lento_los_santos_gps"
+   ],
+   "trivia": [
+    "Slow the boat beside each package so Cal can reach it. Once home, zoom in on the sailboat's GPS to see Los Santos."
    ]
   },
   {
@@ -76,14 +86,21 @@
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-gear-up"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-gear-up",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.558824,
     "y": 0.766893,
     "label": "Chuck's Tackle & Shot",
     "anchor": "map-native_gun_stores-native_script_rpf_e1000_3"
-   }
+   },
+   "guidePoints": [
+    "map-native_unique_weapons-weapon_mahi_nipper_38"
+   ],
+   "trivia": [
+    "Either longarm counts. The shotgun saves $100, enough to put toward attachments. Chuck also sells a fish-patterned Mahi Nipper."
+   ]
   },
   {
    "number": 4,
@@ -112,14 +129,21 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-a-scratch"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-a-scratch",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "location": {
     "x": 0.520191,
     "y": 0.810616,
     "label": "Coastal Auto Care",
     "anchor": "map-native_mod_shops-native_service_364000_3"
-   }
+   },
+   "guidePoints": [
+    "map-ogm-clothing-pickups-9073"
+   ],
+   "trivia": [
+    "Look under Full Kits for the Retro Build. The shop also sells sunglasses and clothes."
+   ]
   },
   {
    "number": 5,
@@ -149,7 +173,15 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-lab-fees"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-lab-fees",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "guidePoints": [
+    "map-keypad_doors-door_ac27a12965155bd9",
+    "map-brian_dropoff-native_activity_location_afb47cad"
+   ],
+   "trivia": [
+    "The first keypad is behind the counter. Take the cash from the lockbox before leaving with the bag. Brian calls with the second code."
    ]
   },
   {
@@ -176,7 +208,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-unwanted-attention"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-unwanted-attention",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-standout-vehicle-287"
+   ],
+   "trivia": [
+    "WAiNK can identify the Phoenix on the tow truck at the back. A silent guard can still trigger a patrol by missing a radio check."
    ]
   },
   {
@@ -203,14 +242,22 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-pipework"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-pipework",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "location": {
     "x": 0.555732,
     "y": 0.76347,
     "label": "Mandy's house",
     "anchor": "map-ogm-landmark-068"
-   }
+   },
+   "guidePoints": [
+    "map-ogm-easter-egg-320",
+    "map-ogm-hidden-package-072"
+   ],
+   "trivia": [
+    "Check the car trunk out front and the freshly dug patch behind Mandy's house. Pick up the cigar box outside before leaving."
+   ]
   },
   {
    "number": 8,
@@ -244,7 +291,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-hey-arnold"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-hey-arnold",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-easter-egg-025"
+   ],
+   "trivia": [
+    "Look for the blimp near the Maroon Key radar station to get your bearings."
    ]
   },
   {
@@ -277,7 +331,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-island-dreams"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-island-dreams",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-clothing-pickups-085"
+   ],
+   "trivia": [
+    "Keep the metal detector signal steady as you swim. The light turns green near the dig spot. Kenton also sells Island Dreams shirts."
    ]
   },
   {
@@ -309,7 +370,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-feng-shui"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-feng-shui",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_body_copy_01"
+   ],
+   "trivia": [
+    "The JoySystem lets you replay Tenebrae Lux and Street Trash III. Look for Body Copy on the upper patio near the workout gear."
    ]
   },
   {
@@ -342,7 +410,15 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coming-home"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coming-home",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_world_pool_tables-native_catalog_fbd419b5",
+    "map-native_world_arcade_machines-native_catalog_2445e53e"
+   ],
+   "trivia": [
+    "Offer Mattia a drink to start the pool match. The Rusty Anchor also has an arcade machine."
    ]
   },
   {
@@ -378,6 +454,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-buck-me"
+   ],
+   "trivia": [
+    "Use Buck Yourself for the first transfer. The Chapter 1 goal is $5,000, so moving $100 leaves $4,900 to go."
    ]
   },
   {
@@ -402,6 +481,12 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-1-walkthrough"
+   ],
+   "guidePoints": [
+    "map-donnie_dropoff-native_activity_location_f6c7bf3c"
+   ],
+   "trivia": [
+    "Look under the shelter at the first dock. The delivery marker is by the trailer, and the payment goes to Jason's mailbox."
    ]
   },
   {
@@ -434,14 +519,21 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-down-to-earth"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-down-to-earth",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.54162,
     "y": 0.78021,
     "label": "Brian's Boat Works & Marina",
     "anchor": "map-ogm-landmark-002"
-   }
+   },
+   "guidePoints": [
+    "map-native_meditations-meditation_jasons_house"
+   ],
+   "trivia": [
+    "Check the washing machine for the leftover bag. Selling it to Donnie can earn another $800. Accept the invitation to meditate on the balcony."
+   ]
   },
   {
    "number": 15,
@@ -473,7 +565,10 @@
     "y": 0.814984,
     "label": "Sherwin Boatworks, Southwind",
     "anchor": "map-ogm-hidden-package-138"
-   }
+   },
+   "trivia": [
+    "Fly directly above Pete so the radar sees one plane. Stay airborne when he lands."
+   ]
   },
   {
    "number": 16,
@@ -512,7 +607,15 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-day-release"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-day-release",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-clothing-pickups-067",
+    "map-ogm-easter-egg-273"
+   ],
+   "trivia": [
+    "Ride with Jason on the jet ski for a relationship boost. On the yacht, look for the ledger and talk to the couple at the middle deck railing."
    ]
   },
   {
@@ -548,7 +651,10 @@
     "y": 0.78021,
     "label": "Brian's Boat Works & Marina",
     "anchor": "map-ogm-landmark-002"
-   }
+   },
+   "trivia": [
+    "Take a long gun from your own truck before meeting Brian. In the long shed, look for Adrenaline on the table with the laptop."
+   ]
   },
   {
    "number": 18,
@@ -583,7 +689,16 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-don-gone"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-don-gone",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-ogm-clothing-pickups-9077",
+    "map-native_unique_weapons-weapon_donnies_h_l_38"
+   ],
+   "trivia": [
+    "Search the trailer bathroom first. At the car, take the revolver from the trunk before you put the bag in."
    ]
   },
   {
@@ -609,14 +724,21 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-recalibration"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-recalibration",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.550293,
     "y": 0.766162,
     "label": "Jason's house",
     "anchor": "map-native_meditations-meditation_jasons_house"
-   }
+   },
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_body_copy_01"
+   ],
+   "trivia": [
+    "Before you drive home, check that you have finished the work on the house and picked up the patio magazine."
+   ]
   },
   {
    "number": 20,
@@ -657,6 +779,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-tourist-trap"
+   ],
+   "trivia": [
+    "Focus highlights explosives on the dock in red. Watch for them as the police cars approach."
    ]
   },
   {
@@ -691,6 +816,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-home-sweet-home"
+   ],
+   "trivia": [
+    "The photo is beside the front door. If you call Andy, her car waits near the Sunbelt highway and you have to reach it unseen."
    ]
   },
   {
@@ -721,7 +849,10 @@
     "y": 0.502565,
     "label": "Vice City Hospital",
     "anchor": "map-ogm-clothing-pickups-060"
-   }
+   },
+   "trivia": [
+    "Look for room 203 on the second floor of the ICU. Character switches happen automatically during the escape."
+   ]
   },
   {
    "number": 23,
@@ -751,7 +882,16 @@
     "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-whats-in-the-bag"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-whats-in-the-bag",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vercetti_gnome",
+    "map-quest-check-out-mckittrick-farm",
+    "map-quest-gellhorn-s-missing-tourists"
+   ],
+   "trivia": [
+    "Check the motel's office bathroom and shared kitchen for cards while you still have access. There is also a familiar shirt pattern on the rooftop gnome."
    ]
   },
   {
@@ -776,6 +916,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser"
+   ],
+   "trivia": [
+    "The red quad is a Nagasaki Street Blazer. If you fall behind, Combat Focus highlights the ambulance tires."
    ]
   },
   {
@@ -807,6 +950,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in"
+   ],
+   "trivia": [
+    "Each supply is paid for as you pick it up. After the eighth, walk straight out and take the bags back."
    ]
   },
   {
@@ -838,14 +984,21 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-girls-trip"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-girls-trip",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.427818,
     "y": 0.400783,
     "label": "Starlet Motel",
     "anchor": "map-ogm-safehouse-003"
-   }
+   },
+   "guidePoints": [
+    "map-native_region_clubs-native_catalog_263e0d6a"
+   ],
+   "trivia": [
+    "Vicki is in room 10. After the trip, visit Delights promptly if you want to see her special dance."
+   ]
   },
   {
    "number": 27,
@@ -888,6 +1041,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-moses"
+   ],
+   "trivia": [
+    "A suitable car can still have a tracker. Check before committing, and look for the slim jim in the crate beside the tires."
    ]
   },
   {
@@ -918,6 +1074,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-daily-driver"
+   ],
+   "trivia": [
+    "An undamaged white Crawler scans at $1,250. Check the value in WAiNK before driving out."
    ]
   },
   {
@@ -952,7 +1111,13 @@
     "y": 0.391154,
     "label": "Dunk's trailer",
     "anchor": "map-dunk_dropoff-native_activity_location_f2202f3c"
-   }
+   },
+   "guidePoints": [
+    "map-dunk_dropoff-native_activity_location_f2202f3c"
+   ],
+   "trivia": [
+    "If Dunk has yet to call, continue another job. Once he opens for business he buys marked bills, jewelry and narcotics here."
+   ]
   },
   {
    "number": 30,
@@ -987,6 +1152,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-breakfast-run"
+   ],
+   "trivia": [
+    "You have a minute at Hank's Waffles. Keeping everyone unharmed helps keep the wanted level at two stars."
    ]
   },
   {
@@ -1024,6 +1192,13 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coffee-break"
+   ],
+   "guidePoints": [
+    "map-quest-hit-avery-pawn",
+    "map-quest-hit-kingpin-bowling"
+   ],
+   "trivia": [
+    "The coffee costs $2. Your first choice sets the route and leaves the other jobs open, so you can plan both Port Gellhorn robberies."
    ]
   },
   {
@@ -1054,7 +1229,15 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-afternoon-delight"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-afternoon-delight",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_a50d950524776ca6"
+   ],
+   "trivia": [
+    "Vicki texts the office combination. Both backstage choices lead to the same safe. Check the desk for loose cash as well."
    ]
   },
   {
@@ -1100,7 +1283,14 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out",
-    "https://finalboss.io/gta-6-walkthrough"
+    "https://finalboss.io/gta-6-walkthrough",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vercetti_gnome"
+   ],
+   "trivia": [
+    "The shotgun is on the bed. Before touching the bathroom door, check the roof for the gnome and the kitchen fridge for a card."
    ]
   },
   {
@@ -1134,7 +1324,19 @@
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-welcome-to-vice-city"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-welcome-to-vice-city",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guideCodes": [
+    "Bayside laptop: Muffins, Queen, 15"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vanessas_gift",
+    "map-garages-native_activity_location_6edea84d"
+   ],
+   "trivia": [
+    "In apartment 201, look at the framed dog photo and turn over the bedroom notepad. Read the Unknown chat on the laptop to claim a free garage and pink Growler."
    ]
   },
   {
@@ -1165,14 +1367,21 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dealers-choice"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dealers-choice",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
     "anchor": "map-native_region_clubs-native_catalog_f3cca870"
-   }
+   },
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_high_rollerz_03"
+   ],
+   "trivia": [
+    "You can listen to either hook or ask to see Boobie right away. Look upstairs near the recording studios for High Rollerz."
+   ]
   },
   {
    "number": 36,
@@ -1211,7 +1420,10 @@
     "y": 0.492059,
     "label": "Bayside Apartments 201",
     "anchor": "map-ogm-safehouse-002"
-   }
+   },
+   "trivia": [
+    "Open the rear doors of the white Port Vice City van at the docks to change into a disguise."
+   ]
   },
   {
    "number": 37,
@@ -1237,14 +1449,21 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.366841,
     "y": 0.533695,
     "label": "Andrews Antiques, Capri",
     "anchor": "map-native_vehicle_spawns-native_vehicle_f555c1e5e432bfb6"
-   }
+   },
+   "guidePoints": [
+    "map-native_luxury_watches-watch_crowex_octane_bobby_ambrose"
+   ],
+   "trivia": [
+    "The watch offered as collateral is the Crowex Octane Bobby Ambrose. Save in a separate slot before answering Halifax."
+   ]
   },
   {
    "number": 38,
@@ -1277,7 +1496,10 @@
     "y": 0.615669,
     "label": "Los Bollos, Peacock Bay",
     "anchor": "map-native_region_cafes_takeout-native_shop_region_f8821000_4276996129"
-   }
+   },
+   "trivia": [
+    "Get ready before you clear the mattress from the pool. Aim for the red spots as soon as they appear."
+   ]
   },
   {
    "number": 39,
@@ -1307,6 +1529,9 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+   ],
+   "trivia": [
+    "The tail begins as soon as you check Mia's note. Watch the arrow and keep it white. Payment can take several in-game days."
    ]
   },
   {
@@ -1335,7 +1560,13 @@
     "y": 0.483865,
     "label": "Tyrone's apartment",
     "anchor": "map-tyrone_dropoff-native_activity_location_8038d457"
-   }
+   },
+   "guidePoints": [
+    "map-tyrone_dropoff-native_activity_location_8038d457"
+   ],
+   "trivia": [
+    "Remember the apartment for later sales. Tyrone pays well for narcotics."
+   ]
   },
   {
    "number": 41,
@@ -1370,7 +1601,10 @@
     "y": 0.483865,
     "label": "Tyrone's apartment",
     "anchor": "map-tyrone_dropoff-native_activity_location_8038d457"
-   }
+   },
+   "trivia": [
+    "The two leads at door 209 point to the same camp. Checking the bedroom receipt saves the $20."
+   ]
   },
   {
    "number": 42,
@@ -1402,6 +1636,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-car-service"
+   ],
+   "trivia": [
+    "Look under the covered section in the middle of the lot, beside a small room. You can stay above the guards on the roofs."
    ]
   },
   {
@@ -1429,6 +1666,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-top-billing"
+   ],
+   "trivia": [
+    "Open the door where Jacki's dog is scratching. The green power box is on the sidewalk corner."
    ]
   },
   {
@@ -1458,14 +1698,26 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-boobie-time"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-boobie-time",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.618293,
     "y": 0.491556,
     "label": "Jack of Hearts",
     "anchor": "map-native_region_clubs-native_catalog_f3cca870"
-   }
+   },
+   "guideCodes": [
+    "Bayside laptop: Muffins, Queen, 15"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vanessas_gift",
+    "map-garages-native_activity_location_6edea84d"
+   ],
+   "trivia": [
+    "Honk at the second stop. During the chase, the thieves eventually circle a dead end. Ride over the bag to collect it."
+   ]
   },
   {
    "number": 45,
@@ -1489,7 +1741,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-first-impressions"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-first-impressions",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+   ],
+   "guideCodes": [
+    "Raul's garage shutter: 2404"
+   ],
+   "trivia": [
+    "Bring both characters to the Waxman Island garage. Check the trunk for a Molotov when you need to leave the car."
    ]
   },
   {
@@ -1524,7 +1783,10 @@
     "y": 0.492059,
     "label": "Bayside Apartments 201",
     "anchor": "map-ogm-safehouse-002"
-   }
+   },
+   "trivia": [
+    "Remember storage unit A726 at Big House Storage. It becomes yours after the chase."
+   ]
   },
   {
    "number": 47,
@@ -1559,7 +1821,10 @@
     "y": 0.471049,
     "label": "Courtyard Bar (start as Lucia)",
     "anchor": "map-native_region_bars-native_shop_region_f885a000_1242535484"
-   }
+   },
+   "trivia": [
+    "On the motorcycle, turn right at the bridge for the jump. On the train, look for the emergency stop at the back of the car."
+   ]
   },
   {
    "number": 48,
@@ -1588,14 +1853,25 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "location": {
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
-   }
+   },
+   "guideCodes": [
+    "Second Fleeca safe: 1257"
+   ],
+   "guidePoints": [
+    "map-ogm-magazine-109",
+    "map-ogm-hidden-package-273"
+   ],
+   "trivia": [
+    "Read Lethal By Design upstairs in the warehouse. Take the jammer and sticky bombs from the desk. Ask the second bank's teller for the combination."
+   ]
   },
   {
    "number": 49,
@@ -1637,7 +1913,13 @@
     "y": 0.536709,
     "label": "Hathaway Apartments garage",
     "anchor": "map-randy_vehicles-native_contact_vehicle_61dd8cd9"
-   }
+   },
+   "guidePoints": [
+    "map-randy_vehicles-native_contact_vehicle_61dd8cd9"
+   ],
+   "trivia": [
+    "Install the Key Cloner before entering the garage. A clean delivery is worth $31,250 including the bonus."
+   ]
   },
   {
    "number": 50,
@@ -1666,6 +1948,9 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
+   ],
+   "trivia": [
+    "Lean on the table with Jason, then use Focus to highlight the four security features."
    ]
   },
   {
@@ -1688,6 +1973,9 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-security-expert"
+   ],
+   "trivia": [
+    "Park a little way down the street. Use the side yard on the return to the car, then stop at the long shutter in Stockyard."
    ]
   },
   {
@@ -1716,6 +2004,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ride-or-die"
+   ],
+   "trivia": [
+    "The sneakers get you in free. Without them the cover is $250 and the autograph goes on a coaster."
    ]
   },
   {
@@ -1745,14 +2036,21 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-company-property",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.539964,
     "y": 0.699911,
     "label": "Skeeter's bar",
     "anchor": "map-native_region_bars-native_catalog_697fac4f"
-   }
+   },
+   "guidePoints": [
+    "map-native_skunk_ape_mystery-native_skunk_ape_mystery_skeeters"
+   ],
+   "trivia": [
+    "Before leaving Skeeter's, look for Kirk's flyer. At the airfield, the crate is beside the cargo plane."
+   ]
   },
   {
    "number": 54,
@@ -1780,6 +2078,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-the-missing-link"
+   ],
+   "trivia": [
+    "Check the warehouse floor for spare weapons. A shotgun, pistols and a crowbar are among the pickups."
    ]
   },
   {
@@ -1805,14 +2106,21 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "location": {
     "x": 0.632147,
     "y": 0.473606,
     "label": "Raul's planning room",
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
-   }
+   },
+   "guidePoints": [
+    "map-native_unique_weapons-weapon_gils_kalinga_50"
+   ],
+   "trivia": [
+    "The remote in the left desk drawer reveals the safe. Open the office window for the winch. You can repeat the practice drill."
+   ]
   },
   {
    "number": 56,
@@ -1835,7 +2143,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-cooties"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-cooties",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-unique-weapon-100"
+   ],
+   "trivia": [
+    "The unique bat is awarded automatically. You do not need to search the crowd for it."
    ]
   },
   {
@@ -1871,6 +2186,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+   ],
+   "trivia": [
+    "Park outside the red minimap area before asking for Raymond. Keep the red bag with you for the $3,500 payout."
    ]
   },
   {
@@ -1906,7 +2224,10 @@
     "y": 0.473606,
     "label": "Raul's planning room",
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
-   }
+   },
+   "trivia": [
+    "The number of charges available depends on how much cargo you saved. Each tower you cover buys extra time."
+   ]
   },
   {
    "number": 59,
@@ -1962,7 +2283,19 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
-    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/"
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guideCodes": [
+    "Bayside laptop: Muffins, Queen, 15"
+   ],
+   "guidePoints": [
+    "map-easter_eggs_misc-easter_egg_vanessas_gift",
+    "map-garages-native_activity_location_6edea84d"
+   ],
+   "trivia": [
+    "Before leaving Bayside, read Vanessa's laptop chat. The garage can hold a registered vehicle as well as giving you the pink Growler."
    ]
   },
   {
@@ -2000,7 +2333,15 @@
     "https://spawningpoint.com/article/gta-6-chapters-missions-list-and-endings-guide-2026",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-safehouse-005",
+    "map-standout_vehicles-native_story_vehicle_236436bf"
+   ],
+   "trivia": [
+    "The suite is room 701, at the end of the seventh-floor hallway. Watch for the Dragon Gate Furia arriving at the valet stand after the move."
    ]
   },
   {
@@ -2024,6 +2365,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough"
+   ],
+   "trivia": [
+    "Pick up the phone on the table to begin. This flashback unlocks the BuckMe Black upgrade."
    ]
   },
   {
@@ -2050,14 +2394,22 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
    ],
    "location": {
     "x": 0.726807,
     "y": 0.477225,
     "label": "Y Hotel lobby",
     "anchor": "map-native_region_bars-native_shop_region_f8863000_1889919084"
-   }
+   },
+   "guidePoints": [
+    "map-ogm-vehicle-request-024",
+    "map-ogm-vehicle-request-025"
+   ],
+   "trivia": [
+    "If the dealership marker is locked, speak directly to Santino. Look for the two cars on Randy's list while you are in the showroom."
+   ]
   },
   {
    "number": 63,
@@ -2085,6 +2437,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
+   ],
+   "trivia": [
+    "Keep an eye on Lucia's phone after the meeting. The pickup request for Shayna has a time limit."
    ]
   },
   {
@@ -2111,6 +2466,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/"
+   ],
+   "trivia": [
+    "As Lucia, keep left to reach the stairwell. The silenced pistol starts with no spare ammunition."
    ]
   },
   {
@@ -2141,6 +2499,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
+   ],
+   "trivia": [
+    "Take the elevator to the storage locker for the drive. The houseboat is docked in Leonard County for this job."
    ]
   },
   {
@@ -2165,7 +2526,15 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-unique-weapon-101",
+    "map-ogm-unique-weapon-102"
+   ],
+   "trivia": [
+    "Both custom W-10s are automatic rewards, so there is no need to go back and search for them."
    ]
   },
   {
@@ -2201,6 +2570,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+   ],
+   "trivia": [
+    "Accepting Nate's offer can put Lucia at fitness level 5. The Trauma Floor opens at Ajax Gym."
    ]
   },
   {
@@ -2225,6 +2597,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-watch-it-walkthrough/"
+   ],
+   "trivia": [
+    "Watch the parking lot after the fistfight. More opponents arrive by car."
    ]
   },
   {
@@ -2258,7 +2633,10 @@
     "y": 0.525185,
     "label": "Muscle Beach gym",
     "anchor": "map-native_region_gyms-native_shop_region_f8867000_3230340046"
-   }
+   },
+   "trivia": [
+    "Call Nate yourself after his text if you want to start sooner. Otherwise he can call back after about a day."
+   ]
   },
   {
    "number": 70,
@@ -2290,7 +2668,10 @@
     "y": 0.469862,
     "label": "Ajax Gym",
     "anchor": "map-native_region_gyms-native_catalog_e4458b5b"
-   }
+   },
+   "trivia": [
+    "Park precisely in both marked spaces, including Francisco's own spot when you return to Ajax Gym."
+   ]
   },
   {
    "number": 71,
@@ -2321,7 +2702,10 @@
     "y": 0.473606,
     "label": "Raul's planning room",
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
-   }
+   },
+   "trivia": [
+    "Line up Lucia's view with the window where Jason is visible. You can drive around the motel to regroup in the alley."
+   ]
   },
   {
    "number": 72,
@@ -2345,6 +2729,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.videogameschronicle.com/guide/gta-6-too-much-baggage-mission-walkthrough/"
+   ],
+   "trivia": [
+    "Use the airport's north gate to find the guard. The restroom you need is near the security office."
    ]
   },
   {
@@ -2369,7 +2756,14 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/"
+    "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_region_clubs-native_shop_region_f881c000_2954313742"
+   ],
+   "trivia": [
+    "Interrupt the guest who blocks Andrés at the entrance to keep moving through The Vault."
    ]
   },
   {
@@ -2406,7 +2800,10 @@
     "y": 0.491556,
     "label": "Jack of Hearts",
     "anchor": "map-native_region_clubs-native_catalog_f3cca870"
-   }
+   },
+   "trivia": [
+    "Climb the boxes to the workout room. The key card is on the table to the left of the bed."
+   ]
   },
   {
    "number": 75,
@@ -2437,6 +2834,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/"
+   ],
+   "trivia": [
+    "Flip the whiteboard before taking the picture. For roof access, look for a ladder on the right of the building."
    ]
   },
   {
@@ -2471,7 +2871,10 @@
     "y": 0.553778,
     "label": "Megamundo HQ",
     "anchor": "map-ogm-landmark-012"
-   }
+   },
+   "trivia": [
+    "With the binoculars, look upstairs in the building straight ahead. A row of red lights marks the walkway."
+   ]
   },
   {
    "number": 77,
@@ -2512,7 +2915,14 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
-    "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
+    "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_unique_weapons-weapon_dwnplys_k17"
+   ],
+   "trivia": [
+    "The VIP guest list affects your payout. Stay at the club and check the studio floor for the unique K17."
    ]
   },
   {
@@ -2538,6 +2948,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/"
+   ],
+   "trivia": [
+    "Get close enough to fill the listening bar. Bringing the drone back earns a Professional bonus."
    ]
   },
   {
@@ -2568,7 +2981,10 @@
     "y": 0.473606,
     "label": "Raul's planning room",
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
-   }
+   },
+   "trivia": [
+    "The TSS office is on the right past security. Wait until the receptionist leaves. Staying undetected earns a Professional bonus."
+   ]
   },
   {
    "number": 80,
@@ -2597,7 +3013,10 @@
     "y": 0.469862,
     "label": "Ajax Gym",
     "anchor": "map-native_region_gyms-native_catalog_e4458b5b"
-   }
+   },
+   "trivia": [
+    "Enter the warehouse through the doorway on the left. Mix blocks and dodges into the cage fight."
+   ]
   },
   {
    "number": 81,
@@ -2622,6 +3041,9 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
     "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/"
+   ],
+   "trivia": [
+    "Either character can take the truck. Climb the low section on the right of the building and cross the roof to the parking area."
    ]
   },
   {
@@ -2660,7 +3082,14 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
-    "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
+    "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "guidePoints": [
+    "map-ogm-unique-weapon-093"
+   ],
+   "trivia": [
+    "Look on the ground by the crashed truck before Jason's section ends. The LMG is a pickup you can leave behind."
    ]
   },
   {
@@ -2702,7 +3131,17 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
-    "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/"
+    "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "guidePoints": [
+    "map-native_unique_weapons-weapon_rauls_cqb_556",
+    "map-native_unique_weapons-weapon_rauls_heist_556",
+    "map-ogm-clothing-pickups-004"
+   ],
+   "trivia": [
+    "Check the gun locker on the houseboat for both rifles. After the mission, look in the warehouse office desk for sunglasses."
    ]
   },
   {
@@ -2724,6 +3163,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
+   ],
+   "trivia": [
+    "If you have cash, stop for a change of clothes to make it harder for patrols to recognize you."
    ]
   },
   {
@@ -2753,7 +3195,10 @@
     "y": 0.5809,
     "label": "Giorgio's penthouse",
     "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
-   }
+   },
+   "trivia": [
+    "Reaching the hangar hatch undetected earns a Professional bonus. Wait for the targeting square to turn red before firing."
+   ]
   },
   {
    "number": 86,
@@ -2782,7 +3227,10 @@
     "y": 0.5809,
     "label": "Giorgio's spa (penthouse)",
     "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
-   }
+   },
+   "trivia": [
+    "Look for the spa beside the penthouse gym. This short conversation has no failure condition."
+   ]
   },
   {
    "number": 87,
@@ -2813,7 +3261,10 @@
     "y": 0.5809,
     "label": "Giorgio's penthouse",
     "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
-   }
+   },
+   "trivia": [
+    "When Dardan's phone lands in the pool, check the couch where he was sitting for the key fob."
+   ]
   },
   {
    "number": 88,
@@ -2844,7 +3295,10 @@
     "y": 0.5809,
     "label": "Giorgio's penthouse",
     "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
-   }
+   },
+   "trivia": [
+    "In the garage, take the hallway on the left. The Snap Gun lets you open the blue Storage door quietly."
+   ]
   },
   {
    "number": 89,
@@ -2883,7 +3337,10 @@
     "y": 0.5809,
     "label": "Giorgio's penthouse",
     "anchor": "map-native_region_gyms-native_shop_region_f881b000_2350045439"
-   }
+   },
+   "trivia": [
+    "A bright green light marks the right spot for each bridge charge. The sniper section gives you unlimited ammunition."
+   ]
   },
   {
    "number": 90,
@@ -2919,6 +3376,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/"
+   ],
+   "trivia": [
+    "Check car trunks between waves for armor, weapons and healing items."
    ]
   },
   {
@@ -2944,6 +3404,9 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
     "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/"
+   ],
+   "trivia": [
+    "Take armor and explosives before leaving the pink area. Once in the car, hold the accelerator on the exterior route."
    ]
   }
  ],

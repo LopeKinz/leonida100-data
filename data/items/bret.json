@@ -4,6 +4,7 @@
  "items": [
   {
    "id": "bret-target-deck-1-whitetail-buck-whitetail-doe",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 1",
    "group": "Regular decks",
    "region": "Mount Kalaga National Park",
@@ -24,6 +25,7 @@
   },
   {
    "id": "bret-target-deck-2-leonida-wild-white-tom-eastern-spo",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 2",
    "group": "Regular decks",
    "region": "Mount Kalaga National Park",
@@ -45,6 +47,7 @@
   },
   {
    "id": "bret-target-deck-3-cane-toad-nutria-nile-monitor",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 3",
    "group": "Regular decks",
    "region": "Buckskin Swamp",
@@ -66,6 +69,7 @@
   },
   {
    "id": "bret-target-deck-4-golden-fox-eastern-diamondback-rat",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 4",
    "group": "Regular decks",
    "region": "Kelly County",
@@ -87,6 +91,7 @@
   },
   {
    "id": "bret-target-deck-5-northern-black-coyote-black-fox-le",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 5",
    "group": "Regular decks",
    "region": "North Kelly County",
@@ -108,6 +113,7 @@
   },
   {
    "id": "bret-target-deck-6-american-crocodile-leonida-cottonm",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 6",
    "group": "Regular decks",
    "region": "Pelican Valley",
@@ -128,6 +134,7 @@
   },
   {
    "id": "bret-target-deck-7-northern-albino-raccoon-canada-goo",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 7",
    "group": "Regular decks",
    "region": "North Kelly County",
@@ -149,6 +156,7 @@
   },
   {
    "id": "bret-target-deck-8-gloriana-opossum-spotted-wild-boar",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 8",
    "group": "Regular decks",
    "region": "Millport, Gellhorn and Grayson",
@@ -169,6 +177,7 @@
   },
   {
    "id": "bret-target-deck-9-gulf-coast-box-turtle-blue-axanthi",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 9",
    "group": "Regular decks",
    "region": "Bobcat Key",
@@ -191,6 +200,7 @@
   },
   {
    "id": "bret-target-deck-10-round-tailed-muskrat-albino-ameri",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 10",
    "group": "Regular decks",
    "region": "Kelly County",
@@ -214,6 +224,7 @@
   },
   {
    "id": "bret-target-deck-11-super-red-iguana-softshell-turtle",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 11",
    "group": "Regular decks",
    "region": "Hamlet, Corsair Key and Abismo Key",
@@ -235,6 +246,7 @@
   },
   {
    "id": "bret-target-deck-12-northern-silver-coyote-soot-spott",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 12",
    "group": "Regular decks",
    "region": "Gullet Marsh",
@@ -256,6 +268,7 @@
   },
   {
    "id": "bret-target-deck-13-unique-panther",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 13",
    "group": "Unique animals",
    "region": "Mariana County",
@@ -275,6 +288,7 @@
   },
   {
    "id": "bret-target-deck-14-unique-coyote-goldbraun",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 14",
    "group": "Unique animals",
    "region": "Leonard County",
@@ -294,6 +308,7 @@
   },
   {
    "id": "bret-target-deck-15-unique-white-fox",
+   "after": "optional-veteran-hunted",
    "title": "Target Deck 15",
    "group": "Unique animals",
    "region": "Emerald Springs",

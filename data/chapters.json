@@ -157,6 +157,7 @@
    "number": 1,
    "name": "Just Like Paradise",
    "pointOfNoReturn": "Tourist Trap",
+   "freeRoamReturnsAfter": "m22-discharge-time",
    "note": "Free roam as Jason in Key Lento and Grassrivers, so finish your house errands, the balcony meditation and Shirley's jobs before “Tourist Trap”.",
    "place": {
     "label": "Key Lento",
@@ -852,6 +853,7 @@
    "number": 4,
    "name": "Vice City, Baby",
    "pointOfNoReturn": "Sunset",
+   "freeRoamReturnsAfter": "m89-operation-savage-glory",
    "note": "Ocean Beach becomes your base and bank vault robberies begin, but free roam is locked once you start “Sunset”.",
    "place": {
     "label": "Ocean Beach",
@@ -981,6 +983,7 @@
    "number": 5,
    "name": "Top of the World, Ma",
    "pointOfNoReturn": "Protective Custody",
+   "freeRoamReturnsAfter": "m91-the-end-of-the-road",
    "note": "The finale chapter lets you postpone “Protective Custody”, so finish all remaining side content first, and the 100% list appears after the credits.",
    "place": {
     "label": "Downtown",

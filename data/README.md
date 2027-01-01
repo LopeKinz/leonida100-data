@@ -15,13 +15,15 @@ Run the same check locally with `python tools/check_data.py`.
 - **Never change an `id`.** Player progress is stored per id; changing it resets that item for everyone. You may fix a `title`, `tip` or anything else freely.
 - New items need a new unique id: `<category>-<short-slug>`, e.g. `flamingos-flamingo-126`.
 - `chapter` / `unlockChapter`: `0` = Prologue, `1`–`5` = chapters, `null` = unknown or available any time.
+- `freeRoamReturnsAfter` on a chapter is the mission ID that restores free roam when the point of no return starts a continuous story sequence. It can be in the next chapter.
 - `status` (optional): `confirmed`, `disputed` or `unverified`. Missing means confirmed. Use `note` to explain a conflict.
 - `sources`: list of `https://` URLs you actually checked.
 - All text is English, finished copy: no source names, links, notes to self or dashes as separators in texts. The validator rejects them.
 - `amount`: how many an entry counts for. Missing means 1, `3` is a roof with three hoops, `0` is an entry that is worth listing but does not count.
 - `points`: ids of the map markers that show this entry (from `map/*.json`). A marker shares its tick with the entry it stands for: the only one that lists it, or the only one of its layer's category. Any other marker offers the entries it hosts one by one (the races of a meet). If a marker is only the place where an entry starts and something else itself (a bar), give the entry a marker of its own in `map/own-places.json`.
+- `guidePoints` on a mission or side quest lists markers specifically linked to that mission. Keep nearby sights out of this list. The guide finds those separately by distance. Keep mission-only codes as strings with their destination in `guideCodes`. Use `trivia` for short, sourced facts about the mission.
 - `layers`: keys of whole map layers (from `map/index.json`), for sets, species and vehicle models.
-- `unlockedBy` / `availableUntil`: id of the story mission that opens or ends an entry. `after`: id of the previous part of its quest chain, in the same file.
+- `unlockedBy` / `availableUntil`: id of the story mission that opens or ends an entry. `after`: id of the previous part of its quest chain, in the same file or a required side quest from `items/optional.json`.
 - `location` of a mission or missable: `x`, `y` copied from an existing map marker at the place where it starts, `anchor` is the id of that marker. The daily sync moves the pin along with it. Leave it out if there is no such marker.
 - `requires` of a mission: ids of the missions needed first. Missing means the mission before it. All 91 must stay reachable.
 - Signs of a flowchart in `choices.json`: the id names the mission (`M8` the mission, `D8` its decision, `R8A` or `P8B` what comes of it). Any other id needs `mission`. The app covers a sign until the player has reached that mission. Texts of `systems` are never covered, so they must not tell how something ends.

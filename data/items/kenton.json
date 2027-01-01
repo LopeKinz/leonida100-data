@@ -53,10 +53,12 @@
   },
   {
    "id": "kenton-urca-de-cinco-torres-6",
+   "after": "optional-check-in-with-kenton",
    "title": "Urca De Cinco Torres",
    "group": "Opens with “Check In With Kenton”",
    "region": "Near Key Lento, Mariana County",
    "location": "Wreck off the Key Lento coast",
+   "unlockedBy": "m09-island-dreams",
    "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
    "goal": "Bring all six: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace.",
    "points": [
@@ -75,10 +77,12 @@
   },
   {
    "id": "kenton-nuestra-senora-lujuriosa-6",
+   "after": "optional-check-in-with-kenton",
    "title": "Nuestra Señora Lujuriosa",
    "group": "Opens with “Check In With Kenton”",
    "region": "Near Key Lento, Mariana County",
    "location": "Wreck south of Key Lento",
+   "unlockedBy": "m09-island-dreams",
    "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
    "goal": "Bring all six: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon.",
    "points": [
@@ -97,10 +101,12 @@
   },
   {
    "id": "kenton-urca-de-santa-sierra-6",
+   "after": "optional-check-in-with-kenton",
    "title": "Urca De Santa Sierra",
    "group": "Opens with “Check In With Kenton”",
    "region": "Near Key Lento, Mariana County",
    "location": "Wreck east of Key Lento",
+   "unlockedBy": "m09-island-dreams",
    "trigger": "Kenton marks it during “Check In With Kenton”. Sets 3 to 5 are marked together.",
    "goal": "Find all six items listed in the tip and bring them to Kenton.",
    "tip": "Items: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon.",
@@ -120,6 +126,7 @@
   },
   {
    "id": "kenton-bobcat-dive-site-6",
+   "after": "optional-maritime-dispute",
    "title": "Bobcat Dive Site",
    "group": "Opens with “Maritime Dispute”",
    "region": "Near Watson Bay, Mariana County",
@@ -144,6 +151,7 @@
   },
   {
    "id": "kenton-belpoint-strait-5",
+   "after": "optional-maritime-dispute",
    "title": "Belpoint Strait",
    "group": "Opens with “Maritime Dispute”",
    "region": "Near Capri, Mariana County",

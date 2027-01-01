@@ -160,6 +160,15 @@ def convert(raw):
         p = {"id": f"map-ogm-{r['id']}", "title": re.sub(r"^Easter Egg: ", "", tidy(r.get("name"))) or kind, "x": x, "y": y}
         p["title"] = NAMES.get(p["id"], p["title"])
         desc = TEXTS.get(p["id"]) or tidy(r.get("description"))
+        if kind == "Safe":
+            # Community reports, including leading zeroes. A dollar amount is never a combination.
+            if match := re.search(r"(?:^|(?<=\. ))(?:Safe )?Code:? ([0-9]{4,6})(?:\. *|$)", desc, re.I):
+                p.update(codeStatus="reported", code=match[1])
+                desc = (desc[:match.start()] + desc[match.end():]).strip()
+            elif re.search(r"\b(no code needed|no key or code was required|unlocked cash box|it is unlocked)\b", desc, re.I):
+                p["codeStatus"] = "none"
+            else:
+                p["codeStatus"] = "unknown"
         if r.get("edition") == "ultimate" and "ltimate" not in desc:
             desc = f"{desc} Ultimate Edition only.".strip()
         if desc and desc != p["title"]:
@@ -199,7 +208,7 @@ def main(path=None):
     if len(places) < 5000:
         sys.exit(f"Refusing to sync: only {len(places)} places (source outage or new format?)")
 
-    owners = {p: items for p, items in base.item_links().items() if p.startswith("map-ogm-")}
+    owners = {p: items for p, items in (base.guide_links() | base.item_links()).items() if p.startswith("map-ogm-")}
     before, today = {pid: found for pid, found in base.previous().items() if pid.startswith("map-ogm-")}, {p["id"]: p for _, p in places}
     base.refuse_losses(before, today)
     base.report_jumps(owners, before, today)
@@ -265,6 +274,11 @@ def test():
     raw = {"id": "safe-1", "type": "Safe", "name": "Safe", "x": 512, "y": 480}
     (kind, p), = convert([raw, {**raw, "id": "../x"}, {**raw, "x": None}, {**raw, "x": 5}, "?"])
     assert (kind, p["id"], p["x"], p["y"]) == ("Safe", "map-ogm-safe-1", 0.645657, 0.500002) and "images" not in p
+    (_, p), = convert([{**raw, "description": "Code: 0347. Holds $1000."}])
+    assert (p["codeStatus"], p["code"], p["desc"]) == ("reported", "0347", "Holds $1000.")
+    for desc, status in [("Holds $1000.", "unknown"), ("No code needed.", "none")]:
+        (_, p), = convert([{**raw, "description": desc}])
+        assert p["codeStatus"] == status and "code" not in p
     (_, p), = convert([{**raw, "id": "easter-egg-227", "name": "Easter Egg: Who died", "description": "How"}])
     assert (p["title"], p["desc"]) == (NAMES[p["id"]], TEXTS[p["id"]])
     deck = convert([{**raw, "id": "deck", "description": "Two deer.", "areas": [[512, 480, 12], [600, 480, 12]]}])

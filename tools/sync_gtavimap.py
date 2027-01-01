@@ -41,6 +41,14 @@ OTHERS = {"map/open-gta6-map.json", OWN}
 # Texts that tell the story before the player gets there.
 TEXTS = {"map-native_unique_weapons-weapon_donnies_knife": "Sharp multipurpose knife that once belonged to Donnie, at the Big Pine farm."}
 FOREIGN_IDS = ("map-ogm-", "map-quest-", "map-challenge-")
+# Reviewed clues and player reports for overlapping OGM safes. A nearby safe can be on a different floor.
+SAFE_NOTES = json.loads((ROOT / "tools/safe_notes.json").read_text(encoding="utf-8"))
+DOOR_NAMES = {
+    "door_ac27a12965155bd9": "Lab Fees back room",
+    "door_b64bddf4d4646d19": "Black Eagle warehouse office",
+    "door_1aa9fac249fb8c7f": "Cigar Import",
+    "door_00a91b1fc3840bf9": "Cigar Import",
+}
 
 # GTAVIMap layer key -> our checklist category (None = not part of the 100% checklist, or only some of its markers are).
 CATEGORY = {
@@ -153,6 +161,34 @@ def pretty(key):
     return re.sub(r"^native_", "", key).replace("_", " ").strip().capitalize()
 
 
+def safe_details(p, marker, text):
+    key = marker["key"]
+    ref = marker.get("descriptionI18nKey") or key
+    spoiler = text.get(f"base.{ref}.spoiler", "")
+    note = SAFE_NOTES.get(key, {})
+    # Many markers have no localised name. Do not display their internal hex id.
+    p["title"] = note.get("title") or text.get(f"base.{key}.name") or "Safe"
+    if note.get("desc"):
+        p["desc"] = note["desc"]
+    if match := re.match(r"Configured code: ([0-9]{4,6})\.", spoiler):
+        p.update(codeStatus="fixed", code=match[1])
+    elif match := re.match(r"Possible codes: ([0-9]{4,6}(?: / [0-9]{4,6})+)\.", spoiler):
+        p.update(codeStatus="possible", code=match[1])
+    elif ref.startswith("native_safe_code_"):
+        # A locale or formatting change must not silently erase the published codes.
+        sys.exit(f"Unrecognised code for {key}: {spoiler!r}")
+    elif ref == "native_safe_no_code":
+        p["codeStatus"] = "none"
+    else:
+        reports = re.findall(r"^Try ([0-9]{4,6})\.", spoiler)
+        if note.get("reported"):
+            reports.extend(note["reported"].split(" / "))
+        if reports:
+            p.update(codeStatus="reported", code=" / ".join(dict.fromkeys(reports)))
+        else:
+            p["codeStatus"] = "dynamic" if ref == "native_safe_runtime_code" else "unknown"
+
+
 def media_urls(value):
     shots = value if isinstance(value, list) else [value] if value else []
     return [MEDIA + s for s in shots if isinstance(s, str)]
@@ -167,6 +203,17 @@ def item_links():
             for pid in it.get("points") or []:
                 owners.setdefault(pid, []).append(it["id"])
     return owners
+
+
+def guide_links():
+    """Guide references keep a marker alive without sharing a checklist tick with it."""
+    links = {}
+    for path in [DATA / "missions.json", DATA / "items/optional.json"]:
+        file = json.loads(path.read_text(encoding="utf-8"))
+        for entry in file.get("missions", []) + file.get("items", []):
+            for pid in entry.get("guidePoints") or []:
+                links.setdefault(pid, []).append(entry["id"])
+    return links
 
 
 def previous():
@@ -276,6 +323,9 @@ def main():
                     p["desc"] = re.sub(r"\[\[(.+?)\]\]", r"\1", desc)  # links to other markers of the site
                 if m.get("doorCode"):
                     p["code"] = str(m["doorCode"])
+                    p["title"] = DOOR_NAMES.get(m["key"], p["title"])
+                if key == "native_keypad_safes":
+                    safe_details(p, m, text)
                 # Only app versions before the redesign read this; newer ones use the entry's "points".
                 if len(owners.get(pid, [])) == 1:
                     p["item"] = owners[pid][0]
@@ -299,6 +349,7 @@ def main():
                 })
 
     refuse_losses(before, seen)
+    owners = guide_links() | owners
     report_jumps(owners, before, {p["id"]: p for l in layers for p in l["points"]})
     where = {(l["file"], l["key"]): l for l in layers}
     for info, p in kept([p for p in owners.keys() - seen if not p.startswith(FOREIGN_IDS)], owners).values():
@@ -394,6 +445,19 @@ def write(path, obj):
 
 def test():
     global DATA, OUT
+    marker = {"key": "native_safe_test", "descriptionI18nKey": "native_safe_code_test"}
+    for spoiler, status, code in [("Configured code: 0072.", "fixed", "0072"),
+                                  ("Possible codes: 0123 / 4321. The active code may vary.", "possible", "0123 / 4321")]:
+        p = {}
+        safe_details(p, marker, {"base.native_safe_code_test.spoiler": spoiler})
+        assert (p["codeStatus"], p["code"]) == (status, code)
+    for ref, status in [("native_safe_no_code", "none"), ("native_safe_runtime_code", "dynamic"), ("native_safe_missing_reference", "unknown")]:
+        p = {}
+        safe_details(p, {**marker, "descriptionI18nKey": ref}, {})
+        assert p["codeStatus"] == status and "code" not in p
+    p = {}
+    safe_details(p, {"key": "native_safe_test"}, {"base.native_safe_test.spoiler": "Try 0695."})
+    assert (p["codeStatus"], p["code"]) == ("reported", "0695")
     with tempfile.TemporaryDirectory() as folder:
         DATA, OUT = pathlib.Path(folder), pathlib.Path(folder) / "map"
         near, far, gone = ({"id": f"map-a-{n}", "title": n, "x": 0.5, "y": 0.5} for n in ("near", "far", "gone"))
