@@ -422,7 +422,7 @@
    "options": [
     {
      "choice": "Help Frankie",
-     "immediate": "Jason dances and the robbery stays quiet.",
+     "immediate": "Jason dances and Lucia reaches the office unnoticed. The guards catch her after she opens the safe.",
      "longTerm": "You avoid a wanted level.",
      "effects": [
       "story"
@@ -441,7 +441,8 @@
     "https://beebom.com/gta-6-choices-consequences/",
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
-    "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/"
+    "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
+    "https://www.giga.de/games/gta-6-afternoon-delight-32-loesung-helfen-und-tanzen-oder-nicht--01M8VNY26RSC85GXH9BBVNWA9T"
    ],
    "missionId": "m32-afternoon-delight"
   },
@@ -1825,7 +1826,7 @@
     },
     {
      "id": "R32A",
-     "label": "Quiet robbery, no wanted level",
+     "label": "Initially unseen, no wanted level",
      "kind": "step"
     },
     {

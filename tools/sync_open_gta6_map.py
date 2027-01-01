@@ -173,6 +173,7 @@ def convert(raw):
             desc = f"{desc} Ultimate Edition only.".strip()
         if desc and desc != p["title"]:
             p["desc"] = desc
+        base.marker_hint(p)
         if PHOTOS and re.fullmatch(r"screenshots/[\w.-]+", str(r.get("screenshot"))):
             p["images"] = [SITE + r["screenshot"]]
         out.append((kind, p))

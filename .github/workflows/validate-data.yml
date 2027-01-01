@@ -35,13 +35,12 @@ jobs:
             echo "Only tools or texts changed, nothing for the apps to download."
             exit 0
           fi
-          python - <<'PY'
-          import datetime, json, pathlib
-          p = pathlib.Path("data/manifest.json")
-          m = json.loads(p.read_text(encoding="utf-8"))
-          m["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-          p.write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-          PY
+          python tools/stamp_data.py
+          python tools/stamp_data.py --check
+          if git diff --quiet -- data/manifest.json; then
+            echo "Manifest already matches the published files."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "data: stamp manifest"

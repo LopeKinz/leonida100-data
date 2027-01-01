@@ -1659,14 +1659,21 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-side-missions-list-strangers-and-freaks-questlines/",
     "https://finalboss.io/gta-6-strangers-and-freaks",
     "https://gtabase.com/gta-6/strangers/randys-wish-list",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"
    ],
    "guidePoints": [
     "map-ogm-vehicle-request-024",
-    "map-ogm-vehicle-request-025"
+    "map-ogm-vehicle-request-025",
+    "map-randy_vehicles-native_contact_vehicle_da9123e7"
    ],
    "trivia": [
-    "At Status Auto Imports, check the northeast corner for the Windsor Drop and behind the front desk for the Jubilee."
+    "At Status Auto Imports, check the northeast corner for the Windsor Drop and behind the front desk for the Jubilee.",
+    "For the 1996 Infernus, wait for the request, then check the seventh floor of the Crosstown police garage."
+   ],
+   "guideCodes": [
+    "1996 Infernus, Crosstown police garage: 5270"
    ]
   },
   {
@@ -2263,7 +2270,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://gtabase.com/gta-6/strangers/president-russos-bunkers",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.giga.de/games/gta-6-jose-bermudez-russo-mission-alle-bunker-codes-raetsel-projekt-rumba-geloest--01M9T1SZ6PBNDTESQXN9HM10GY",
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
    ],
    "guideCodes": [
     "Sharktooth bunker door: 010317",
@@ -2299,20 +2308,25 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/",
     "https://gtabase.com/gta-6/strangers/project-rumba-brainwashing",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.giga.de/games/gta-6-jose-bermudez-russo-mission-alle-bunker-codes-raetsel-projekt-rumba-geloest--01M9T1SZ6PBNDTESQXN9HM10GY",
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+    "https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough/"
    ],
    "points": [
     "map-quest-project-rumba-brainwashing"
    ],
    "guideCodes": [
     "Big Pine hatch: 085355",
-    "Black Site reception: 090607"
+    "Black Site reception: 090607",
+    "Project Rumba computer: President, Russo, 0612"
    ],
    "guidePoints": [
     "map-native_presidential_bunkers-native_presidential_bunkers_big_pine"
    ],
    "trivia": [
-    "The entrance keypad is on the tree. Check that you are using the hatch code before trying the reception door."
+    "The entrance keypad is on the tree. Check that you are using the hatch code before trying the reception door.",
+    "Past the reception door, use the red phone before the computer. Choose “Find The Source” on your first visit and “Break The Cycle” later."
    ]
   },
   {

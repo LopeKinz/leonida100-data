@@ -1076,11 +1076,21 @@
   },
   {
    "id": "styles-uhr-34-unbekannt",
-   "title": "Watch 34 (not identified yet)",
+   "title": "B&G Ark Royal Quantum (VR encounter)",
    "group": "Luxury watches",
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Uhr+%2334+%28unbekannt%29+location",
+   "video": "https://www.youtube.com/results?search_query=GTA+6+VR+Gamer+Ark+Royal+Quantum",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/"
+    "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-35-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "region": "North Key Lento, east Ambrosia or Capri",
+   "location": "In the safe in the room behind the VR player.",
+   "tip": "Save in a separate slot before visiting. Enter alone as Jason or Lucia. The houses have several different events. Only the VR player leads to this watch. Check the safe on your first visit. One watch, four possible locations.",
+   "points": [
+    "map-native_luxury_watches-watch_ark_royal_quantum_red_ambrosia",
+    "map-native_luxury_watches-watch_ark_royal_quantum_red_key_lento",
+    "map-native_luxury_watches-watch_ark_royal_quantum_red_capri_west",
+    "map-native_luxury_watches-watch_ark_royal_quantum_red_capri"
    ]
   }
  ]

@@ -1,0 +1,43 @@
+{
+ "map-randy_vehicles-native_contact_vehicle_da9123e7": {
+  "desc": "Wait for Randy to request the 1996 Infernus. Use 5270 to enter the Crosstown police garage. Go to the seventh floor.",
+  "hintCodes": [
+   "5270"
+  ],
+  "sources": [
+   "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+   "https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list"
+  ]
+ },
+ "map-firewatch_logbooks-easter_egg_stone_hills_logbook": {
+  "desc": "Look for the note in the watchtower. Try 69185 at the shed below. Another reported combination is 691865. The logbook is on the workbench.",
+  "hintCodes": [
+   "69185",
+   "691865"
+  ],
+  "sources": [
+   "https://jeanropke.github.io/GTAVIMap/locales/en.json",
+   "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+  ]
+ },
+ "map-easter_eggs_four_horsemen-horsemen_cabin": {
+  "desc": "Photograph both emails to enter the cabin. Use 7304 on the upstairs ritual room keypad for the Tallaloko Knife. The four monuments are optional.",
+  "hintCodes": [
+   "7304"
+  ],
+  "sources": [
+   "https://jeanropke.github.io/GTAVIMap/locales/en.json",
+   "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+  ]
+ },
+ "map-ogm-easter-egg-029": {
+  "desc": "After a party at the Dolphin Drive house, check the photo upstairs for the date. Use 092319 at the lower garage for the Spiderweb Coquette.",
+  "hintCodes": [
+   "092319"
+  ],
+  "sources": [
+   "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+   "https://www.gtaboss.gg/gta-6/vehicles/invetero-spiderweb-coquette"
+  ]
+ }
+}

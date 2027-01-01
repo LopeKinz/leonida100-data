@@ -63,7 +63,10 @@ jobs:
           python tools/sync_open_gta6_map.py || { git checkout -- data; git clean -fdq data; exit 1; }
 
       - name: Validate
-        run: python tools/check_data.py
+        run: |
+          python tools/check_data.py
+          python tools/stamp_data.py
+          python tools/stamp_data.py --check
       - name: Publish if changed
         run: |
           git add data

@@ -54,7 +54,7 @@ SCHEMA = {
     "Tiles": "day:str night:str",
     "Layer": "key:str name:str group:str groupName:str icon:str? color:str? category:str? collectible:bool file:str count:int",
     "MapIndex": "source:str sourceUrl:str license:str iconBase:str? tiles:Tiles layers:Layer*",
-    "Point": "id:str? title:str? x:num y:num desc:str? code:str? codeStatus:str? images:str*? anchor:str? kept:str?",
+    "Point": "id:str? title:str? x:num y:num desc:str? code:str? codeStatus:str? hintCodes:str*? images:str*? anchor:str? kept:str?",
     "PointLayer": "key:str points:Point*",
     "MapFile": "layers:PointLayer*",
     "Manifest": "schemaVersion:int updated:str files:str*",
@@ -143,6 +143,21 @@ missables, trophies = files["missables.json"]["missables"], files["trophies.json
 item_files = {f: d for f, d in files.items() if f.startswith("items/")}
 map_files = {f: d for f, d in files.items() if f.startswith("map/") and f != "map/index.json"}
 
+# Keep proper names as explicit identity entries. Missing keys silently fall back to English on iOS.
+for rows, field in [(missions, "name"), (chapters, "name"), (trophies, "name"), (cats, "name"),
+                    (missables, "title"), (item_files["items/optional.json"]["items"], "title"),
+                    (item_files["items/challenges.json"]["items"], "title")]:
+    for row in rows:
+        if row[field] not in translations:
+            err(f"i18n/de.json: missing title {row[field]!r}")
+for row in missions + item_files["items/optional.json"]["items"]:
+    for field in ("trigger", "timing", "guideCodes", "trivia", "missables"):
+        value = row.get(field)
+        if not value: continue
+        for line in value if isinstance(value, list) else [value]:
+            if line not in translations:
+                err(f"i18n/de.json: missing {row['id']}.{field}: {line!r}")
+
 # ---- Ids: one namespace, because ticks are stored by id.
 def unique(i, where):
     if i in ids: err(f"{where}: duplicate id '{i}' (also in {ids[i]})")
@@ -156,6 +171,11 @@ for f, d in map_files.items():
     for layer in d["layers"]:
         for p in layer["points"]:
             if not (0 <= p["x"] <= 1 and 0 <= p["y"] <= 1): err(f"{f}: point outside the map {p}")
+            for clue in p.get("hintCodes") or []:
+                body = p.get("desc", "")
+                if not re.fullmatch(r"[0-9]{4,6}", clue) or any(
+                        clue not in re.findall(r"[0-9]+", text) for text in (body, translations.get(body, ""))):
+                    err(f"{f}: {clue} must be present in both descriptions of {p.get('id')}")
             if layer["key"] in ("native_keypad_safes", "ogm_safes"):
                 status, code = p.get("codeStatus"), p.get("code")
                 if status in ("fixed", "possible", "reported"):
@@ -300,6 +320,13 @@ if [m["chapter"] for m in missions] != sorted(m["chapter"] for m in missions): e
 for m in missions:
     w = f"missions.json:{m['id']}"
     common(m, w)
+    if "hintKeys" in m:
+        keys = m["hintKeys"]
+        rows = m.get("missables") or []
+        if (not isinstance(keys, dict) or not set(keys).issubset(rows)
+                or not all(isinstance(value, str) and value.strip() for value in keys.values())
+                or len({keys.get(row, row) for row in rows}) != len(rows)):
+            err(f"{w}: invalid or duplicate hint save keys")
     known(m["character"], {"Jason", "Lucia", "Jason & Lucia"}, f"{w}.character")
     known(m.get("triggerType"), {"call", "text", "marker", "auto", "time"}, f"{w}.triggerType")
     for r in m.get("requires") or []: known(r, mission_by_id.keys() - {m["id"]}, f"{w}.requires")

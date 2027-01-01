@@ -43,6 +43,7 @@ TEXTS = {"map-native_unique_weapons-weapon_donnies_knife": "Sharp multipurpose k
 FOREIGN_IDS = ("map-ogm-", "map-quest-", "map-challenge-")
 # Reviewed clues and player reports for overlapping OGM safes. A nearby safe can be on a different floor.
 SAFE_NOTES = json.loads((ROOT / "tools/safe_notes.json").read_text(encoding="utf-8"))
+MARKER_HINTS = json.loads((ROOT / "tools/marker_hints.json").read_text(encoding="utf-8"))
 DOOR_NAMES = {
     "door_ac27a12965155bd9": "Lab Fees back room",
     "door_b64bddf4d4646d19": "Black Eagle warehouse office",
@@ -161,6 +162,12 @@ def pretty(key):
     return re.sub(r"^native_", "", key).replace("_", " ").strip().capitalize()
 
 
+def marker_hint(p):
+    """Keep context-only numbers out of the marker's actual unlock code."""
+    if note := MARKER_HINTS.get(p["id"]):
+        p.update(desc=note["desc"], hintCodes=note["hintCodes"])
+
+
 def safe_details(p, marker, text):
     key = marker["key"]
     ref = marker.get("descriptionI18nKey") or key
@@ -170,6 +177,8 @@ def safe_details(p, marker, text):
     p["title"] = note.get("title") or text.get(f"base.{key}.name") or "Safe"
     if note.get("desc"):
         p["desc"] = note["desc"]
+    if note.get("hintCodes"):
+        p["hintCodes"] = note["hintCodes"]
     if match := re.match(r"Configured code: ([0-9]{4,6})\.", spoiler):
         p.update(codeStatus="fixed", code=match[1])
     elif match := re.match(r"Possible codes: ([0-9]{4,6}(?: / [0-9]{4,6})+)\.", spoiler):
@@ -328,6 +337,7 @@ def main():
                     p["title"] = DOOR_NAMES.get(m["key"], p["title"])
                 if key == "native_keypad_safes":
                     safe_details(p, m, text)
+                marker_hint(p)
                 # Only app versions before the redesign read this; newer ones use the entry's "points".
                 if len(owners.get(pid, [])) == 1:
                     p["item"] = owners[pid][0]
