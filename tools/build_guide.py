@@ -90,7 +90,7 @@ for c in chapters:
       ('Story',story),('Nebenjobs ab diesem Kapitel',jobs)],chapter=n,p=c['place'])
 for m in missions:
     p=m.get('location')
-    before=[i['title'] for i in misses if i.get('before')==m['id']]
+    before=[i['title'] for i in misses if m['id'] in [i.get('before'), *(i.get('alsoBefore') or [])]]
     before.extend(i['title'] for i in sets['optional'] if i.get('availableUntil')==m['id'] and not any(i['id'] in (d.get('quests') or []) for d in misses))
     entry('story',m['name'],[ch(m['chapter']),m.get('character'),m.get('region')],[
       ('Vor dem Start erledigen',before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or m.get('loses') else None),
@@ -106,11 +106,11 @@ for opt in (True,False):
             pins=[marks[k] for k in (i.get('points') or []) if k in marks]
             p=pins[0] if len(pins)==1 else None
             chapter=i.get('chapter')
-            if chapter is None and i.get('unlockedBy'):
+            if chapter is None and i.get('unlockedBy') and not i.get('requiresDiscovery'):
                 chapter=next(m['chapter'] for m in missions if m['id']==i['unlockedBy'])
             until=i.get('availableUntil')
-            fields=[('Hinweis',condition(i)),('Vor dem Start von',names.get(until)),('Frühestens nach',names.get(i.get('unlockedBy'))),('Vorher erledigen',names.get(i.get('after'))),
-             ('Zeitpunkt',i.get('chapterNote')),('Ort',i.get('location')),('Start',i.get('trigger')),('Ziel',i.get('goal')),
+            fields=[('Hinweis',condition(i)),('Vor dem Start von',names.get(until)),('Frühestens nach',names.get(i.get('unlockedBy'))),('Vorher erledigen',names_for(([i['after']] if i.get('after') else []) + (i.get('alsoAfter') or []))),
+             ('Zeitfenster',i.get('timing')),('Zeitpunkt',i.get('chapterNote')),('Ort',i.get('location')),('Start',i.get('trigger')),('Ziel',i.get('goal')),
              *guide(i),('Tipp',i.get('tip')),('Belohnung',i.get('reward')),('Preis',i.get('price')),('Typ',i.get('kind')),
              ('Zählwert',str(i['amount']) if 'amount' in i else None)]
             if opt and p: fields.append(('In der Nähe · bis 250 m Luftlinie',nearby(p,i.get('guidePoints') or [])))
@@ -170,8 +170,8 @@ de.update({
     'Best ending: everyone survives':'Bestes Ende · Alle überleben','Jason takes the fall':'Jason nimmt die Schuld auf sich','Failed Escape':'Gescheiterte Flucht',
     'No Surrender':'Keine Kapitulation','Jason escapes with Rocco':'Jason flieht mit Rocco','The Sacrifice: Stay Down':'Das Opfer · Bleib unten',
     "Mendez's deal: buried in the Swamp":'Mendez’ Deal · Im Sumpf begraben','How many endings there are':'Wie viele Enden gibt es?',
-    'Lab Fees back room':'Hinterzimmer bei „Lab Fees“','Black Eagle warehouse office':'Büro im Lager von Black Eagle',"Nancy's Garage":'Nancys Garage'
 })
+de.update(load('i18n/de'))
 totalcodes=sum(bool(s.get('code')) for s in safes)
 stamp=datetime.datetime.fromisoformat(manifest['updated'].replace('Z','+00:00')).strftime('%d.%m.%Y')
 counts=collections.Counter(r['kind'] for r in rows)
@@ -243,6 +243,7 @@ function translated(text,de){
  const dict=de?deText:enText;
  if(Object.prototype.hasOwnProperty.call(dict,text))return dict[text];
  if(text.includes(' · '))return text.split(' · ').map(s=>translated(s,de)).join(' · ');
+ if(de && text.startsWith('vor '))return 'vor '+translated(text.slice(4),true);
  if(de)return text.replace(/^Door ([a-f0-9]{12,})$/,'Tür $1');
  return text.replace(/^Kapitel (\d+)$/,'Chapter $1').replace(/^(\d+) Missionen$/,'$1 missions').replace(/^1 Mission$/,'1 mission')
    .replace(/^(\d+) Nebenjobs$/,'$1 side jobs').replace(/^1 Nebenjob$/,'1 side job').replace(/^([\d.]+) % Gewicht$/,'$1% weight').replace(/^vor /,'before ');

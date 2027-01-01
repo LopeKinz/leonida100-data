@@ -232,7 +232,8 @@
    "requires": [
     "m03-gear-up",
     "m04-just-a-scratch",
-    "m05-lab-fees"
+    "m05-lab-fees",
+    "m06-unwanted-attention"
    ],
    "description": "Collect rent from a tenant by fixing her plumbing: find the plunger in the bathroom, clear the kitchen sink, then repair the pipes under it with a wrench. A dialogue choice early on lets you let her talk or interrupt.",
    "rewards": [
@@ -243,7 +244,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-pipework",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
    ],
    "location": {
     "x": 0.555732,
@@ -500,7 +502,8 @@
    "giver": "Brian",
    "trigger": "Go to Brian's marina, climb to his office upstairs and talk to him.",
    "requires": [
-    "m12-buck-me"
+    "m12-buck-me",
+    "m13-clean-up-after-donnie"
    ],
    "description": "Pressure-wash a boat, then fly Brian's seaplane to pick up a package from the water and deliver it to three drop points by air. A gunfight with unpaid smugglers lets you choose how aggressive to be. Do not wreck the plane.",
    "rewards": [
@@ -520,7 +523,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-down-to-earth",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"
    ],
    "location": {
     "x": 0.54162,
@@ -608,14 +612,16 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-day-release",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
    ],
    "guidePoints": [
     "map-ogm-clothing-pickups-067",
     "map-ogm-easter-egg-273"
    ],
    "trivia": [
-    "Ride with Jason on the jet ski for a relationship boost. On the yacht, look for the ledger and talk to the couple at the middle deck railing."
+    "Ride with Jason on the jet ski for a relationship boost. On the yacht, look for the ledger and talk to the couple at the middle deck railing.",
+    "If Lucia calls about a short shift, accept and collect her by car before 4 PM that day."
    ]
   },
   {
@@ -883,7 +889,9 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-whats-in-the-bag",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in"
    ],
    "guidePoints": [
     "map-easter_eggs_misc-easter_egg_vercetti_gnome",
@@ -891,7 +899,8 @@
     "map-quest-gellhorn-s-missing-tourists"
    ],
    "trivia": [
-    "Check the motel's office bathroom and shared kitchen for cards while you still have access. There is also a familiar shirt pattern on the rooftop gnome."
+    "Check the motel's office bathroom and shared kitchen for cards while you still have access. There is also a familiar shirt pattern on the rooftop gnome.",
+    "Visit Linda at reception before starting “Just Moved In”. Going there first can bring the price down from $1,080 to $900."
    ]
   },
   {
@@ -949,10 +958,12 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/"
    ],
    "trivia": [
-    "Each supply is paid for as you pick it up. After the eighth, walk straight out and take the bags back."
+    "Each supply is paid for as you pick it up. After the eighth, walk straight out and take the bags back.",
+    "Settle the motel bill before “Slam Dunk”. If you left a necklace as security, get it back."
    ]
   },
   {
@@ -985,7 +996,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-girls-trip",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.theclick.gg/gta-6-chapter-2-missables/"
    ],
    "location": {
     "x": 0.427818,
@@ -997,7 +1009,7 @@
     "map-native_region_clubs-native_catalog_263e0d6a"
    ],
    "trivia": [
-    "Vicki is in room 10. After the trip, visit Delights promptly if you want to see her special dance."
+    "Vicki is in room 10. For her special scene try Delights as Lucia between 3 and 6 PM on the day of the trip."
    ]
   },
   {
@@ -1104,7 +1116,10 @@
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-slam-dunk"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-slam-dunk",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser",
+    "https://www.theclick.gg/gta-6-chapter-2-missables/",
+    "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"
    ],
    "location": {
     "x": 0.384103,
@@ -1116,7 +1131,8 @@
     "map-dunk_dropoff-native_activity_location_f2202f3c"
    ],
    "trivia": [
-    "If Dunk has yet to call, continue another job. Once he opens for business he buys marked bills, jewelry and narcotics here."
+    "If Dunk has yet to call, continue another job. Once he opens for business he buys marked bills, jewelry and narcotics here.",
+    "At the airfield search Dr. Bill before leaving. You can pick up about $1,000."
    ]
   },
   {
@@ -1265,7 +1281,6 @@
    "description": "Fight through gunmen at the motel and hold the office with gunfire, switching between Jason and Lucia. Then steal a dirt bike, catch Jason's car and shoot at pursuers from the passenger seat.",
    "missables": [
     "Collect the Vicki and Victor Maravilla cards in the motel before you leave.",
-    "Watch Vicki's special dance at Delights before you leave, if you have not yet.",
     "Save in a separate slot before you open the bathroom door."
    ],
    "loses": [
@@ -1284,13 +1299,15 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out",
     "https://finalboss.io/gta-6-walkthrough",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.theclick.gg/gta-6-chapter-2-missables/"
    ],
    "guidePoints": [
     "map-easter_eggs_misc-easter_egg_vercetti_gnome"
    ],
    "trivia": [
-    "The shotgun is on the bed. Before touching the bathroom door, check the roof for the gnome and the kitchen fridge for a card."
+    "The shotgun is on the bed. Before touching the bathroom door, check the roof for the gnome and the kitchen fridge for a card.",
+    "Before leaving, help Wyman with the Dominator in the motel lot. Check the reading material at reception and in the cafeteria."
    ]
   },
   {
@@ -1433,7 +1450,7 @@
    "character": "Jason & Lucia",
    "region": "Andrews Antiques, Capri",
    "area": "Capri",
-   "trigger": "Take the statue bag from the closet in your Bayside apartment, then follow the Visit the Antique Store task to Andrews Antiques in Capri.",
+   "trigger": "Pick up the statue in the Bayside apartment closet. If you finished “Caught Slipping” first, collect it at Big House Storage instead. Follow the antique shop marker to Capri.",
    "triggerType": "marker",
    "requires": [
     "m35-dealer-s-choice"
@@ -1450,7 +1467,12 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/",
+    "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+    "https://allthings.how/gta-6-optional-missions/",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC"
    ],
    "location": {
     "x": 0.366841,
@@ -1462,7 +1484,10 @@
     "map-native_luxury_watches-watch_crowex_octane_bobby_ambrose"
    ],
    "trivia": [
-    "The watch offered as collateral is the Crowex Octane Bobby Ambrose. Save in a separate slot before answering Halifax."
+    "The watch offered as collateral is the Crowex Octane Bobby Ambrose. Save in a separate slot before answering Halifax.",
+    "For the watch, hand over the statue the first time Halifax asks. A later call can save the follow-up jobs, but guides say the watch is gone.",
+    "Look for “Explore Capri Together” immediately after the conversation, before entering another store or leaving town.",
+    "Search Halifax’s storage room for cash and jewelry. You can also take the 1932 Vapid Hustler."
    ]
   },
   {
@@ -1528,10 +1553,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/"
    ],
    "trivia": [
-    "The tail begins as soon as you check Mia's note. Watch the arrow and keep it white. Payment can take several in-game days."
+    "The tail begins as soon as you check Mia's note. Watch the arrow and keep it white. Payment can take several in-game days.",
+    "Near Hamlet watch Lucia’s phone for Shayna. Some players only see the timed pickup after “Lawyer Up”."
    ]
   },
   {
@@ -1680,10 +1708,10 @@
    "region": "Jack of Hearts nightclub",
    "area": "Vice City",
    "giver": "Boobie",
-   "trigger": "After the first part of “Dubious Provenance”, go to the Jack of Hearts nightclub as Jason and talk to Boobie.",
+   "trigger": "After “Welcome to Vice City”, try talking to Boobie at the Jack of Hearts as Jason. If the marker is absent, check again after “Dubious Provenance”.",
    "triggerType": "marker",
    "requires": [
-    "m37-dubious-provenance"
+    "m34-welcome-to-vice-city"
    ],
    "description": "Drive Boobie to three stops, then chase the thieves who took a cash bag by jet ski, shooting at them and collecting the bag from the water. End with a drive to a smoke shop.",
    "unlocks": [
@@ -1700,7 +1728,9 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-boobie-time",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.giga.de/games/gta-6-boobie-time-46-loesung-yasmani-freischalten--01M9TSH2V2HVJSJ6TFXD9N23TX",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC"
    ],
    "location": {
     "x": 0.618293,
@@ -1759,24 +1789,28 @@
    "character": "Jason & Lucia",
    "region": "Bayside apartment",
    "area": "Bayside",
-   "trigger": "Follow the waypoint to your Bayside apartment. A scene at the door after the break-in starts the chase.",
+   "trigger": "After “Boobie Time” and “First Impressions”, go inside the Bayside apartment to trigger the scene. You can try it without waiting for a call.",
    "triggerType": "marker",
    "requires": [
+    "m44-boobie-time",
     "m45-first-impressions"
    ],
    "description": "Chase thieves who ran off with a bag: Lucia pursues on foot and intimidates one in a parked car, while Jason catches another in a pawn shop and fights a masked man. Finish with a pickup drive to a storage facility.",
    "unlocks": [
     "Storage unit A726 at Big House Storage"
    ],
-   "missables": [
-    "Do not give Halifax the statue in “Dubious Provenance”, or this mission is locked out."
-   ],
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-caught-slipping"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-caught-slipping",
+    "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+    "https://www.theclick.gg/gta-6-caught-slipping-walkthrough/",
+    "https://gta.guide/gta-6/missions/caught-slipping",
+    "https://allthings.how/gta-6-caught-slipping-walkthrough/",
+    "https://www.giga.de/games/gta-6-falsche-adresse-48-loesung-so-fangt-ihr-die-diebe--01M9ZEXPEPKDAHSG73KNZMKF2K",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC"
    ],
    "location": {
     "x": 0.626386,
@@ -1785,7 +1819,8 @@
     "anchor": "map-ogm-safehouse-002"
    },
    "trivia": [
-    "Remember storage unit A726 at Big House Storage. It becomes yours after the chase."
+    "Remember storage unit A726 at Big House Storage. It becomes yours after the chase.",
+    "If you have not started “Dubious Provenance”, pick up the statue from storage after the chase."
    ]
   },
   {
@@ -2107,7 +2142,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/"
    ],
    "location": {
     "x": 0.632147,
@@ -2119,7 +2155,8 @@
     "map-native_unique_weapons-weapon_gils_kalinga_50"
    ],
    "trivia": [
-    "The remote in the left desk drawer reveals the safe. Open the office window for the winch. You can repeat the practice drill."
+    "The remote in the left desk drawer reveals the safe. Open the office window for the winch. You can repeat the practice drill.",
+    "When you return the safe, choose “Practice Now” and open it all the way before you leave the drill."
    ]
   },
   {
@@ -2285,7 +2322,11 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-laptop-password",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+    "https://www.theclick.gg/gta-6-caught-slipping-walkthrough/",
+    "https://gta.guide/gta-6/missions/caught-slipping",
+    "https://allthings.how/gta-6-caught-slipping-walkthrough/"
    ],
    "guideCodes": [
     "Bayside laptop: Muffins, Queen, 15"
@@ -2295,7 +2336,8 @@
     "map-garages-native_activity_location_6edea84d"
    ],
    "trivia": [
-    "Before leaving Bayside, read Vanessa's laptop chat. The garage can hold a registered vehicle as well as giving you the pink Growler."
+    "Before leaving Bayside, read Vanessa's laptop chat. The garage can hold a registered vehicle as well as giving you the pink Growler.",
+    "If “Caught Slipping” is still missing, try going inside the Bayside apartment before the heist."
    ]
   },
   {
@@ -2364,10 +2406,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://finalboss.io/gta-6-chapter-4-walkthrough"
+    "https://finalboss.io/gta-6-chapter-4-walkthrough",
+    "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+    "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
    ],
    "trivia": [
-    "Pick up the phone on the table to begin. This flashback unlocks the BuckMe Black upgrade."
+    "Pick up the phone on the table to begin. This flashback unlocks the BuckMe Black upgrade.",
+    "Go to the Y Hotel balcony immediately after the flashback. Arrange “Pool Day” with Lucia before starting another story mission."
    ]
   },
   {
@@ -2465,10 +2510,12 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/"
+    "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
    ],
    "trivia": [
-    "As Lucia, keep left to reach the stairwell. The silenced pistol starts with no spare ammunition."
+    "As Lucia, keep left to reach the stairwell. The silenced pistol starts with no spare ammunition.",
+    "If Felipe bailed during the heist, look out for Andrea’s call about Millport. Finish her job before “Power Play”."
    ]
   },
   {
@@ -2498,10 +2545,13 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
-    "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
+    "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/"
    ],
    "trivia": [
-    "Take the elevator to the storage locker for the drive. The houseboat is docked in Leonard County for this job."
+    "Take the elevator to the storage locker for the drive. The houseboat is docked in Leonard County for this job.",
+    "Fit in “It’s a Date!” before “Making Gainz”. Public outings together can be unavailable until “VCIA Takedown”."
    ]
   },
   {
@@ -2587,7 +2637,8 @@
    "triggerType": "marker",
    "needs": "Finish “Making Gainz” first.",
    "requires": [
-    "m66-photo-shoot"
+    "m66-photo-shoot",
+    "m67-making-gainz"
    ],
    "description": "As Jason, help Dre'Quan in a parking-lot scuffle, pick an outfit for him at a clothing store, then go with him to meet a club owner.",
    "sources": [
@@ -3083,13 +3134,16 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
     "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
    ],
    "guidePoints": [
     "map-ogm-unique-weapon-093"
    ],
    "trivia": [
-    "Look on the ground by the crashed truck before Jason's section ends. The LMG is a pickup you can leave behind."
+    "Look on the ground by the crashed truck before Jason's section ends. The LMG is a pickup you can leave behind.",
+    "Before sitting down at the café for Yasmani, finish “Steal the Gold Blammer” if it is still open. Starting the vault jobs can skip the necklace."
    ]
   },
   {

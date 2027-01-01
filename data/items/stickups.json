@@ -1,6 +1,6 @@
 {
  "category": "stickups",
- "found": 107,
+ "found": 91,
  "items": [
   {
    "id": "stickups-xero-food-mart-southwind",
@@ -14,8 +14,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Southwind+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-leonida-key-lento-mini-mart",
@@ -29,8 +31,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Key+Lento+Mini+Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-247-key-lento",
@@ -44,7 +48,16 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Key+Lento+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. Check the rack for RX Men and Off the Hook. For the Bronze Right Wing card, climb the ladder behind Marbles and jump to the canopy above the pumps.",
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_rx_men_01",
+    "map-native_cards_eduni-card_ed_comics_right_wing_bronze"
    ]
   },
   {
@@ -59,7 +72,14 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Randy%27s+Big+Gas+Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too. The maroon Wokester card is in an open filing cabinet behind the staff door.",
+   "guidePoints": [
+    "map-native_cards_ratface-card_ratface_wokester_maroon"
    ]
   },
   {
@@ -74,8 +94,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Poppers+Convenience+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too."
   },
   {
    "id": "stickups-jim-s-mini-mart",
@@ -89,8 +111,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Jim%27s+Mini+Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-xero-food-mart-grassrivers-1",
@@ -101,10 +125,17 @@
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Grassrivers+1+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f884d000_2898624859"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. The red Right Wing card is on a shelf in the staff storeroom.",
+   "guidePoints": [
+    "map-native_cards_amhero-card_americas_hero_right_wing_red"
    ]
   },
   {
@@ -112,29 +143,41 @@
    "title": "Xero Food Mart - Grassrivers 2",
    "kind": "Convenience store",
    "region": "Near Capri, Mariana County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Grassrivers+2+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f884d000_3351955932"
-   ]
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-xero-food-mart-capri",
    "title": "Xero Food Mart - Capri",
    "kind": "Convenience store",
    "region": "Near Capri, Mariana County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8890000_746011091"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Capri+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Check the staff noticeboard for the purple Brianna Blue card. The safe on the filing cabinet left of the office desk needs no code.",
+   "guidePoints": [
+    "map-native_cards_jack_of_hearts-card_jack_of_hearts_brianna_blue_purple",
+    "map-ogm-safe-318"
    ]
   },
   {
@@ -142,14 +185,23 @@
    "title": "LTD Food Mart - Capri",
    "kind": "Convenience store",
    "region": "Near Capri, Mariana County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_catalog_4647837b"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Capri+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash too. The blue Ratster card sits on the break room microwave. Look for High Rollerz on the magazine rack.",
+   "guidePoints": [
+    "map-native_cards_ratface-card_ratface_the_ratster_blue",
+    "map-ogm-magazine-113"
    ]
   },
   {
@@ -164,7 +216,14 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Leonida+Truck+Stop+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 2 registers. Look on the office shelves for the orange General Surgeon card.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_general_surgeon_orange"
    ]
   },
   {
@@ -179,7 +238,15 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Globe+Oil+Food+Center+-+Hamlet+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too. Look in the staff bathroom for the pink Funny Bones card. The office safe is on a black filing cabinet under the Dad Mom poster.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_funny_bones_pink",
+    "map-ogm-safe-142"
    ]
   },
   {
@@ -194,7 +261,14 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Righto+Cash+%26+Carry+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Check the rack on the right for PÊCHE. Through the Staff Only doors under the Mexican flag, look by the monitor for a safe that needs no code.",
+   "guidePoints": [
+    "map-ogm-magazine-162",
+    "map-ogm-safe-143"
    ]
   },
   {
@@ -209,8 +283,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ramon%27s+Groceries+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-ltd-food-mart-hamlet",
@@ -224,7 +300,14 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Hamlet+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Find the Alexander Avain card in the back room.",
+   "guidePoints": [
+    "map-native_cards_penetrators-card_penetrators_alexander_avain_navy_blue"
    ]
   },
   {
@@ -239,7 +322,16 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Hamlet+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 2 registers. Look for loose cash too. Pick up ¡BOMBAZO!, Special Friends Force and Body Copy on the rack by the cashier.",
+   "guidePoints": [
+    "map-ogm-magazine-063",
+    "map-ogm-comics-009",
+    "map-ogm-magazine-166"
    ]
   },
   {
@@ -247,14 +339,25 @@
    "title": "Xero Food Mart - Southside",
    "kind": "Convenience store",
    "region": "Near Southside, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8877000_3444989325"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Southside+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "https://www.powerpyx.com/gta-6-liberty-city-penetrators-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Check the rack for Driveshaft and PÊCHE. The Taylor Blanc card is in the station office.",
+   "guidePoints": [
+    "map-ogm-magazine-070",
+    "map-ogm-magazine-145",
+    "map-native_cards_penetrators-card_penetrators_taylor_blanc_standard"
    ]
   },
   {
@@ -262,15 +365,18 @@
    "title": "Ron Stop'N'Snack - Southside",
    "kind": "Convenience store",
    "region": "Near Southside, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8877000_658379352"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Southside+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-wells-rosa",
@@ -284,22 +390,32 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Wells+Rosa+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security."
   },
   {
    "id": "stickups-247-west-vice-dale-county",
    "title": "247 - West Vice-Dale County",
    "kind": "Convenience store",
    "region": "Near Breakwater Quarry, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f884b000_3776838188"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+West+Vice-Dale+County+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash too. Look for the General Surgeon card on the storeroom noticeboard.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_general_surgeon_light_blue"
    ]
   },
   {
@@ -314,7 +430,15 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Tequesta+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. The blue Todd Lang card sits in a recess at the far left of the staff area. There is also a small safe in the shop.",
+   "guidePoints": [
+    "map-native_cards_ratface-card_ratface_todd_lang_blue",
+    "map-ogm-safe-317"
    ]
   },
   {
@@ -322,44 +446,60 @@
    "title": "Quick Picks Mini Mart",
    "kind": "Convenience store",
    "region": "Near Downtown, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f881c000_1519454893"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Quick+Picks+Mini+Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. The entrance is next to Ed’s Pizza."
   },
   {
    "id": "stickups-247-downtown",
    "title": "247 - Downtown",
    "kind": "Convenience store",
    "region": "Near Little Cuba, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f881c000_2594336290"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Downtown+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 8 registers. Take the escalators in the main hall of the Vice Civic Center mall to the upper floor."
   },
   {
    "id": "stickups-ron-stop-n-snack-little-cuba",
    "title": "Ron Stop'N'Snack - Little Cuba",
    "kind": "Convenience store",
    "region": "Near Little Cuba, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8877000_2869629154"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Little+Cuba+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too. Look for the blue They card on the staff fridge door. Check the rack for Ratface and ¡BOMBAZO! too.",
+   "guidePoints": [
+    "map-native_cards_amhero-card_americas_hero_they_blue",
+    "map-ogm-magazine-160",
+    "map-ogm-magazine-161"
    ]
   },
   {
@@ -367,29 +507,40 @@
    "title": "Xero Food Mart - Salton",
    "kind": "Convenience store",
    "region": "Near Salton, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8877000_720896810"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Salton+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-ron-stop-n-snack-salton",
    "title": "Ron Stop'N'Snack - Salton",
    "kind": "Convenience store",
    "region": "Near Salton, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8877000_2305826490"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Salton+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for loose cash too. The pink Christel card is on the toilet in the staff bathroom.",
+   "guidePoints": [
+    "map-native_cards_jack_of_hearts-card_jack_of_hearts_christel_pink"
    ]
   },
   {
@@ -397,14 +548,21 @@
    "title": "Delgado & Sons",
    "kind": "Convenience store",
    "region": "Near Salton, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f882a000_4127744893"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Delgado+%26+Sons+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. A red Pay ’n’ Spray garage door marks the corner. Check the office at the back of the store for a safe.",
+   "guidePoints": [
+    "map-ogm-safe-332"
    ]
   },
   {
@@ -412,14 +570,23 @@
    "title": "Ron Stop'N'Snack - Balsero 1",
    "kind": "Convenience store",
    "region": "Near Balsero, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+1+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
    ],
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f882a000_1691196135"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash too. The Julian Hall card is on the microwave in the break room. Check the office for a small cash box.",
+   "guidePoints": [
+    "map-native_cards_flamingos-card_flamingos_julian_hall_standard",
+    "map-ogm-safe-329"
    ]
   },
   {
@@ -427,29 +594,40 @@
    "title": "Ron Stop'N'Snack - Balsero 2",
    "kind": "Convenience store",
    "region": "Near Balsero, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Balsero+2+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f882a000_3534139419"
-   ]
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash too."
   },
   {
    "id": "stickups-globe-oil-food-center-crosstown",
    "title": "Globe Oil Food Center - Crosstown",
    "kind": "Convenience store",
    "region": "Near Crosstown, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f885f000_2814086816"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Globe+Oil+Food+Center+-+Crosstown+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Check the desk in the staff office for the blue The Educated Woman card.",
+   "guidePoints": [
+    "map-native_cards_amhero-card_americas_hero_the_educated_woman_blue"
    ]
   },
   {
@@ -464,8 +642,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hugo%27s+Quick-Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for loose cash too."
   },
   {
    "id": "stickups-xyz-market",
@@ -479,8 +659,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+XYZ+Market+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too."
   },
   {
    "id": "stickups-xero-food-mart-crosstown",
@@ -494,52 +676,70 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Crosstown+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security."
   },
   {
    "id": "stickups-emilio-s-auto-center-food-store",
    "title": "Emilio's Auto Center Food Store",
    "kind": "Convenience store",
    "region": "Near Rockridge, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8872000_3471740593"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Emilio%27s+Auto+Center+Food+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-rico-s-convenience-store",
    "title": "Rico's Convenience Store",
    "kind": "Convenience store",
    "region": "Near Rockridge, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8872000_903251171"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Rico%27s+Convenience+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security."
   },
   {
    "id": "stickups-xero-food-mart-rockridge",
    "title": "Xero Food Mart - Rockridge",
    "kind": "Convenience store",
    "region": "Near Rockridge, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8872000_690388833"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Rockridge+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 2 registers. Look for loose cash too. Look for the orange Side Effect card on the floor of the staff bathroom. Check the rack for RX Men and Body Copy.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_side_effect_orange",
+    "map-ogm-comics-010",
+    "map-ogm-magazine-159"
    ]
   },
   {
@@ -547,15 +747,18 @@
    "title": "Blessed Food Market",
    "kind": "Convenience store",
    "region": "Near La Perle, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8872000_2572088843"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Blessed+Food+Market+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. Look for the sunglasses stand inside the market."
   },
   {
    "id": "stickups-vetiver-minimarket",
@@ -569,22 +772,32 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Vetiver+Minimarket+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security."
   },
   {
    "id": "stickups-247-bayside",
    "title": "247 - Bayside",
    "kind": "Convenience store",
    "region": "Near Bayside, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f885a000_1980134244"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Bayside+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. Look for Driveshaft and ¡BOMBAZO! on the magazine rack.",
+   "guidePoints": [
+    "map-ogm-magazine-093",
+    "map-ogm-magazine-094"
    ]
   },
   {
@@ -592,14 +805,24 @@
    "title": "Xero Food Mart - La Perle",
    "kind": "Convenience store",
    "region": "Near Stockyard, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8872000_811087017"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+La+Perle+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. The Daisy card is pinned to the corkboard by the staff fridge. Ratface and Special Friends Force share a magazine rack.",
+   "guidePoints": [
+    "map-native_cards_delights-card_delights_daisy_standard",
+    "map-native_reading_collectibles-readable_ratface_01",
+    "map-native_reading_collectibles-readable_special_friends_force_01"
    ]
   },
   {
@@ -607,14 +830,22 @@
    "title": "Ron Stop'N'Snack - Bayside",
    "kind": "Convenience store",
    "region": "Near Stockyard, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f885a000_4193837629"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Bayside+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 2 registers. The hot dogs by the register cost $4. Find the pink Dr. Placebo card on a shelf in the staff storeroom.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_dr_placebo_pink"
    ]
   },
   {
@@ -622,29 +853,40 @@
    "title": "247 - Washington Beach",
    "kind": "Convenience store",
    "region": "Near Leaf Links, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8863000_3956407450"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Washington+Beach+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-ron-stop-n-snack-washington-beach",
    "title": "Ron Stop'N'Snack - Washington Beach",
    "kind": "Convenience store",
    "region": "Near Washington Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8863000_2723575380"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ron+Stop%27N%27Snack+-+Washington+Beach+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too. The red Great Uncle Sam card is in the staff bathroom.",
+   "guidePoints": [
+    "map-native_cards_amhero-card_americas_hero_great_uncle_sam_red"
    ]
   },
   {
@@ -652,29 +894,44 @@
    "title": "A&L Surf Mart",
    "kind": "Convenience store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_catalog_eb2dff92"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+A%26L+Surf+Mart+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "The map lists this target without a payout or security rating. 1 register. Look along Atlantic Ave."
   },
   {
    "id": "stickups-247-ocean-beach",
    "title": "247 - Ocean Beach",
    "kind": "Convenience store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f886d000_1634137348"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Ocean+Beach+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-vice-city-manatees-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. Use 1739 on the larger back room safe for the Bronze Dominic Brizzolato card. Look for Body Copy and High Rollerz on the magazine rack.",
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_3d6d86735c854d7b",
+    "map-native_cards_manatees-card_manatees_dominic_brizzolato_bronze",
+    "map-ogm-magazine-120",
+    "map-ogm-magazine-121"
    ]
   },
   {
@@ -682,30 +939,41 @@
    "title": "LTD Food Mart - Ocean Beach",
    "kind": "Convenience store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f886d000_24347193"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+LTD+Food+Mart+-+Ocean+Beach+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-the-legends-of-ratface-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too. Look for the blue Silver Age Betrayal card on the break room microwave.",
+   "guidePoints": [
+    "map-native_cards_ratface-card_ratface_silver_age_betrayal_blue"
    ]
   },
   {
    "id": "stickups-superprecious-market",
-   "title": "!Superprecious! Market",
+   "title": "¡Superprecios! Market",
    "kind": "Convenience store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f886d000_2930294387"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+%21Superprecious%21+Market+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. Look by the drinks fridges for an ATM."
   },
   {
    "id": "stickups-xero-food-mart-belville",
@@ -719,7 +987,16 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Belville+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for loose cash and a lockbox too. Find the pink Kelly card by the staff toilet. Look for PÊCHE and Driveshaft on the rack.",
+   "guidePoints": [
+    "map-native_cards_jack_of_hearts-card_jack_of_hearts_kelly_pink",
+    "map-native_reading_collectibles-readable_peche_04",
+    "map-native_reading_collectibles-readable_drive_shaft_04"
    ]
   },
   {
@@ -734,22 +1011,31 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Belville+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-alpha-convenience-store-belville",
    "title": "Alpha Convenience Store - Belville",
    "kind": "Convenience store",
    "region": "Near Belville, Leonard County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_catalog_779f8d42"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alpha+Convenience+Store+-+Belville+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 2 registers. Check the same rack for ¡BOMBAZO! and Driveshaft.",
+   "guidePoints": [
+    "map-ogm-magazine-164"
    ]
   },
   {
@@ -757,59 +1043,76 @@
    "title": "Xero Food Mart - Waning Sands",
    "kind": "Convenience store",
    "region": "Near Waning Sands, Leonard County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8852000_228391523"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Waning+Sands+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-247-waning-sands",
    "title": "247 - Waning Sands",
    "kind": "Convenience store",
    "region": "Near Waning Sands, Leonard County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8852000_3462626874"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Waning+Sands+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-xero-food-mart-buckskin-swamp-1",
    "title": "Xero Food Mart - Buckskin Swamp 1",
    "kind": "Convenience store",
    "region": "Near Balsero, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8850000_2056441606"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Buckskin+Swamp+1+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 2 registers."
   },
   {
    "id": "stickups-xero-food-mart-buckskin-swamp-2",
    "title": "Xero Food Mart - Buckskin Swamp 2",
    "kind": "Convenience store",
    "region": "Near Balsero, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8850000_851897199"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Buckskin+Swamp+2+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-vice-city-flamingos-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. The Angel Cienfuegos card is on the microwave in the staff room.",
+   "guidePoints": [
+    "map-native_cards_flamingos-card_flamingos_angel_cienfuegos_light_blue"
    ]
   },
   {
@@ -817,14 +1120,23 @@
    "title": "Xero Food Mart - South Kelly County",
    "kind": "Convenience store",
    "region": "Near Gellhorn International Raceway, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8849000_1303535944"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+South+Kelly+County+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-ed-comics-universe-collectible-card-set-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Look for a lockbox too. Look outside by the gumball machine for the orange Fornicator card. Check the office filing cabinet for a black lockbox.",
+   "guidePoints": [
+    "map-native_cards_eduni-card_ed_comics_fornicator_orange",
+    "map-ogm-safe-319"
    ]
   },
   {
@@ -832,90 +1144,108 @@
    "title": "Emerald Springs Country Store",
    "kind": "Convenience store",
    "region": "Near Frogswater, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8845000_1450114084"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Emerald+Springs+Country+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. The track behind the shop leads to an abandoned house in the woods."
   },
   {
    "id": "stickups-tucker-s-citrus-farms",
    "title": "Tucker's Citrus Farms",
    "kind": "Convenience store",
    "region": "Near Frogswater, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_catalog_73d254b9"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Tucker%27s+Citrus+Farms+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 2 registers."
   },
   {
    "id": "stickups-247-emerald-springs",
    "title": "247 - Emerald Springs",
    "kind": "Convenience store",
    "region": "Near Ambrosia, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f883c000_3627934707"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Emerald+Springs+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register."
   },
   {
    "id": "stickups-xero-food-mart-ambrosia",
    "title": "Xero Food Mart - Ambrosia",
    "kind": "Convenience store",
    "region": "Near Ambrosia, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f888d000_4091236420"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Ambrosia+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-cane-grocery",
    "title": "Cane Grocery",
    "kind": "Convenience store",
    "region": "Near Ambrosia, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f888d000_2176840815"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Cane+Grocery+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register."
   },
   {
    "id": "stickups-bunch-farms-country-store",
    "title": "Bunch Farms Country Store",
    "kind": "Convenience store",
    "region": "Near Moreau, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_catalog_d62ec2ce"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Bunch+Farms+Country+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 1 register. Look for a lockbox too. Look for the giant bunch of grapes outside the white wooden shop."
   },
   {
    "id": "stickups-alpha-convenience-store-gellhorn",
@@ -929,7 +1259,14 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Alpha+Convenience+Store+-+Gellhorn+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 2 registers. Find The Johnsons on the magazine rack inside Alpha Gas near the Starlet Motel.",
+   "guidePoints": [
+    "map-native_reading_collectibles-readable_johnsons_01"
    ]
   },
   {
@@ -944,8 +1281,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Sarena%27s+Bargain+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "The map lists this target without a payout or security rating. 1 register. Look on Glenwood Ave. The clerk may be armed."
   },
   {
    "id": "stickups-247-port-gellhorn",
@@ -959,37 +1298,49 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Port+Gellhorn+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "The map lists this target without a payout or security rating. 1 register. Look for the shop by Arrow Gas on Chickweed St."
   },
   {
    "id": "stickups-dale-s-shopwell",
    "title": "Dale's Shopwell",
    "kind": "Convenience store",
    "region": "Near Port Gellhorn, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8886000_3037903271"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dale%27s+Shopwell+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too. Look in the row of stores near Asian Fusion and Pearl House Hair Salon."
   },
   {
    "id": "stickups-eager-beaver-express",
    "title": "Eager Beaver Express",
    "kind": "Convenience store",
    "region": "Near Gellhorn International Raceway, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8886000_136256056"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Eager+Beaver+Express+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://gta6.fbritoferreira.com/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for loose cash and a lockbox too. The gas station is next to Bargain World. Watch for trouble behind the building at night. The office safe sits on the desk left of the computer and needs no code.",
+   "guidePoints": [
+    "map-ogm-safe-326"
    ]
   },
   {
@@ -997,44 +1348,58 @@
    "title": "Huck's Pump N Go",
    "kind": "Convenience store",
    "region": "Near Grayson, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8825000_1653492427"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Huck%27s+Pump+N+Go+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-247-west-kalaga",
    "title": "247 - West Kalaga",
    "kind": "Convenience store",
    "region": "Near Moreau, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8825000_1127376177"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+West+Kalaga+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-redshaw-s-general-store",
    "title": "Redshaw's General Store",
    "kind": "Convenience store",
    "region": "Near Moreau, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8825000_2366092815"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Redshaw%27s+General+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-right-wing-americas-hero-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register. Check the noticeboard outside for the white Right Wing card.",
+   "guidePoints": [
+    "map-native_cards_amhero-card_americas_hero_right_wing_white"
    ]
   },
   {
@@ -1042,29 +1407,40 @@
    "title": "247 - Millport",
    "kind": "Convenience store",
    "region": "Near Millport, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8858000_2750095"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+247+-+Millport+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-xero-food-mart-millport",
    "title": "Xero Food Mart - Millport",
    "kind": "Convenience store",
    "region": "Near Millport, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8855000_3089132314"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Xero+Food+Mart+-+Millport+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-liberty-city-swingers-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 2 registers. The silver Mario Rugama card is on a table outside the gas station.",
+   "guidePoints": [
+    "map-native_cards_swingers-card_swingers_mario_rugama_silver"
    ]
   },
   {
@@ -1072,15 +1448,18 @@
    "title": "Trotman's Supermarket",
    "kind": "Convenience store",
    "region": "Near Millport, Lummox County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_convenience_stores-native_shop_region_f8855000_3149742044"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Trotman%27s+Supermarket+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-marbles-key-lento",
@@ -1094,53 +1473,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Key+Lento%29+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-pollo-diablo-hamlet",
-   "title": "Pollo Diablo (Hamlet)",
-   "kind": "Fast food restaurant",
-   "region": "Near Hamlet, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_69f05d99"
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Hamlet%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-chacey-s-southside",
-   "title": "Chacey's (Southside)",
-   "kind": "Fast food restaurant",
-   "region": "Near Southside, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8877000_1324854241"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Chacey%27s+%28Southside%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-peewees-southside",
-   "title": "Peewees (Southside)",
-   "kind": "Fast food restaurant",
-   "region": "Near Southside, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8877000_1329899059"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Southside%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
+   "tip": "Estimated take $500–$2,000. Low security."
   },
   {
    "id": "stickups-frank-s-waffles",
@@ -1154,203 +1490,46 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Frank%27s+Waffles+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-marbles-salton",
-   "title": "Marbles (Salton)",
-   "kind": "Fast food restaurant",
-   "region": "Near Tequesta, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8877000_944181946"
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Salton%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-pollo-diablo-vcia",
-   "title": "Pollo Diablo (VCIA)",
-   "kind": "Fast food restaurant",
-   "region": "Near Salton, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8877000_4057777776"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28VCIA%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-chacey-s-salton",
-   "title": "Chacey's (Salton)",
-   "kind": "Fast food restaurant",
-   "region": "Near Balsero, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8877000_65820723"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Chacey%27s+%28Salton%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-marbles-west-vice-dale",
-   "title": "Marbles (West Vice-Dale)",
-   "kind": "Fast food restaurant",
-   "region": "Near Breakwater Quarry, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f884b000_1625476361"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28West+Vice-Dale%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-peewees-rockridge",
-   "title": "Peewees (Rockridge)",
-   "kind": "Fast food restaurant",
-   "region": "Near Rockridge, Vice-Dale County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_677722e1"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Rockridge%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
+   "tip": "Estimated take $1,000–$3,000. Low security."
   },
   {
    "id": "stickups-burger-shot-ocean-beach",
    "title": "Burger Shot (Ocean Beach)",
    "kind": "Fast food restaurant",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Burger+Shot+%28Ocean+Beach%29+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
    "points": [
     "map-native_region_fast_food-native_shop_region_f886d000_1168772276"
-   ]
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 3 registers."
   },
   {
    "id": "stickups-pollo-diablo-ocean-beach",
    "title": "Pollo Diablo (Ocean Beach)",
    "kind": "Fast food restaurant",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_fast_food-native_shop_region_f886d000_2753446836"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Ocean+Beach%29+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-taco-bomb-belville",
-   "title": "Taco Bomb (Belville)",
-   "kind": "Fast food restaurant",
-   "region": "Near Belville, Leonard County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_b2d46cfc"
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Belville%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-peewees-belville",
-   "title": "Peewees (Belville)",
-   "kind": "Fast food restaurant",
-   "region": "Near Belville, Leonard County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8894000_3856171965"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Peewees+%28Belville%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-taco-bomb-waning-sands",
-   "title": "Taco Bomb (Waning Sands)",
-   "kind": "Fast food restaurant",
-   "region": "Near Waning Sands, Leonard County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_b6f080e3"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Waning+Sands%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-pollo-diablo-waning-sands",
-   "title": "Pollo Diablo (Waning Sands)",
-   "kind": "Fast food restaurant",
-   "region": "Near Waning Sands, Leonard County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_973c2c49"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Waning+Sands%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-taco-bomb-gellhorn",
-   "title": "Taco Bomb (Gellhorn)",
-   "kind": "Fast food restaurant",
-   "region": "Near Frogswater, Kelly County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_4cb2501f"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28Gellhorn%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-marbles-ambrosia",
-   "title": "Marbles (Ambrosia)",
-   "kind": "Fast food restaurant",
-   "region": "Near Ambrosia, Kelly County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f888d000_358723613"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Marbles+%28Ambrosia%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 3 registers."
   },
   {
    "id": "stickups-hank-s-waffles",
@@ -1364,38 +1543,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Hank%27s+Waffles+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-taco-bomb-west-kalaga",
-   "title": "Taco Bomb (West Kalaga)",
-   "kind": "Fast food restaurant",
-   "region": "Near Moreau, Lummox County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_catalog_d6237945"
+    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
    ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Taco+Bomb+%28West+Kalaga%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
-  },
-  {
-   "id": "stickups-pollo-diablo-millport",
-   "title": "Pollo Diablo (Millport)",
-   "kind": "Fast food restaurant",
-   "region": "Near Millport, Lummox County",
-   "chapter": 2,
-   "unlockedBy": "m26-girls-trip",
-   "points": [
-    "map-native_region_fast_food-native_shop_region_f8858000_3091812126"
-   ],
-   "video": "https://www.youtube.com/results?search_query=GTA+6+Pollo+Diablo+%28Millport%29+location",
-   "sources": [
-    "https://www.powerpyx.com/gta-6-all-fast-food-stores-locations/"
-   ]
+   "tip": "Estimated take $100–$1,000. Low security. 2 registers. Look for a lockbox too."
   },
   {
    "id": "stickups-one-stop-liquor-key-lento",
@@ -1409,8 +1560,10 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+One+Stop+Liquor+-+Key+Lento+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security."
   },
   {
    "id": "stickups-three-sheets-liquor",
@@ -1424,23 +1577,28 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Three+Sheets+Liquor+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register."
   },
   {
    "id": "stickups-discount-liquors",
    "title": "Discount Liquors",
    "kind": "Liquor store",
    "region": "Near Southside, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8877000_3164892382"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Discount+Liquors+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register."
   },
   {
    "id": "stickups-uncle-jack-s-liquor-tequesta",
@@ -1454,38 +1612,46 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Tequesta+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $500–$2,000. Low security. 1 register."
   },
   {
    "id": "stickups-liquor-store",
    "title": "Liquor Store",
    "kind": "Liquor store",
    "region": "Near Salton, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8877000_3977164067"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Liquor+Store+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-palmis-liquor",
    "title": "Palmis Liquor",
    "kind": "Liquor store",
    "region": "Near La Perle, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8872000_4091692513"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Palmis+Liquor+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $100–$1,000. Low security. 1 register."
   },
   {
    "id": "stickups-dutch-courage",
@@ -1499,22 +1665,33 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dutch+Courage+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for loose cash and a lockbox too."
   },
   {
    "id": "stickups-uncle-jack-s-liquor-bayside",
    "title": "Uncle Jack's Liquor - Bayside",
    "kind": "Liquor store",
    "region": "Near Bayside, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_catalog_d51cefaa"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Bayside+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-jack-of-hearts-dancers-collectible-card-set-locations/",
+    "https://jeanropke.github.io/GTAVIMap/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $500–$2,000. Low security. The back office safe opens with 7869 and holds the Gold Vanessa card. The rear entrance leads past the counter.",
+   "guidePoints": [
+    "map-native_keypad_safes-native_safe_fb5c728fb8918e29",
+    "map-native_cards_jack_of_hearts-card_jack_of_hearts_vanessa_gold"
    ]
   },
   {
@@ -1529,53 +1706,64 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Zak%27s+Liquor+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-one-stop-liquor-ocean-beach",
    "title": "One Stop Liquor - Ocean Beach",
    "kind": "Liquor store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8867000_3003857137"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+One+Stop+Liquor+-+Ocean+Beach+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security."
   },
   {
    "id": "stickups-corked-wine-bank",
    "title": "Corked Wine Bank",
    "kind": "Liquor store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8867000_3461108386"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Corked+Wine+Bank+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-ocean-beach-liquor",
    "title": "Ocean Beach Liquor",
    "kind": "Liquor store",
    "region": "Near Ocean Beach, Vice-Dale County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_shop_region_f8867000_3442592573"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ocean+Beach+Liquor+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-uncle-jack-s-liquor-port-gellhorn",
@@ -1589,23 +1777,94 @@
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Uncle+Jack%27s+Liquor+-+Port+Gellhorn+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "tip": "Estimated take $100–$1,000. Low security. 1 register. Look for a lockbox too."
   },
   {
    "id": "stickups-ambrosia-liquors",
    "title": "Ambrosia Liquors",
    "kind": "Liquor store",
    "region": "Near Ambrosia, Kelly County",
-   "chapter": 2,
    "unlockedBy": "m26-girls-trip",
    "points": [
     "map-native_region_liquor_stores-native_catalog_e84c867e"
    ],
    "video": "https://www.youtube.com/results?search_query=GTA+6+Ambrosia+Liquors+location",
    "sources": [
-    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/"
-   ]
+    "https://www.powerpyx.com/gta-6-all-liquor-stores-locations/",
+    "https://allthings.how/gta-6-stick-up-locations/"
+   ],
+   "requiresDiscovery": true,
+   "chapterNote": "Check Stick Ups under Robberies on the in-game map. The first chapter for this store is uncertain.",
+   "tip": "Estimated take $1,000–$3,000. Low security."
+  }
+ ],
+ "movedMarkers": [
+  {
+   "id": "stickups-pollo-diablo-hamlet",
+   "marker": "map-native_region_fast_food-native_catalog_69f05d99"
+  },
+  {
+   "id": "stickups-chacey-s-southside",
+   "marker": "map-native_region_fast_food-native_shop_region_f8877000_1324854241"
+  },
+  {
+   "id": "stickups-peewees-southside",
+   "marker": "map-native_region_fast_food-native_shop_region_f8877000_1329899059"
+  },
+  {
+   "id": "stickups-marbles-salton",
+   "marker": "map-native_region_fast_food-native_shop_region_f8877000_944181946"
+  },
+  {
+   "id": "stickups-pollo-diablo-vcia",
+   "marker": "map-native_region_fast_food-native_shop_region_f8877000_4057777776"
+  },
+  {
+   "id": "stickups-chacey-s-salton",
+   "marker": "map-native_region_fast_food-native_shop_region_f8877000_65820723"
+  },
+  {
+   "id": "stickups-marbles-west-vice-dale",
+   "marker": "map-native_region_fast_food-native_shop_region_f884b000_1625476361"
+  },
+  {
+   "id": "stickups-peewees-rockridge",
+   "marker": "map-native_region_fast_food-native_catalog_677722e1"
+  },
+  {
+   "id": "stickups-taco-bomb-belville",
+   "marker": "map-native_region_fast_food-native_catalog_b2d46cfc"
+  },
+  {
+   "id": "stickups-peewees-belville",
+   "marker": "map-native_region_fast_food-native_shop_region_f8894000_3856171965"
+  },
+  {
+   "id": "stickups-taco-bomb-waning-sands",
+   "marker": "map-native_region_fast_food-native_catalog_b6f080e3"
+  },
+  {
+   "id": "stickups-pollo-diablo-waning-sands",
+   "marker": "map-native_region_fast_food-native_catalog_973c2c49"
+  },
+  {
+   "id": "stickups-taco-bomb-gellhorn",
+   "marker": "map-native_region_fast_food-native_catalog_4cb2501f"
+  },
+  {
+   "id": "stickups-marbles-ambrosia",
+   "marker": "map-native_region_fast_food-native_shop_region_f888d000_358723613"
+  },
+  {
+   "id": "stickups-taco-bomb-west-kalaga",
+   "marker": "map-native_region_fast_food-native_catalog_d6237945"
+  },
+  {
+   "id": "stickups-pollo-diablo-millport",
+   "marker": "map-native_region_fast_food-native_shop_region_f8858000_3091812126"
   }
  ]
 }

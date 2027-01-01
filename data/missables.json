@@ -14,14 +14,15 @@
     "label": "Jason's house balcony",
     "anchor": "map-native_meditations-meditation_jasons_house"
    },
-   "consequence": "This meditation spot is gone for good, and the trophy may need it.",
+   "consequence": "The balcony scene is gone. You can still earn the meditation trophy and reach 100%.",
    "blocks100": false,
-   "trophyRisk": "Positive Mental Attitude",
-   "status": "disputed",
-   "note": "The 100% checklist needs only 15 of 18 spots. Guides disagree on whether the trophy needs this one, so do it to be safe.",
+   "status": "confirmed",
+   "note": "If you missed this, watch for “Learn to Meditate Together” once both characters are playable. Add the substitute to your in-game tally. You need 15 of 18 for 100%.",
    "sources": [
     "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
-    "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/"
+    "https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/",
+    "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+    "https://www.giga.de/games/gta-6-trophaeen-leitfaden-roadmap-fuer-alle-erfolge-achievements--01M702WD79H0081MRE45GA0Z9H"
    ],
    "quests": [
     "meditation-jason-s-house-balcony-kapitel-1"
@@ -122,14 +123,17 @@
    "deadline": "Before Chapter 3 ends",
    "before": "m59-the-cartel-heist",
    "trigger": "If you turned the statue offer down, phone Halifax back to pick up his errand again.",
-   "consequence": "Parts 2 and 3 and the Crowex watch are lost.",
+   "consequence": "A callback can still save parts 2 and 3. For the Crowex watch you need to hand over the statue at the first opportunity.",
    "status": "confirmed",
    "quests": [
     "optional-dubious-provenance-parts-2-and-3-halifax"
    ],
    "sources": [
-    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-   ]
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/"
+   ],
+   "unlockedBy": "m37-dubious-provenance"
   },
   {
    "id": "miss-race-yago",
@@ -156,17 +160,19 @@
    "chapter": 4,
    "character": "Lucia",
    "deadline": "Soon after Shayna's call",
-   "trigger": "After “Lawyer Up”, answer Shayna's call near Hamlet and pick her up right away.",
+   "trigger": "Watch Lucia’s phone near Hamlet after “South Leonida Real Estate” and again after “Lawyer Up”. Follow Shayna’s hourglass immediately.",
    "consequence": "Raph's house job, worth about $6,500, is lost. It counts toward neither 100% nor a trophy.",
    "blocks100": false,
-   "status": "confirmed",
-   "note": "Guides disagree on whether the call comes after “Lawyer Up” or “Child's Play”, so watch your phone after both.",
+   "status": "disputed",
    "quests": [
     "optional-this-is-a-free-call-from"
    ],
    "sources": [
-    "https://www.videogameschronicle.com/"
-   ]
+    "https://www.videogameschronicle.com/",
+    "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/"
+   ],
+   "unlockedBy": "m39-south-leonida-real-estate"
   },
   {
    "id": "miss-bad-driver",
@@ -174,7 +180,7 @@
    "chapter": 4,
    "deadline": "Before you start “Power Play”",
    "before": "m75-power-play",
-   "trigger": "Andrea's tip sends you to a bar in Millport for the Find Felipe job. Start it before “Power Play”.",
+   "trigger": "If Felipe abandoned the heist, listen for Andrea’s call around “Party Hard”. Follow the lead to the bar in Millport.",
    "consequence": "The side task closes once “Power Play” starts.",
    "status": "confirmed",
    "note": "Guides disagree on whether Andrea's tip comes just before or just after “Party Hard”, so watch for it around that mission.",
@@ -182,8 +188,10 @@
     "optional-bad-driver"
    ],
    "sources": [
-    "https://gta6briefing.com/guides/gta-6-missables"
-   ]
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
+   ],
+   "unlockedBy": "m64-party-hard"
   },
   {
    "id": "miss-eddie-party",
@@ -273,6 +281,42 @@
    "note": "The 100% checklist needs 30 of the 34 magazines and books, so other copies exist.",
    "sources": [
     "https://gta6briefing.com/guides/gta-6-missables"
+   ]
+  },
+  {
+   "id": "miss-ambulance-chaser",
+   "title": "Recover the ambulance",
+   "chapter": 2,
+   "unlockedBy": "m23-what-s-in-the-bag",
+   "deadline": "Before starting “Slam Dunk”",
+   "before": "m29-slam-dunk",
+   "trigger": "If “Ambulance Chaser” is still open, finish it before following Dunk’s call.",
+   "consequence": "Some guides report that the police can recover the ambulance first. Others list the job as required.",
+   "status": "disputed",
+   "resolvedBy": "m24-ambulance-chaser",
+   "sources": [
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser",
+    "https://www.theclick.gg/gta-6-chapter-2-missables/",
+    "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"
+   ]
+  },
+  {
+   "id": "miss-pool-day",
+   "title": "Arrange Pool Day with Lucia",
+   "chapter": 4,
+   "unlockedBy": "m61-another-life",
+   "deadline": "Before “Company Cars” or “Lawyer Up”, whichever comes first",
+   "before": "m62-company-cars",
+   "trigger": "Go to the balcony at the Y Hotel immediately after “Another Life” and speak with Lucia.",
+   "consequence": "The invitation can disappear when you continue the story. It also leads to Eddie Acosta’s party invite.",
+   "status": "confirmed",
+   "alsoBefore": [
+    "m63-lawyer-up"
+   ],
+   "blocks100": false,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+    "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
    ]
   }
  ]

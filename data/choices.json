@@ -522,9 +522,9 @@
      ]
     },
     {
-     "choice": "Decline and never call back",
+     "choice": "Decline the first offer",
      "immediate": "",
-     "longTerm": "You miss parts 2 and 3 and the watch. Contact Halifax again before Chapter 3 ends to avoid this.",
+     "longTerm": "You miss the watch. Call Halifax back before Chapter 3 ends to recover parts 2 and 3.",
      "effects": [
       "item",
       "story"
@@ -553,7 +553,9 @@
     "https://gamerant.com/gta-6-all-choices-consequences/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
-    "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences"
+    "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
+    "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/"
    ],
    "missionId": "m37-dubious-provenance",
    "title": "Statue and Halifax"

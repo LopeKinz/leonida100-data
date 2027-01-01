@@ -85,7 +85,7 @@
    "comesWith100": true,
    "autoEarn": {
     "missions": [
-     "m22-discharge-time"
+     "m23-what-s-in-the-bag"
     ]
    },
    "sources": [
@@ -111,7 +111,7 @@
    "comesWith100": true,
    "autoEarn": {
     "missions": [
-     "m33-checking-out"
+     "m34-welcome-to-vice-city"
     ]
    },
    "sources": [
@@ -137,7 +137,8 @@
    "comesWith100": true,
    "autoEarn": {
     "missions": [
-     "m59-the-cartel-heist"
+     "m60-ocean-beach",
+     "m61-another-life"
     ]
    },
    "sources": [
@@ -454,14 +455,16 @@
    "comesWith100": true,
    "autoEarn": {
     "category": "drones",
-    "count": 42
+    "count": 42,
+    "distinctGroups": 14
    },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
     "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
     "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
-    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/"
    ]
   },
   {
@@ -651,9 +654,8 @@
    "description": "Meditate at every spot across Leonida.",
    "hidden": false,
    "howToGet": "Meditate at all 18 spots, which show as purple icons on the map.",
-   "tips": "A spot shared by both characters counts once for each of them. The 100% checklist needs only 15 of 18.",
+   "tips": "Visit shared spots once as Jason and once as Lucia. If you skipped the balcony, look for “Learn to Meditate Together” from Chapter 2. Check your in-game total after the final climb.",
    "chapterNote": "The first spot opens in Chapter 1, after “Down to Earth”.",
-   "missableReason": "Guides disagree on whether the Chapter 1 balcony spot counts, so meditate on Jason's balcony before “Tourist Trap” to be safe.",
    "comesWith100": false,
    "autoEarn": {
     "category": "meditation",
@@ -664,7 +666,9 @@
     "https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI",
     "https://www.gameleap.com/articles/gta-6-trophies-achievements-list",
     "https://www.gamerfuzion.com/gta-6-trophy-list-all-55-trophies-achievements/",
-    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+    "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+    "https://www.giga.de/games/gta-6-trophaeen-leitfaden-roadmap-fuer-alle-erfolge-achievements--01M702WD79H0081MRE45GA0Z9H"
    ]
   },
   {
@@ -966,7 +970,8 @@
    "comesWith100": true,
    "autoEarn": {
     "category": "gangops",
-    "count": 39
+    "count": 39,
+    "distinctGroups": 9
    },
    "sources": [
     "https://allthings.how/gta-6-trophy-list/",

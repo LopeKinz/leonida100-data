@@ -134,15 +134,23 @@
    "title": "Stick Ups",
    "group": "Criminal",
    "goal": "Rob 3 stores in one day without dying or being arrested.",
-   "tip": "Same requirement as the Retail Therapy trophy, done with your partner.",
+   "tip": "Try the three stores in Crosstown. For Retail Therapy bring your partner after “Coffee Break” and keep the wanted level active across all three.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Ups+location",
    "sources": [
-    "https://powerpyx.com/gta-6-all-challenges-guide"
+    "https://powerpyx.com/gta-6-all-challenges-guide",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
    ],
    "layers": [
     "native_region_convenience_stores",
     "native_region_liquor_stores",
     "native_region_fast_food"
+   ],
+   "guidePoints": [
+    "map-native_region_liquor_stores-native_shop_region_f885f000_2479104710",
+    "map-native_region_convenience_stores-native_shop_region_f885f000_3660371771",
+    "map-native_region_convenience_stores-native_catalog_65689e79"
    ]
   },
   {
@@ -200,15 +208,30 @@
    "title": "Stick Up Spree",
    "group": "Criminal",
    "goal": "Rob 2 stores in each of the 5 counties within 20 real minutes.",
-   "tip": "Hit restaurant and gas station registers, and use a fast bike between stops.",
+   "tip": "Try Ambrosia, Millport, Waning Sands, Vice City and Key Lento in that order. Scout the ten stops first. Avoid death and arrest, and watch real time.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Stick+Up+Spree+location",
    "sources": [
-    "https://powerpyx.com/gta-6-all-challenges-guide"
+    "https://powerpyx.com/gta-6-all-challenges-guide",
+    "https://allthings.how/gta-6-stick-up-locations/",
+    "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
    ],
    "layers": [
     "native_region_convenience_stores",
     "native_region_liquor_stores",
     "native_region_fast_food"
+   ],
+   "guidePoints": [
+    "map-native_region_convenience_stores-native_shop_region_f888d000_4091236420",
+    "map-native_region_convenience_stores-native_shop_region_f888d000_2176840815",
+    "map-native_region_convenience_stores-native_shop_region_f8858000_2750095",
+    "map-native_region_convenience_stores-native_shop_region_f8855000_3089132314",
+    "map-native_region_convenience_stores-native_shop_region_f8852000_3462626874",
+    "map-native_region_convenience_stores-native_shop_region_f8852000_228391523",
+    "map-native_region_convenience_stores-native_shop_region_f8821000_662145122",
+    "map-native_region_fast_food-native_shop_region_f8821000_2955938443",
+    "map-native_region_fast_food-native_catalog_bc291d78",
+    "map-native_region_convenience_stores-native_shop_region_f887f000_683890743"
    ]
   },
   {

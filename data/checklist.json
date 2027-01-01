@@ -28,7 +28,7 @@
    "id": "story",
    "group": "story",
    "name": "Story Completion",
-   "summary": "Finish all 91 main story missions.",
+   "summary": "Finish the story. The 91 entries let you track individual missions.",
    "icon": "contacts_blip",
    "required": 91,
    "total": 91,
@@ -39,13 +39,15 @@
    "unlockChapter": 0,
    "unlockNote": "Available from the Prologue; progress counts from your first mission.",
    "trigger": "Follow the main mission markers. The 100% list only appears after the credits.",
-   "howItWorks": "Only main missions count, not optional tasks. Everything you do from the start of the game counts, even though the 100% list stays hidden until after the credits.",
+   "howItWorks": "Finishing the story earns all 50 percentage points. Before the finale, Leonida estimates your share from checked missions. The in-game completion list appears after the credits.",
    "tracking": "After the credits: Progress, Stats, 100% Completion.",
    "tip": "The story is worth half of your total, so finish it first. The other half you can mostly collect on the way.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+all+story+missions+walkthrough",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
-    "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist"
+    "https://www.gtaboss.gg/gta-6/100-percent-completion-checklist",
+    "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions"
    ]
   },
   {
@@ -64,11 +66,13 @@
    "trigger": "Answer calls and texts from characters such as Shirley, Kyle, Billy, Bret, Yago and Shayna, or drive to purple markers.",
    "beforeContinuing": "Finish time-limited optional tasks before the chapter ends. The rest can wait until after the credits.",
    "howItWorks": "There are well over 100, so you reach the goal along the way. Some disappear when the story moves on, and optional tasks often introduce new features.",
-   "tip": "Do optional tasks as they appear. Plenty are available, so one missed task will not stop you.",
+   "tip": "Compare your total with the in-game counter. Individual deliveries can count separately. Adjust the counter if your 93 guide entries do not cover every credit.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+optional+tasks+guide",
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/",
-    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+    "https://www.powerpyx.com/gta-6-steal-the-coquette-d10-walkthrough/",
+    "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
    ]
   },
   {
@@ -188,7 +192,7 @@
    "howItWorks": "Aim a weapon at the clerk, take the cash and leave. Each store counts once, and repeat holdups do not. A store pays about $100 to $3,000.",
    "tools": "Any firearm.",
    "tracking": "Map, Robberies, Stick Ups.",
-   "tip": "You only need 50 different stores, so hit a new one each time.",
+   "tip": "The map confirms 33 stores in Chapter 2. Add 17 different stores as they appear to reach 50. Only five fast-food locations are in the documented list of 91.",
    "video": "https://www.youtube.com/results?search_query=GTA+6+stick+up+locations",
    "sources": [
     "https://allthings.how/gta-6-stick-up-locations/",

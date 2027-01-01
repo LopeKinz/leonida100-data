@@ -157,7 +157,7 @@
    "number": 1,
    "name": "Just Like Paradise",
    "pointOfNoReturn": "Tourist Trap",
-   "freeRoamReturnsAfter": "m22-discharge-time",
+   "freeRoamReturnsAfter": "m23-what-s-in-the-bag",
    "note": "Free roam as Jason in Key Lento and Grassrivers, so finish your house errands, the balcony meditation and Shirley's jobs before “Tourist Trap”.",
    "place": {
     "label": "Key Lento",
@@ -541,6 +541,10 @@
      0.4287,
      0.3984
     ]
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-whats-in-the-bag"
    ]
   },
   {

@@ -20,20 +20,21 @@ SCHEMA = {
     "Fence": "id:str title:str region:str? location:str? chapter:int? tip:str sources:str*",
     "Checklist": "groups:Group* quickTips:str* categories:Category* fences:Fence* fencingHowItWorks:str",
     "Item": "id:str title:str group:str? kind:str? region:str? location:str? chapter:int? chapterNote:str? trigger:str? goal:str? reward:str? "
-            "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? "
+            "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? alsoAfter:str*? timing:str? requiresDiscovery:bool? "
             "points:str*? layers:str*? guidePoints:str*? guideCodes:str*? trivia:str*?",
-    "Items": "category:str items:Item*",
+    "MovedMarker": "id:str marker:str",
+    "Items": "category:str items:Item* movedMarkers:MovedMarker*?",
     "Spot": "x:num y:num label:str anchor:str?",
     "Chapter": "number:int name:str pointOfNoReturn:str? freeRoamReturnsAfter:str? note:str? place:Spot? route:xy*?",
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "Missions": "missions:Mission* countNote:str",
-    "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? trigger:str? consequence:str blocks100:bool? "
+    "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
     "Missables": "missables:Missable*",
     "Step": "title:str text:str hours:str?",
-    "AutoEarn": "missions:str*? category:str? count:int? rule:str?",
+    "AutoEarn": "missions:str*? category:str? count:int? distinctGroups:int? rule:str?",
     "Trophy": "id:str name:str grade:str gamerscore:int description:str hidden:bool howToGet:str chapter:int? chapterNote:str? missable:bool? "
               "missableReason:str? tips:str? comesWith100:bool? autoEarn:AutoEarn? sources:str*",
     "Trophies": "trophies:Trophy* steps:Step* notes:str",
@@ -250,18 +251,29 @@ for f, d in item_files.items():
         common(i, w)
         known(i.get("unlockedBy"), mission_by_id, f"{w}.unlockedBy")
         known(i.get("availableUntil"), mission_by_id, f"{w}.availableUntil")
-        known(i.get("after"), own - {i["id"]}, f"{w}.after")
+        deps = ([i["after"]] if i.get("after") else []) + (i.get("alsoAfter") or [])
+        for req in deps: known(req, own - {i["id"]}, f"{w}.after")
+        if len(set(deps)) < len(deps): err(f"{w}: repeated prerequisite")
+        if i.get("timing") and i["timing"] not in translations: err(f"{w}.timing: missing translation")
+        if i.get("requiresDiscovery") and i.get("chapter") is not None: err(f"{w}: discovery-only with a fixed chapter")
         for p in i.get("points") or []: known(p, points, f"{w}.points")
         for l in i.get("layers") or []: known(l, layer_keys, f"{w}.layers")
         if len(set(i.get("points") or [])) != len(i.get("points") or []): err(f"{w}: a point is listed twice")
         amount = 1 if i.get("amount") is None else i["amount"]
         if amount < 0: err(f"{w}: amount must not be negative")
         listed_amount[d["category"]] += amount
-        seen, step = set(), i  # side-quest chains must have a beginning
-        while step and step.get("after"):
-            if step["id"] in seen: err(f"{w}: 'after' runs in a circle"); break
-            seen.add(step["id"])
-            step = items.get(step["after"])
+    for old in d.get("movedMarkers") or []:
+        unique(old["id"], f)
+        known(old["marker"], points, f"{f}.movedMarkers")
+        if old["marker"] in points and points[old["marker"]].get("item"):
+            err(f"{f}: retired marker still linked to an item")
+        if any(old["marker"] in (i.get("points") or []) for i in items.values()):
+            err(f"{f}: retired marker still owned by an item")
+# Parallel branches must converge without cycles, even if a loop uses only alsoAfter edges.
+deps = {i["id"]: set(([i["after"]] if i.get("after") else []) + (i.get("alsoAfter") or [])) for i in items.values()}
+complete = set()
+while ready := [i for i, reqs in deps.items() if i not in complete and complete.issuperset(reqs)]: complete.update(ready)
+for i in deps.keys() - complete: err(f"item {i}: prerequisites can never be met")
 for c in cats:
     if c.get("total") and listed_amount[c["id"]] > c["total"]:
         warnings.append(f"items/{c['id']}.json: entries add up to {listed_amount[c['id']]}, but only {c['total']} exist (amount 0 = does not count)")
@@ -300,7 +312,10 @@ for m in needs.keys() - done: err(f"missions.json:{m}: can never be started, its
 for m in missables:
     w = f"missables.json:{m['id']}"
     common(m, w)
-    known(m.get("before"), mission_by_id, f"{w}.before")
+    for key in ["unlockedBy", "resolvedBy", "before"]: known(m.get(key), mission_by_id, f"{w}.{key}")
+    stops = ([m["before"]] if m.get("before") else []) + (m.get("alsoBefore") or [])
+    for stop in stops: known(stop, mission_by_id, f"{w}.before")
+    if len(set(stops)) != len(stops) or m.get("unlockedBy") in stops: err(f"{w}: contradictory deadlines")
     for q in m.get("quests") or []: known(q, items, f"{w}.quests")
 
 # ---- Trophies
@@ -315,6 +330,10 @@ for t in trophies:
     for m in auto.get("missions") or []: known(m, mission_by_id, f"{w}.autoEarn")
     known(auto.get("category"), cat_ids, f"{w}.autoEarn")
     if (auto.get("category") is None) != (auto.get("count") is None): err(f"{w}: autoEarn needs category and count together")
+    if (count := auto.get("distinctGroups")) is not None:
+        entries = item_files.get(f"items/{auto.get('category')}.json", {}).get("items", [])
+        groups = {i["group"] for i in entries if i.get("group")}
+        if not 0 < count <= len(groups): err(f"{w}: {count} groups required, only {len(groups)} present")
     known(auto.get("rule"), {"100%", "platinum"}, f"{w}.autoEarn")
 
 # ---- Choices
