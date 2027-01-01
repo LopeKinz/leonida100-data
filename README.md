@@ -15,6 +15,14 @@ here updates every installed app, without a server or an app release. **Keep thi
 | `tools/safe_notes.json` | Reviewed names, clues and reported combinations for safes shared by both maps |
 | `tools/map_changes.py` | Counts what a sync changed, for its commit message |
 
+## Deutsch und English
+
+Der [Spielguide](research/GTA-VI-Spielguide.md) führt auf Deutsch durch die Kapitel. Das [zweisprachige Nachschlagewerk](research/Leonida-Guide.html) lässt sich herunterladen und offline im Browser öffnen. Über **English** bzw. **Deutsch** wechselst du die Sprache. In der iPhone-App findest du die Auswahl unter **Einstellungen → Sprache**.
+
+The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. Some German prose is machine translated. Many in-game proper names stay in English.
+
+To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
+
 ## Safe codes
 
 The sync reads the English spoiler attached to each safe in [GTAVIMap](https://jeanropke.github.io/GTAVIMap/locales/en.json).

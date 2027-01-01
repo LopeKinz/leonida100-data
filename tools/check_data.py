@@ -120,7 +120,17 @@ KINDS = {"checklist.json": "Checklist", "chapters.json": "Chapters", "missions.j
          "trophies.json": "Trophies", "choices.json": "Choices", "places.json": "Places", "map/index.json": "MapIndex"}
 for f in sorted(KINDS.keys() - listed): err(f"manifest.json: {f} is missing")
 files = {}
+translations = {}
 for f in sorted(listed & on_disk):
+    if f == "i18n/de.json":
+        try:
+            translations = json.loads((DATA / f).read_text(encoding="utf-8"))
+            if not isinstance(translations, dict) or not translations or not all(
+                    k.strip() and isinstance(v, str) and v.strip() for k, v in translations.items()):
+                err(f"{f}: expected a dictionary of English text to German text")
+        except (ValueError, OSError) as exc:
+            err(f"{f}: {exc}")
+        continue
     kind = KINDS.get(f) or ("Items" if f.startswith("items/") else "MapFile" if f.startswith("map/") else None)
     if kind: files[f] = load(f, kind)
     else: err(f"{f}: the app does not know this file")
@@ -227,6 +237,10 @@ for entry in [*missions, *items.values()]:
     for pin in pins: known(pin, points, f"{entry['id']}.guidePoints")
     if len(set(pins)) != len(pins): err(f"{entry['id']}: duplicate guide point")
     linked.update(pins)
+    for code in entry.get("guideCodes") or []:
+        # Keep leading zeroes, alternatives and mission-only numbers intact.
+        if re.findall(r"\d+", code) != re.findall(r"\d+", translations.get(code, code)):
+            err(f"{entry['id']}: German translation changed the digits in {code}")
 for f, d in item_files.items():
     known(d["category"], cat_ids, f"{f}: category")
     if f != f"items/{d['category']}.json": err(f"{f}: file name and category differ")

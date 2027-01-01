@@ -1,0 +1,460 @@
+"""Generate a local, dependency-free reader from the reviewed Leonida dataset."""
+from pathlib import Path
+import collections, json, html, math, re, datetime
+from urllib.parse import urlparse
+root = Path(__file__).resolve().parents[1] / 'data'
+load = lambda name: json.loads((root/(name+'.json')).read_text(encoding='utf-8'))
+manifest=load('manifest')
+missions=load('missions')['missions']
+misses=load('missables')['missables']
+check=load('checklist')
+chapters=load('chapters')['chapters']
+trophies=load('trophies')
+choices=load('choices')
+places=[p for p in load('places')['places'] if p['kind'] in ['district','town','place']]
+sets={d['category']:d['items'] for f in manifest['files'] if f.startswith('items/') for d in [load(f[:-5])]}
+items={i['id']:i for entries in sets.values() for i in entries}
+names={i['id']:i['title'] for i in items.values()}
+names.update({m['id']:m['name'] for m in missions})
+names.update({c['id']:c['name'] for c in check['categories']})
+gtavi='https://jeanropke.github.io/GTAVIMap/'
+ogm='https://github.com/fbritoferreira/gta6'
+notes='https://github.com/LopeKinz/leonida100-data/blob/main/tools/safe_notes.json'
+layers=collections.defaultdict(list)
+marks={}
+for f in manifest['files']:
+    if f.startswith('map/') and f not in ('map/index.json','map/wildlife.json'):
+        for l in load(f[:-5])['layers']:
+            for p in l['points']:
+                if p.get('id'):
+                    p['layer']=l.get('name') or l['key']
+                    p['source']=ogm if f.endswith('open-gta6-map.json') else gtavi
+                    layers[l['key']].append(p)
+                    marks[p['id']]=p
+distance=lambda a,b:math.hypot(a['x']-b['x'],a['y']-b['y'])*24576
+def anchor(p):
+    nearest = min(places,key=lambda q:distance(p,q))
+    return f"{nearest['name']} · {round(distance(p,nearest))} m"
+def pos(p):
+    return [round(24576*p['x']-15872),round(13312-24576*p['y'])]
+status={'fixed':'Fester Code','possible':'Mehrere möglich','reported':'Spielerbericht','dynamic':'Im Spiel ermittelt','none':'Ohne Zahlencode','unknown':'Unbekannt'}
+safes=sorted(layers['native_keypad_safes'],key=lambda p:(list(status).index(p['codeStatus']),anchor(p)))
+eggs=[p for k,v in layers.items() if k.startswith('easter_eggs_') or k=='ogm_easter_eggs' for p in v]
+def numbers(mark):
+    return (' · '+mark.get('code')) if mark.get('code') else ''
+def clue(p):
+    title=p.get('title') or p.get('layer') or 'Markierung'
+    explanation=' · '+status[p['codeStatus']] if 'codeStatus' in p else ''
+    return title+explanation+numbers(p)
+def hint(p):
+    return ' · '.join([q for q in (clue(p),p.get('desc')) if q])
+def linked(i):
+    return [marks[x] for x in i.get('guidePoints') or [] if x in marks]
+def nearby(p,omit=()):
+    matches=[]
+    for group in (safes,eggs):
+        candidates=sorted((distance(p,q),q['id'],q) for q in group if distance(p,q)<=250 and q.get('id')!=p.get('id') and q['id'] not in omit)
+        matches.extend((d,clue(q)) for d,_,q in candidates[:4])
+    return [f"{round(d)} m · {title}" for d,title in sorted(matches)]
+def names_for(ids):
+    return [names.get(i,i) for i in (ids or [])]
+def reference(i):
+    sources = (i.get('sources') or []) + [p['source'] for p in linked(i)]
+    return list(dict.fromkeys(u for u in sources if u and urlparse(u).scheme=='https' and urlparse(u).netloc))
+def guide(i):
+    return [('Missionscodes',i.get('guideCodes')),('Direkt zugeordnet',[hint(p) for p in linked(i)]),('Wissenswertes',i.get('trivia'))]
+def ch(n):
+    return 'Prolog' if n==0 else f'Kapitel {n}' if n else ''
+rows=[]
+def entry(kind,title,sub,fields,*,chapter=None,group=None,p=None,code=None,state=None,ref=None,spoiler=False,icon=None):
+    row={'kind':kind,'name':title,'sub':' · '.join(str(t) for t in sub if t),'a':[[k,v] for k,v in fields if v], 'ch':chapter,'g':group,'p':pos(p) if p else None,'c':code,'s':state,'ref':ref,'hide':spoiler,'icon':icon}
+    rows.append({k:v for k,v in row.items() if v is not None and v is not False and v!='' and v!=[]})
+def condition(i):
+    return {'unverified':'Ungeprüfte Angabe','disputed':'Widersprüchliche Angaben'}.get(i.get('status'))
+for p in safes:
+    title=p['title']
+    if re.fullmatch('Safe(?: [a-f0-9]{12,})?',title):
+        title='Safe · '+anchor(p).split(' · ')[0]
+    entry('safes',title,[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),state=p['codeStatus'],group=status[p['codeStatus']],ref=[p['source'],notes] if p['source']==gtavi else [ogm])
+for p in layers['keypad_doors']:
+    entry('doors',p['title'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),ref=[p['source']])
+for c in chapters:
+    n=c['number']
+    warnings=[i for i in misses if i.get('chapter')==n]
+    deadlines=[i for i in sets['optional'] if i.get('chapter')==n and i.get('availableUntil') and not any(i['id'] in (m.get('quests') or []) for m in warnings)]
+    jobs=[i['title'] for i in sets['optional'] if i.get('chapter')==n]
+    story=[str(m['number']).zfill(2)+' · '+m['name'] for m in missions if m['chapter']==n]
+    entry('chapters',ch(n) if n==0 else ch(n)+' · '+c['name'],[c['place']['label'],'1 Mission' if len(story)==1 else f'{len(story)} Missionen','1 Nebenjob' if len(jobs)==1 else f'{len(jobs)} Nebenjobs'],[
+      ('Überblick',c.get('note')),('Vorher separat speichern',c.get('pointOfNoReturn')),
+      ('Verpassbar',[m['title']+' · '+m['deadline'] for m in warnings]+[i['title']+' · vor '+names[i['availableUntil']] for i in deadlines]),
+      ('Story',story),('Nebenjobs ab diesem Kapitel',jobs)],chapter=n,p=c['place'])
+for m in missions:
+    p=m.get('location')
+    before=[i['title'] for i in misses if i.get('before')==m['id']]
+    before.extend(i['title'] for i in sets['optional'] if i.get('availableUntil')==m['id'] and not any(i['id'] in (d.get('quests') or []) for d in misses))
+    entry('story',m['name'],[ch(m['chapter']),m.get('character'),m.get('region')],[
+      ('Vor dem Start erledigen',before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or m.get('loses') else None),
+      ('Voraussetzungen',names_for(m.get('requires'))),('Kontakt',m.get('giver')),('Start',m.get('trigger')),('Wartezeit',m.get('wait')),('Benötigt',m.get('needs')),
+      ('Verpassbar',m.get('missables')),('Geht verloren',m.get('loses')),('Bleibt erhalten',m.get('keeps')),*guide(m),
+      ('Ablauf',m.get('description')),('Belohnungen',m.get('rewards')),('Freischaltungen',m.get('unlocks')),
+      ('In der Nähe · bis 250 m Luftlinie',nearby(p,m.get('guidePoints') or []) if p else None)],chapter=m['chapter'],p=p,ref=reference(m),icon=str(m['number']).zfill(2))
+for opt in (True,False):
+    for category in check['categories']:
+        cid=category['id']
+        if (cid=='optional')!=opt: continue
+        for i in sets.get(cid,[]):
+            pins=[marks[k] for k in (i.get('points') or []) if k in marks]
+            p=pins[0] if len(pins)==1 else None
+            chapter=i.get('chapter')
+            if chapter is None and i.get('unlockedBy'):
+                chapter=next(m['chapter'] for m in missions if m['id']==i['unlockedBy'])
+            until=i.get('availableUntil')
+            fields=[('Hinweis',condition(i)),('Vor dem Start von',names.get(until)),('Frühestens nach',names.get(i.get('unlockedBy'))),('Vorher erledigen',names.get(i.get('after'))),
+             ('Zeitpunkt',i.get('chapterNote')),('Ort',i.get('location')),('Start',i.get('trigger')),('Ziel',i.get('goal')),
+             *guide(i),('Tipp',i.get('tip')),('Belohnung',i.get('reward')),('Preis',i.get('price')),('Typ',i.get('kind')),
+             ('Zählwert',str(i['amount']) if 'amount' in i else None)]
+            if opt and p: fields.append(('In der Nähe · bis 250 m Luftlinie',nearby(p,i.get('guidePoints') or [])))
+            if len(pins)>1:
+                fields.append(('Markierungen',[f"{q.get('title') or q['layer']} · X {pos(q)[0]}, Y {pos(q)[1]}" for q in pins]))
+            if i.get('layers') and cid=='cards':
+                fields.append(('Einzelkarten',[f"{q['title']} · X {pos(q)[0]}, Y {pos(q)[1]}" for l in i['layers'] for q in layers[l]]))
+            entry('quests' if opt else 'items',i['title'],[ch(chapter),i.get('character') if opt else category['name'],i.get('group'),i.get('region')],fields,chapter=chapter,p=p,group=i.get('group') if opt else category['name'],ref=reference(i))
+for i in misses:
+    entry('misses',i['title'],[ch(i.get('chapter')),i.get('deadline')],[('Hinweis',condition(i)),('Zeitfenster',i.get('deadline')),('Start',i.get('trigger')),('Betrifft',names_for(i.get('quests'))),('Folge',i.get('consequence')),('Trophäe',i.get('trophyRisk')),('Details',i.get('note'))],chapter=i.get('chapter'),p=i.get('location'),ref=reference(i))
+for p in eggs:
+    entry('eggs',p['title'],[p['layer'],anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],group=p['layer'],p=p,ref=[p['source']],code=p.get('code'))
+for c in check['categories']:
+    entry('goals',c['name'],[ch(c.get('unlockChapter')),f"{c['weight']} % Gewicht",c['summary']],[('Verfügbarkeit',c.get('unlockNote')),('Vorher',c.get('beforeContinuing')),('Start',c.get('trigger')),('Regeln',c.get('howItWorks')),('Ausrüstung',c.get('tools')),('Fortschritt',c.get('tracking')),('Tipp',c.get('tip')),('Hinweise',c.get('notes'))],chapter=c.get('unlockChapter'),ref=reference(c))
+for f in check['fences']:
+    entry('fences',f['title'],[ch(f.get('chapter')),f.get('region')],[('Ort',f.get('location')),('Tipp',f.get('tip'))],chapter=f.get('chapter'),ref=reference(f))
+for t in trophies['trophies']:
+    entry('trophies',t['name'],[t['grade'],ch(t.get('chapter')),str(t['gamerscore'])+' GS','Verpassbar' if t.get('missable') else None],[('Trophäe',t['description']),('Zeitpunkt',t.get('chapterNote')),('Bedingung',t.get('howToGet')),('Achtung',t.get('missableReason')),('Tipp',t.get('tips'))],chapter=t.get('chapter'),group=t['grade'],ref=reference(t),spoiler=t.get('hidden'))
+for i in choices['decisions']:
+    entry('choices',i['mission'],[ch(i['chapter']),i.get('title')],[(o['choice']+(' · Empfehlung' if o.get('best') else ''),[q for q in (o.get('immediate'),o.get('longTerm')) if q]) for o in i['options']],chapter=i['chapter'],ref=reference(i),spoiler=True)
+for i in choices['systems']:
+    entry('choices',i['name'],['Spielsystem'],[('Einfluss',i.get('howItChanges')),('Auswirkungen',i.get('effects'))],ref=reference(i),spoiler=True)
+for i in choices['endings']:
+    entry('endings',i['name'],['Finale'],[('Bedingungen',i.get('requirements')),('Ausgang',i.get('outcome')),('Trophäen',i.get('trophies')),('Einordnung',choices.get('endingsNote'))],ref=reference(i),spoiler=True)
+labels={'safes':'Safes','doors':'Türen','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
+notesde={'fixed':'Die Karte nennt eine feste Kombination. Führende Nullen gehören zum Code.','possible':'Das Spiel wählt eine der angegebenen Kombinationen aus.','reported':'Aus Spielerberichten. Die Kombination kann in deinem Spiel abweichen.','dynamic':'Das Spiel legt den Code fest. Achte auf Hinweise in der Umgebung.','none':'Kein Zahlencode hinterlegt. Für den Zugang können weitere Bedingungen gelten.','unknown':'Die Quellen nennen keine eindeutige Kombination oder Öffnungsmethode.'}
+labels_en=dict(zip(labels,('Safes','Doors','Chapter plan','Missions','Side jobs','Missables','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
+labels_en['all']='All sections'
+notes_en={
+'fixed':'The map lists a fixed code. Include any leading zeros.',
+'possible':'The game selects one of the combinations listed here.',
+'reported':'Reported by players. The code may be different in your game.',
+'dynamic':'The game sets the code. Look around for clues.',
+'none':'No numeric code listed. You may still need to meet other conditions.',
+'unknown':'No confirmed combination or opening method in the sources.'}
+en={
+ 'Fester Code':'Fixed code','Mehrere möglich':'Several possible','Spielerbericht':'Player report','Im Spiel ermittelt':'Set in game','Ohne Zahlencode':'No numeric code','Unbekannt':'Unknown',
+ 'Markierung':'Marker','Ungeprüfte Angabe':'Unverified','Widersprüchliche Angaben':'Conflicting reports','Separaten Spielstand anlegen.':'Create a separate save.',
+ 'Missionscodes':'Mission codes','Direkt zugeordnet':'Linked locations','Wissenswertes':'Good to know','Fundhinweis':'Where to look','Überblick':'Overview','Vorher separat speichern':'Create a separate save beforehand',
+ 'Verpassbar':'Missable','Nebenjobs ab diesem Kapitel':'Side jobs from this chapter','Vor dem Start erledigen':'Finish before starting','Vorher speichern':'Save beforehand',
+ 'Voraussetzungen':'Prerequisites','Kontakt':'Contact','Wartezeit':'Wait time','Benötigt':'Required','Geht verloren':'Lost','Bleibt erhalten':'Kept','Ablauf':'Walkthrough',
+ 'Belohnungen':'Rewards','Freischaltungen':'Unlocks','In der Nähe · bis 250 m Luftlinie':'Nearby · within a 250 m radius','Hinweis':'Note','Vor dem Start von':'Before starting',
+ 'Frühestens nach':'Available after','Vorher erledigen':'Finish first','Zeitpunkt':'When','Ort':'Location','Ziel':'Objective','Tipp':'Tip','Belohnung':'Reward','Preis':'Price','Typ':'Type',
+ 'Zählwert':'Value','Markierungen':'Markers','Einzelkarten':'Individual cards','Zeitfenster':'Time window','Betrifft':'Related jobs','Folge':'Consequence','Trophäe':'Trophy',
+ 'Verfügbarkeit':'Availability','Vorher':'Before continuing','Regeln':'Rules','Ausrüstung':'Equipment','Fortschritt':'Progress','Hinweise':'Notes','Bedingung':'Requirement',
+ 'Achtung':'Warning','Empfehlung':'Recommended','Spielsystem':'Game mechanic','Einfluss':'What affects it','Auswirkungen':'Effects','Bedingungen':'Requirements','Ausgang':'Outcome',
+ 'Trophäen':'Trophies','Einordnung':'Context','Prolog':'Prologue','Kapitel':'Chapter','Alle Safes':'All safes','Alle Kategorien':'All categories','Alle Gruppen':'All groups','Mit Codeangabe':'With codes','Alle Kapitel':'All chapters','Ohne Kapitel':'No chapter',
+ 'Spielkoordinaten':'Game coordinates','Quellen':'Sources'
+}
+de=load('i18n/de')
+de.update({
+    'Platinum':'Platin','Silver':'Silber','Hidden encounters':'Versteckte Begegnungen','Partner activities':'Gemeinsame Aktivitäten','Chapter 1 errands':'Besorgungen in Kapitel 1',
+    **{f'Chapter {n} optional jobs':f'Nebenjobs in Kapitel {n}' for n in range(2,5)},
+    'Kill Arnold':'Arnold töten','Spare Arnold':'Arnold verschonen','Spare Felipe':'Felipe verschonen','Incapacitate Omar':'Omar außer Gefecht setzen',
+    'Tower path':'Weg durch den Turm','Relationship between Jason and Lucia':'Beziehung zwischen Jason und Lucia','Criminal profile':'Kriminelles Profil',
+    'Family Savings':'Familienersparnisse','Professional bonuses and Perfect Heist':'Profibonusse und „Perfect Heist“','Wanted level and cash in missions':'Fahndungslevel und Bargeld in Missionen',
+    'Best ending: everyone survives':'Bestes Ende · Alle überleben','Jason takes the fall':'Jason nimmt die Schuld auf sich','Failed Escape':'Gescheiterte Flucht',
+    'No Surrender':'Keine Kapitulation','Jason escapes with Rocco':'Jason flieht mit Rocco','The Sacrifice: Stay Down':'Das Opfer · Bleib unten',
+    "Mendez's deal: buried in the Swamp":'Mendez’ Deal · Im Sumpf begraben','How many endings there are':'Wie viele Enden gibt es?',
+    'Lab Fees back room':'Hinterzimmer bei „Lab Fees“','Black Eagle warehouse office':'Büro im Lager von Black Eagle',"Nancy's Garage":'Nancys Garage'
+})
+totalcodes=sum(bool(s.get('code')) for s in safes)
+stamp=datetime.datetime.fromisoformat(manifest['updated'].replace('Z','+00:00')).strftime('%d.%m.%Y')
+counts=collections.Counter(r['kind'] for r in rows)
+print('Rows:',len(rows),counts)
+def encoded(v):
+    return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
+page=r'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Leonida · GTA VI Spielguide</title>
+<style>
+*{box-sizing:border-box}html{--bg:#0b1821;--panel:#132633;--light:#1d3443;--line:#2c414e;--cream:#fcf5e3;--low:#b5c5ce;--mint:#78e1cc;--coral:#ff987c;--gold:#ffd886;color:var(--cream);background:var(--bg);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{margin:0 auto;width:min(1140px,100%);padding:24px clamp(14px,4vw,36px) 50px}button,input,select{font:inherit;color:inherit;min-height:44px;background:var(--panel);border-radius:11px;border:1px solid var(--line);padding:8px 13px;min-width:0}button,select,summary,input[type=checkbox]{cursor:pointer}button,summary,select{touch-action:manipulation}button:hover,select:hover{border-color:var(--mint)}a{color:var(--mint);text-underline-offset:3px}a:hover{color:white}button:focus-visible,summary:focus-visible,input:focus,select:focus,a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}p,h1,h2,h3{margin:0}svg{display:block}[hidden]{display:none!important}.hero{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(116deg,#102d3a 13%,#214554 58%,#875357);isolation:isolate;border:1px solid #49626a;margin-bottom:20px}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 58%,#ffb67213);z-index:-1}.vista{position:absolute;height:100%;right:0;bottom:0;z-index:-2;color:#0b212d}.intro{padding:clamp(20px,4vw,38px)}.kicker{display:flex;align-items:center;gap:11px;font-size:12px;letter-spacing:2.4px;font-weight:800;color:#a6f1de}.kicker:before{content:"";width:20px;height:2px;background:currentColor}h1{font:italic 700 clamp(58px,8.5vw,97px)/1.07 Georgia,serif;letter-spacing:-.06em;margin-bottom:14px}.stats{display:flex;gap:8px 22px;align-items:center;flex-wrap:wrap;font-size:15px;color:#d9e3e5}.stats b{font-variant-numeric:tabular-nums;color:#fff4d9}.stats span{white-space:nowrap}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(18px,3vw,34px);align-items:start}nav{display:flex;flex-direction:column;gap:3px;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;padding:3px}.tab{display:flex;gap:10px;justify-content:space-between;align-items:center;border-color:transparent;background:none;font-size:15px;font-weight:650;min-height:43px;text-align:left}.tab small{font-size:12px;font-variant-numeric:tabular-nums;font-weight:500;opacity:.81}.tab[aria-pressed=true]{color:#102431;background:var(--mint)}main{min-width:0}.toolbar{background:var(--bg);padding:3px 0 12px}.search{display:flex;align-items:center;gap:10px}.field{position:relative;flex:1;min-width:0}.field svg{position:absolute;left:15px;top:14px;color:var(--low)}#query{width:100%;padding:11px 12px 11px 45px;font-size:16px;background:var(--panel);border-color:#49616d}#query::placeholder{color:var(--low)}.filters{display:flex;gap:8px;margin-top:10px}.filters select{max-width:100%;flex:auto;background:var(--panel);font-size:15px}.switch{display:flex;align-items:center;gap:7px;min-height:44px;font-size:14px;font-weight:600;white-space:nowrap;padding:0 6px;margin-left:auto}.switch input{min-height:0;width:18px;height:18px;accent-color:var(--mint)}h2{font-weight:760;font-size:clamp(23px,3vw,30px);letter-spacing:-.04em}.heading{display:flex;align-items:baseline;gap:16px;justify-content:space-between;margin:9px 0 4px}#count{font-size:14px;font-weight:600;color:var(--mint);white-space:nowrap}#description{font-size:14px;margin-bottom:18px;color:var(--low)}.record{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:9px;overflow:hidden}.record[open]{border-color:#5e8a92}.record>summary{list-style:none;padding:17px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto 14px;align-items:center;gap:13px}.record>summary::-webkit-details-marker{display:none}.record summary:hover,.record[open]>summary{background:#19303e}.arrow{font-size:22px;font-weight:400;line-height:1;color:var(--low);justify-self:end}.arrow:before{content:"+"}.record[open] .arrow:before{content:"−"}.title{font-size:17px;line-height:1.26;display:block;font-weight:670;letter-spacing:-.015em;overflow-wrap:anywhere}.sub{color:var(--low);font-size:14px;display:block;margin-top:5px;line-height:1.38;overflow-wrap:anywhere}.num,.type{color:var(--mint);font-size:13px;font-weight:700;letter-spacing:.04em;margin-right:8px}.type{display:block;margin-bottom:5px}.num{font-family:ui-monospace,monospace}.right{display:grid;justify-items:end;gap:4px}code{color:var(--mint);font:700 20px/1.12 ui-monospace,"SFMono-Regular",Consolas,monospace;letter-spacing:1px;-webkit-user-select:all;user-select:all}.badge{color:var(--low);font-size:12px;font-weight:650}.fixed{color:var(--mint)}.possible,.dynamic{color:var(--gold)}.reported,.unknown{color:var(--coral)}.detail{padding:0 18px 19px;font-size:15px;overflow-wrap:anywhere}.detail h3{margin:18px 0 3px;color:var(--mint);font-size:14px;letter-spacing:.01em}.detail p{white-space:pre-line}.detail ul{padding:0 0 0 18px;margin:3px 0}.detail li+li{margin-top:5px}.detail li::marker{color:#7a929f}.codes{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 8px}.codes code{padding:10px 12px;border-radius:10px;background:var(--bg);font-size:22px}.source{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:8px}.source a{font-size:13px;padding:7px 0;overflow-wrap:anywhere}.point{font:14px ui-monospace,monospace;margin-top:14px;color:var(--low)}#more,#unlock{background:var(--mint);color:var(--bg);font-weight:700;margin:10px 0;width:100%}#empty{border:1px dashed #516875;padding:24px 16px;border-radius:14px;color:var(--low);text-align:center}.end{display:flex;justify-content:center;gap:15px;margin-top:10px}.end button{font-size:14px;color:var(--low)}footer{border-top:1px solid var(--line);padding-top:20px;margin-top:32px;color:var(--low);font-size:13px}footer p+p{margin-top:10px}noscript h2{margin-top:20px}noscript summary{padding:10px 0}noscript details{border-bottom:1px solid var(--line)}noscript p{margin-bottom:12px}noscript+*{min-width:0}
+@media(max-width:820px){body{padding-top:14px}.hero{margin-bottom:10px}.layout{display:block}nav{position:relative;top:auto;flex-direction:row;gap:4px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:thin}.tab{flex:none;padding-inline:12px;background:var(--panel)}.vista{right:-70px}.stats{gap:6px 12px;font-size:14px}.record>summary{padding:15px 14px;gap:10px}.detail{padding-inline:14px}.filters{flex-wrap:wrap}.filters select{flex:1}.filters select:only-of-type{max-width:70%}.switch{margin-left:0}.hero:after{background:linear-gradient(90deg,#102d3a8a 30%,transparent 100%)}}
+@media(max-width:560px){.hero{border-radius:16px}.intro{padding:19px 16px 16px}.kicker{font-size:10px;letter-spacing:1.6px}.vista{height:92%;right:-29px;bottom:12px}.stats{position:relative;z-index:0;font-size:12px;gap:6px 12px}.stats:before{content:"";position:absolute;inset:-14px -17px -18px;z-index:-1;background:linear-gradient(transparent,#0b212df5 38%)}h1{font-size:54px;margin-bottom:18px}.tab{font-size:14px}.search{gap:6px}.search>button{padding-inline:10px;font-size:14px}.record .title{font-size:16px}.sub{font-size:13px}.right{max-width:95px;text-align:right}.record summary code{font-size:18px}.badge{font-size:11px}.heading{margin-top:5px}.filters{gap:6px}.filters select{padding-inline:8px;font-size:14px}.switch{font-size:13px;padding:0}.switch input{margin:0}.filters.hasBoth .switch{flex-basis:100%}.filters.hasBoth select{flex:1}.record>summary{padding:15px 12px;gap:8px}.detail{font-size:15px}}@media(max-width:370px){.stats{font-size:11px;gap:5px 8px}.intro{padding-inline:12px}.title{font-size:15px!important}.right{max-width:74px}.vista{right:-55px}}
+#lang{position:absolute;top:10px;right:12px;padding:5px 13px;border-radius:22px;border-color:#86c5bd;background:#122e39eb;color:#ccfff1;font-weight:650;font-size:14px;letter-spacing:.1px}#lang:hover{background:#1b3d4c}#lang:focus-visible{outline-offset:1px}@media(max-width:370px){#lang{font-size:13px;top:7px;right:7px;padding-inline:10px}.kicker{gap:7px;letter-spacing:1px}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg class="vista" viewBox="0 0 510 228" aria-hidden="true">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe2a1"/><stop offset="1" stop-color="#fa745c"/></linearGradient>
+<clipPath id="disc"><circle cx="327" cy="127" r="95"/></clipPath>
+<path id="palm" d="M5 163Q30 74 0 0Q33 40 14 163M0 0Q24 -35 67 -8L43 -13 45 -16 35 -15 29 -15 20 -10Q42 -13 58 21L45 13 43 7 39 12 30 5 26 0 24 4 14 0Q31 10 26 45L21 37 22 29 18 32 12 20 9 10 6 14 0 2Q-8 22 -6 33L-10 29 -10 43 -14 40 -16 53Q-26 8 -3 0L-26 10 -30 7 -33 15 -45 21 -49 19 -62 31Q-52 -4 -10 -4Q-45 -3 -59 -18L-37 -15 -25 -19 -15 -15 -9 -12Q-33 -30 -19 -52L-18 -38 -11 -37 -7 -28 -5 -37 1 -29Z"/>
+</defs>
+<g fill="url(#sun)" clip-path="url(#disc)"><path d="M208 31H433V130H208ZM204 134H437V148H204ZM204 153H437V165H204ZM204 171H437V181H204ZM204 188H437V195H204ZM204 202H437V207H204Z"/></g>
+<g stroke="#ffca91" fill="none" stroke-width="2" opacity=".8"><path d="M141 122q9 -5 16 2q6 -10 15 -8M161 92q10 -4 17 2q8 -11 18 -8M285 80q8 -3 13 1q8 -9 14 -6"/></g>
+<g fill="currentColor"><path d="M90 228L200 216 284 219 360 207 408 209 490 196 510 199V228Z"/><use href="#palm" transform="translate(406 60) scale(1.11) rotate(5)"/><use href="#palm" transform="translate(477 100) scale(-.76 .76) rotate(3)"/><use href="#palm" transform="translate(225 151) scale(.5) rotate(-8)"/></g>
+</svg>
+<div class="intro"><div class="kicker" id="kicker">GTA VI · Spielguide</div><h1>Leonida</h1>
+<div class="stats"><span><b>__SAFES__</b> Safes</span><span><b>__CODES__</b> <span id="codesLabel">mit Codeangaben</span></span><span><b>__STORY__</b> <span id="storyLabel">Missionen</span></span></div></div>
+<button hidden id="lang" lang="en" aria-label="Switch to English">English</button>
+</header>
+<noscript><p>Diese Vorschau zeigt die Codeliste und die Missionen. Öffne die Datei in einem Browser mit JavaScript für alle Einträge und Filter.</p>__FALLBACK__</noscript>
+<section class="layout" hidden id="reader">
+<nav aria-label="Bereiche" id="tabs"></nav>
+<main>
+<div class="toolbar" id="tools">
+<div class="search"><div class="field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="Diesen Bereich durchsuchen"></div><button id="all">Überall</button></div>
+<div class="filters" id="filters"><select id="group" aria-label="Gruppe oder Codestatus"></select><select id="ch" aria-label="Kapitel"></select><label class="switch"><input type="checkbox" id="spoiler"><span id="spoilerLabel">Spoiler zeigen</span></label></div>
+</div>
+<div class="heading"><h2 id="title"></h2><span id="count" aria-live="polite"></span></div>
+<p id="description"></p><div id="results"></div>
+<button hidden id="more"></button>
+<div hidden id="empty"></div>
+<button hidden id="unlock">Spoiler einblenden</button>
+<div class="end"><button id="reset">Filter zurücksetzen</button><button id="up">Nach oben ↑</button></div>
+</main></section>
+<footer id="footerDe">
+<p><strong>Leonida · Stand __DATE__</strong> · Inoffizieller GTA VI Guide auf Basis von <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Texte sind zum Teil maschinell übersetzt. Namen und einzelne Angaben bleiben auf Englisch. Einträge aus Fanquellen können sich widersprechen oder je nach Spielstand abweichen. Storydetails in geöffneten Einträgen können Handlungsverläufe verraten.</p>
+<p>Kartendaten von <a href="https://jeanropke.github.io/GTAVIMap/" target="_blank" rel="noopener noreferrer">Jean Ropke · GTAVIMap</a> und <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map</a> © 2026 fbritoferreira und Mitwirkende, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Koordinaten umgerechnet, Beschreibungen redigiert, überlappende Angaben verknüpft. Ortsnamen und Abstände sind Näherungen. Alle Rechte an GTA VI liegen bei den jeweiligen Rechteinhabern.</p>
+<p>Die Suche funktioniert offline. Nur beim Öffnen eines Quellenlinks ist eine Verbindung nötig. Dieser Guide liest oder ändert keine Spielstände.</p>
+</footer>
+<footer id="footerEn" hidden lang="en">
+<p><strong>Leonida · Updated __DATE_EN__</strong> · Unofficial GTA VI guide based on <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Fan sources may disagree and details can vary by playthrough. Expanded entries can reveal story events.</p>
+<p>Map data by <a href="https://jeanropke.github.io/GTAVIMap/" target="_blank" rel="noopener noreferrer">Jean Ropke · GTAVIMap</a> and <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map</a> © 2026 fbritoferreira and contributors, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Coordinates converted, descriptions edited and overlapping entries linked. Place names and distances are approximate. All rights to GTA VI belong to their respective owners.</p>
+<p>Search works offline. Only source links need a connection. This guide never reads or modifies game saves.</p>
+</footer>
+<script>
+const entries=__ROWS__, labelsDe=__LABELS__, labelsEn=__LABELS_EN__, notesDe=__NOTES__,notesEn=__NOTES_EN__;
+const deText=__DE__, enText=__EN__;
+function translated(text,de){
+ if(typeof text!=='string')return text;
+ const dict=de?deText:enText;
+ if(Object.prototype.hasOwnProperty.call(dict,text))return dict[text];
+ if(text.includes(' · '))return text.split(' · ').map(s=>translated(s,de)).join(' · ');
+ if(de)return text.replace(/^Door ([a-f0-9]{12,})$/,'Tür $1');
+ return text.replace(/^Kapitel (\d+)$/,'Chapter $1').replace(/^(\d+) Missionen$/,'$1 missions').replace(/^1 Mission$/,'1 mission')
+   .replace(/^(\d+) Nebenjobs$/,'$1 side jobs').replace(/^1 Nebenjob$/,'1 side job').replace(/^([\d.]+) % Gewicht$/,'$1% weight').replace(/^vor /,'before ');
+}
+function localize(r,de){
+ const t=s=>translated(s,de);
+ const a=(r.a||[]).map(([k,v])=>[t(k),k==='Marker'?v:Array.isArray(v)?v.map(t):t(v)]);
+ return {...r,name:t(r.name),sub:t(r.sub),groupName:t(r.g),a};
+}
+const german=entries.map(r=>localize(r,true)),english=entries.map(r=>localize(r,false));
+let isGerman=true,rows=german,labels=labelsDe,notes=notesDe,tips;
+const say=(de,en)=>isGerman?de:en, tr=s=>translated(s,isGerman);
+const countByKind={}, $=id=>document.getElementById(id);
+const tipsDe={
+ safes:'__CODES__ Safes haben eine oder mehrere Codeangaben. Öffne einen Eintrag für Varianten, Hinweise und Spielkoordinaten. Die Entfernung bezieht sich auf den nächsten benannten Ort.',
+ doors:'Diese Kombinationen gehören zu Türen. Einige Zugänge erfordern zusätzliche Schritte.',
+ chapters:'Öffne dein Kapitel für Fristen und Aufgaben. Die Reihenfolge der Story ist eine Orientierung, manche Missionen lassen sich parallel starten.',
+ story:'Von den Voraussetzungen bis zur Belohnung. Erst beim Aufklappen siehst du den Ablauf und mögliche Verluste.',
+ quests:'Das Kapitel ist eine Orientierung. Anrufe, frühere Aufträge und Tageszeit können den Start verschieben.',
+ misses:'Einträge mit eigenem Warnhinweis. Weitere befristete Nebenjobs findest du im Kapitelplan.',
+ eggs:'Der Abstand bezieht sich auf den nächsten benannten Ort. Die Hinweise im Eintrag helfen dir bei der Suche.',
+ goals:'So wird jede der 35 Kategorien gewertet. In der Checkliste findest du die einzelnen Aufgaben und Sammelobjekte.',
+ items:'Einzelne Einträge für die 100-%-Liste. Wähle eine Kategorie, um zum Beispiel Flamingos oder Karten zu finden.',
+ fences:'Wo du die Beute verkaufen kannst und ab wann die Kontakte in der Story auftauchen.',
+ trophies:'Trophäen, Bedingungen und Xbox-Gamerscore. Geheime Trophäen bleiben bis zur Freigabe ausgeblendet.',
+ choices:'Optionen und Auswirkungen im Überblick. Die Empfehlungen stammen aus den jeweiligen Ratgebern.',
+ endings:'Die Zahl der Enden variiert je nach Quelle und Zählweise. Hier stehen die in Leonida erfassten Varianten.',
+ all:'Alle freigegebenen Bereiche. Du kannst auf Deutsch und Englisch suchen.'
+};
+const tipsEn={
+ safes:'__CODES__ safes have one or more listed codes. Open a record for alternatives, clues and game coordinates. Distances are measured from the nearest named location.',
+ doors:'These combinations open doors. Some entrances require additional steps.',
+ chapters:'Open your chapter for deadlines and tasks. Story order is a guide. Some missions can run in parallel.',
+ story:'From prerequisites to rewards. Expand a mission for a walkthrough and to see what you might lose.',
+ quests:'The chapter is a rough guide. Calls, earlier jobs and time of day can affect when you can start.',
+ misses:'These tasks have their own warnings. Check the chapter plan for other time-sensitive side jobs.',
+ eggs:'Distances are measured from the nearest named location. Open an entry for clues.',
+ goals:'See how each of the 35 categories counts towards 100%. The checklist lists individual tasks and collectibles.',
+ items:'Tasks for the 100% checklist. Choose a category to find flamingos, cards or other collectibles.',
+ fences:'Where to sell loot and when the contacts appear in the story.',
+ trophies:'Trophies, requirements and Xbox Gamerscore. Hidden trophies stay concealed until you enable spoilers.',
+ choices:'Options and their consequences. Recommendations come from the linked guides.',
+ endings:'Sources differ on how many endings there are. These are the variants listed in Leonida.',
+ all:'All unlocked sections. Search in English or German.'
+};
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c];
+const searchable=r=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),r.p].join(' ');
+const hay=german.map((r,i)=>norm(searchable(r)+' '+searchable(english[i])));
+function rank(r,words){
+ const matches=s=>words.every(w=>s.includes(w));
+ if(r.c && matches(r.c))return 0;
+ if(matches(norm(r.name)))return 1;
+ const direct=(r.a||[]).filter(f=>!f[0].startsWith(say('In der Nähe','Nearby'))&&f[0]!=='Marker');
+ return matches(norm([...text(r),JSON.stringify(direct)].join(' ')))?2:3;
+}
+rows.forEach(r=>countByKind[r.kind]=(countByKind[r.kind]||0)+1);
+let kind='safes', hits=[], shown=0;
+function element(tag,text,cls){
+ const e=document.createElement(tag); if(text!=null)e.textContent=text; if(cls)e.className=cls; return e;
+}
+const tabs={};
+for(const [key,text] of Object.entries(labels)){
+ const b=element('button',text,'tab');
+ if(key!=='all') b.append(element('small',countByKind[key]));
+ b.onclick=()=>{selectKind(key);if($('tools').getBoundingClientRect().top<0)$('tools').scrollIntoView()};
+ tabs[key]=b;$('tabs').append(b);
+}
+function options(el,items){
+ el.replaceChildren();
+ for(const [text,value] of items) el.add(new Option(tr(text),value));
+ el.hidden=items.length<2;
+}
+function selectKind(next,keep=false,filters=null){
+ kind=next;
+ for(const [key,b] of Object.entries(tabs)) b.setAttribute('aria-pressed',String(key===kind));
+ if(!keep)$('query').value='';
+ $('title').textContent=labels[kind];
+ $('query').placeholder=kind==='safes'?say('Ort, Name oder Code','Place, name or code'):kind==='all'?say('Alle Bereiche durchsuchen','Search all sections'):say(labels[kind]+' durchsuchen','Search '+labels[kind].toLowerCase());
+ $('description').textContent=tips[kind];
+ const active=rows.filter(r=>r.kind===kind);
+ const groups=Array.from(new Set(active.map(r=>r.g).filter(Boolean)));
+ const extras=[];
+ if(kind==='safes')extras.push(['Mit Codeangabe','@codes']);
+ else groups.sort((a,b)=>tr(a).localeCompare(tr(b),say('de','en')));
+ options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
+ const chapters=Array.from(new Set(active.map(r=>r.ch).filter(n=>n!=null))).sort();
+ const list=chapters.map(n=>[n===0?'Prolog':'Kapitel '+n,String(n)]);
+ if(chapters.length && active.some(r=>r.ch==null))list.push(['Ohne Kapitel','none']);
+ options($('ch'),[['Alle Kapitel',''],...list]);
+ $('filters').classList.toggle('hasBoth',!$('ch').hidden&&!$('group').hidden);
+ $('all').hidden=kind==='all';
+ if(filters){$('group').value=filters.group;$('ch').value=filters.chapter}
+ render();
+}
+function render(){
+ const words=norm($('query').value).split(' '), group=$('group').value, chapter=$('ch').value, allow=$('spoiler').checked;
+ const gated=!allow && (kind==='choices'||kind==='endings');
+ hits=gated?[]:rows.filter((r,i)=>{
+   if(kind!=='all' && r.kind!==kind || !allow && r.hide)return false;
+   if(group && (group==='@codes'?!r.c:r.g!==group))return false;
+   if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
+   return words.every(w=>hay[i].includes(w));
+ });
+ if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
+ $('count').textContent=gated?say('Geschützt','Hidden'):hits.length.toLocaleString(say('de-DE','en-US'))+say(' Treffer',hits.length===1?' result':' results');
+ $('results').replaceChildren();shown=0;
+ $('empty').hidden=hits.length!==0;
+ $('empty').textContent=gated?say('Dieser Bereich verrät Folgen von Entscheidungen und mögliche Enden.','This section reveals consequences of choices and possible endings.'):say('Keine passenden Einträge. Versuche einen englischen Ortsnamen oder entferne einen Filter.','No results. Try a place name or remove a filter.');
+ $('unlock').hidden=!gated;
+ more();
+}
+function more(){
+ const next=Math.min(hits.length,shown+40),fragment=document.createDocumentFragment();
+ for(;shown<next;shown++)fragment.append(card(hits[shown]));
+ $('results').append(fragment);
+ const remaining=hits.length-shown;
+ $('more').hidden=!remaining;
+ $('more').textContent=say('Weitere '+Math.min(40,remaining)+' anzeigen · '+remaining+' übrig','Show '+Math.min(40,remaining)+' more · '+remaining+' left');
+}
+function card(r){
+ const root=element('details',null,'record'), head=element('summary'), info=element('div');
+ if(kind==='all') info.append(element('span',labels[r.kind],'type'));
+ const label=element('span',r.name,'title');
+ if(r.icon)label.prepend(element('span',r.icon,'num'));
+ info.append(label); if(r.sub)info.append(element('span',r.sub,'sub'));
+ const right=element('div',null,'right');
+ if(r.c){
+   const parts=r.c.split(/\s*\/\s*/);
+   right.append(element('code',parts.length>1?parts.length+'×':r.c));
+ }
+ if(r.s)right.append(element('span',r.groupName,'badge '+r.s));
+ if(r.hide)right.append(element('span','Spoiler','badge reported'));
+ const arrow=element('span',null,'arrow');arrow.setAttribute('aria-hidden','true');
+ head.append(info,right,arrow);root.append(head);
+ root.addEventListener('toggle',()=>{if(root.open&&root.children.length===1)root.append(detail(r))});
+ return root;
+}
+function detail(r){
+ const d=element('div',null,'detail');
+ if(r.c){
+  const codes=element('div',null,'codes');
+  r.c.split(/\s*\/\s*/).forEach(code=>codes.append(element('code',code)));d.append(codes);
+ }
+ if(r.s)d.append(element('h3',r.groupName),element('p',notes[r.s]));
+ for(const [title,content] of r.a||[]){
+   d.append(element('h3',title));
+   if(Array.isArray(content)){
+     const list=element('ul');
+     for(const line of content) list.append(element('li',line));
+     d.append(list);
+   }else d.append(element('p',content));
+ }
+ if(r.p)d.append(element('h3',tr('Spielkoordinaten')),element('div','X '+r.p[0]+'   ·   Y '+r.p[1],'point'));
+ if(r.ref){
+   d.append(element('h3',tr('Quellen')));
+   const sources=element('div',null,'source');
+   r.ref.forEach((url,i)=>{
+     const link=element('a',(i+1)+' · '+new URL(url).hostname.replace(/^www\./,'')+' ↗');
+     link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+     sources.append(link);
+   });d.append(sources);
+ }
+ return d;
+}
+$('more').onclick=more;
+$('query').oninput=render;
+['group','ch','spoiler'].forEach(id=>$(id).onchange=render);
+$('unlock').onclick=()=>{$('spoiler').checked=true;render()};
+$('all').onclick=()=>{selectKind('all',true);$('tabs').scrollLeft=$('tabs').scrollWidth};
+$('reset').onclick=()=>{selectKind(kind);$('tools').scrollIntoView()};
+$('up').onclick=()=>window.scrollTo(0,0);
+function language(de,restore){
+ const filters=restore?{group:$('group').value,chapter:$('ch').value}:null;
+ const expanded=restore?Array.from($('results').children,(e,i)=>e.open?i:-1).filter(i=>i>=0):[];
+ const previous=shown;
+ isGerman=de;rows=say(german,english);labels=say(labelsDe,labelsEn);notes=say(notesDe,notesEn);tips=say(tipsDe,tipsEn);
+ document.documentElement.lang=say('de','en');
+ document.title=say('Leonida · GTA VI Spielguide','Leonida · GTA VI Guide');
+ $('lang').lang=say('en','de');$('lang').setAttribute('aria-label',say('Switch to English','Auf Deutsch umstellen'));
+ $('footerDe').hidden=!de;$('footerEn').hidden=de;
+ const texts={kicker:['GTA VI · Spielguide','GTA VI · Guide'],lang:['English','Deutsch'],codesLabel:['mit Codeangaben','with codes'],storyLabel:['Missionen','missions'],
+  all:['Überall','Search all'],spoilerLabel:['Spoiler zeigen','Show spoilers'],unlock:['Spoiler einblenden','Reveal spoilers'],reset:['Filter zurücksetzen','Reset filters'],up:['Nach oben ↑','Back to top ↑']};
+ const names={tabs:['Bereiche','Sections'],query:['Diesen Bereich durchsuchen','Search this section'],group:['Gruppe oder Codestatus','Group or code status'],ch:['Kapitel','Chapter']};
+ for(const [id,pair] of Object.entries(texts))$(id).textContent=say(...pair);
+ for(const [id,pair] of Object.entries(names))$(id).setAttribute('aria-label',say(...pair));
+ for(const [key,b] of Object.entries(tabs))b.firstChild.nodeValue=labels[key];
+ selectKind(kind,true,filters);
+ while(shown<Math.min(previous,hits.length))more();
+ for(const i of expanded)if($('results').children[i])$('results').children[i].open=true;
+}
+$('lang').onclick=()=>language(!isGerman,true);
+$('reader').hidden=false;$('lang').hidden=false;
+language(true,false);
+</script>
+</body></html>'''
+fallback=[]
+for kind in ['safes','doors','chapters','story','quests']:
+    fallback.append('<h2>'+labels[kind]+'</h2>')
+    for r in rows:
+        if r['kind']!=kind or (kind=='safes' and not r.get('c')): continue
+        name=html.escape(r['name'])
+        code=html.escape(r.get('c',''))
+        state=html.escape(r.get('g','')) if kind=='safes' else ''
+        fallback.append(f'<details><summary>{name} <code>{code}</code> {state}</summary><p>{html.escape(r.get("sub",""))}</p>')
+        for k,v in r.get('a',[]):
+            text=html.escape(' · '.join(v) if isinstance(v,list) else str(v))
+            fallback.append('<p><b>'+html.escape(k)+'</b><br>'+text+'</p>')
+        fallback.append('</details>')
+for name,value in [('SAFES',len(safes)),('CODES',totalcodes),('STORY',len(missions)),('DATE',stamp),('DATE_EN',manifest['updated'][:10]),('DE',encoded(de)),('EN',encoded(en)),('LABELS_EN',encoded(labels_en)),('NOTES_EN',encoded(notes_en)),('LABELS',encoded({**labels,'all':'Alle Bereiche'})),('NOTES',encoded(notesde)),('FALLBACK',''.join(fallback)),('ROWS',encoded(rows))]:
+    page=page.replace('__'+name+'__',str(value))
+assert '[object Object]' not in page
+dest=root.parent / 'research' / 'Leonida-Guide.html'
+dest.write_text(page, encoding='utf-8')
+print(dest,dest.stat().st_size)

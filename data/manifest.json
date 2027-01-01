@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-01T22:10:48Z",
+ "updated": "2027-01-01T22:32:48Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -39,6 +39,7 @@
   "items/videogames.json",
   "items/waink-loc.json",
   "items/weapons.json",
+  "i18n/de.json",
   "map/index.json",
   "map/keypad-doors.json",
   "map/native-1010-murals.json",
