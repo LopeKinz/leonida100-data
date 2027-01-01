@@ -8,7 +8,30 @@ This folder is the app's single source of truth. The app downloads it from this 
 2. Commit to `main`.
 3. The **Validate data** action checks your change. If it fails, the app keeps using the last good data, so fix the error shown in the action log.
 
-Run the same check locally with `python tools/check_data.py`.
+From the repository root, run the following checks after editing game content.
+
+```sh
+python tools/check_data.py
+python tools/stamp_data.py
+python tools/stamp_data.py --check
+python tools/build_guide.py
+```
+
+## Languages and progress
+
+The base files contain English. Supply German strings under `i18n/de.json` using exact English text as keys. Keep identity mappings for proper names. A translated title must never replace a mission ID, an item ID, a link, a choice effect or a save key. Check both language versions of any code, including leading zeroes. A word selected from a password menu may differ in German.
+
+| Field | How the app uses it |
+|---|---|
+| `hintKeys` | Maps corrected English mission hints to the original English string used in older saves. Only needed when changing existing wording. |
+| `timing` | Explains a call, time of day or short opportunity. The player supplies the actual game time. |
+| `alsoAfter` | Additional tasks required along with the main prerequisite. |
+| `alsoBefore` | Alternative deadlines. Reaching any one of them can end the opportunity. |
+| `resolvedBy` | A completed mission that resolves this warning automatically. |
+| `distinctGroups` | Count different groups completed for a trophy. A total alone cannot identify the groups. |
+| `requiresDiscovery` | Do not suggest a place solely from its chapter. A player can save a discovered marker to include it. |
+| `movedMarkers` | Maps retired checklist IDs to their surviving map markers. The player keeps the find. |
+| `hintCodes` | Searchable numbers in the location description. They can apply to a nearby door or a single job. Only the marker’s own combination goes in `code`. |
 
 ## Rules
 
@@ -43,7 +66,7 @@ Run the same check locally with `python tools/check_data.py`.
 | `places.json` | Names printed on the map: position, kind and the zoom level they appear at |
 | `choices.json` | Story decisions, relationship/criminal profile systems, endings, per-chapter flowcharts |
 
-`schemaVersion` only changes when the file format changes in a way older app versions can't read. Apps download only when `updated` changes. The action stamps it on every push to `main`, so you don't have to.
+Only change `schemaVersion` for incompatible file formats. The manifest lists every data file other than itself. Its optional `sha256` dictionary uses these exact paths and the hashes of the files as stored. The app can reuse matching bytes from an earlier download or bundle. A mismatch keeps the last working data. The main and map sync workflows refresh the stamp after content changes.
 
 Raw research notes (German, with every source and conflict) live in `../research/`.
 

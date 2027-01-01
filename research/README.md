@@ -1,5 +1,9 @@
 # GTA 6 Recherche-Notizen
 
+[Spielguide und Kapitelplan](GTA-VI-Spielguide.md) · [Deutsche und englische Titel](DE-EN.md) · [Quellenabgleich](Quellenabgleich.md) · [Nachschlagewerk zum Herunterladen](Leonida-Guide.html)
+
+Die folgenden Dateien dokumentieren frühere Rechercheergebnisse. Den aktuellen Stand der App findest du in [data](../data/).
+
 Rohdaten für die App, gesammelt aus öffentlichen Guides. Jede Angabe hat eine Quelle, Widersprüche und Lücken sind pro Datei markiert.
 
 | Datei | Inhalt |

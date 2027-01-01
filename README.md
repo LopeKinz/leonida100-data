@@ -13,15 +13,20 @@ here updates every installed app, without a server or an app release. **Keep thi
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
 | `tools/sync_open_gta6_map.py` | Adds what only the Open GTA 6 Map has |
 | `tools/safe_notes.json` | Reviewed names, clues and reported combinations for safes shared by both maps |
+| `tools/marker_hints.json` | Reviewed access codes, requirements and nearby finds for map points outside safe layers |
+| `tools/stamp_data.py` | Updates the manifest and SHA-256 checksums. Use `--check` to verify them |
+| `tools/build_guide.py` | Builds the searchable offline guide and bilingual name index |
 | `tools/map_changes.py` | Counts what a sync changed, for its commit message |
 
-## Deutsch und English
+## Deutsch und Englisch
 
 Der [Spielguide](research/GTA-VI-Spielguide.md) führt auf Deutsch durch die Kapitel. Das [zweisprachige Nachschlagewerk](research/Leonida-Guide.html) lässt sich herunterladen und offline im Browser öffnen. Über **English** bzw. **Deutsch** wechselst du die Sprache. In der iPhone-App findest du die Auswahl unter **Einstellungen → Sprache**.
 
-The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. Some German prose is machine translated. Many in-game proper names stay in English.
+Im [Namensverzeichnis](research/DE-EN.md) stehen deutsche und englische Namen nebeneinander. Der [Quellenabgleich](research/Quellenabgleich.md) dokumentiert unterschiedliche Angaben, Lösungen und redaktionelle Übersetzungen. Er enthält Spoiler.
 
-To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
+The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. All 91 story missions and 93 optional tasks have German display names. Some translations are editorial, including names that the game may show in English. Some descriptions were initially machine translated. Shop names, locations, brands and characters retain their in-game names.
+
+To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/stamp_data.py` followed by `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
 
 ## Safe codes
 

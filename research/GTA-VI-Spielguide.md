@@ -1,4 +1,4 @@
-# GTA VI • Dein Weg durch Leonida
+# GTA VI · Dein Weg durch Leonida
 
 **Spielguide für eine gründliche erste Runde · Recherchestand 1. Januar 2027**
 
@@ -6,7 +6,7 @@
 
 Behalte für jedes Kapitel einen Spielstand vom Anfang und einen vor dem letzten freien Abend. Erledige Aufträge mit Sanduhr sofort. Nutze auf dem Rückweg die Gelegenheit für Fahrzeugscans, Tierbeobachtungen und Sammelobjekte. Bei einem Raub zeigt erst die Liste der Einzelziele auf der Spielkarte, ob du wirklich fertig bist.
 
-Die folgenden Kapitel nennen Missionsnamen, verpassbare Gegenstände und Freischaltungen. **Die entscheidenden Wendungen und das Ende stehen ganz hinten.** Die englischen Namen entsprechen der Leonida-App. Die Routen sind Empfehlungen aus dem Abgleich mehrerer Guides und der Kartendaten. Ich habe sie nicht selbst auf einer Konsole durchgespielt.
+Die folgenden Kapitel nennen Missionsnamen, verpassbare Gegenstände und Freischaltungen. **Die entscheidenden Wendungen und das Ende stehen ganz hinten.** Die deutschen Anzeigenamen entsprechen der App. Die [deutsch-englische Liste](DE-EN.md) ordnet dir alle 91 Missionen, 93 Nebenaufträge, 80 Herausforderungen, 35 Ziele und 55 Trophäen zu. Einige Titel sind redaktionell übersetzt. Die Routen sind Empfehlungen aus dem Abgleich mehrerer Guides und der Kartendaten. Ich habe sie nicht selbst auf einer Konsole durchgespielt.
 
 ## Was offiziell bestätigt ist
 
@@ -21,7 +21,7 @@ Nach einem schiefgelaufenen Coup geraten Jason Duval und Lucia Caminos in eine V
 ## So holst du aus einer Spielsitzung mehr heraus
 
 1. **Nachrichten prüfen.** Ein Sanduhr-Symbol geht vor. Auf der Spielkarte stehen rosa Symbole mit schwarzen Buchstaben für die Hauptstory, schwarze mit rosa Buchstaben für optionale Missionen. Lila markiert weitere Nebenaufgaben. Das rosa Buch zeigt offene Missionen. Manche Kontakte melden sich erst nach anderen Jobs oder einer Nacht Schlaf.
-2. **Den nächsten Einschnitt finden.** Die letzte freie Gelegenheit liegt oft vor dem Kapitelende. In Kapitel 1 laufen die Besorgungen für Jasons Haus schon mit *Coming Home* ab. Nimm dir dann nur die Nebenwege vor, die du vor diesem Termin schaffst.
+2. **Den nächsten Einschnitt finden.** Die letzte freie Gelegenheit liegt oft vor dem Kapitelende. In Kapitel 1 laufen die Besorgungen für Jasons Haus schon mit *Heimkehr* ab. Nimm dir dann nur die Nebenwege vor, die du vor diesem Termin schaffst.
 3. **Auf dem Weg sammeln.** Steuerkreuz oben halten, mit WAiNK und R1 auf PlayStation bzw. RB auf Xbox ein noch unbekanntes Fahrzeug scannen. Für Tiere das Fernglas im Waffenrad benutzen und mit R1 bzw. RB studieren. Beim Scannen zählen Basismodelle, auch Boote und Flugzeuge. Bei Tieren zählen verschiedene Hunde- und Katzenrassen, Vögel und Fische. Du brauchst für das Studienziel keine Tiere zu töten.
 4. **Rückfahrt nutzen.** Fehlende Standardwaffen einmal aufnehmen. An einem bekannten Korb bringt ein weiterer Treffer keinen neuen Ort. Nach einem Überfall alle Einzelziele prüfen und Beute verkaufen. Das Einsammeln allein füllt die Verkaufszähler noch nicht.
 5. **Vor dem Wechsel sichern.** Laut [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) gibt es 15 manuelle Speicherplätze und einen Autosave. Zehn Plätze reichen für zwei pro Kapitel, fünf bleiben zum Rotieren. Cheats deaktivieren Speichern und Trophäen. Die Story-Rückschau ersetzt keine Missionswiederholung. Ein App-Backup sichert nur deine Häkchen.
@@ -37,45 +37,47 @@ Die Nummern beziehen sich auf die [91 Einträge der Leonida-App](https://github.
 Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den Keys.
 
 - [ ] **Während *Gone Fishing*** den Wohnwagen beim Camp auf dem Weg zum Flugzeug nach Geld durchsuchen. Nach der Mission kannst du die Drohnen-Zeitfahren unterwegs einplanen.
-- [ ] **Rund um *Pipework*** bei Shirley neben Jasons Haus vorbeischauen. Rum zuerst abliefern, anschließend dem Geräusch hinter dem Laden nachgehen. Laut Kartendaten liegen dort ungefähr 1.300 Dollar. Auch den Rollerauftrag erledigen. In Mandys Hof liegt während *Pipework* eine Zigarrenkiste.
+- [ ] **Rund um *Pipework*** bei Shirley neben Jasons Haus vorbeischauen. Rum zuerst abliefern, anschließend dem Geräusch hinter dem Laden nachgehen. Laut Kartendaten liegen dort ungefähr 1.300 Dollar. Auch den Rollerauftrag erledigen. In Mandys Hof liegt während *Rohre verlegen* eine Zigarrenkiste.
 - [ ] **Nach *Island Dreams*** Kentons grünes KR in Key Lento aufsuchen. Nimm Tauchausrüstung und Metalldetektor für seine Schatzrunden mit, sobald sie verfügbar sind. Die lila Schatztruhen gehören zu seiner Reihe. Funde zurückbringen, damit weitere Sets aufgehen.
-- [ ] **Nach *Feng Shui* und vor *Coming Home*** das Haus reparieren, Lebensmittel, Blumen, Kette und Lucias Kleidung besorgen und *Get The Chop* erledigen. Prüfe, welche der sechs Aufträge schon verfügbar sind. Der spätere Kapitel-Speicherstand wäre für diese Runde zu spät.
-- [ ] **Am Morgen nach *Down to Earth*** mit Lucia in der Küche sprechen. Ihr direkt zum Balkon folgen, mit L2 bzw. LT anvisieren und die Einladung mit X bzw. A annehmen. Auf der Karte fehlt dafür ein Symbol. Außerdem *Find the Lost Drugs* und die Zeitschriften im Haus mitnehmen.
-- [ ] **Nach *Day Release*** auf Lucias Anruf achten. Für *Clock Out* vor 16 Uhr im Spiel abholen. **Vor *Swamped*** Cals Nachricht für *Ring the Bell!* im Rusty Anchor erledigen. Der genaue letzte Zeitpunkt ist umstritten.
+- [ ] **Nach *Feng Shui* und vor *Heimkehr*** das Haus reparieren, Lebensmittel, Blumen, Kette und Lucias Kleidung besorgen und *Schnipp, schnapp, Haare ab* erledigen. Prüfe, welche der sechs Aufträge schon verfügbar sind. Der spätere Kapitel-Speicherstand wäre für diese Runde zu spät.
+- [ ] **Am Morgen nach *Down to Earth*** mit Lucia in der Küche sprechen. Ihr direkt zum Balkon folgen, mit L2 bzw. LT anvisieren und die Einladung mit X bzw. A annehmen. Auf der Karte fehlt dafür ein Symbol. Außerdem *Finde die verlorenen Drogen* und die Zeitschriften im Haus mitnehmen.
+- [ ] **Nach *Day Release*** auf Lucias Anruf achten. Für *Feierabend* vor 16 Uhr im Spiel abholen. **Vor *Swamped*** Cals Nachricht für *Läute die Glocke!* im Rusty Anchor erledigen. Der genaue letzte Zeitpunkt ist umstritten.
 - [ ] **Bei Donnie** die H&L .38 aus dem Kofferraum nehmen, solange sein Auto noch da ist. In seinem Wohnwagen liegt eine Brille am Waschbecken.
-- [ ] **Vor *Tourist Trap* sichern.** Hausversteck leeren und den im Spiel möglichen Betrag über BuckMe in *Family Savings* einzahlen. Beachte die Warnung vor der endgültigen Einzahlung. Bargeld, Giroguthaben, Haus und Autos gehen beim Umbruch laut Guides verloren. Teures Tuning deshalb verschieben. Danach folgt ein fester Abschnitt bis *Discharge Time*.
+- [ ] **Vor *Tourist Trap* sichern.** Hausversteck leeren und den im Spiel möglichen Betrag über BuckMe in *Familiensparkonto* einzahlen. Beachte die Warnung vor der endgültigen Einzahlung. Bargeld, Giroguthaben, Haus und Autos gehen beim Umbruch laut Guides verloren. Teures Tuning deshalb verschieben. Danach folgen *Gegen ärztlichen Rat* und direkt im Anschluss *Was ist in der Tasche?* (Nr. 23). Erst danach ist wieder Zeit für Umwege.
 
 **Warum die Balkonrunde sinnvoll ist.** [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) beschreibt 18 Sitzungen an zehn Orten. Acht davon kannst du einmal mit jeder Figur nutzen. [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) berichtet, dass die Trophäe auch ohne den Balkon erreichbar ist. Nimm die Sitzung bei Gelegenheit mit. Falls sie fehlt, lohnt sich für das 100-%-Ziel kein Neustart.
 
 ### Kapitel 2 • Starlet Motel und Port Gellhorn, Nr. 23 bis 33
 
-- [ ] **Motel-Runde gleich beim Einzug.** Vicki liegt im Bad beim Empfang auf dem Boden neben der Toilette, Victor Maravilla an der Kühlschranktür der Gemeinschaftsküche, Bryson Powers auf der Waschmaschine. Zeitschriften an Rezeption und Cafeteria prüfen. Zweitfundorte der Karten sind teils umstritten.
-- [ ] **Mit Lucia** Wymans Dominator auf dem Parkplatz prüfen. Nach *Girls’ Trip* Vickis Extra-Auftritt in Delights mitnehmen, wenn du alle Szenen sehen möchtest.
-- [ ] **Moses → Daily Driver → Garagen.** Zuerst Fahrzeuge ohne Tracker zu Moses bringen. Nach *Daily Driver* kannst du Garagen kaufen. Lieferwagen und Lkw in Port Gellhorn scannen, dann nachts die UFO-Runde unten probieren.
-- [ ] **Nach *Coffee Break*** gemeinsam losziehen, Pfandhäuser und die Meditationen beider Figuren einplanen. Bret eröffnet Jason über *Veteran Hunted* seine Target Decks. Verbinde die Fahrten mit Tierbeobachtungen. Die Heimkonsole ist laut App in Kapitel 2 nicht verfügbar.
-- [ ] **Vor *Checking Out*** den Motelauftrag *Pick Up a Gun* prüfen. Nach *Afternoon Delight* 15.000 Dollar ansparen. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Checking Out* liegt eine Schrotflinte auf dem Bett.
+- [ ] **Nr. 23 bis 29.** Geh zuerst zu Linda an der Rezeption. Je nach Ablauf kostet das Zimmer 900 statt 1.080 Dollar. Begleiche die Rechnung und hol eine hinterlegte Kette ab. Kümmere dich vor *Gott sei Dunk* um *Kranke Jagd*. Manche Guides melden, dass die Polizei den Wagen sonst selbst findet. Durchsuche am Flugplatz Dr. Bill, bevor du wegfährst.
+- [ ] **Motel-Runde gleich beim Einzug.** Die Sammelkarte von Vicki liegt im Bad beim Empfang auf dem Boden neben der Toilette, Victor Maravilla an der Kühlschranktür der Gemeinschaftsküche, Bryson Powers auf der Waschmaschine. Zeitschriften an Rezeption und Cafeteria prüfen. Zweitfundorte der Karten sind teils umstritten.
+- [ ] **Mit Lucia** Wymans Dominator auf dem Parkplatz prüfen. Für Vickis besondere Szene nach *Girls-Trip* noch am selben Spieltag zwischen 15 und 18 Uhr zu Delights fahren. Ihr Zimmer hat die Nummer 10.
+- [ ] **Moses → Alltagsfahrer → Garagen.** Zuerst Fahrzeuge ohne Tracker zu Moses bringen. Nach *Alltagsfahrer* kannst du Garagen kaufen. Lieferwagen und Lkw in Port Gellhorn scannen, dann nachts die UFO-Runde unten probieren.
+- [ ] **Nach *Coffee Break*** gemeinsam losziehen, Pfandhäuser und die Meditationen beider Figuren einplanen. Bret eröffnet Jason über *Von Veteranen gejagt* seine Jagdsets. Verbinde die Fahrten mit Tierbeobachtungen. Die Heimkonsole ist laut App in Kapitel 2 nicht verfügbar.
+- [ ] **Vor *Checking Out*** den Motelauftrag *Besorge dir eine Waffe* prüfen. In *Nachmittagsvergnügen* nennt Vickis Nachricht den Bürosafe-Code `2008`. Nimm das Geld auf dem Tisch mit. Spare danach 15.000 Dollar an. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Check-out* liegt eine Schrotflinte auf dem Bett.
 
 ### Kapitel 3 • Vice City, Nr. 34 bis 59
 
-- [ ] **Bei der Ankunft** in Bayside die beiden Zeitschriften an Wanne und Fernseher lesen und den Laptop prüfen. Laut [GTA6 Briefing](https://gta6briefing.com/guides/gta-6-missables) gehört **92665** zur Growler-Garage in La Perle. Das ist ein Garagentor. Den zeitlich begrenzten Snapmatic-Beitrag von @1010 für Cheetah und Garage ebenfalls prüfen.
-- [ ] **Kontaktketten** bündeln. Für Halifax *Dubious Provenance* Teil 2 und 3 rechtzeitig fortsetzen. Nach einer Absage kannst du zurückrufen. Wenn Yago nach *Bumper to Bumper* schreibt, noch am selben Spieltag zur Sanduhr fahren. Ob diese Reihe für *Strangers & Freaks* nötig ist, ist umstritten.
-- [ ] ***Credit Check*** öffnet kleine Banken und Payday Loans. *Yasmani’s Jewelry Jobs* öffnet Juweliere. Erst die Ausrüstung freischalten, dann ein Viertel am Stück abfahren. Siehe Bank- und Verkaufsrunde weiter unten.
-- [ ] **Einmalige Ausrüstung** während *The Missing Link* nach Montys Pistole und während *Safe Word* nach Gils Kalinga .50 schauen. In *Bricked Up* die rote Tasche beachten.
-- [ ] **Vor *The Cartel Heist*** die Wohnung und Kontakte abschließen, separat speichern. *Hang Out* erlaubt laut App noch freie Zeit nach dem Einsatz, bis du die Wohnung betrittst. Plane zeitkritische Aufträge davor.
+- [ ] **Bei der Ankunft** in Bayside die beiden Zeitschriften an Wanne und Fernseher lesen und den Laptop prüfen. Schau dir das Hundefoto sowie Vorder- und Rückseite des Notizbuchs an. Wähle **Muffins → Königin → 15** und fotografiere die Nachricht im WhatUp-Chat. In der englischen Version heißt die zweite Auswahl **Queen**. Laut [GTA6 Briefing](https://gta6briefing.com/guides/gta-6-missables) gehört **92665** zur Growler-Garage in La Perle. Das ist ein Garagentor. Den zeitlich begrenzten Snapmatic-Beitrag von @1010 für Cheetah und Garage ebenfalls prüfen.
+- [ ] **Kontaktketten** bündeln. Für Halifax *Dubiose Herkunft* Teil 2 und 3 rechtzeitig fortsetzen. Für die optionale Uhr die Statue gleich beim ersten Angebot abgeben. Ein Rückruf noch vor Ende von Kapitel 3 kann beide Folgeaufträge retten. Achte sofort auf die Einladung zu einem gemeinsamen Spaziergang in Capri. Falls du *Falsche Adresse* zuerst gespielt hast, findest du die Statue im Lager von Big House Storage. Wenn Yago nach *Stoßstange an Stoßstange* schreibt, noch am selben Spieltag zur Sanduhr fahren. Ob diese Reihe für *Fremde & Freaks* nötig ist, ist umstritten.
+- [ ] ***Kreditwürdigkeit*** öffnet kleine Banken und Kreditläden. *Schmuckraub für Yasmani* öffnet Juweliere. Frage in jeder Filiale nach der Kombination. Für die zweite wurde etwa `1257` gemeldet. Die Codes können wechseln. Nach der Freischaltung der Ausrüstung lohnt sich eine Runde pro Viertel. Siehe Bank- und Verkaufsrunde weiter unten.
+- [ ] **Einmalige Ausrüstung.** In *Das fehlende Puzzleteil* im Fotostudio Montys 1922 aufheben. Am Stuhl steht eine goldene Kozlov KZ-59. In *Safeword* nach Gils Kalinga .50 schauen. Bei der Rückgabe „Jetzt üben“ wählen und den Safe ganz öffnen. In *Ziegelhagel* die rote Tasche beachten.
+- [ ] **Vor *The Cartel Heist*** die Wohnung und Kontakte abschließen, separat speichern. *Zeit miteinander verbringen* erlaubt laut App noch freie Zeit nach dem Einsatz, bis du die Wohnung betrittst. Plane zeitkritische Aufträge davor.
 
 ### Kapitel 4 • Ocean Beach, Nr. 60 bis 84
 
-- [ ] **Direkt nach *Another Life*** Lucia auf dem Balkon des Y Hotel für *Pool Day* ansprechen. Die Frist von Eddies späterer Einladung ist in den App-Daten unbestätigt.
-- [ ] **Bei Shaynas Anruf** mit Lucia sofort zum Abholen bei Hamlet fahren. Die Berichte über den Auslöser widersprechen sich. Achte schon ab Kapitel 3 darauf und besonders nach *Lawyer Up* und *Child’s Play*.
-- [ ] **Vor *Power Play*** Andreas Hinweis rund um *Party Hard* verfolgen und in Millport den Auftrag *Bad Driver!* mit der Suche nach Felipe erledigen.
-- [ ] **Bei Pilot Pete** in Hangar 3 am Sundown Private Airfield hinter der roten Tür die KZ-59 und den Safe prüfen. Der dauerhafte Verlust der Waffe ist unbestätigt. Während *VCIA Takedown* am Ende Franciscos LMG-6 vom Boden aufnehmen.
-- [ ] **Spät im Kapitel** die Café-Mission *That’s Where The Money Is…* beachten. Ab dann sind große Banktresore ein sinnvolles Doppelziel. Vor *Sunset* offene Termine abschließen, die Dienste im Y Hotel nutzen und sichern. Mit *Sunset* beginnt eine längere Strecke ohne freie Erkundung.
+- [ ] **Direkt nach *Another Life*** Lucia auf dem Balkon des Y Hotel für *Tag am Pool* ansprechen. Die Einladung kann sowohl mit *Firmenwagen* als auch mit *Anwalt einschalten* verschwinden. Erledige die Verabredung vor der ersten dieser beiden Missionen. Die Frist von Eddies späterer Einladung ist in den App-Daten unbestätigt.
+- [ ] **Bei Shaynas Anruf** mit Lucia sofort zum Abholen bei Hamlet fahren. Die Berichte über den Auslöser widersprechen sich. Achte schon ab Kapitel 3 darauf und besonders nach *Anwalt einschalten* und *Kinderspiel*.
+- [ ] **Vor *Power Play*** Andreas Hinweis rund um *Feiern bis zum Abflug* verfolgen und in Millport den Auftrag *So ein mieser Fahrer!* mit der Suche nach Felipe erledigen.
+- [ ] **Vor *Making Gainz*** den gemeinsamen Ausflug *Wir haben ein Date!* einplanen. Zwischen Nr. 67 und 82 können gemeinsame Aktivitäten in der Öffentlichkeit vorübergehend ausfallen.
+- [ ] **Bei Pilot Pete** in Hangar 3 am Sundown Private Airfield hinter der roten Tür die KZ-59 und den Safe prüfen. Der dauerhafte Verlust der Waffe ist unbestätigt. Während *VCIA-Showdown* am Ende Franciscos LMG-6 vom Boden aufnehmen.
+- [ ] **Spät im Kapitel** die Café-Mission *Da liegt das Geld …* beachten. Nimm vorher den offenen Auftrag *Stiehl die goldene Wumme* mit. Die Tresore bleiben auch nach einer verpassten Halskette erreichbar. Vor *Sonnenuntergang* offene Termine abschließen, die Dienste im Y Hotel nutzen und sichern. Mit *Sonnenuntergang* beginnt eine längere Strecke ohne freie Erkundung.
 
 ### Kapitel 5 • Downtown, Nr. 85 bis 91
 
-- [ ] **Nach *Operation Savage Glory*** die wieder verfügbare freie Zeit nutzen. Bei Abes Bürotür für *Protective Custody* hält *Postpone* das Finale offen. Für die Anwaltszahlung nennt die App 150.000 Dollar. Den Betrag einplanen, bevor du Erspartes fest anlegst.
-- [ ] **Vor *Proceed*** prüfst du beide Charakterprofile, die Beziehung und *Family Savings*. Beende noch offene charaktergebundene Reihen und behalte einen eigenen Speicherstand. Die letzten Entscheidungen stehen im Spoilerabschnitt.
-- [ ] **Nach dem Abspann** im Spiel unter *Progress → Stats → 100% Completion* die Zähler abgleichen. Frühere Leistungen zählen mit. Verwende bei Abweichungen die Spielstatistik als Maßstab.
+- [ ] **Nach *Operation Savage Glory*** die wieder verfügbare freie Zeit nutzen. Bei Abes Bürotür für *Schutzhaft* hält *Verschieben* das Finale offen. Für die Anwaltszahlung nennt die App 150.000 Dollar. Den Betrag einplanen, bevor du Erspartes fest anlegst.
+- [ ] **Vor *Proceed*** prüfst du beide Charakterprofile, die Beziehung und *Familiensparkonto*. Beende noch offene charaktergebundene Reihen und behalte einen eigenen Speicherstand. Die letzten Entscheidungen stehen im Spoilerabschnitt.
+- [ ] **Nach dem Abspann** im Spiel unter *Fortschritt → Statistiken → 100 %* die Zähler abgleichen. Frühere Leistungen zählen mit. Verwende bei Abweichungen die Spielstatistik als Maßstab.
 
 ## Safes • so liest du die 413 Marker
 
@@ -85,7 +87,7 @@ Der hier ausgewertete [Kartendatensatz](https://github.com/LopeKinz/leonida100-d
 
 | Spielort | Code | Was du beim selben Besuch prüfen kannst |
 |---|---|---|
-| Kingpin Bowling | `0300` | Kleines Büro im Nordosten, bei *Hit Kingpin Bowling* auch Uhr und Gutterball Moreland 850 |
+| Kingpin Bowling | `0300` | Kleines Büro im Nordosten, bei *Überfalle Kingpin Bowling* auch Uhr und Gutterball Moreland 850 |
 | Royal Bay Marina | `0135` | Lagerhaus, oben im Büro die Bronze-Karte Leroy Rook |
 | Leonida Carrier Warehouse | `9256` | Dachluke, PC hinter dem Safe-Raum, Crowex Octane Midas |
 | Black Eagle Warehouse | `031462` | Black Eagle Import Kalinga .50 |
@@ -116,17 +118,34 @@ Der hier ausgewertete [Kartendatensatz](https://github.com/LopeKinz/leonida100-d
 | Wash House | `62412` | Sharktooth Island, Bunker | `2975` |
 | Capri Sound, Schiffswrack | `731997` | | |
 
-**Wenn der Code abweicht.** Downtown bei Lombank nennt die Karte fünf mögliche Kombinationen, `6749`, `8256`, `1561`, `1264` und `2935`. Beim Carter Mining Boathouse sind `0278` und `5594` lediglich gemeldet. Sieh dort auf dem zweiten Tisch am Eingang nach dem Zettel. Beim Wohnmobil *Weed grow RV* gibt es einen dynamischen Code. Prüfe Hinweise in deiner Spielwelt. Ein Marker ohne Code kann trotzdem eine besondere Zugangsbedingung haben.
+**Wenn der Code abweicht.** Downtown bei Lombank nennt die Karte fünf mögliche Kombinationen, `6749`, `8256`, `1561`, `1264` und `2935`. Beim Carter Mining Boathouse sind `0278`, `5594` und `8440` gemeldet. Sieh dort auf dem zweiten Tisch am Eingang nach dem Zettel. Beim Wohnmobil *Wohnmobil mit Cannabisanbau* gibt es einen dynamischen Code. Prüfe Hinweise in deiner Spielwelt. Ein Marker ohne Code kann trotzdem eine besondere Zugangsbedingung haben.
+
+### Mit einer Fahrt mehrere Funde mitnehmen
+
+| Abstecher | Reihenfolge und Hinweise |
+|---|---|
+| Partyhaus am Dolphin Drive | Oben das Datum auf dem Foto ansehen. Am unteren Garagentor `092319` für die Spiderweb Coquette eingeben. Im Schlafzimmer nach der Zeitschrift Pêche und der Uhr schauen. |
+| Evergreen Cabin | Ab Kapitel 2 E-Mails in Burg Facility 1 und bei Poppers fotografieren. Der Safe in der Unterwasseranlage hat `80085`. In der Hütte die goldene Wappenkarte im Wohnzimmer holen. Oben mit `7304` in den Ritualraum, Messer nehmen, Schmuckkassette öffnen und draußen nach dem gepanzerten Wagen sehen. |
+| Stone Hills | Im Wachturm den Zettel prüfen. Für den Schuppen darunter zuerst `69185` probieren. `691865` ist eine weitere Meldung. Das Logbuch liegt auf der Werkbank. |
+| Polizeiparkhaus in Crosstown | Auf Randys Anfrage nach dem Infernus von 1996 warten. Mit `5270` durchs Tor und in die siebte Etage fahren. |
+| Projekt Rumba | Sharktooth-Tür `010317`, Safe am Schreibtisch `2975`, Luke in Big Pine `085355`, Empfang `090607`. Das rote Telefon benutzen und am Computer **Präsident → Russo → 0612** wählen. Auf Englisch steht dort **President**. |
+
+Die [Quellen und abweichenden Kombinationen](Quellenabgleich.md) erklären, welche Codes zu einem Auftrag gehören und wo der genaue Standort offen bleibt.
 
 ## Welche Ziele zusammenpassen
 
-**Kenton und Unterwasserfunde.** Die Checkliste verlangt fünf von sieben Kenton-Sets. [GAMES.GG](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/) zufolge führen die 33 Unterwasserfunde jedoch durch alle sieben Sets. Mach nach dem fünften weiter. So arbeitest du zugleich an *This Was No Boat Accident*, der Trophäe für Kentons Abschluss.
+**Ladenüberfälle.** Für Kapitel 2 sind 33 der 91 Filialen belegt. Mit 17 weiteren verschiedenen Geschäften erreichst du das Ziel von 50. Markiere später entdeckte Läden auf der Karte als Favoriten, damit die App sie in deiner Tour berücksichtigen kann.
 
-**Banken und Verkauf.** Die 22 Bankjobs bestehen aus 14 kleinen und acht großen Banken. Bei den kleinen zählen Geldschublade und Safe, bei den großen zusätzlich der Tresorraum. Ein einzelner erledigter Tresorraum ersetzt die beiden übrigen Ziele nicht. In der Spielkarte unter *Map → Robberies → Bank Jobs* steht Dunkelgrün für fehlende Ziele, Hellgrün für abgeschlossen. Die [Bankübersicht von PowerPyx](https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/) und GAMES.GG nennen die optionale Café-Mission spät in Kapitel 4 als Freischaltung. Der allgemeinere [Hehler-Guide](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/) nennt Kapitel 5. Prüfe deshalb, ob du die Mission tatsächlich abgeschlossen hast.
+**Luxusuhren.** 34 zählen zu den Styles. Halifax’ Uhr ist ein zusätzlicher Fund. Speichere vor dem ersten Betreten eines der möglichen Häuser in Key Lento, Ambrosia oder Capri. Geh allein hinein. Nur bei der zufälligen Begegnung mit dem VR-Spieler liegt die B&G Ark Royal Quantum im Safe im Raum hinter ihm. Alle vier Kartenpunkte gehören zur selben Uhr.
+
+
+**Kenton und Unterwasserfunde.** Die Checkliste verlangt fünf von sieben Kenton-Sets. [GAMES.GG](https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/) zufolge führen die 33 Unterwasserfunde jedoch durch alle sieben Sets. Mach nach dem fünften weiter. So arbeitest du zugleich an *Das war kein Bootsunfall*, der Trophäe für Kentons Abschluss.
+
+**Banken und Verkauf.** Die 22 Bankjobs bestehen aus 14 kleinen und acht großen Banken. Bei den kleinen zählen Geldschublade und Safe, bei den großen zusätzlich der Tresorraum. Ein einzelner erledigter Tresorraum ersetzt die beiden übrigen Ziele nicht. In der Spielkarte unter *Karte → Überfälle → Bankaufträge* steht Dunkelgrün für fehlende Ziele, Hellgrün für abgeschlossen. Die [Bankübersicht von PowerPyx](https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/) und GAMES.GG nennen die optionale Café-Mission spät in Kapitel 4 als Freischaltung. Der allgemeinere [Hehler-Guide](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/) nennt Kapitel 5. Prüfe deshalb, ob du die Mission tatsächlich abgeschlossen hast.
 
 **Den Rückweg verkürzen.** Nach Yasmanis Freischaltung kannst du Beute laut Hehler-Guide in der eigenen Garage abgeben und dort den Käufer wählen. Tyrone in La Perle zahlt gut für Drogen, Yasmani in Little Cuba für Schmuck und markierte Scheine. Mit Randys Wunschliste lohnen sich passende Fahrzeuglieferungen. Bei der Fahrzeugwahl erst den Tracker mit WAiNK prüfen.
 
-**Rennen und Gold.** Die ersten 20 verschiedenen Siege helfen bei *Earn Cash, Not Kudos*. Für die Checkliste brauchst du 30. Wiederholungen derselben Strecke ersetzen keine neuen Siege. Gold bei zehn Rennherausforderungen steht auf einer eigenen Zeile. Am Schießstand kannst du laut [App-Checkliste](https://github.com/LopeKinz/leonida100-data/blob/main/data/checklist.json) eine fehlende Waffe für zehn Dollar leihen.
+**Rennen und Gold.** Die ersten 20 verschiedenen Siege helfen bei *Cash, nicht Kudos*. Für die Checkliste brauchst du 30. Wiederholungen derselben Strecke ersetzen keine neuen Siege. Gold bei zehn Rennherausforderungen steht auf einer eigenen Zeile. Am Schießstand kannst du laut [App-Checkliste](https://github.com/LopeKinz/leonida100-data/blob/main/data/checklist.json) eine fehlende Waffe für zehn Dollar leihen.
 
 ## Alle 35 Anforderungen im Überblick
 
@@ -134,11 +153,11 @@ Diese Schwellen stimmen zwischen [GAMES.GG](https://games.gg/grand-theft-auto-vi
 
 | Bereich | Ziel | Anteil |
 |---|---|---|
-| Story | Alle Hauptmissionen abschließen | 50 % |
+| Story | Die Geschichte bis zum Ende spielen | 50 % |
 | Nebenaufgaben | 100 | 6 % |
-| Gang Operations | 39/39 | 3 % |
-| Banken, Payday Loans, große Banktresore | 22/22, 7/7, 8/8 | je 2 % |
-| Smash ’N’ Grabs, Stick Ups | 34/35, 50/91 | je 2 % |
+| Gangverstecke | 39/39 | 3 % |
+| Banken, Kreditläden, große Banktresore | 22/22, 7/7, 8/8 | je 2 % |
+| Juwelierüberfälle, Ladenüberfälle | 34/35, 50/91 | je 2 % |
 | Verkauf von Drogen, Schmuck, markierten Scheinen und Fahrzeugen | 100.000, 100.000, 250.000, 200.000 Dollar | je 2 % |
 | Kenton-Sets, Kartensets, WAiNK-Orte, Unterwasserfunde | 5/7, 15/18, 100, 33/33 | je 1 % |
 | Lesestoff samt Büchertausch, Meditationen, Flamingos | 30/34, 15/18, 100/125 | je 1 % |
@@ -146,30 +165,30 @@ Diese Schwellen stimmen zwischen [GAMES.GG](https://games.gg/grand-theft-auto-vi
 | Verschiedene Rennsiege, Rennherausforderungen mit Gold, Schießstand-Gold | 30/40, 10/13, 42/42 | je 1 % |
 | Videospiele gespielt, Billardgegner besiegt, Minigolfplätze gespielt | 4/4, 5/7, 2/3 | je 1 % |
 | Verschiedene Basketballkörbe getroffen, Drohnen-Zeitfahren, Stunts | 90/100, 42/42, 300/397 | je 1 % |
-| Challenges, Brets Target Decks | 70/80, 15/15 | je 1 % |
+| Challenges, Brets Jagdsets | 70/80, 15/15 | je 1 % |
 | Fahrzeug-Basismodelle, Standardwaffen, Tierarten | 200/277, 50/66, 100/255 | je 1 % |
 
-**Wenn eine Kategorie stockt.** Bei 34 von 35 Smash ’N’ Grabs darf ein Laden offen bleiben. Für die acht Banktresore, die 33 Unterwasserfunde, 42 Drohnenprüfungen und 42 Schießstandmedaillen brauchst du hingegen jeden Eintrag. Der App-Katalog der [optionalen Aufgaben](https://github.com/LopeKinz/leonida100-data/blob/main/data/items/optional.json) ist eine Auswahl. Ein Teil der Einträge bündelt ganze Reihen. Die Anzahl der sichtbaren Zeilen kann daher vom Spielzähler abweichen.
+**Wenn eine Kategorie stockt.** Bei 34 von 35 Juwelierüberfällen darf ein Laden offen bleiben. Für die acht Banktresore, die 33 Unterwasserfunde, 42 Drohnenprüfungen und 42 Schießstandmedaillen brauchst du hingegen jeden Eintrag. Der App-Katalog der [optionalen Aufgaben](https://github.com/LopeKinz/leonida100-data/blob/main/data/items/optional.json) ist eine Auswahl. Ein Teil der Einträge bündelt ganze Reihen. Die Anzahl der sichtbaren Zeilen kann daher vom Spielzähler abweichen.
 
 ## Platin und versteckte Begegnungen
 
-[PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) zählt 55 Offline-Trophäen, darunter 46 Bronze, sechs Silber, zwei Gold und eine Platin. Die Schätzung von 60 bis 80 Stunden für die Story und rund 200 Stunden für Platin hängt stark vom Spielstil ab. *A Long Road* bedeutet 100 %. Für *Vice Got a Price!* brauchst du die anderen 54 Trophäen.
+[PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) zählt 55 Offline-Trophäen, darunter 46 Bronze, sechs Silber, zwei Gold und eine Platin. Die Schätzung von 60 bis 80 Stunden für die Story und rund 200 Stunden für Platin hängt stark vom Spielstil ab. *Ein langer Weg* bedeutet 100 %. Für *Das Laster hat seinen Preis!* brauchst du die anderen 54 Trophäen.
 
 | Gelegenheit | Was zusätzlich zählt |
 |---|---|
-| Du hast vier Videospiele ausprobiert | Für *Stick Fiddler* ein Arcade-Spiel zu Ende spielen. |
-| Du bist mit deiner Partnerfigur unterwegs | Für *Hot Together* zusammen vier Fahndungssterne abschütteln. Der gleichnamige Beziehungsrang ist eine andere Bedingung. |
+| Du hast vier Videospiele ausprobiert | Für *Joystickakrobat* ein Arcade-Spiel zu Ende spielen. |
+| Du bist mit deiner Partnerfigur unterwegs | Für *Zusammen unschlagbar* zusammen vier Fahndungssterne abschütteln. Der gleichnamige Beziehungsrang ist eine andere Bedingung. |
 | Du absolvierst Stunts oder Challenges | Bei 250 Stunts und 50 Challenges gibt es Trophäen. Die Checkliste läuft bis 300 bzw. 70 weiter. |
 | Du sammelst Karten und scannst Fahrzeuge | Drei vollständige Kartensets und 100 Fahrzeuge reichen für die entsprechenden Trophäen. Für 100 % weitermachen. |
-| Du erfüllst die Bankziele | Fünf erfolgreiche große Tresorüberfälle mit Flucht zählen für *Maximum Withdrawal*. Acht brauchst du für 100 %. |
-| Du kaufst Garagen | Die acht käuflichen Garagen kosten laut Guide zusammen etwa 160.000 Dollar. Für *On the Spot* anschließend zehn Fahrzeuge über Scooter Bros registrieren. |
-| Du spielst Kontaktreihen | Andy, Billy, Kenton, Randy und Tyrone haben je eine Abschlusstrophäe. Für *Strangers & Freaks* zählen acht komplette Reihen. |
+| Du erfüllst die Bankziele | Fünf erfolgreiche große Tresorüberfälle mit Flucht zählen für *Maximale Abhebung*. Acht brauchst du für 100 %. |
+| Du kaufst Garagen | Die acht käuflichen Garagen kosten laut Guide zusammen etwa 160.000 Dollar. Für *Kommt sofort, Bro* anschließend zehn Fahrzeuge über Scooter Bros registrieren. |
+| Du spielst Kontaktreihen | Andy, Billy, Kenton, Randy und Tyrone haben je eine Abschlusstrophäe. Für *Fremde & Freaks* zählen acht komplette Reihen. |
 
 ### Drei kleine Umwege und eine längere Nacht
 
-- **UFO bei Port Gellhorn.** Alleine nach 2 Uhr nachts nordwestlich des Starlet Motel auf ein blinkendes Auto am Straßenrand achten. Falls es fehlt, später wiederkommen. Dem Waldweg zum blauen Licht folgen, der Frau Hilfe anbieten und sie zu ihrem Auto begleiten. So beschreibt es der [Guide zu *The Truth Is Out There*](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/).
-- **Ocean Beach.** In der Ocean View Rooftop Bar einen Apple Martini kaufen, mit dem Aufzug nach oben fahren und durch die grüne Tür gehen. Den Drink neben der Bar trinken. Das gehört zu [*In The Beginning…*](https://github.com/LopeKinz/leonida100-data/blob/main/data/trophies.json).
-- **Mount Kalaga.** Für *Ascent* am Gipfel den Steinkreis suchen. [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) zufolge erscheint der Ort erst nach den übrigen Meditationen. Überprüfe fehlende Sitzungen für beide Figuren.
+- **UFO bei Port Gellhorn.** Alleine nach 2 Uhr nachts nordwestlich des Starlet Motel auf ein blinkendes Auto am Straßenrand achten. Falls es fehlt, später wiederkommen. Dem Waldweg zum blauen Licht folgen, der Frau Hilfe anbieten und sie zu ihrem Auto begleiten. So beschreibt es der [Guide zu *Die Wahrheit ist da draußen*](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/).
+- **Ocean Beach.** In der Ocean View Rooftop Bar einen Apple Martini kaufen, mit dem Aufzug nach oben fahren und durch die grüne Tür gehen. Den Drink neben der Bar trinken. Das gehört zu [*Am Anfang …*](https://github.com/LopeKinz/leonida100-data/blob/main/data/trophies.json).
+- **Mount Kalaga.** Für *Aufstieg* am Gipfel den Steinkreis suchen. [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) zufolge erscheint der Ort erst nach den übrigen Meditationen. Überprüfe fehlende Sitzungen für beide Figuren.
 - **Geisterschiff und Cursed Knife.** Alleine zwischen 22 und 5 Uhr zum St. Lucia Lighthouse im Norden von Little Harden Island. Oben die Szene ansehen, unten das Foto neben der Treppe prüfen. Auf der kleinen Insel nordwestlich im Haus das Logbuch am Kamin lesen. Tauchausrüstung beim Boot besorgen. Östlich des Leuchtturms im Nebel unter Wasser mit dem Detektor zum Wrack suchen. Das Messer liegt beim Skelett. Für das Schiff oben auf dem Leuchtturm das Meer mit dem Fernglas absuchen. [Fundstellen und Bilder bei PowerPyx](https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough/).
 
 ---
@@ -183,16 +202,16 @@ Diese Schwellen stimmen zwischen [GAMES.GG](https://games.gg/grand-theft-auto-vi
 
 Die [Entscheidungsübersicht der App](https://github.com/LopeKinz/leonida100-data/blob/main/data/choices.json) beschreibt 31 Entscheidungen und neun zusammengefasste Endvarianten. [PowerPyx](https://www.powerpyx.com/gta-6-all-endings-guide/) unterscheidet mindestens 13, weil abweichende Zwischenszenen und Epiloge einzeln zählen. Für deine Planung sind vier Dinge wichtiger als diese Zahl.
 
-1. **Kriminelles Profil beider Figuren.** Möglichst zurückhaltend spielen und *Professional* halten. In *Hey Arnold!* Arnold zu verschonen passt zu diesem Weg. Die mögliche spätere Auszahlung ist keine sichere Einnahme.
-2. **Beziehung.** Gemeinsame Zeit und fürsorgliche Entscheidungen helfen. Im Menü von Jason und Lucia mit Steuerkreuz rechts den Stand prüfen. Ziel ist *Hot Together* mit vier von vier Herzen. Eine Trennung kann die Schlussszenen verändern.
-3. **Familienvermögen.** Vor *Protective Custody* zwei Millionen Dollar in *Family Savings* anstreben. Ein Giroguthaben ersetzt diesen Betrag nicht. Die Reserve für Abe getrennt einplanen.
+1. **Kriminelles Profil beider Figuren.** Möglichst zurückhaltend spielen und *Professionell* halten. In *Hey, Arnold!* Arnold zu verschonen passt zu diesem Weg. Die mögliche spätere Auszahlung ist keine sichere Einnahme.
+2. **Beziehung.** Gemeinsame Zeit und fürsorgliche Entscheidungen helfen. Im Menü von Jason und Lucia mit Steuerkreuz rechts den Stand prüfen. Ziel ist *Zusammen unschlagbar* mit vier von vier Herzen. Eine Trennung kann die Schlussszenen verändern.
+3. **Familienvermögen.** Vor *Schutzhaft* zwei Millionen Dollar in *Familiensparkonto* anstreben. Ein Giroguthaben ersetzt diesen Betrag nicht. Die Reserve für Abe getrennt einplanen.
 4. **Entscheidung über Méndez.** Seinen Deal anzunehmen führt auf die Penthouse-Route. Ihn zu erschießen führt zur Brücke südlich von Key Lento.
 
 ### Die Familienroute
 
-Für die von den Guides als besonders glücklich bewertete Variante mit den obigen Voraussetzungen **Méndez erschießen → auf der Brücke „Swim For It“ wählen**. Die App nennt zusätzlich „Exit“, wenn die Aufforderung erscheint. Jason kommt zunächst ins Gefängnis, Lucia erhält die Ersparnisse. Im Epilog lebt die Familie nach Jasons Entlassung wieder zusammen.
+Für die von den Guides als besonders glücklich bewertete Variante mit den obigen Voraussetzungen **Méndez erschießen → auf der Brücke „Schwimm um dein Leben“ wählen**. Die App nennt zusätzlich „Aussteigen“, wenn die Aufforderung erscheint. Jason kommt zunächst ins Gefängnis, Lucia erhält die Ersparnisse. Im Epilog lebt die Familie nach Jasons Entlassung wieder zusammen.
 
-*No Surrender* führt auf der Brücke zum Tod beider Figuren. Auch *Swim For It* kann bei sehr schlechtem Profil tödlich enden. Deshalb ist ein früherer Speicherstand mit passenden Profilen wertvoller als nur einer direkt vor der Schlusswahl. Für die Trophäe *You Gotta Know When to Get Off* genügt der Abschluss der letzten Mission. Eine bestimmte Endvariante ist dafür laut App nicht nötig.
+*Nicht aufgeben* führt auf der Brücke zum Tod beider Figuren. Auch *Schwimm um dein Leben* kann bei sehr schlechtem Profil tödlich enden. Deshalb ist ein früherer Speicherstand mit passenden Profilen wertvoller als nur einer direkt vor der Schlusswahl. Für die Trophäe *Du musst wissen, wann du abspringen musst* genügt der Abschluss der letzten Mission. Eine bestimmte Endvariante ist dafür laut App nicht nötig.
 
 </details>
 

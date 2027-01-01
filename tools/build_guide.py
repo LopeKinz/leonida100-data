@@ -6,6 +6,9 @@ root = Path(__file__).resolve().parents[1] / 'data'
 load = lambda name: json.loads((root/(name+'.json')).read_text(encoding='utf-8'))
 manifest=load('manifest')
 missions=load('missions')['missions']
+reports=load('missions').get('codeReports',[])
+markerHints=json.loads(Path(__file__).with_name('marker_hints.json').read_text(encoding="utf-8"))
+safeNotes=json.loads(Path(__file__).with_name('safe_notes.json').read_text(encoding="utf-8"))
 misses=load('missables')['missables']
 check=load('checklist')
 chapters=load('chapters')['chapters']
@@ -71,11 +74,24 @@ def entry(kind,title,sub,fields,*,chapter=None,group=None,p=None,code=None,state
     rows.append({k:v for k,v in row.items() if v is not None and v is not False and v!='' and v!=[]})
 def condition(i):
     return {'unverified':'Ungeprüfte Angabe','disputed':'Widersprüchliche Angaben'}.get(i.get('status'))
+def pin_sources(p):
+    extra = markerHints.get(p['id'], {}).get('sources', [])
+    source = safeNotes.get(p['id'].removeprefix('map-native_keypad_safes-'),{}).get('source')
+    return list(dict.fromkeys([p['source'], *extra] + ([source] if source else [])))
+
 for p in safes:
     title=p['title']
     if re.fullmatch('Safe(?: [a-f0-9]{12,})?',title):
         title='Safe · '+anchor(p).split(' · ')[0]
-    entry('safes',title,[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),state=p['codeStatus'],group=status[p['codeStatus']],ref=[p['source'],notes] if p['source']==gtavi else [ogm])
+    entry('safes',title,[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),state=p['codeStatus'],group=status[p['codeStatus']],ref=pin_sources(p)+[notes])
+for report in reports:
+    entry('reports',report['name'],['Ort unbestätigt'],[('Fundhinweis',report['note'])],
+          code=' / '.join(report['codes']),state='reported',group=status['reported'],ref=report['sources'])
+for key in markerHints:
+    if key in marks:
+        p = marks[key]
+        entry('doors',p['title'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,
+              code=' / '.join(p['hintCodes']),ref=pin_sources(p))
 for p in layers['keypad_doors']:
     entry('doors',p['title'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),ref=[p['source']])
 for c in chapters:
@@ -122,7 +138,7 @@ for opt in (True,False):
 for i in misses:
     entry('misses',i['title'],[ch(i.get('chapter')),i.get('deadline')],[('Hinweis',condition(i)),('Zeitfenster',i.get('deadline')),('Start',i.get('trigger')),('Betrifft',names_for(i.get('quests'))),('Folge',i.get('consequence')),('Trophäe',i.get('trophyRisk')),('Details',i.get('note'))],chapter=i.get('chapter'),p=i.get('location'),ref=reference(i))
 for p in eggs:
-    entry('eggs',p['title'],[p['layer'],anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],group=p['layer'],p=p,ref=[p['source']],code=p.get('code'))
+    entry('eggs',p['title'],[p['layer'],anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],group=p['layer'],p=p,ref=pin_sources(p),code=p.get('code'))
 for c in check['categories']:
     entry('goals',c['name'],[ch(c.get('unlockChapter')),f"{c['weight']} % Gewicht",c['summary']],[('Verfügbarkeit',c.get('unlockNote')),('Vorher',c.get('beforeContinuing')),('Start',c.get('trigger')),('Regeln',c.get('howItWorks')),('Ausrüstung',c.get('tools')),('Fortschritt',c.get('tracking')),('Tipp',c.get('tip')),('Hinweise',c.get('notes'))],chapter=c.get('unlockChapter'),ref=reference(c))
 for f in check['fences']:
@@ -135,9 +151,9 @@ for i in choices['systems']:
     entry('choices',i['name'],['Spielsystem'],[('Einfluss',i.get('howItChanges')),('Auswirkungen',i.get('effects'))],ref=reference(i),spoiler=True)
 for i in choices['endings']:
     entry('endings',i['name'],['Finale'],[('Bedingungen',i.get('requirements')),('Ausgang',i.get('outcome')),('Trophäen',i.get('trophies')),('Einordnung',choices.get('endingsNote'))],ref=reference(i),spoiler=True)
-labels={'safes':'Safes','doors':'Türen','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
+labels={'safes':'Safes','doors':'Zugänge','reports':'Fundberichte','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
 notesde={'fixed':'Die Karte nennt eine feste Kombination. Führende Nullen gehören zum Code.','possible':'Das Spiel wählt eine der angegebenen Kombinationen aus.','reported':'Aus Spielerberichten. Die Kombination kann in deinem Spiel abweichen.','dynamic':'Das Spiel legt den Code fest. Achte auf Hinweise in der Umgebung.','none':'Kein Zahlencode hinterlegt. Für den Zugang können weitere Bedingungen gelten.','unknown':'Die Quellen nennen keine eindeutige Kombination oder Öffnungsmethode.'}
-labels_en=dict(zip(labels,('Safes','Doors','Chapter plan','Missions','Side jobs','Missables','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
+labels_en=dict(zip(labels,('Safes','Access codes','Reports','Chapter plan','Missions','Side jobs','Missables','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
 labels_en['all']='All sections'
 notes_en={
 'fixed':'The map lists a fixed code. Include any leading zeros.',
@@ -148,7 +164,7 @@ notes_en={
 'unknown':'No confirmed combination or opening method in the sources.'}
 en={
  'Fester Code':'Fixed code','Mehrere möglich':'Several possible','Spielerbericht':'Player report','Im Spiel ermittelt':'Set in game','Ohne Zahlencode':'No numeric code','Unbekannt':'Unknown',
- 'Markierung':'Marker','Ungeprüfte Angabe':'Unverified','Widersprüchliche Angaben':'Conflicting reports','Separaten Spielstand anlegen.':'Create a separate save.',
+ 'Ort unbestätigt':'Exact location unconfirmed', 'Markierung':'Marker','Ungeprüfte Angabe':'Unverified','Widersprüchliche Angaben':'Conflicting reports','Separaten Spielstand anlegen.':'Create a separate save.',
  'Missionscodes':'Mission codes','Direkt zugeordnet':'Linked locations','Wissenswertes':'Good to know','Fundhinweis':'Where to look','Überblick':'Overview','Vorher separat speichern':'Create a separate save beforehand',
  'Verpassbar':'Missable','Nebenjobs ab diesem Kapitel':'Side jobs from this chapter','Vor dem Start erledigen':'Finish before starting','Vorher speichern':'Save beforehand',
  'Voraussetzungen':'Prerequisites','Kontakt':'Contact','Wartezeit':'Wait time','Benötigt':'Required','Geht verloren':'Lost','Bleibt erhalten':'Kept','Ablauf':'Walkthrough',
@@ -259,7 +275,8 @@ const say=(de,en)=>isGerman?de:en, tr=s=>translated(s,isGerman);
 const countByKind={}, $=id=>document.getElementById(id);
 const tipsDe={
  safes:'__CODES__ Safes haben eine oder mehrere Codeangaben. Öffne einen Eintrag für Varianten, Hinweise und Spielkoordinaten. Die Entfernung bezieht sich auf den nächsten benannten Ort.',
- doors:'Diese Kombinationen gehören zu Türen. Einige Zugänge erfordern zusätzliche Schritte.',
+ doors:'Türen, Garagen und Rätsel. Lies den Hinweis zum jeweiligen Zugang, bevor du den Code ausprobierst.',
+ reports:'Für diese Angaben fehlen eindeutige Kartenpunkte. Die Kombination kann von deinem Spielstand abweichen.',
  chapters:'Öffne dein Kapitel für Fristen und Aufgaben. Die Reihenfolge der Story ist eine Orientierung, manche Missionen lassen sich parallel starten.',
  story:'Von den Voraussetzungen bis zur Belohnung. Erst beim Aufklappen siehst du den Ablauf und mögliche Verluste.',
  quests:'Das Kapitel ist eine Orientierung. Anrufe, frühere Aufträge und Tageszeit können den Start verschieben.',
@@ -275,7 +292,8 @@ const tipsDe={
 };
 const tipsEn={
  safes:'__CODES__ safes have one or more listed codes. Open a record for alternatives, clues and game coordinates. Distances are measured from the nearest named location.',
- doors:'These combinations open doors. Some entrances require additional steps.',
+ doors:'Doors, garages and puzzles. Read the clue for each entrance before trying the code.',
+ reports:'These reports have no reliable pin. The combination may vary in your game.',
  chapters:'Open your chapter for deadlines and tasks. Story order is a guide. Some missions can run in parallel.',
  story:'From prerequisites to rewards. Expand a mission for a walkthrough and to see what you might lose.',
  quests:'The chapter is a rough guide. Calls, earlier jobs and time of day can affect when you can start.',
@@ -289,9 +307,9 @@ const tipsEn={
  endings:'Sources differ on how many endings there are. These are the variants listed in Leonida.',
  all:'All unlocked sections. Search in English or German.'
 };
-const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c];
-const searchable=r=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),r.p].join(' ');
+const norm=s=>String(s).replace(/[ßẞ]/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c,r.icon];
+const searchable=r=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker'))].join(' ');
 const hay=german.map((r,i)=>norm(searchable(r)+' '+searchable(english[i])));
 function rank(r,words){
  const matches=s=>words.every(w=>s.includes(w));
@@ -346,7 +364,7 @@ function render(){
    if(kind!=='all' && r.kind!==kind || !allow && r.hide)return false;
    if(group && (group==='@codes'?!r.c:r.g!==group))return false;
    if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
-   return words.every(w=>hay[i].includes(w));
+   return words.every(w=>/^\d{4,6}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
  });
  if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
  $('count').textContent=gated?say('Geschützt','Hidden'):hits.length.toLocaleString(say('de-DE','en-US'))+say(' Treffer',hits.length===1?' result':' results');
@@ -459,3 +477,34 @@ assert '[object Object]' not in page
 dest=root.parent / 'research' / 'Leonida-Guide.html'
 dest.write_text(page, encoding='utf-8')
 print(dest,dest.stat().st_size)
+
+# A readable title crosswalk for people following a video or another language edition.
+index_lines = [
+    "# Leonida 100% · Deutsch und Englisch",
+    "",
+    "Die Nummern entsprechen dem Missionsverzeichnis von Leonida. Andere Guides ordnen parallele Missionen teilweise anders. Die Suche in der deutschen App versteht auch die englischen Originaltitel.",
+    "",
+    "Grundlage sind die [deutsche Trophäenliste](https://www.exophase.com/game/grand-theft-auto-vi-psn/trophies/de/), die [englische Liste](https://www.exophase.com/game/grand-theft-auto-vi-psn/trophies/), die [Storylösung](https://www.giga.de/games/gta-6-komplettloesung-fuer-alle-kapitel-story-missionen--01M7SNGT6ZP1QV3341Q2EGZCWK) und die [Nebenmissionsübersicht](https://www.giga.de/games/gta-6-fremde-freaks-alle-nebenmissionen-verpassbares--01M825M3PA6008M6MM6Y1TM1SQ). Ein Teil der Namen ist redaktionell übersetzt, etwa „Willkommen in Vice City“ und „Hauptattraktionen“. Im Spiel und im Trophäenmenü kann der englische Titel stehen. Eigennamen von Geschäften, Personen und Orten bleiben erhalten.",
+    "",
+    "The German column lists the names used in this guide. Some are editorial translations. The English column helps identify the corresponding mission, side job or trophy across versions.",
+    "",
+    "[Kapitelplan](GTA-VI-Spielguide.md) · [Quellen und strittige Angaben](Quellenabgleich.md)",
+]
+
+
+def table(heading, iterable):
+    index_lines.extend(["", "## " + heading, "", "| Nr. | Deutsch | English |", "|---|---|---|"])
+    for number, name in iterable:
+        escaped = [s.replace("|", r"\|").replace("*", r"\*") for s in (de[name], name)]
+        index_lines.append(f"| {number} | {escaped[0]} | {escaped[1]} |")
+
+
+for chapter in chapters:
+    n = chapter["number"]
+    title = ch(n) + (" · " + de[chapter["name"]] if n else "")
+    table(title, ((m["number"], m["name"]) for m in missions if m["chapter"] == n))
+table("Nebenaufträge · Side jobs", enumerate((i["title"] for i in sets["optional"]), 1))
+table("Herausforderungen · Challenges", enumerate((i["title"] for i in sets["challenges"]), 1))
+table("Ziele für 100 % · Completion goals", enumerate((c["name"] for c in check["categories"]), 1))
+table("Trophäen · Trophies", enumerate((t["name"] for t in trophies["trophies"]), 1))
+dest.with_name("DE-EN.md").write_text("\n".join(index_lines) + "\n", encoding="utf-8")

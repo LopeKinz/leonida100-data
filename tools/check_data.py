@@ -29,7 +29,8 @@ SCHEMA = {
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
-    "Missions": "missions:Mission* countNote:str",
+    "CodeReport": "id:str name:str codes:str* note:str sources:str*",
+    "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
     "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
     "Missables": "missables:Missable*",
@@ -167,6 +168,12 @@ for where, rows in [("checklist.json", cats), ("missions.json", missions), ("mis
                     *((f, d["items"]) for f, d in item_files.items())]:
     for row in rows: unique(row["id"], where)
 points = {}
+for report in files["missions.json"].get("codeReports", []):
+    unique(report["id"], "missions.json: codeReports")
+    if not report["sources"] or report["name"] not in translations or report["note"] not in translations:
+        err(f"{report['id']}: a report needs sources and German text")
+    if not report["codes"] or not all(re.fullmatch(r"[0-9]{4,6}", code) for code in report["codes"]):
+        err(f"{report['id']}: invalid code report")
 for f, d in map_files.items():
     for layer in d["layers"]:
         for p in layer["points"]:

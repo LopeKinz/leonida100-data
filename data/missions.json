@@ -1915,7 +1915,9 @@
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    },
    "guideCodes": [
-    "Second Fleeca safe (reported): 1257"
+    "First Fleeca safe (examples): 8794 / 2155",
+    "Second Fleeca safe (reported): 1257",
+    "Third Fleeca safe (examples): 1747 / 8140"
    ],
    "guidePoints": [
     "map-ogm-magazine-109",
@@ -3496,5 +3498,42 @@
    ]
   }
  ],
- "countNote": "The app follows the common count of 91 main missions. Optional missions are listed as side quests."
+ "countNote": "The app follows the common count of 91 main missions. Optional missions are listed as side quests.",
+ "codeReports": [
+  {
+   "id": "report-la-perle",
+   "name": "Slum house in La Perle",
+   "codes": [
+    "9790",
+    "6291"
+   ],
+   "note": "The number can change. Check the note by the back door. The exact building is unconfirmed.",
+   "sources": [
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+    "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+   ]
+  },
+  {
+   "id": "report-olympian",
+   "name": "Olympian Rental, Downtown Vice City",
+   "codes": [
+    "3101"
+   ],
+   "note": "One guide reports this number. The exact entrance has not been verified.",
+   "sources": [
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+   ]
+  },
+  {
+   "id": "report-rococo",
+   "name": "Rococo Rich, Ocean Beach",
+   "codes": [
+    "5853"
+   ],
+   "note": "Reported for the first robbery. Later visits can require a different combination. Two safe markers are near the shop. Check the clue inside.",
+   "sources": [
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+   ]
+  }
+ ]
 }
