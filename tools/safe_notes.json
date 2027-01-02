@@ -30,7 +30,7 @@
  "native_safe_b307ccad842f5eb1": {"ogm": "safe-137", "title": "White Sand Jewelry Pawn safe", "desc": "In the back room. Check the paper in the desk in the same room."},
  "native_safe_c252f207491a032a": {"ogm": "safe-173", "title": "Rockridge safe"},
  "native_safe_997306f28d4ae73c": {"ogm": "safe-060", "title": "Gaming room safe"},
- "native_safe_788faf5042bac3bc": {"ogm": "safe-080", "title": "House safe", "desc": "Check the note inside the house. Look for the Gold Robbie Stine card here.", "reported": "7448 / 4138"},
+ "native_safe_788faf5042bac3bc": {"ogm": "safe-080", "title": "House safe", "desc": "Check the note inside the house. Look for the Gold Robbie Stine card here. A player reported 6961 for the card safe in the house with the dog.", "reported": "7448 / 4138 / 6961", "source": "https://gta6.fbritoferreira.com/data/locations.json"},
  "native_safe_aec1fb7522e95f06": {"ogm": "safe-132", "title": "Pawn shop safe", "desc": "Check by the register for the code, then head into the back room."},
  "native_safe_30dc219c89e774bf": {"ogm": "safe-120", "title": "Pawn City safe", "desc": "Players report jewelry and about $1,000 in cash.", "reported": "3562"},
  "native_safe_c9fce053f9a64443": {"ogm": "safe-181", "title": "Salton safe near Fleeca", "desc": "Check other rooms or floors for a second safe that needs no code."},

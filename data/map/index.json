@@ -10833,6 +10833,18 @@
    "count": 36
   },
   {
+   "key": "random_encounter_hold_up",
+   "name": "Store Holdup",
+   "group": "random_encounters",
+   "groupName": "Random Encounters",
+   "category": null,
+   "icon": "random_encounters_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/open-gta6-map.json",
+   "count": 1
+  },
+  {
    "key": "ogm_rare_animals",
    "name": "Rare and unique animals",
    "group": "activities",

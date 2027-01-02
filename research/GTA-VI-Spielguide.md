@@ -1,6 +1,6 @@
 # GTA VI · Dein Weg durch Leonida
 
-**Spielguide für eine gründliche erste Runde · Recherchestand 1. Januar 2027**
+**Spielguide für eine gründliche erste Runde · Recherchestand 2. Januar 2027**
 
 **Das Wichtigste zuerst**
 
@@ -20,12 +20,14 @@ Nach einem schiefgelaufenen Coup geraten Jason Duval und Lucia Caminos in eine V
 
 ## Deinen Spielstand in Leonida nutzen
 
+Ab Version 2.4 kannst du **Start → Ziel · Story → Kapitel ausreizen** wählen. Dann siehst du die nächste offene Voraufgabe, auch wenn erst eine spätere Aufgabe der Reihe abläuft. Mit **Später** stellst du den Vorschlag bis zum nächsten Kapitel zurück. Unter **Ziel** kannst du ihn jederzeit wieder einblenden. **100 % erreichen** gibt fast fertigen Kategorien und Aufgaben mit doppeltem Fortschritt Vorrang.
+
 1. **Start → Mission auswählen** öffnet die Suche nach Name oder Nummer. Wähle **Spiele ich gerade** oder **Zuletzt beendet**. Die Vorschau zeigt dir, welche Missionen die App abhakt. Ein paralleler Storystrang kann offen bleiben. Später erreichst du die Auswahl über **Mission wählen**.
 2. **Start** zeigt eine Handlung für deinen Spielstand. Eine aktive Mission hat Vorrang, dann folgt eine begonnene Tour. Würde die nächste empfohlene Storymission eine noch mögliche Aufgabe schließen, steht diese Aufgabe ganz oben. Deine Optionen bleiben unter **Missionen und Entscheidungen** erreichbar.
 3. **Missionsguide starten** hält die Mission auf der Startseite. Der Guide hilft dir mit Codes, Funden und Tipps. Unter **Rund um den Startpunkt** stehen optionale Abstecher im Umkreis von 300 Metern. **Guide beenden** lässt die Mission offen. **Mission abschließen** setzt das Häkchen.
-4. **Start → Kapitelplan** bündelt im freien Spiel 3, 6 oder 12 Stopps. Öffne die Vorschau oder starte die Tour direkt. Über **Tour anpassen** änderst du Startpunkt, Schwerpunkt, Anzahl und Umkreis. Eine frühere Frist geht vor. Die Reihenfolge für die gewählten Stopps ist nach Luftlinie optimiert. Brücken, Tore und Fähren können den Fahrweg verändern.
+4. **Start → Kapitelplan** bündelt im freien Spiel 3, 6 oder 12 Stopps. Öffne die Vorschau oder starte die Tour direkt. Unter **Tour anpassen → Ziel** kannst du eine offene Mission als Ziel wählen. Als Start eignet sich dein letzter abgehakter Fund. Die Grenze von 250, 750 oder 2.000 Metern gilt für den gesamten Umweg zur Mission. Eine frühere Frist geht vor. Die Reihenfolge für die gewählten Stopps ist nach Luftlinie optimiert. Brücken, Tore und Fähren können den Fahrweg verändern.
 5. **Karte → Mein Ziel** zeigt deine nächste Aufgabe, den offenen Fundort der laufenden Mission oder den nächsten Tourstopp. Über **Filter** wechselst du zwischen Tages- und Nachtansicht.
-6. **Suche → Safe-Codes** findet auch Hinweise, Türen und Missionscodes. Tippe auf die Zahl am Kartensymbol, um die Treffer mit bekannten Koordinaten zu sehen. Weicht dein Code ab, speichere ihn am Kartenpunkt. Führende Nullen bleiben erhalten.
+6. **Suche → Safe-Codes → Aktuelle Codes** zeigt die offenen Codes für die laufende Mission oder Tour. Über die Suche findest du auch Hinweise, Türen und Missionscodes. Tippe auf die Zahl am Kartensymbol, um die Treffer mit bekannten Koordinaten zu sehen. Weicht dein Code ab, speichere ihn am Kartenpunkt. Führende Nullen bleiben erhalten.
 7. **Start → Spielstand & Einstellungen** öffnet die Sprachwahl und deine Backups. Im **Backup-Verlauf** siehst du, in welcher Sicherung eine Gelegenheit noch offen war. **Als Kopie öffnen** erhält den aktuellen Stand. Für einen Rücksprung in GTA VI brauchst du zusätzlich den passenden Konsolenspielstand.
 
 ## So holst du aus einer Spielsitzung mehr heraus

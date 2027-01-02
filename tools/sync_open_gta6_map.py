@@ -54,6 +54,10 @@ def layer(key, name, group, icon, color, types, *, into=None, only="", without="
 # First match wins, so the special layers come before the broad ones.
 LAYERS = [
     layer("target_decks", "Bret's target decks", "activities", None, "#A3B18A", ["Target deck"], category="bret"),
+    # Keep an encounter-specific combination on the cashier's own marker. A nearby shop's
+    # free-roam safe and a second encounter with the same title need not use that code.
+    layer("store_holdups", "Store Holdup", "random_encounters", "random_encounters_blip", None, ["Random event"],
+          only=r"\AStaged Robbery Cashier\n.+\b\d{4,6}\b", into="random_encounter_hold_up", collectible=False),
     layer("rare_animals", "Rare and unique animals", "activities", None, "#6A994E", ["Hunting", "Animal Spawn"],
           have="^wildlife/.*(rare|legendary)", category="animals", collectible=False),
     layer("rare_animals", "Rare and unique animals", "activities", None, "#6A994E", ["Random event"], only=LINKED, category="animals", collectible=False),
@@ -282,6 +286,12 @@ def test():
         assert p["codeStatus"] == status and "code" not in p
     (_, p), = convert([{**raw, "id": "easter-egg-227", "name": "Easter Egg: Who died", "description": "How"}])
     assert (p["title"], p["desc"]) == (NAMES[p["id"]], TEXTS[p["id"]])
+    event = {**raw, "type": "Random event", "name": "Staged Robbery Cashier"}
+    pair = convert([{**event, "id": "random-event-846"}, {**event, "id": "random-event-1159"}])
+    with contextlib.redirect_stdout(io.StringIO()):
+        (rule, [cashier]), = build(pair, {}, set())
+    assert rule["into"] == "random_encounter_hold_up" and cashier["id"] == "map-ogm-random-event-846"
+    assert cashier["hintCodes"] == ["6943"] and "code" not in cashier
     deck = convert([{**raw, "id": "deck", "description": "Two deer.", "areas": [[512, 480, 12], [600, 480, 12]]}])
     assert [p["id"] for _, p in deck] == ["map-ogm-deck", "map-ogm-deck-2"] and "area 2 of 2, about 400 m" in deck[1][1]["desc"]
     # A linked marker stays although GTAVIMap has it, also if no layer takes its type.

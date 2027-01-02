@@ -24,8 +24,11 @@ The base files contain English. Supply German strings under `i18n/de.json` using
 | Field | How the app uses it |
 |---|---|
 | `hintKeys` | Maps corrected English mission hints to the original English string used in older saves. Only needed when changing existing wording. |
+| `finishReminders` | Use sparingly for optional opportunities during the mission. Each `hint` must match one English `missables` line. Set `pin` only if a standalone guide point refers to exactly that pickup. Both share the hint’s save key. |
 | `timing` | Explains a call, time of day or short opportunity. The player supplies the actual game time. |
+| `unlockedBy` | A story mission required for an entry or a whole checklist category, including categories with just a counter. Use the exact mission ID when the chapter alone would suggest it too early. |
 | `alsoAfter` | Additional tasks required along with the main prerequisite. |
+| `afterEvent` | A separately tracked event from `missables.json` that must have been completed first. Use an event without a quest list. |
 | `alsoBefore` | Alternative deadlines. Reaching any one of them can end the opportunity. |
 | `resolvedBy` | A completed mission that resolves this warning automatically. |
 | `distinctGroups` | Count different groups completed for a trophy. A total alone cannot identify the groups. |

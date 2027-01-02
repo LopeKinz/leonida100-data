@@ -15,19 +15,20 @@ HOSTS = {"raw.githubusercontent.com", "jeanropke.github.io", "map-tiles.b-cdn.ne
 SCHEMA = {
     "Group": "id:str name:str",
     "Category": "id:str group:str name:str summary:str? icon:str? required:int total:int? unit:str weight:int mandatory:bool hours:num "
-                "unlockChapter:int? unlockNote:str trigger:str? beforeContinuing:str? howItWorks:str? tools:str? tracking:str? tip:str "
+                "unlockChapter:int? unlockedBy:str? unlockNote:str trigger:str? beforeContinuing:str? howItWorks:str? tools:str? tracking:str? tip:str "
                 "video:str? notes:str? sources:str* countsTowards:str*?",
     "Fence": "id:str title:str region:str? location:str? chapter:int? tip:str sources:str*",
     "Checklist": "groups:Group* quickTips:str* categories:Category* fences:Fence* fencingHowItWorks:str",
     "Item": "id:str title:str group:str? kind:str? region:str? location:str? chapter:int? chapterNote:str? trigger:str? goal:str? reward:str? "
-            "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? alsoAfter:str*? timing:str? requiresDiscovery:bool? "
+            "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? alsoAfter:str*? afterEvent:str? timing:str? requiresDiscovery:bool? "
             "points:str*? layers:str*? guidePoints:str*? guideCodes:str*? trivia:str*?",
     "MovedMarker": "id:str marker:str",
     "Items": "category:str items:Item* movedMarkers:MovedMarker*?",
     "Spot": "x:num y:num label:str anchor:str?",
     "Chapter": "number:int name:str pointOfNoReturn:str? freeRoamReturnsAfter:str? note:str? place:Spot? route:xy*?",
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
-    "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? "
+    "FinishReminder": "hint:str pin:str?",
+    "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? finishReminders:FinishReminder*? "
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "CodeReport": "id:str name:str codes:str* note:str sources:str*",
     "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
@@ -184,7 +185,9 @@ for f, d in map_files.items():
             if not (0 <= p["x"] <= 1 and 0 <= p["y"] <= 1): err(f"{f}: point outside the map {p}")
             for clue in p.get("hintCodes") or []:
                 body = p.get("desc", "")
-                if not re.fullmatch(r"[0-9]{4,6}", clue) or any(
+                # Puzzle clues include the eight-digit HQ PIN and a seven-digit player report.
+                # Combinations on actual safes and safe reports stay at four to six digits.
+                if not re.fullmatch(r"[0-9]{4,8}", clue) or any(
                         clue not in re.findall(r"[0-9]+", text) for text in (body, translations.get(body, ""))):
                     err(f"{f}: {clue} must be present in both descriptions of {p.get('id')}")
             if layer["key"] in ("native_keypad_safes", "ogm_safes"):
@@ -253,6 +256,7 @@ for c in cats:
     w = f"checklist.json:{c['id']}"
     common(c, w)
     chapter_ok(c.get("unlockChapter"), w)
+    known(c.get("unlockedBy"), mission_by_id, f"{w}.unlockedBy")
     known(c["group"], {g["id"] for g in checklist["groups"]}, f"{w}.group")
     known(c["unit"], {"count", "usd"}, f"{w}.unit")
     known(c.get("icon"), icons, f"{w}.icon")
@@ -264,6 +268,10 @@ for f in checklist["fences"]: common(f, f"checklist.json:{f['id']}")
 
 listed_amount = collections.Counter()
 linked = {p for d in item_files.values() for i in d["items"] for p in i.get("points") or []}
+reserved_pins = linked | {m["missionPickup"] for m in missables if m.get("missionPickup")}
+sets = {key for item in items.values() for key in item.get("layers") or []}
+reserved_pins.update(p["id"] for d in map_files.values() for layer in d["layers"] if layer["key"] in sets
+                     for p in layer["points"] if p.get("id"))
 for entry in [*missions, *items.values()]:
     pins = entry.get("guidePoints") or []
     for pin in pins: known(pin, points, f"{entry['id']}.guidePoints")
@@ -282,6 +290,8 @@ for f, d in item_files.items():
         common(i, w)
         known(i.get("unlockedBy"), mission_by_id, f"{w}.unlockedBy")
         known(i.get("availableUntil"), mission_by_id, f"{w}.availableUntil")
+        if i.get("afterEvent"):
+            known(i["afterEvent"], {event["id"] for event in missables if not event.get("quests")}, f"{w}.afterEvent")
         deps = ([i["after"]] if i.get("after") else []) + (i.get("alsoAfter") or [])
         for req in deps: known(req, own - {i["id"]}, f"{w}.after")
         if len(set(deps)) < len(deps): err(f"{w}: repeated prerequisite")
@@ -338,6 +348,16 @@ for m in missions:
                 or not all(isinstance(value, str) and value.strip() for value in keys.values())
                 or len({keys.get(row, row) for row in rows}) != len(rows)):
             err(f"{w}: invalid or duplicate hint save keys")
+    seen_hints = set()
+    for reminder in m.get("finishReminders") or []:
+        hint, pin = reminder["hint"], reminder.get("pin")
+        known(hint, m.get("missables") or [], f"{w}.finishReminders.hint")
+        if hint in seen_hints: err(f"{w}: duplicate finish reminder")
+        seen_hints.add(hint)
+        if pin:
+            known(pin, m.get("guidePoints") or [], f"{w}.finishReminders.pin")
+            if pin in reserved_pins: err(f"{w}: {pin} already tracks a different task")
+            reserved_pins.add(pin)
     known(m["character"], {"Jason", "Lucia", "Jason & Lucia"}, f"{w}.character")
     known(m.get("triggerType"), {"call", "text", "marker", "auto", "time"}, f"{w}.triggerType")
     for r in m.get("requires") or []: known(r, mission_by_id.keys() - {m["id"]}, f"{w}.requires")

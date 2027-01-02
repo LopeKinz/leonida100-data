@@ -92,10 +92,16 @@ for report in reports:
 for key, layer in layers.items():
     if key == 'native_keypad_safes': continue
     for p in layer:
-        code = p.get('code') or ' / '.join(p.get('hintCodes',[]))
+        # Alternate player reports stay searchable in the full bilingual clue.
+        # Avoid displaying them as equivalent codes alongside a documented PIN.
+        reported = markerHints.get(p['id'], {}).get('reportedHintCodes', [])
+        clues = p.get('hintCodes', [])
+        primary = [clue for clue in clues if clue not in reported]
+        code = p.get('code') or ' / '.join(primary or clues)
+        state = 'reported' if clues and not primary and not p.get('code') else None
         if not code and key != 'keypad_doors': continue
         entry('doors',p.get('title') or p['layer'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,
-              code=code,ref=pin_sources(p))
+              code=code,state=state,group=status.get(state),ref=pin_sources(p))
 for c in chapters:
     n=c['number']
     warnings=[i for i in misses if i.get('chapter')==n]
@@ -371,7 +377,7 @@ function render(){
    if(kind!=='all' && r.kind!==kind || !allow && r.hide)return false;
    if(group && (group==='@codes'?!r.c:r.g!==group))return false;
    if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
-   return words.every(w=>/^\d{4,6}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
+   return words.every(w=>/^\d{4,8}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
  });
  if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
  $('count').textContent=gated?say('Geschützt','Hidden'):hits.length.toLocaleString(say('de-DE','en-US'))+say(' Treffer',hits.length===1?' result':' results');
@@ -492,7 +498,7 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
             if r['kind']!=kind or (kind=='safes' and not r.get('c')): continue
             name=translated(r['name'])
             code=html.escape(r.get('c',''))
-            state=translated(r.get('g','')) if kind in ('safes','reports') else ''
+            state=translated(r.get('g','')) if r.get('s') else ''
             number=html.escape(str(r.get('icon','')))
             fallback.append(f'<details><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
             for k,v in r.get('a',[]):

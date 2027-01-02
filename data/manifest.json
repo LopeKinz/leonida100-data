@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T01:03:48Z",
+ "updated": "2027-01-02T08:40:04Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -100,9 +100,9 @@
   "map/wildlife.json"
  ],
  "sha256": {
-  "checklist.json": "e8b0d2165fe8bd35501ab5ecf7f0946fd4ca9f74d2cbbdb233b59cdc2dccbb32",
+  "checklist.json": "9c155e14555975b7636ec6060aaec5746ac938ec8985a26f8892ed83bd61cf55",
   "chapters.json": "10c64e3882f8065cdeae413e83d528861fdd64c0a5023503ee02199ddef6c32a",
-  "missions.json": "71aeb503f680d8a3ad827f0c0d8f8cb689b8b8bb9f0b70d29ded21001312471b",
+  "missions.json": "9815a00c4117f2f331b04c7be45196725aec4f8e066970701814796d86a9fa1f",
   "missables.json": "98ca6550bbc6badf55d1dc0ad13af77bec16bc3592b153ffeaa6db7cf2485051",
   "trophies.json": "3aae4f80215b71b187575d72ae3eac6ee4f412588865f684785b973370b02d4d",
   "choices.json": "4e4720d3cb9c51fde0020db4645eae8243f51a6df15e91cc7db92d338ec4786d",
@@ -120,7 +120,7 @@
   "items/mags.json": "ac9ddf2eb321466daad08c7657c367c5d4c74272ff40c7087721ad64ed929bbc",
   "items/meditation.json": "d1a070bf09d4173479eb6a776fdaf0cf7d145d3ebbb4cbdea9be43e6458f543b",
   "items/minigolf.json": "2eae8f021240ba0c69b0ef5b08df7e8a4c55f10a26f0814e9637321dca7ea952",
-  "items/optional.json": "858eeede94a13a4b178ffc7de8c5c62ed1fcff70b7214b8bc040a6fc00e2d08a",
+  "items/optional.json": "c4e3b080a85e5b9834fb9e228762e98a6888aeb4f5bc5484738fc8a87d9aaddc",
   "items/payday.json": "326c42d9c12b53ef0212d6f755809de8ed0c96c48d4f8744191563cd852ca734",
   "items/playlists.json": "8303fc85644e7adb002e7f55ae65cac266021fbd07c175941b4c719823d1ad9f",
   "items/pool.json": "1a8dae879542812ed58452996b94f45691640227679569be68f917b5780da5c3",
@@ -137,8 +137,8 @@
   "items/videogames.json": "407f12450b6b630b8d2e3f836c844036bebddeec77147f9d8e8fac0effc421e3",
   "items/waink-loc.json": "6e2e472d6e46cba570fe113b2d57b892af522cf8d4ba1c0b1aa3fac19c8b069e",
   "items/weapons.json": "8dbc5cdc153c15c5bf7375e43f22da3dacc010bc897eec345d856de327646129",
-  "i18n/de.json": "381c6a7ef39b02461f95678b8e35a39cb281cda79f36fd23aa446b564ef125d8",
-  "map/index.json": "705860bb8cb85e8b99f4ec6dbd0d9f5a4d242e762051e391d6cf1a2888608267",
+  "i18n/de.json": "0404d246783fe36d7ae24a238458c7235fc405b6b5da191e77dc83d6bea0a8c6",
+  "map/index.json": "ba03d831c431fbd20d3ff93b30ee4f98281f5f5da737c005224587cbca43d191",
   "map/keypad-doors.json": "a7133375b2a0bcd96451acce5b568110bf5ae9af7f4ba1a0f49832fffae560ad",
   "map/native-1010-murals.json": "314d4484ec1cb3283b1633d3fc3f351c09084955b48aa6325c7f4f623cc50c7b",
   "map/native-additional-vehicle-spawns.json": "65ba76f4b8badc3f93e4e8370dcdc6972a38213905518f01a091ea52535806fb",
@@ -171,7 +171,7 @@
   "map/native-races.json": "da518e72590be2c659321a68e0f310936ac8ec331fa5a68cdccede73b68db085",
   "map/native-racing-venues.json": "79de5e9b6bd764af80105e397a59e7564c692ea28d22f50c3707cad335a9051a",
   "map/native-random-encounters.json": "d7bddac47206911cbc1f9c6c65e94e84086f9209e35369630e65ffb6fda7f921",
-  "map/native-safes-vehicles.json": "76dd4de4d6064c7bfabbaf71993cc2d3f495a4ddf39ae0d1749c3d250306c716",
+  "map/native-safes-vehicles.json": "9405a210640ab331321e99e48adb105ba21db316538e37ae8fa3a2edd5260bcc",
   "map/native-scanning-collections.json": "86199dbaa3a94b82ad89c25a1f05e4d63f8e8755f2051816da180f65edd79cd2",
   "map/native-scoop-containers.json": "2c6f4d005435477509aa25941cf76fdddff375baf887fd2befca6b2e86c5d20e",
   "map/native-shop-name-fallbacks.json": "10d957a8ae51f4992e6b84b95858099cbc0a25be35aaf379fee34524500b2cfc",
@@ -193,7 +193,7 @@
   "map/native-vehicle-variants.json": "d0ceb9c86e03848be2d531f3f5ca3f581dfeb9c0550f6465d2140586f419b971",
   "map/native-world-activities.json": "683bc7b84248c48f4dd26fd503ad4198a6ec13faac0a79606c0d5bb07437082d",
   "map/native-yellow-loot-boxes.json": "9483650d195ecf33186fbdb30d19bd95eee0ccc37a67c6ffddbf0c0c727bad47",
-  "map/open-gta6-map.json": "ec954f54924d548c6a399320d0b35a378c9081c1cc10f984aec5f6a3246397d8",
+  "map/open-gta6-map.json": "4920d8f27c9aafc9cabf05f6b89b493077a6100e30fce610aa4aadc2e717f3c1",
   "map/own-places.json": "f747a3df881e1365d5089fbe5790358bc21c70a0cb063d2c7a980604b618837f",
   "map/wildlife.json": "48f3ce0980163cce5b5180dc608ba9f8124adbf192892d78901ef79c1fabd034"
  }

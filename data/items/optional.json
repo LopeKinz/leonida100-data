@@ -2477,6 +2477,7 @@
     "You can turn down Eddie's offer and leave without paying. Ride the bike at full speed up the solar panels, land on the next roof and take the elevator down."
    ],
    "timing": "Watch the group chat after “Pool Day”. Go alone as soon as the invite arrives.",
+   "afterEvent": "miss-pool-day",
    "unlockedBy": "m61-another-life"
   },
   {

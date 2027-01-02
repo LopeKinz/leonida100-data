@@ -18,6 +18,9 @@
   "sources": [
    "https://jeanropke.github.io/GTAVIMap/locales/en.json",
    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+  ],
+  "reportedHintCodes": [
+   "691865"
   ]
  },
  "map-easter_eggs_four_horsemen-horsemen_cabin": {
@@ -47,6 +50,86 @@
   "sources": [
    "https://www.giga.de/games/gta-6-laborgebuehren-4-loesung-besorge-brians-miete--01M7T85C13NQ7Q2FK0B7KKDHEQ",
    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+  ]
+ },
+ "map-ogm-clothing-pickups-073": {
+  "desc": "Inside the safe of the shipwreck (code 0521), in the room next to the bridge.",
+  "hintCodes": [
+   "0521"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ]
+ },
+ "map-ogm-comics-002": {
+  "desc": "Climb one of the towers (some light parkour) and drop in through a roof hatch. The downstairs door code can vary. Players report 2341, 1243 and 4312 for the puzzle with the blue lights. At the back is an operations room with a recording on a table next to a phone. All the buttons on the board must be blue. Don't take the middle door: there is only radiation behind it. Solving the puzzle frees an alien, who is beamed up to a UFO that then destroys the FIB cars.",
+  "hintCodes": [
+   "2341",
+   "1243",
+   "4312"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ],
+  "reportedHintCodes": [
+   "2341",
+   "1243",
+   "4312"
+  ]
+ },
+ "map-ogm-hidden-package-502": {
+  "desc": "Inside the building, behind the door with the code 8651: on the shelf in the office. Drugs are also on the black shelf and by the outside door.",
+  "hintCodes": [
+   "8651"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ]
+ },
+ "map-ogm-hidden-package-331": {
+  "desc": "Inside the shed (door code 0212), a runaway bag on the ground worth about $18,000.",
+  "hintCodes": [
+   "0212"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ]
+ },
+ "map-ogm-waink-curiosity-059": {
+  "desc": "The end of the manhole tags trail: enter the pin 85584013, photograph the address on the computer and examine everything. A member reports the code 8554013.",
+  "hintCodes": [
+   "85584013",
+   "8554013"
+  ],
+  "reportedHintCodes": [
+   "8554013"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ]
+ },
+ "map-ogm-standout-vehicle-006": {
+  "desc": "Set: All-Terrain. Custom '82 Canis Crawler owned by podcaster Nancy Buchanan. Found in the garage at her residence in Moreau. It's in the garage. A member reports the code 6156, given by the woman at the cell tower. A member reports it only spawned after opening the cell tower and reading the messages on the computer.",
+  "hintCodes": [
+   "6156"
+  ],
+  "reportedHintCodes": [
+   "6156"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
+  ]
+ },
+ "map-ogm-random-event-846": {
+  "desc": "The cashier recognizes Lucia and Jason and offers to stage a robbery. A player reports 6943 for the back-room safe during this encounter. Get the code from the cashier. It may differ in your game.",
+  "hintCodes": [
+   "6943"
+  ],
+  "reportedHintCodes": [
+   "6943"
+  ],
+  "sources": [
+   "https://gta6.fbritoferreira.com/data/locations.json"
   ]
  }
 }

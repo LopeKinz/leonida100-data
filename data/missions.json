@@ -63,6 +63,11 @@
    ],
    "trivia": [
     "Slow the boat beside each package so Cal can reach it. Once home, zoom in on the sailboat's GPS to see Los Santos."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Recover the optional cash from Donnie's white-and-red trailer."
+    }
    ]
   },
   {
@@ -629,6 +634,12 @@
    "trivia": [
     "Ride with Jason on the jet ski for a relationship boost. On the yacht, look for the ledger and talk to the couple at the middle deck railing.",
     "If Lucia calls about a short shift, accept and collect her by car before 4 PM that day."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Talk to the couple at the middle deck railing before going below, for Lucia's sunglasses.",
+     "pin": "map-ogm-clothing-pickups-067"
+    }
    ]
   },
   {
@@ -712,6 +723,12 @@
    ],
    "trivia": [
     "Search the trailer bathroom first. At the car, take the revolver from the trunk before you put the bag in."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Grab Donnie's aviator sunglasses in the trailer bathroom.",
+     "pin": "map-ogm-clothing-pickups-9077"
+    }
    ]
   },
   {
@@ -832,6 +849,14 @@
    ],
    "trivia": [
     "The photo is beside the front door. If you call Andy, her car waits near the Sunbelt highway and you have to reach it unseen."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Grab the photo next to the front door on your way out."
+    },
+    {
+     "hint": "Call Andy and sneak to her car unseen to get the jacket."
+    }
    ]
   },
   {
@@ -1684,6 +1709,11 @@
    ],
    "trivia": [
     "Look under the covered section in the middle of the lot, beside a small room. You can stay above the guards on the roofs."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Open the trunk of a car near the chop shop for a silenced Klose K17 and flash grenades."
+    }
    ]
   },
   {
@@ -1981,6 +2011,11 @@
    ],
    "trivia": [
     "Install the Key Cloner before entering the garage. A clean delivery is worth $31,250 including the bonus."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Deliver the Zorrusso without a scratch, or you lose the $10,000 bonus."
+    }
    ]
   },
   {
@@ -2151,6 +2186,12 @@
    },
    "guidePoints": [
     "map-native_unique_weapons-weapon_montys_1922"
+   ],
+   "finishReminders": [
+    {
+     "hint": "Grab Monty's 1922 pistol from the photo room floor, since you cannot get it later.",
+     "pin": "map-native_unique_weapons-weapon_montys_1922"
+    }
    ]
   },
   {
@@ -2261,6 +2302,11 @@
    ],
    "trivia": [
     "Park outside the red minimap area before asking for Raymond. Keep the red bag with you for the $3,500 payout."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
+    }
    ]
   },
   {
@@ -3015,6 +3061,11 @@
    "trivia": [
     "The VIP guest list affects your payout. Stay at the club and check the studio floor for the unique K17.",
     "For a bigger payout, accept the game developer’s $50,000, then give that table to Sexyy Red. Leave Maleek Rivers in his booth."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Pick up DWNPLY's K17 from the studio room floor, and choose to stay in the club."
+    }
    ]
   },
   {
@@ -3474,6 +3525,11 @@
    ],
    "trivia": [
     "Check car trunks between waves for armor, weapons and healing items."
+   ],
+   "finishReminders": [
+    {
+     "hint": "Move any cash you want to keep into Family Savings before you press Proceed."
+    }
    ]
   },
   {
