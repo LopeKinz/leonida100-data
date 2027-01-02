@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T10:44:53Z",
+ "updated": "2027-01-02T11:29:06Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -173,7 +173,7 @@
   "map/native-races.json": "da518e72590be2c659321a68e0f310936ac8ec331fa5a68cdccede73b68db085",
   "map/native-racing-venues.json": "79de5e9b6bd764af80105e397a59e7564c692ea28d22f50c3707cad335a9051a",
   "map/native-random-encounters.json": "d7bddac47206911cbc1f9c6c65e94e84086f9209e35369630e65ffb6fda7f921",
-  "map/native-safes-vehicles.json": "9405a210640ab331321e99e48adb105ba21db316538e37ae8fa3a2edd5260bcc",
+  "map/native-safes-vehicles.json": "92eb5b84ecd626f07f38fc6100c64bc419b9dba6b29ada2d0e574c45bc41601a",
   "map/native-scanning-collections.json": "86199dbaa3a94b82ad89c25a1f05e4d63f8e8755f2051816da180f65edd79cd2",
   "map/native-scoop-containers.json": "2c6f4d005435477509aa25941cf76fdddff375baf887fd2befca6b2e86c5d20e",
   "map/native-shop-name-fallbacks.json": "10d957a8ae51f4992e6b84b95858099cbc0a25be35aaf379fee34524500b2cfc",
