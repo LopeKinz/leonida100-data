@@ -1,6 +1,6 @@
 # Quellenabgleich für Leonida 100 %
 
-**Spoiler zu Missionen, Codes und Enden.** Stand der redaktionellen Prüfung für Version 2.3. Die Zahlen vor den Missionen folgen [dem Verzeichnis in der App](DE-EN.md). Verschiedene Handlungsstränge verlaufen parallel. Ein anderer Guide kann deshalb dieselbe Mission anders nummerieren.
+**Spoiler zu Missionen, Codes und Enden.** Die Prüfung für Version 2.3 wurde am 2. Januar 2027 um die Fundhinweise für Version 2.4 ergänzt. Die Zahlen vor den Missionen folgen [dem Verzeichnis in der App](DE-EN.md). Verschiedene Handlungsstränge verlaufen parallel. Ein anderer Guide kann deshalb dieselbe Mission anders nummerieren.
 
 [Kapitelplan und Fundtipps](GTA-VI-Spielguide.md) · [Deutsch und Englisch im Vergleich](DE-EN.md) · [Datenfelder und Kartenquellen](../README.md)
 
@@ -70,6 +70,21 @@ Die 35 Ziele und ihre Schwellenwerte wurden mit [GAMES.GG](https://games.gg/gran
 ## Abgleich der Codes und zugehörigen Kartenpunkte
 
 Grundlage ist die [deutsche GIGA-Übersicht vom 14. Dezember 2026](https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC) zusammen mit den unten aufgeführten Quellen. Die Koordinaten sind normalisierte Kartenwerte aus dem aktuellen Datensatz, jeweils x und y. Die Angaben sind redaktionell geprüft. Ein eigener Test im Spiel ist nicht erfolgt.
+
+### Neue Fundhinweise in Version 2.4
+
+Die folgenden Angaben stammen aus den [Ortsbeschreibungen der Open GTA 6 Map](https://gta6.fbritoferreira.com/data/locations.json). Die Suche akzeptiert die vollständige Zahl einschließlich führender Nullen. Prüfe bei abweichenden Angaben zuerst den Hinweis in deinem Spiel. Die [Fundhinweise](../tools/marker_hints.json) und [Safe-Berichte](../tools/safe_notes.json) halten die Zuordnungen für künftige Kartenupdates fest.
+
+| Ort oder Fund | Code | Was du vor Ort prüfen kannst |
+|---|---|---|
+| Schiffswrack · `clothing-pickups-073` | `0521` | Der Safe steht im Raum neben der Brücke. |
+| Büro · `hidden-package-502` | `8651` | Öffne die Tür im Gebäude und sieh im Büro im Regal nach. |
+| Schuppen · `hidden-package-331` | `0212` | Hinter der Tür liegt eine Fluchttasche auf dem Boden. |
+| Rätsel in Hamlet · `comics-002` | `2341`, `1243`, `4312` | Spieler melden unterschiedliche Türcodes. Im Kontrollraum müssen alle Knöpfe blau leuchten. |
+| Ende der Gullydeckel-Spur · `waink-curiosity-059` | `85584013` | Ein Spieler meldet abweichend `8554013`. Fotografiere die Adresse auf dem Computer. |
+| Nancy Buchanans Garage · `standout-vehicle-006` | `6156` | Ein Spieler berichtet von diesem Code für die Garage in Moreau. Prüfe die Nachrichten am Funkturm. |
+| Vorgetäuschter Überfall · `random-event-846` | `6943` | Spielerbericht für diese Begegnung. Der Kassierer nennt dir den Code für den Safe im Hinterzimmer. |
+| Haus mit dem Hund · `native_safe_788faf5042bac3bc` | `0695`, `7448`, `4138`, `6961` | Die Meldung zur goldenen Robbie-Stine-Karte ergänzt die vierte Variante. Sieh auf dem Zettel im Haus nach. |
 
 ### Belegte Zugänge
 
