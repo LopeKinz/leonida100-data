@@ -94,8 +94,11 @@ def _sections(html, url):
         raise ValueError("Missing or unexpected Rockstar update article")
     if ("-launch-" in url) != ("launch" in title[0].lower()):
         raise ValueError("Rockstar article does not match the requested update")
+    if re.search(r"\b(?:online|multiplayer)\b", article.rows[0], re.I):
+        raise ValueError("Not a single-player update")
     sections = {}
     day = None
+    multiplayer = False
     for line in article.rows[1:]:
         if line.startswith("["):
             date = re.match(r"^\[([A-Za-z]+ \d{1,2}, \d{4})\]", line)
@@ -103,8 +106,18 @@ def _sections(html, url):
                 raise ValueError("Unrecognised Rockstar section date")
             day = datetime.strptime(date[1], "%B %d, %Y").date().isoformat()
             sections.setdefault(day, [])
+            multiplayer = bool(re.search(r"\b(?:online|multiplayer)\b", line, re.I))
         elif day:
-            sections[day].append(line)
+            if re.match(r"^(?:(?:GTA|Grand Theft Auto)(?:\s*(?:VI|6))?\s+)?(?:online|multiplayer)\b", line, re.I):
+                multiplayer = True
+            elif re.match(r"^(?:(?:GTA|Grand Theft Auto)(?:\s*(?:VI|6))?\s+)?(?:story mode|single[- ]player)\b", line, re.I):
+                multiplayer = False
+            # Keep the date even if every entry was multiplayer-only. Otherwise
+            # a newer build number could be attributed to an older story fix.
+            if multiplayer or re.search(r"\b(?:online|multiplayer)\b", line, re.I):
+                sections[day].append("")
+            else:
+                sections[day].append(line)
     if not sections or not all(sections.values()):
         raise ValueError("No complete dated Rockstar patch sections")
     # Rockstar appends older updates to the same article. Its title does not
@@ -259,11 +272,14 @@ def _match(line, names):
 
 
 def parse(html: str, url: str, missions: list[dict], existing: list[dict]) -> list[dict]:
-    """Return only new fixes. Pass earlier articles' results back in existing."""
+    """Return new fixes and later dated recurrences, without rewriting editorial copy."""
     if not _ARTICLE.fullmatch(url):
         raise ValueError("Unexpected GTA VI support article URL")
     names = {_normalize(m["name"]): m for m in missions}
-    seen = {row["id"] for row in existing}
+    previous = {row["id"]: row for row in existing}
+    seen = {key for key, row in previous.items()
+            if row.get("origin") != "support" or row.get("status") != "patched"
+            or not row.get("reportedOn")}
     # Known hand-written entries predate automatic IDs. A new fix in the
     # same mission with a different symptom must remain eligible.
     if "glitch-autosave" in seen:
@@ -283,6 +299,18 @@ def parse(html: str, url: str, missions: list[dict], existing: list[dict]) -> li
             if key in seen:
                 continue
             seen.add(key)
+            if earlier := previous.get(key):
+                # The same symptom may be fixed again in a later update. Keep
+                # its ID, any added map pins and the earlier source references.
+                if day <= earlier["reportedOn"]:
+                    continue
+                changed = dict(earlier, reportedOn=day,
+                               sources=list(dict.fromkeys([url] + earlier["sources"])))
+                changed.pop("version", None)
+                if version:
+                    changed["version"] = version
+                result.append(changed)
+                continue
             note = dict(id=key, origin="support", kind="bug", status="patched", risk=issue.risk,
                         targets=[mission["id"]] if mission else list(issue.targets),
                         pins=[], sources=[url], reportedOn=day)
@@ -300,20 +328,50 @@ def parse(html: str, url: str, missions: list[dict], existing: list[dict]) -> li
 
 # An explicit patch may retire an older report. Each method needs its own
 # trigger: "fixed an exploit involving bags" is ambiguous and must do nothing.
+_LADDER = "glitch-ladder-stash"
+_ROOF = "glitch-yasmani-rooftop-sale"
+_BAG = r"(?:the (?:contents|value) of )?(?:a |their |the )?stash bags?"
+_DUPLICATION = re.compile(
+    rf"\b(?:(?:duplicate|duplicating|double|doubling) {_BAG}|"
+    rf"{_BAG} (?:being|were|was|(?:could|would|to) be) (?:duplicated|doubled))\b"
+)
+_SHOP = r"(?:yasmani(?:'s)?|tropik haze)(?: shop| store)?"
+_NAMED_ROOF = re.compile(rf"\b(?:{_SHOP} roof(?:top)?|roof(?:top)? (?:of|at|above) {_SHOP})\b")
+_ROOF_TITLE = ("Yasmani’s rooftop sale", "Verkauf bei Yasmani mit der Tasche auf dem Dach")
 _BAG_METHODS = {
-    "glitch-ladder-stash": (r"(?:climbing|using) (?:a |the )?ladder",
-                            "Bag duplication on ladders", "Beutetaschen an Leitern verdoppeln"),
+    _LADDER: (r"(?:climbing|using) (?:a |the )?(?:roof(?:top)? )?ladders?",
+              "Bag duplication on ladders", "Beutetaschen an Leitern verdoppeln"),
     "glitch-emerald-springs-hot-dogs": (r"(?:buying|holding|eating|purchasing) (?:a |two )?hot ?dogs?",
                                        "Hot dog money glitch", "Hotdog-Geldtrick"),
     "glitch-bag-crouch-handoff": (r"(?:handing|passing|transferring) (?:a |the )?(?:stash )?bag (?:over )?twice",
                                   "Duplicate bag on a double handoff", "Doppelte Übergabe der Beutetasche"),
     "glitch-bag-character-switch": (r"(?:swapping|switching) characters",
                                     "Bag duplication on character switch", "Beute beim Figurenwechsel verdoppeln"),
+    "glitch-bag-soda": (r"(?:purchasing|holding|buying) two (?:soda cans|cans of soda)",
+                         "Bag duplication with soda cans", "Beutetasche mit zwei Getränkedosen verdoppeln"),
+    "glitch-bag-porta-potty": (r"dropping (?:a |the )?(?:stash )?bag between (?:two )?(?:porta-potties|portable toilets)",
+                                "Bag duplication between portable toilets", "Beutetasche zwischen mobilen Toiletten verdoppeln"),
+    "glitch-bag-boat": (r"(?:standing|dropping (?:a |the )?(?:stash )?bag) (?:on|in) (?:a |the )?trailered boat",
+                         "Bag duplication on a boat trailer", "Beutetasche auf einem Bootstrailer verdoppeln"),
     "glitch-bag-trunk": (r"(?:putting|placing|storing) (?:a |the )?(?:stash )?bag (?:into|in) (?:a |the )?trunk",
                           "Bag duplication in a trunk", "Beute im Kofferraum verdoppeln"),
     "glitch-bag-elevator": (r"(?:using|riding) (?:an |the )?(?:lift|elevator)",
                              "Bag duplication in an elevator", "Beute im Aufzug verdoppeln"),
 }
+
+
+def _uncertain_roof(row, url, day):
+    """A general ladder fix casts doubt on the sale, but does not confirm a fix for it."""
+    updated = dict(row, status="disputed", reportedOn=day,
+                   sources=list(dict.fromkeys([url] + row["sources"])),
+                   en=dict(title=_ROOF_TITLE[0],
+                           summary="This sale relied on duplicating loot at a ladder. Rockstar fixed ladder duplication. The effect on this sale is unclear.",
+                           remedy="Keep your original in-game save and check for a report for your version."),
+                   de=dict(title=_ROOF_TITLE[1],
+                           summary="Für diesen Verkauf musste man Beute an einer Leiter verdoppeln. Rockstar hat den Leitertrick behoben. Ob der Verkauf noch funktioniert, ist offen.",
+                           remedy="Behalte deinen ursprünglichen Spielstand in GTA VI und prüfe Berichte zu deiner Version."))
+    updated.pop("version", None)
+    return updated
 
 
 def retirements(html, url, records):
@@ -324,22 +382,36 @@ def retirements(html, url, records):
     changes = {}
     for day, version, lines in _sections(html, url):
         for line in lines:
-            fix = line.lower().strip().rstrip(".")
+            fix = line.lower().strip().rstrip(".").replace("’", "'")
             if not re.fullmatch(r"(?:fixed|resolved) (?:an? |the )?(?:issue|exploit|bug|glitch) .{1,260}", fix):
                 continue
-            if re.search(r"[.;!?]|\b(?:not|never|might|unrelated|unless|but|instead|warning|incorrectly|prevented|couldn't|unable|online|visual|appeared|appearing|displayed|displaying)\b", fix):
+            if re.search(r"[.;!?]|\b(?:not|never|might|unrelated|unless|but|or|instead|warning|incorrectly|prevented|"
+                         r"couldn't|unable|online|visual|appeared|appearing|displayed|displaying|trying|attempting|"
+                         r"crash(?:es|ed|ing)?|freeze|freezing|stuck|animation)\b", fix):
                 continue
-            if not re.search(r"\b(?:dupli(?:cate|cating)|double|doubling) (?:the (?:contents|value) of )?(?:a |their |the )?stash bags?\b", fix):
+            if not _DUPLICATION.search(fix):
                 continue
             matched = [key for key, (action, _, _) in _BAG_METHODS.items()
-                       if re.search(r"\b(?:by|while|when|after) " + action + r"\b", fix)]
-            if len(matched) != 1:
+                       if re.search(r"\b(?:by|while|when|after) (?:(?:the player|players) (?:was |were )?)?" + action + r"\b", fix)]
+            if _NAMED_ROOF.search(fix) and (not matched or matched == [_LADDER]):
+                key = _ROOF
+                en, de = _ROOF_TITLE
+            elif len(matched) == 1:
+                key = matched[0]
+                _, en, de = _BAG_METHODS[key]
+            else:
                 continue
-            key = matched[0]
+            if key == _LADDER:
+                # A fix restricted to an unrelated building is not a general ladder fix.
+                if re.search(r"\bladders? (?:at|in|on|during|near|inside|outside|behind|above|under)\b", fix):
+                    continue
+                roof = current.get(_ROOF)
+                if (roof and _ROOF not in changes and day > roof["reportedOn"]
+                        and re.search(r"\bladder\b", roof["en"].get("steps", ""), re.I)):
+                    changes[_ROOF] = _uncertain_roof(roof, url, day)
             row = current.get(key)
-            if not row or key in changes or day <= row["reportedOn"]:
+            if not row or changes.get(key, {}).get("status") == "patched" or day <= row["reportedOn"]:
                 continue
-            _, en, de = _BAG_METHODS[key]
             replacement = dict(row, origin="support", status="patched", reportedOn=day,
                                sources=list(dict.fromkeys([url] + row["sources"])),
                                en=dict(title=en, summary="This method could duplicate a stash bag or its value. The update fixed that issue."),
@@ -367,14 +439,52 @@ def test():
     specific = ("<article><h1>GTAVI Title Update 1.20 Notes</h1><p>[December 8, 2026]</p>"
                 "<p>Fixed an exploit that allowed players to duplicate stash bags while climbing a ladder.</p></article>")
     archived = retirements(specific, update, [ladder])
+    assert not retirements(specific.replace("<p>Fixed", "<h2>GTA Online</h2><p>Fixed"), update, [ladder])
+    assert not retirements(specific.replace("2026]", "2026] – Multiplayer"), update, [ladder])
     assert len(archived) == 1 and archived[0]["id"] == ladder["id"] and archived[0]["pins"] == ["map-pin"]
     assert archived[0]["status"] == "patched" and archived[0]["reportedOn"] == "2026-12-08"
     assert "steps" not in archived[0]["de"] and "steps" not in archived[0]["en"]
     assert not retirements(specific, update, archived)
     assert not retirements(specific, update, [dict(ladder, reportedOn="2026-12-09")])
+    bags = [dict(ladder, id=key) for key in _BAG_METHODS]
+    for phrase, target in [("holding two soda cans", "glitch-bag-soda"),
+                           ("dropping the bag between two portable toilets", "glitch-bag-porta-potty"),
+                           ("standing on a trailered boat", "glitch-bag-boat")]:
+        one = retirements(specific.replace("climbing a ladder", phrase), update, bags)
+        assert [x["id"] for x in one] == [target] and one[0]["status"] == "patched"
+    for ambiguous in ("holding an item", "using a boat", "at a shipyard", "carrying a soda can"):
+        assert not retirements(specific.replace("climbing a ladder", ambiguous), update, bags)
     for phrase in ["on rooftops", "while holding a hot dog", "while climbing a ladder in Online",
                    "while climbing a ladder or by using an elevator", "while climbing a ladder. It is not fixed"]:
         assert not retirements(specific.replace("while climbing a ladder", phrase), update, [ladder])
+
+    roof = dict(ladder, id="glitch-yasmani-rooftop-sale", kind="trick", risk="loss",
+                sources=["https://www.vice.com/"], en={"steps": "Climb the ladder."}, de={"steps": "Steig die Leiter hoch."})
+    passive = specific.replace("allowed players to duplicate stash bags while", "resulted in stash bags being duplicated when")
+    result = {r["id"]: r for r in retirements(passive, update, [ladder, roof])}
+    assert result[_LADDER]["status"] == "patched" and result[_ROOF]["status"] == "disputed"
+    uncertain = result[_ROOF]
+    assert uncertain["sources"] == [update] + roof["sources"] and "version" not in uncertain
+    assert uncertain.get("origin") != "support" and uncertain["pins"] == roof["pins"]
+    assert all("steps" not in uncertain[lang] and uncertain[lang]["remedy"] for lang in ("en", "de"))
+    assert not retirements(passive, update, list(result.values()))
+    assert not retirements(passive, update, [dict(roof, en={"steps": "Use a different method."})])
+    assert not retirements(passive, update, [dict(roof, reportedOn="2026-12-09")])
+    assert not retirements(passive.replace("being duplicated", "not being duplicated"), update, [ladder, roof])
+    assert not retirements(specific.replace("a ladder.", "a ladder inside a warehouse."), update, [ladder, roof])
+    crash = specific.replace("allowed players to", "caused a crash when trying to")
+    assert not retirements(crash, update, [ladder, roof])
+    named = specific.replace("while climbing a ladder", "by climbing a ladder on Yasmani’s roof")
+    direct = retirements(named, update, [ladder, roof])
+    assert [r["id"] for r in direct] == [_ROOF] and direct[0]["status"] == "patched"
+    later = update.replace("1-20", "1-21")
+    confirmed = retirements(named.replace("December 8", "December 9").replace("1.20", "1.21"), later, [uncertain])
+    assert len(confirmed) == 1 and confirmed[0]["status"] == "patched" and confirmed[0]["version"] == "1.21"
+    assert confirmed[0]["sources"] == [later, update] + roof["sources"]
+    assert all("steps" not in confirmed[0][lang] for lang in ("en", "de"))
+    combined = passive.replace("</article>", "<p>Fixed a bug where stash bags could be duplicated on the roof of Yasmani's shop.</p></article>")
+    assert {r["id"]: r["status"] for r in retirements(combined, update, [ladder, roof])} == {
+        _LADDER: "patched", _ROOF: "patched"}
 
     missions = [dict(id="m01-test", number=1, name="Test Run", chapter=1),
                 dict(id="m81-fully-catered", number=81, name="Fully Catered", chapter=4)]
@@ -396,6 +506,9 @@ def test():
         <li>Fixed issues with vehicles that resulted in them disappearing in front of the player</li>
         <li>Fixed an issue that resulted in a mission not triggering</li></article>"""
     rows = parse(page, update, missions, curated)
+    mixed = page.replace("<li>Fixed an issue that caused the game to crash", "<h3>GTA Online</h3><li>Fixed an issue that caused the game to crash", 1)
+    story = parse(mixed, update, missions, curated)
+    assert next(r for r in story if r["id"] == "glitch-support-game-crash")["reportedOn"] == "2026-11-30"
     assert [r["id"] for r in rows] == ["glitch-support-" + s for s in (
         "m01-test-missing-npc", "game-crash", "missing-vehicle", "mission-trigger")]
     assert rows[0]["chapter"] == 1 and rows[0]["targets"] == ["m01-test"]
@@ -403,6 +516,15 @@ def test():
     assert rows[-1]["reportedOn"] == "2026-11-30" and "version" not in rows[-1]
     assert all(r["de"]["summary"] != r["en"]["summary"] and r["status"] == "patched" for r in rows)
     assert not parse(page, update, missions, curated + rows)
+    newer = page.replace("December 8, 2026", "December 18, 2026").replace("1.20 Notes", "1.21 Notes")
+    next_url = update.replace("1-20", "1-21")
+    recurring = parse(newer, next_url, missions, curated + rows)
+    assert [r["id"] for r in recurring] == [r["id"] for r in rows[:2]]
+    assert all(r["reportedOn"] == "2026-12-18" and r["version"] == "1.21" for r in recurring)
+    assert recurring[0]["sources"] == [next_url, update]
+    assert not parse(page, update, missions, curated + recurring + rows[2:])
+    manual = [dict(r, origin=None) for r in rows]
+    assert not parse(newer, next_url, missions, curated + manual)
     extra = page.replace("</article>", """
         <li>Fixed an issue that prevented players from completing ‘Test Run’.</li>
         <li>Test Run – fixed an issue that prevented mission progression.</li>

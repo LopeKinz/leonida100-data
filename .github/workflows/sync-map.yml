@@ -80,6 +80,12 @@ jobs:
           python tools/check_data.py
           python tools/stamp_data.py
           python tools/stamp_data.py --check
+          # Keep the downloadable guide in the same commit when a report
+          # arrives or is retired, including the no-JavaScript version.
+          if ! git diff --quiet HEAD -- data/glitches.json; then
+            python tools/build_guide.py
+            git add research/Leonida-Guide.html
+          fi
       - name: Publish if changed
         run: |
           git add data

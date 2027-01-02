@@ -32,7 +32,7 @@ SCHEMA = {
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "CodeReport": "id:str name:str codes:str* note:str sources:str*",
     "GlitchText": "title:str summary:str steps:str? remedy:str?",
-    "Glitch": "id:str kind:str status:str risk:str targets:str* pins:str* sources:str* sourceIDs:str*? chapter:int? afterMission:str? "
+    "Glitch": "id:str kind:str status:str risk:str targets:str* pins:str* sources:str* sourceIDs:str*? topics:str*? chapter:int? afterMission:str? "
               "origin:str? version:str? reportedOn:str? en:GlitchText de:GlitchText",
     "Glitches": "glitches:Glitch*",
     "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
@@ -246,9 +246,10 @@ for note in glitches:
     known(note.get("origin"), {"map", "guide", "support"}, w)
     known(note.get("afterMission"), mission_by_id, w)
     chapter_ok(note.get("chapter"), w)
-    for field in ("pins", "targets", "sources", "sourceIDs"):
+    for field in ("pins", "targets", "sources", "sourceIDs", "topics"):
         values = note.get(field) or []
         if len(values) != len(set(values)): err(f"{w}: duplicate {field}")
+    for key in note.get("topics") or []: known(key, {"loot", "vehicles", "equipment"}, w)
     for key in note["targets"]: known(key, targets, w)
     for key in note["pins"]: known(key, points, w)
     if not note["sources"]: err(f"{w}: missing source")

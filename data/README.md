@@ -47,6 +47,7 @@ Each entry in `glitches.json` has a stable `glitch-…` ID. Personal bookmarks a
 | `risk` | `low`, `progress` for a blocker, `missable` for a limited opportunity, `loss` for possible loss of items or money |
 | `chapter`, `afterMission` | Optional earliest chapter and prerequisite. Use a prerequisite when an activity only becomes available after finishing a mission. |
 | `targets`, `pins` | Lists of directly related IDs and exact map points. Leave them empty when the location is uncertain. These links never mark a task complete. |
+| `topics` | Optional list of `loot`, `vehicles` and `equipment`. Overrides the subject inferred from targets. Use an empty list when the venue suggests the wrong reward, for example a bank that yields a collectible card. |
 | `sources`, `sourceIDs` | Cite the HTTPS source and include the original IDs for Open GTA 6 Map locations. |
 | `reportedOn`, `version` | Optional source date in YYYY-MM-DD format and an explicitly stated release number. PS5 package numbers use a different numbering scheme from Rockstar title updates. |
 | `origin` | The automatic importer sets `support`, `map` or `guide`. Leave it out for manually written reports. |

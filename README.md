@@ -31,11 +31,15 @@ To update a translation, edit its entry in `data/i18n/de.json` and run `python3 
 
 ## Glitches und Lösungen
 
+Im Offline-Guide bietet **Glitches & Tipps** die Filter **Neueste Tricks**, **Geld & Beute**, **Fahrzeuge** und **Waffen & Ausrüstung**. Die neueste Anleitung steht oben. Mit `#tricks` am Ende der lokalen Adresse öffnet sich die Liste direkt. Maßgeblich ist das Datum des Berichts. Ein eigener Speicherplatz im Spiel schützt deinen Fortschritt bei Fehlversuchen.
+
 [Die Hinweise](data/glitches.json) verknüpfen Tricks, Fehler, verpassbare Funde und behobene Probleme mit den passenden Missionen und Kartenpunkten. Jeder Eintrag enthält beide Sprachen und Quellen. Der tägliche Kartenabgleich kann neue Hinweise übernehmen. Über die Suche bleiben auch umstrittene Methoden mit der passenden Einordnung zugänglich. Die App kennt deine installierte GTA-Version nicht.
 
-The existing daily map job checks public [Rockstar Support updates](https://support.rockstargames.com/), the Open GTA 6 Map snapshot used for the pins, and recent guide indexes from [GAMES.GG](https://games.gg/) and [All Things How](https://allthings.how/). Only recognised single-player situations with matching evidence receive local English and German descriptions. Unrecognised guide links go into the run summary for review. A failed download leaves previously published reports intact. A later official fix which explicitly identifies a supported bag duplication method can move that report into patch history under its existing ID. A generic fix or a patch number alone cannot do so.
+The existing daily map job checks public [Rockstar Support updates](https://support.rockstargames.com/), the Open GTA 6 Map snapshot used for the pins, and recent indexes from [GAMES.GG](https://games.gg/), [All Things How](https://allthings.how/) and [Power Up Gaming](https://powerupgaming.co.uk/tag/gta-6/). Only recognised single-player situations with matching evidence receive local English and German descriptions. For the new methods the importer checks the article URL, date, headline, relevant details and order of actions. Unrecognised guide links go into the run summary for review. A failed download leaves previously published reports intact.
 
-Run `python3 tools/sync_glitches.py --test` offline, or `python3 tools/sync_glitches.py --dry-run` to preview live additions and updates. For local publication omit `--dry-run`, then follow the [validation and manifest steps](data/README.md#how-to-edit). The static HTML guide represents the last manual generation. The app reads the current JSON via its normal data refresh.
+A later official fix that explicitly names a supported bag duplication method moves the report into patch history under its existing ID. A generic fix or a patch number alone cannot do so. If the ladder method is fixed, the related rooftop sale becomes disputed until there is specific evidence. A subsequent fix for the same issue updates its date and source list while keeping personal bookmarks intact.
+
+Run `python3 tools/sync_glitches.py --test` offline, or `python3 tools/sync_glitches.py --dry-run` to preview live additions and updates. For local publication omit `--dry-run`, then follow the [validation and manifest steps](data/README.md#how-to-edit). Whenever the daily import adds or updates reports, it also rebuilds the downloadable HTML guide in the same commit. Downloaded copies remain offline snapshots. The app reads the current JSON via its normal data refresh.
 
 ## Safe codes
 

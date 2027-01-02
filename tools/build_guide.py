@@ -167,6 +167,16 @@ for i in choices['endings']:
 glitch_status={'documented':'Dokumentiert','reported':'Spielerbericht','patched':'Behoben','disputed':'Umstritten'}
 glitch_kinds={'bug':'Fehler','trick':'Trick','oddity':'Besonderheit'}
 glitch_risks={'progress':'Fortschritt gefährdet','loss':'Verlustrisiko','missable':'Verpassbar'}
+target_topics={'fence':'loot','bankjobs':'loot','vaults':'loot','vehicles':'vehicles',
+               'races':'vehicles','racegold':'vehicles','weapons':'equipment'}
+def report_topics(note):
+    # An explicit empty list also overrides the default inferred from the targets.
+    if 'topics' in note:
+        return note['topics']
+    return sorted({target_topics[key] for target in note['targets']
+                   if (key:=target.partition('-')[0]) in target_topics})
+
+date_labels={'Datum unbekannt':'Date unknown'}
 mission_numbers={m['id']:m['number'] for m in missions}
 map_reports='https://gta6.fbritoferreira.com/data/locations.json'
 for note in glitches:
@@ -182,6 +192,11 @@ for note in glitches:
     fields={'Was passiert':'summary','Laut Bericht' if disputed_trick else 'Vorgehen':'steps','Abhilfe':'remedy'}
     reported=note.get('reportedOn')
     date_label='Behoben am' if patched else 'Veröffentlicht am'
+    date_summary='Datum unbekannt'
+    if reported:
+        date_de=datetime.date.fromisoformat(reported).strftime('%d.%m.%Y')
+        date_summary=f'{date_label} {date_de}'
+        date_labels[date_summary]=('Fixed on ' if patched else 'Published on ')+reported
     version=note.get('version')
     if version=='1.003.001':
         version='PS5 '+version
@@ -192,7 +207,7 @@ for note in glitches:
         raise ValueError(f"{note['id']} needs a source")
     entry('glitches',note['en']['title'],[ch(note.get('chapter')),
         f"Nach Mission {mission_numbers[gate]}" if gate else None,
-        glitch_kinds[note['kind']],None if patched else glitch_risks.get(note['risk'])],[
+        glitch_kinds[note['kind']],None if patched else glitch_risks.get(note['risk']),date_summary],[
         ('Frühestens nach',names.get(gate)),
         ('Hinweis','Dieser Trick ist umstritten. Verlass dich beim Weiterspielen nicht darauf.' if disputed_trick else None),
         *((label,note['en'].get(key)) for label,key in fields.items()),
@@ -202,12 +217,16 @@ for note in glitches:
         spoiler=any(rows[i].get('hide') for i in linked_rows))
     row=rows[-1]
     row.update(issue=note['kind'],risk=note['risk'],status=note['status'])
+    if note['kind']=='trick' and note['status'] in ('reported','documented') and (note['en'].get('steps') or '').strip():
+        row['trick']=True
+        row['topics']=report_topics(note)
     # Keep translations local. Two reports may share an English title or phrase
     # yet require different German copy, and neither should change a mission name.
     row['nameDe']=note['de']['title']
     row['fieldsDe']={label:note['de'][key] for label,key in fields.items() if note['en'].get(key)}
     if reported:
-        row['fieldsDe'][date_label]=datetime.date.fromisoformat(reported).strftime('%d.%m.%Y')
+        row['reportedOn']=reported
+        row['fieldsDe'][date_label]=date_de
     if note.get('sourceIDs'):
         row['sourceIDs']=note['sourceIDs']
     if gate:
@@ -232,6 +251,8 @@ notes_en={
 'none':'No numeric code listed. You may still need to meet other conditions.',
 'unknown':'No confirmed combination or opening method in the sources.'}
 en={
+ **date_labels,
+ 'Neueste Tricks':'Latest tricks','Geld & Beute':'Money & loot','Fahrzeuge':'Vehicles','Waffen & Ausrüstung':'Weapons & gear',
  'Dokumentiert':'Documented','Behoben':'Patched','Umstritten':'Disputed','Fehler':'Bug','Besonderheit':'Oddity',
  'Fortschritt gefährdet':'Progress at risk','Verlustrisiko':'Risk of loss','Was passiert':'What happens','Vorgehen':'Steps',
  'Abhilfe':'Workaround','Spielversion':'Game version','Veröffentlicht am':'Published on','Behoben am':'Fixed on',
@@ -432,6 +453,7 @@ function options(el,items){
  for(const [text,value] of items) el.add(new Option(tr(text),value));
  el.hidden=items.length<2;
 }
+const trickGroups=new Set(['@latest','@loot','@vehicles','@equipment']);
 function selectKind(next,keep=false,filters=null){
  kind=next;
  for(const [key,b] of Object.entries(tabs)) b.setAttribute('aria-pressed',String(key===kind));
@@ -444,7 +466,8 @@ function selectKind(next,keep=false,filters=null){
  const extras=[];
  if(kind==='safes')extras.push(['Mit Codeangabe','@codes']);
  else groups.sort((a,b)=>tr(a).localeCompare(tr(b),say('de','en')));
- if(kind==='glitches')extras.push(['Fehler und Abhilfe','@bug'],['Tricks','@trick'],['Besonderheiten','@oddity'],['Mit Risiko','@risk']);
+ if(kind==='glitches')extras.push(['Neueste Tricks','@latest'],['Geld & Beute','@loot'],['Fahrzeuge','@vehicles'],['Waffen & Ausrüstung','@equipment'],
+  ['Fehler und Abhilfe','@bug'],['Tricks','@trick'],['Besonderheiten','@oddity'],['Mit Risiko','@risk']);
  options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':kind==='glitches'?'Alle Hinweise':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
  const chapters=Array.from(new Set(active.map(r=>r.ch).filter(n=>n!=null))).sort();
  const list=chapters.map(n=>[n===0?'Prolog':'Kapitel '+n,String(n)]);
@@ -459,9 +482,10 @@ function acceptsGroup(r,group){
  if(!group)return true;
  if(group==='@codes')return !!r.c;
  if(!group.startsWith('@'))return r.g===group;
+ if(group==='@trick')return !!r.trick;
+ if(trickGroups.has(group))return !!r.trick&&(group==='@latest'?!!r.reportedOn:r.topics.includes(group.slice(1)));
  if(r.status==='patched')return false;
  if(group==='@risk')return ['progress','loss','missable'].includes(r.risk);
- if(group==='@trick'&&r.status==='disputed')return false;
  return group==='@'+r.issue;
 }
 function render(){
@@ -473,7 +497,9 @@ function render(){
    if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
    return words.every(w=>/^\d{4,8}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
  });
- if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
+ if(trickGroups.has(group))hits.sort((a,b)=>(b.reportedOn||'').localeCompare(a.reportedOn||''));
+ else if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
+ if(kind==='glitches')$('description').textContent=trickGroups.has(group)?say('Neueste Veröffentlichungen zuerst. Spielerberichte können je nach Version abweichen.','Newest publications first. Player reports may vary by version.'):tips.glitches;
  $('count').textContent=gated?say('Geschützt','Hidden'):hits.length.toLocaleString(say('de-DE','en-US'))+say(' Treffer',hits.length===1?' result':' results');
  $('results').replaceChildren();shown=0;
  $('empty').hidden=hits.length!==0;
@@ -588,6 +614,10 @@ function language(de,restore){
 $('lang').onclick=()=>language(!isGerman,true);
 $('reader').hidden=false;$('lang').hidden=false;
 language(true,false);
+if(globalThis.location?.hash==='#tricks'){
+ selectKind('glitches',false,{group:'@latest',chapter:''});
+ $('tabs').scrollLeft=Math.max(0,tabs.glitches.offsetLeft-12);
+}
 </script>
 </body></html>'''
 # File viewers may disable scripts. Preserve both languages there, including digits and player reports.

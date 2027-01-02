@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T09:36:10Z",
+ "updated": "2027-01-02T10:05:44Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -108,7 +108,7 @@
   "trophies.json": "3aae4f80215b71b187575d72ae3eac6ee4f412588865f684785b973370b02d4d",
   "choices.json": "4e4720d3cb9c51fde0020db4645eae8243f51a6df15e91cc7db92d338ec4786d",
   "places.json": "aff22bbb9d9c331563fe7448511f33050d901982e02f066ee7d05b77a6c706d0",
-  "glitches.json": "5a4f383c28a6c2bd5bf1b3c7f4ca56588f56efe20ea35ef33ba1d80646750979",
+  "glitches.json": "3ae3656940646ee5329af0a21ea7f5332a8876e583b12033b4ecb31e1b379faa",
   "items/animals.json": "7f62fc39416d8c1470ef51a53f228bcf2017dcbc26867aa1fca930f1ff4ae3ef",
   "items/bankjobs.json": "faa2f014340ff69e617e8c52859996193527dffc9333bc30ab1c3d5be198b63a",
   "items/bret.json": "b2be45f96ef10a6ae99fd13628381d7bbf4f96234cca00fb45ede6006dfa5c9c",

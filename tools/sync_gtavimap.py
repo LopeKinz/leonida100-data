@@ -483,8 +483,12 @@ def test():
         write(DATA / "missions.json", {"missions": [{"id": "m1", "location": {**near, "anchor": near["id"]}}, {"id": "m2", "location": {**far, "anchor": far["id"]}}, {"id": "m3"}]})
         write(DATA / "missables.json", {"missables": []})
         write(DATA / OWN, {"layers": [{"key": "side_quests", "points": [{**gone, "anchor": gone["id"]}]}]})
+        # A report alone must protect its pin, without giving it a checklist tick.
+        write(DATA / "glitches.json", {"glitches": [{"id": "glitch-test", "pins": [gone["id"]]}]})
+        owners = guide_links()
+        assert owners[gone["id"]] == ["glitch-test"] and gone["id"] not in item_links()
         # Dropped by the source: the last known state stays, with the day it vanished; that day does not change later.
-        found = kept([gone["id"]], {gone["id"]: ["entry"]})
+        found = kept(owners, owners)
         assert found[gone["id"]][1] == {**gone, "kept": datetime.date.today().isoformat()}
         write(OUT / "a.json", {"layers": [{"key": "a", "points": [{**gone, "kept": "2020-01-01"}]}]})
         assert kept([gone["id"], "map-a-new"], {})[gone["id"]][1]["kept"] == "2020-01-01"

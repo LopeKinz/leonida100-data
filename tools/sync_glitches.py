@@ -19,12 +19,13 @@ from xml.etree import ElementTree
 
 import glitch_guides as guides
 import glitch_map
+import glitch_power as power
 import glitch_support as support
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
 ROCK = "https://support.rockstargames.com/sitemap.xml"
 MAP = "https://gta6.fbritoferreira.com/data/locations.json"
-HOSTS = {"support.rockstargames.com", "games.gg", "allthings.how", "gta6.fbritoferreira.com"}
+HOSTS = {"support.rockstargames.com", "games.gg", "allthings.how", "gta6.fbritoferreira.com", "powerupgaming.co.uk"}
 ERRORS = (OSError, ValueError, http.client.HTTPException, ElementTree.ParseError)
 
 
@@ -67,15 +68,18 @@ def markers():
 
 def collect(existing, missions, points, *, download=fetch, locations=None):
     """Keep edits and stable IDs. Retire only methods named in a later official fix."""
-    seen = {n["id"] for n in existing}
+    current = {n["id"]: n for n in existing}
     known_links = {s for n in existing for s in n["sources"]}
-    additions, warnings, review, updates = [], [], [], {}
+    edits, warnings, review, updates = {}, [], [], {}
 
     def accept(records):
         for note in records:
-            if note["id"] not in seen:
-                additions.append(note)
-                seen.add(note["id"])
+            key = note["id"]
+            if key not in current or (
+                note.get("origin") == current[key].get("origin") == "support"
+                and note.get("reportedOn", "") > current[key].get("reportedOn", "")
+            ):
+                current[key] = edits[key] = note
 
     def optional(label, fn):
         try:
@@ -96,7 +100,7 @@ def collect(existing, missions, points, *, download=fetch, locations=None):
         html = optional("Rockstar notes", lambda: download(url))
         if not html:
             continue
-        article = optional("Rockstar notes", lambda: support.parse(html, url, missions, existing + additions))
+        article = optional("Rockstar notes", lambda: support.parse(html, url, missions, list(current.values())))
         if article is not None:
             articles[url] = html
             accept(article)
@@ -105,31 +109,43 @@ def collect(existing, missions, points, *, download=fetch, locations=None):
         raw = read(locations) if locations else json.loads(download(MAP))
         if not isinstance(raw, list) or len(raw) < 5000 or not all(isinstance(p, dict) for p in raw):
             raise ValueError("map source incomplete")
-        return glitch_map.parse(raw, points, missions, existing + additions)
+        return glitch_map.parse(raw, points, missions, list(current.values()))
     accept(optional("Open GTA 6 Map", reports) or [])
 
     pages = optional("GAMES.GG index", lambda: guides.recent_pages(download(guides.GAMES))) or []
     links = set()
     for page in [guides.HOW] + pages:
         links.update(optional(urlparse(page).netloc, lambda: guides.discover(download(page))) or [])
-    # Keep an upper bound if an index is repurposed or flooded.
-    candidates = sorted(links - known_links)
-    for url in candidates[:16]:
-        note = optional(urlparse(url).netloc, lambda: guides.parse(download(url), url, existing + additions))
-        if note:
-            accept([note])
-        else:
-            review.append(url)
-    review.extend(candidates[16:32])
+    # Keep a separate allowance for each index. A growing backlog on one site
+    # cannot prevent discovery of a new report on another.
+    def candidates(articles, parse):
+        unknown = [url for url in articles if url not in known_links]
+        for url in unknown[:16]:
+            note = optional(urlparse(url).netloc, lambda: parse(download(url), url, list(current.values())))
+            if note:
+                accept([note])
+            else:
+                review.append(url)
+        review.extend(unknown[16:32])
+
+    candidates(sorted(links), guides.parse)
+    pages = optional("Power Up Gaming index", lambda: power.recent_pages(download(power.INDEX))) or []
+    dated = set()
+    for page in pages:
+        dated.update(optional("Power Up Gaming", lambda: power.discover(download(page))) or [])
+    candidates(sorted(dated, reverse=True), power.parse)
 
     # Also handle a guide discovered for the first time *after* its fix.
+    def evidence(note):
+        return note["status"] == "patched", note["reportedOn"]
+
     for url, html in articles.items():
-        for edit in support.retirements(html, url, existing + additions):
+        for edit in support.retirements(html, url, list(current.values())):
             key = edit["id"]
-            if key not in updates or updates[key]["reportedOn"] < edit["reportedOn"]:
+            if key not in updates or evidence(edit) > evidence(updates[key]):
                 updates[key] = edit
-    edits = list(updates.values()) + [n for n in additions if n["id"] not in updates]
-    return edits, warnings, review
+    edits.update(updates)
+    return list(edits.values()), warnings, review
 
 
 def publish(path, original, edits):
@@ -144,6 +160,15 @@ def publish(path, original, edits):
     os.replace(tmp.name, path)
 
 
+def change_summary(changes, retained, unavailable):
+    count = sum(note["id"] not in retained for note in changes)
+    lines = [f"Glitch reports: {len(retained)} retained, {count} new, {len(changes)-count} updated, {unavailable} unavailable sources."]
+    # A specific fix can cast doubt on an editorial report without confirming it.
+    # Such changes keep the original attribution and do not have an origin field.
+    lines += [f"- {n['id']} ({n.get('origin', 'related fix')}, {n['status']})" for n in changes]
+    return lines
+
+
 def main(args):
     path = ROOT / "glitches.json"
     old = read(path)
@@ -154,9 +179,7 @@ def main(args):
     for line in warnings:
         print(f"::warning::Glitch import skipped {line}. Last known reports kept.")
     before = {n["id"] for n in old["glitches"]}
-    count = sum(note["id"] not in before for note in changes)
-    lines = [f"Glitch reports: {len(before)} retained, {count} new, {len(changes)-count} updated, {len(warnings)} unavailable sources."]
-    lines += [f"- {n['id']} ({n['origin']}, {n['status']})" for n in changes]
+    lines = change_summary(changes, before, len(warnings))
     if review:
         lines += ["", "Guide links needing review or already covered. No new instructions published for these."]
         lines += [f"- {url}" for url in review]
@@ -173,6 +196,7 @@ def test():
     for denied in ["http://support.rockstargames.com/", "https://example.com/", ROCK + "?to=foo"]:
         assert redirect.redirect_request(request.Request(ROCK), None, 308, "", {}, denied) is None
     guides.test()
+    power.test()
     glitch_map.test()
     support.test()
     old = {"glitches": [{"id": "glitch-manual", "sources": [MAP]}]}
@@ -207,6 +231,19 @@ def test():
         publish(path, saved, updated)
         assert len(read(path)["glitches"]) == 2 and not collect(read(path)["glitches"], [], {}, download=partial)[0]
         assert collect(old["glitches"], [], {}, download=partial)[0] == updated
+        roof = dict(id="glitch-yasmani-rooftop-sale", status="reported", reportedOn="2026-12-01",
+                    sources=[url], en={"steps": "Climb the ladder."}, de={"steps": "Steig die Leiter hoch."})
+        sources[patch] = sources[patch].replace("by placing the bag in the trunk", "by climbing a ladder")
+        risk = collect([roof], [], {}, download=partial)[0]
+        assert len(risk) == 1 and risk[0]["status"] == "disputed"
+        assert "related fix" in change_summary(risk, {roof["id"]}, len(warnings))[1]
+        specific = patch.replace("a1/", "a2/")
+        sources[specific] = sources[patch].replace("by climbing a ladder", "by climbing a ladder on Yasmani’s roof")
+        for order in [[patch, specific], [specific, patch]]:
+            sources[ROCK] = "<urlset>" + "".join(f"<url><loc>{u}</loc></url>" for u in order) + "</urlset>"
+            resolved = collect([roof], [], {}, download=partial)[0]
+            assert len(resolved) == 1 and resolved[0]["status"] == "patched"
+            assert not collect(resolved, [], {}, download=partial)[0]
     print("Combined glitch import: outages, partial updates, editorial precedence and reruns OK")
 
 

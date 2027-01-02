@@ -50,7 +50,10 @@
     "title": "Jasons zerstörten Ganado zurückholen",
     "summary": "Für den Werkstattauftrag brauchst du Jasons eigenen 70er-Ganado. Nach dem Laden kann er wieder vor dem Haus stehen.",
     "steps": "Speichere manuell auf einem freien Platz und lade diesen Spielstand. Schau vor Jasons Haus nach."
-   }
+   },
+   "topics": [
+    "vehicles"
+   ]
   },
   {
    "id": "glitch-caught-slipping-door",
@@ -131,7 +134,10 @@
     "summary": "Beim Neuladen können zwei Autos im mittleren Ausstellungsraum wechseln.",
     "steps": "Geh im Nordosten von Southside zum mittleren der drei sechseckigen Autohäuser.",
     "remedy": "Fehlt der Pegassi Toros, speichere auf einem freien Platz und lade diesen Spielstand."
-   }
+   },
+   "topics": [
+    "vehicles"
+   ]
   },
   {
    "id": "glitch-no-paws-night-reset",
@@ -230,7 +236,8 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
-    "https://games.gg/grand-theft-auto-vi/guides/stash-bag-money-glitch-guide-in-gta-6/"
+    "https://games.gg/grand-theft-auto-vi/guides/stash-bag-money-glitch-guide-in-gta-6/",
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/"
    ],
    "chapter": 2,
    "reportedOn": "2026-12-14",
@@ -266,9 +273,13 @@
    "sources": [
     "https://www.keengamer.com/articles/guides/gta-6-how-to-do-the-hot-dog-money-glitch/",
     "https://www.vice.com/en/article/gta-6-hot-dog-glitch/",
-    "https://allthings.how/gta-6-hot-dog-money-glitch/"
+    "https://allthings.how/gta-6-hot-dog-money-glitch/",
+    "https://www.gamepro.de/artikel/geld-glitch-in-gta-6-hotdog,3465757.html",
+    "https://www.gamestar.de/artikel/gta-6-hot-dog-glitch-emerald-springs,3465773.html",
+    "https://www.pcgames.de/GTA-6-Spiel-55239/News/Geld-Glitch-Dollar-Geld-verdienen-schnell-Hotdogs-1563440/",
+    "https://powerupgaming.co.uk/2026/12/28/gta-6-stash-bag-money-glitch-exploits-hot-dogs/"
    ],
-   "reportedOn": "2026-12-29",
+   "reportedOn": "2026-12-30",
    "en": {
     "title": "Two hot dogs and a stash bag",
     "summary": "Players reported this solo trick at Emerald Springs after the December 8 update. Skipping the pickup animation can raise the bag’s value, but it can also fall or reset.",
@@ -358,7 +369,8 @@
     "map-native_region_banks-native_shop_region_f8821000_3581918073"
    ],
    "sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-sinfrontera-national-bank-money-glitch-guide/"
+    "https://www.keengamer.com/articles/guides/gta-6-sinfrontera-national-bank-money-glitch-guide/",
+    "https://powerupgaming.co.uk/2026/12/21/gta-6-rob-sinfrontera-national-bank-using-glitch/"
    ],
    "chapter": 3,
    "reportedOn": "2026-12-22",
@@ -386,21 +398,24 @@
    ],
    "pins": [],
    "sources": [
-    "https://games.gg/grand-theft-auto-vi/guides/fleeca-bank-vault-glitch/"
+    "https://www.keengamer.com/articles/guides/gta-6-bank-vault-glitch-how-to-shoot-open-the-vault/",
+    "https://www.vice.com/en/article/gta-6-vault-glitch-lets-players-rob-banks-as-early-as-chapter-2/",
+    "https://games.gg/grand-theft-auto-vi/guides/fleeca-bank-vault-glitch/",
+    "https://powerupgaming.co.uk/2026/12/30/gta-6-glitch-to-get-inside-bank-vaults/"
    ],
    "chapter": 2,
-   "reportedOn": "2026-12-31",
+   "reportedOn": "2027-01-02",
    "en": {
-    "title": "Fleeca vault before the van arrives",
-    "summary": "A report describes an early vault entry at the smaller green Fleeca in South Ocean Beach. There are two branches in the area and the exact map pin is uncertain. The alarm still works. Checklist credit is unconfirmed.",
-    "steps": "Save separately. Stand in the right corner by the vault, fire an automatic weapon at the end of the handle, then at the inside face once the door moves.",
-    "remedy": "If the vault stays shut, follow the normal route in Chapter 4. After VCIA Takedown, complete Yasmani’s optional job following a security van to the bank."
+    "title": "Fleeca vault before the armored truck arrives",
+    "summary": "Players report early entry at the smaller green Fleeca in South Ocean Beach from Chapter 2. Kicking the rear door triggers the alarm. In Chapter 3 use the Snap Gun and bring the Dye Pack Jammer from “Credit Check”. Checklist credit is unconfirmed.",
+    "steps": "Save separately and bring empty bags. Read the separate safe code on the security room monitor. Close the green door behind you and stand in the corner to the right of the vault. Fire a suppressed automatic weapon at the handle tip, then at the exposed inner face as the door moves.",
+    "remedy": "The alarm can still sound. Take the large cash piles first and leave. If the vault stays shut, adjust your angle or use the regular armored truck route in Chapter 4."
    },
    "de": {
     "title": "Fleeca-Tresor vor dem Geldtransporter",
-    "summary": "Ein Bericht beschreibt einen frühen Zugang zum Tresor der kleineren grünen Fleeca im Süden von Ocean Beach. Es gibt dort zwei Filialen. Der genaue Kartenpunkt ist unklar. Der Alarm bleibt aktiv. Ob der Überfall für die Checkliste zählt, ist offen.",
-    "steps": "Speichere separat. Stell dich rechts neben der Tresortür in die Ecke. Feuere mit einer Automatikwaffe auf das Griffende und dann auf die Innenseite, sobald sich die Tür bewegt.",
-    "remedy": "Bleibt der Tresor zu, nutze den regulären Weg in Kapitel 4. Erledige nach dem Einsatz am VCIA Yasmanis Nebenauftrag und folge dem Geldtransporter zur Bank."
+    "summary": "Im Süden von Ocean Beach soll sich der Tresor der kleinen grünen Fleeca ab Kapitel 2 öffnen lassen. Trittst du die Hintertür ein, geht der Alarm los. Ab Kapitel 3 helfen die Snap Gun und der Farbbomben-Störsender aus „Kreditwürdigkeit“.",
+    "steps": "Speichere separat. Bring leere Taschen mit. Der Code für den separaten Safe steht am Monitor im Sicherheitsraum. Schließ die grüne Tür und stell dich rechts vom Tresor in die Ecke. Feuere mit einer schallgedämpften Automatikwaffe aufs Griffende und dann durch den Spalt auf die Türinnenseite.",
+    "remedy": "Der Alarm bleibt aktiv. Nimm zuerst die großen Geldstapel. Ob der Überfall für die Checkliste zählt, ist offen. Bleibt die Tür zu, ändere den Winkel oder folge ab Kapitel 4 dem Geldtransporter."
    }
   },
   {
@@ -938,7 +953,10 @@
     "summary": "Normalerweise kannst du den Panzer in keiner Garage abstellen. Nach der Nebenmission soll er im Bunker erneut auftauchen.",
     "steps": "Gib in Big Pine am Tastenfeld am Baum 085355 ein. Schalte den Strom ein, spiel die Aufnahme im Büro ab und drücke den Knopf im Kontrollraum.",
     "remedy": "Ist der Panzer weg, schau wieder in der Fahrzeughalle des Bunkers nach."
-   }
+   },
+   "topics": [
+    "vehicles"
+   ]
   },
   {
    "id": "glitch-nancy-crawler",
@@ -973,13 +991,14 @@
    "id": "glitch-evergreen-beast-chino",
    "kind": "trick",
    "status": "reported",
-   "risk": "low",
+   "risk": "missable",
    "targets": [],
    "pins": [
     "map-easter_eggs_four_horsemen-horsemen_cabin"
    ],
    "sources": [
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/"
    ],
    "sourceIDs": [
     "standout-vehicle-306"
@@ -988,15 +1007,19 @@
    "en": {
     "title": "Missing Beast Chino at Evergreen Cabin",
     "summary": "Even after you solve the two-email puzzle, the driveway can be empty.",
-    "steps": "Make sure you photographed both emails and solved the puzzle.",
+    "steps": "Make sure you photographed both emails and solved the puzzle. If the car is there, scan it with WAiNK or drive it before you leave. It may not return.",
     "remedy": "Go inside the cabin, collect the loot and check the driveway again."
    },
    "de": {
     "title": "Der Beast Chino fehlt an der Evergreen Cabin",
     "summary": "Die Einfahrt kann auch nach dem Rätsel um die beiden E-Mails leer sein.",
-    "steps": "Prüfe, ob du beide E-Mails fotografiert und das Rätsel gelöst hast.",
+    "steps": "Prüfe, ob du beide E-Mails fotografiert und das Rätsel gelöst hast. Ist der Wagen da, scanne ihn mit WAiNK oder fahr ihn einmal, bevor du weggehst. Er kehrt womöglich nicht zurück.",
     "remedy": "Geh in die Hütte, sammle die Beute ein und schau noch einmal in die Einfahrt."
-   }
+   },
+   "reportedOn": "2026-12-12",
+   "topics": [
+    "vehicles"
+   ]
   },
   {
    "id": "glitch-vandalized-rebel",
@@ -1038,7 +1061,8 @@
     "map-ogm-vehicle-spawn-527"
    ],
    "sources": [
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.gamepro.de/artikel/gta-6-standard-edition-transgressor-reload-trick-ultimate-edition,3465398.html"
    ],
    "sourceIDs": [
     "vehicle-spawn-527"
@@ -1052,7 +1076,8 @@
     "title": "Such den Transgressor von 1967 auf dem Anhänger",
     "summary": "Auf dem Anhänger im eingezäunten Abschlepphof unter der I-97 kann auch ein anderes Auto stehen.",
     "steps": "Speichere vorher separat. Steht das falsche Auto auf dem Anhänger, lade diesen Spielstand und schau noch einmal nach."
-   }
+   },
+   "reportedOn": "2026-12-18"
   },
   {
    "id": "glitch-supervolito-helipad",
@@ -1416,7 +1441,10 @@
     "title": "Bargeld in Jasons altem Haus",
     "summary": "Nach Kapitel 1 lohnt sich ein Abstecher zu Jasons früherer Unterkunft.",
     "steps": "Öffne am Versteck die Metallkiste und nimm das Geld mit."
-   }
+   },
+   "topics": [
+    "loot"
+   ]
   },
   {
    "id": "glitch-balcony-meditation",
@@ -1536,7 +1564,10 @@
     "title": "Schau vor der Abfahrt in Donnies Auto",
     "summary": "Laut Spielberichten hast du an Donnies Wohnwagen nur kurz Zeit für seinen H&L .38.",
     "steps": "Schau bei Donnies Wohnwagen in den Kofferraum seines Autos und nimm den Revolver heraus, bevor du die Tasche hineinlegst."
-   }
+   },
+   "topics": [
+    "equipment"
+   ]
   },
   {
    "id": "glitch-capri-police-trunk",
@@ -1567,7 +1598,10 @@
     "title": "Prüfe vor der Flucht den Streifenwagen",
     "summary": "Die CPD Moreland 850 liegt am Ausgang des Zellentrakts. Am Ort der Festnahme startet die Mission.",
     "steps": "Ergib dich in der Innenstadt von Capri bei einem oder zwei Sternen. Schau nach dem Ausbruch rechts vom Ausgang in den offenen Kofferraum, bevor du fliehst."
-   }
+   },
+   "topics": [
+    "equipment"
+   ]
   },
   {
    "id": "glitch-dwnply-stay",
@@ -1596,7 +1630,10 @@
     "title": "Bleib für DWNPLYs K17 im Club VYB",
     "summary": "Wenn du gleich nach dem Kampf gehst, kannst du die Pistole verpassen.",
     "steps": "Entscheide dich zu bleiben. Geh am DJ-Pult vorbei in den Lagerraum links von der Treppe. Schau hinter der nächsten Tür auf den Boden."
-   }
+   },
+   "topics": [
+    "equipment"
+   ]
   },
   {
    "id": "glitch-francisco-truck",
@@ -1625,7 +1662,10 @@
     "title": "Prüfe das Wrack, bevor Jasons Abschnitt endet",
     "summary": "Nach dem Unfall kannst du Franciscos LMG 6 verpassen, wenn du gleich weitermachst.",
     "steps": "Schau nach der Begegnung mit Francisco neben dem verunglückten Lkw auf den Boden."
-   }
+   },
+   "topics": [
+    "equipment"
+   ]
   },
   {
    "id": "glitch-chapter-one-yard-sale",
@@ -1652,7 +1692,10 @@
     "title": "Besuch den Flohmarkt in Kapitel 1",
     "summary": "Laut Spielberichten verschwindet der Flohmarkt nach dem ersten Kapitel.",
     "steps": "Halte nach dem T-Shirt mit dem heulenden Alligator, bunten Retro-Sneakern und einer Brille Ausschau."
-   }
+   },
+   "topics": [
+    "equipment"
+   ]
   },
   {
    "id": "glitch-ridgway-registration",
@@ -1695,7 +1738,8 @@
    ],
    "pins": [],
    "sources": [
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-trunk-storage-glitch-10-slots-any-car/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-trunk-storage-glitch-10-slots-any-car/",
+    "https://powerupgaming.co.uk/2026/12/16/gta-6-glitch-gives-any-car-10-trunk-slots/"
    ],
    "reportedOn": "2026-12-20",
    "chapter": 2,
@@ -1728,7 +1772,8 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-ladder-money-glitch-double-stash-bags-solo/",
     "https://www.vice.com/en/article/gta-6-hot-dog-glitch/",
     "https://games.gg/grand-theft-auto-vi/guides/stash-bag-money-glitch-guide-in-gta-6/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/",
+    "https://powerupgaming.co.uk/2026/12/17/gta-6-players-discover-solo-stash-bag-money-glitch/"
    ],
    "reportedOn": "2026-12-19",
    "version": "1.003.001",
@@ -1754,20 +1799,26 @@
    "pins": [],
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-loot-glitch-location-port-gellhorn-church-trucks/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/",
+    "https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/"
    ],
    "reportedOn": "2026-12-19",
    "en": {
     "title": "Fresh loot in the church parking lot",
     "summary": "Some pickup trucks by the Gellhorn Center of Praise & Purpose in Port Gellhorn reportedly refill their loot cases.",
-    "steps": "Check the truck beds, collect any cases, then drive until the trucks are out of sight. Circle back and check again."
+    "steps": "Check the truck beds, collect any cases, then drive until the trucks are out of sight. Circle back and check again.",
+    "remedy": "If every truck bed is empty, save in a separate slot and reload that save once. Check again before doing another loop."
    },
    "de": {
     "title": "Neue Beute auf dem Kirchenparkplatz",
     "summary": "Auf dem Parkplatz am Gellhorn Center of Praise & Purpose in Port Gellhorn sollen auf manchen Pick-ups wieder Beutekoffer erscheinen.",
-    "steps": "Such auf den Ladeflächen nach Koffern und nimm sie mit. Fahr weiter, bis du die Pick-ups nicht mehr siehst, und schau bei der Rückkehr noch einmal nach."
+    "steps": "Such auf den Ladeflächen nach Koffern und nimm sie mit. Fahr weiter, bis du die Pick-ups nicht mehr siehst, und schau bei der Rückkehr noch einmal nach.",
+    "remedy": "Sind alle Ladeflächen leer, speichere auf einem freien Platz und lade diesen Spielstand einmal neu. Prüfe danach, ob sich eine weitere Runde lohnt."
    },
-   "version": "1.003.001"
+   "version": "1.003.001",
+   "topics": [
+    "loot"
+   ]
   },
   {
    "id": "glitch-cottonmouth-wreck",
@@ -1781,7 +1832,8 @@
    "pins": [],
    "sources": [
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cottonmouth-lake-money-glitch-trailer-safe-code/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/",
+    "https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/"
    ],
    "reportedOn": "2026-12-19",
    "chapter": 3,
@@ -1798,7 +1850,10 @@
     "steps": "Lass die zweite Figur im angemeldeten Transporter in der Nähe warten. Achte auf Alligatoren. Verstau die Pakete im Transporter, fahr ein kurzes Stück und sieh noch einmal im Wrack nach, bevor du die Gegend verlässt.",
     "remedy": "Speichere vor der ersten Ladung separat. Im Wohnwagen in der Nähe gibt es einen eigenen Safe. Fragt er nach einem Code, versuch 44017. Manchmal erscheint dort eine Variante ohne Codeabfrage."
    },
-   "afterMission": "m41-here-kitty-kitty"
+   "afterMission": "m41-here-kitty-kitty",
+   "topics": [
+    "loot"
+   ]
   },
   {
    "id": "glitch-radio-after-fishing",
@@ -2472,7 +2527,8 @@
    ],
    "pins": [],
    "sources": [
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/"
    ],
    "reportedOn": "2026-12-19",
    "chapter": 2,
@@ -3119,7 +3175,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-stash-bag-duplication-money-glitch-guide/",
     "https://games.gg/grand-theft-auto-vi/guides/stash-bag-money-glitch-guide-in-gta-6/",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-glitch-what-works-and-what-to-avoid/",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/"
    ],
    "reportedOn": "2026-12-22",
    "version": "1.003.001",
@@ -3133,6 +3190,1613 @@
     "summary": "Laut frühen Berichten stieg der Wert einer Beutetasche beim Ducken im Alleingang. Bei Tests nach dem Update vom 8. Dezember blieb der Wert unverändert. Die offiziellen Patchnotizen nennen diese Methode nicht.",
     "remedy": "Der alte Trick gilt als überholt. Die später gemeldete doppelte Übergabe zwischen Jason und Lucia ist eine eigene Methode."
    }
+  },
+  {
+   "id": "glitch-peacock-fleeca-cards",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "cards",
+    "t-don-t-touch-my-deck",
+    "bankjobs-fleeca-peacock-bay"
+   ],
+   "pins": [
+    "map-native_region_banks-native_shop_region_f8821000_1189691329"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/20/gta-6-bank-glitch-get-every-collectible-card/",
+    "https://www.pushsquare.com/news/2026/12/looking-for-gta-6-collectible-cards-the-search-is-over-with-this-simple-exploit",
+    "https://www.gamepro.de/artikel/gta-6-sammelkarten-exploit-trading-cards,3465122.html"
+   ],
+   "reportedOn": "2026-12-20",
+   "en": {
+    "title": "A new card in the same Fleeca box",
+    "summary": "Three guides describe a repeatable card pickup in Peacock Bay. Look for Fleeca by the parking garage. Lombank is a different branch.",
+    "steps": "Bring the Snap Gun and enter through the staff door on the left in the garage. Stay quiet, go through two doors and turn left into storage. Open the black box on the left. Leave, sleep at home until the next day and check it again.",
+    "remedy": "An empty box or a duplicate is possible. Check your card sets before marking anything. Collecting a card alone does not complete the bank job."
+   },
+   "de": {
+    "title": "Neue Sammelkarte in derselben Fleeca-Box",
+    "summary": "Drei Guides beschreiben eine wiederkehrende Karte in Peacock Bay. Such die Fleeca mit Parkgarage. In der Nähe gibt es auch eine Lombank.",
+    "steps": "Öffne mit der Snap Gun den Personaleingang in der Garage links neben der Bank. Bleib unauffällig, geh durch zwei Türen und dann links ins Lager. Öffne links die schwarze Box. Schlaf zu Hause bis zum nächsten Tag und schau wieder hinein.",
+    "remedy": "Die Box kann leer sein oder ein Duplikat enthalten. Prüfe deine Kartensets vor dem Abhaken. Eine Karte allein schließt den Bankjob nicht ab."
+   },
+   "afterMission": "m48-credit-check",
+   "chapter": 3,
+   "topics": []
+  },
+  {
+   "id": "glitch-street-race-late-pass",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "races",
+    "optional-join-a-street-race",
+    "t-earn-cash-not-kudos"
+   ],
+   "pins": [
+    "map-quest-join-a-street-race"
+   ],
+   "sources": [
+    "https://www.gamestar.de/artikel/gta-6-die-strassenrennen-austricksen,3465116.html",
+    "https://rockstarintel.com/how-to-easily-win-races-in-gta-vi-using-this-clever-trick/"
+   ],
+   "reportedOn": "2026-12-16",
+   "en": {
+    "title": "Overtake in the final third of a street race",
+    "summary": "Rivals often catch an early leader quickly. Several players had better results by delaying the pass.",
+    "steps": "Stay close behind the pack and take the bends cleanly. At roughly 70% distance, start overtaking. Save your nitrous for a straight near the finish.",
+    "remedy": "Keep the leaders in reach. For the trophy, win 20 different races. The completion checklist needs 30."
+   },
+   "de": {
+    "title": "Straßenrennen im letzten Drittel entscheiden",
+    "summary": "Die Gegner holen einen frühen Vorsprung oft schnell auf. Mehrere Spieler berichten von besseren Ergebnissen, wenn sie erst spät vorbeiziehen.",
+    "steps": "Bleib dicht hinter dem Feld und nimm die Kurven sauber. Überhole ab etwa 70 % der Strecke. Heb dir das Nitro für eine Gerade vor dem Ziel auf.",
+    "remedy": "Lass die Spitze nicht davonziehen. Für die Trophäe brauchst du 20 verschiedene Siege, für die Checkliste 30."
+   },
+   "afterMission": "m35-dealer-s-choice",
+   "chapter": 3
+  },
+  {
+   "id": "glitch-air-time-backflips",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "racegold",
+    "racegold-mud-club-air-time-stunt-run"
+   ],
+   "pins": [
+    "map-racing_challenges-native_race_ff0ca0e9"
+   ],
+   "sources": [
+    "https://www.gamestar.de/artikel/gta-6-gold-bei-der-thrillbillys-airtime-herasforuderung-guide-tutorial,3465657.html",
+    "https://powerpyx.com/gta-6-all-race-challenge-locations-gold-medals"
+   ],
+   "reportedOn": "2026-12-27",
+   "en": {
+    "title": "Air Time gold with four backflips",
+    "summary": "A full backflip adds trick points to your airtime. The target at the Mud Club is 1,600 points in 30 seconds.",
+    "steps": "Take a Sanchez with boost. Back up for a long run at the big central dirt ramp from the west. Boost just before takeoff, pull the left stick back for a full flip and level the bike. Aim for two jumps from each side.",
+    "remedy": "Check your score after the first jump. If the flip did not count, restart the trial and leave more space for the run-up."
+   },
+   "de": {
+    "title": "Air Time mit vier Rückwärtssaltos auf Gold",
+    "summary": "Ein ganzer Rückwärtssalto bringt zusätzlich zur Flugzeit Trickpunkte. Im Mud Club brauchst du 1.600 Punkte in 30 Sekunden.",
+    "steps": "Nimm eine Sanchez mit Boost. Hol von Westen viel Anlauf zur großen mittleren Erdrampe. Zünde den Boost kurz vor dem Absprung, zieh den linken Stick für eine volle Drehung zurück und richte das Motorrad zur Landung aus. Ziele auf zwei Sprünge pro Seite.",
+    "remedy": "Prüfe den Punktestand nach dem ersten Sprung. Zählt die Drehung nicht, starte die Prüfung neu und hol mehr Anlauf."
+   },
+   "afterMission": "m31-coffee-break",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-la-cascara-gunslinger",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "gangops-la-cascara-motel",
+    "t-gunslinger"
+   ],
+   "pins": [
+    "map-native_operation_kolt_associates-native_operation_region_f8756000_2875385451"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/22/gta-6-hack-to-unlock-gunslinger-achievement/",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ],
+   "reportedOn": "2026-12-22",
+   "en": {
+    "title": "Gunslinger in a single Focus use at La Cascara",
+    "summary": "The group outside La Cascara Motel in Port Gellhorn offers a chance to take down five gang members before Combat Focus runs out.",
+    "steps": "Go alone with an adrenaline shot. Wait until five gang members are in view, take the shot, then use Combat Focus once. The guide reports that incapacitating the five targets counts.",
+    "remedy": "If the group is missing or the first Focus use ends too soon, try Irons Building Supply. Check the trophy before clearing the operation."
+   },
+   "de": {
+    "title": "Fünf Gegner mit einem Fokus am La Cascara Motel",
+    "summary": "Vor dem La Cascara Motel in Port Gellhorn kannst du die Bedingung für die Revolverheld-Trophäe während eines einzigen Kampffokus erfüllen.",
+    "steps": "Geh allein mit einer Adrenalinspritze zum Motel. Warte, bis fünf Gangmitglieder im Blick sind. Nimm das Adrenalin und aktiviere einmal den Kampffokus. Laut Guide reicht es, alle fünf außer Gefecht zu setzen.",
+    "remedy": "Fehlt die Gruppe oder reicht die Zeit nicht, versuche es bei Irons Building Supply. Prüfe die Trophäe vor Abschluss der Gangaktion."
+   },
+   "chapter": 1,
+   "topics": [
+    "equipment"
+   ]
+  },
+  {
+   "id": "glitch-balsero-camper-hatch",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "weapons",
+    "weapons-hauners-h-at",
+    "weapons-zhang-wu-type-9"
+   ],
+   "pins": [
+    "map-native_unique_weapons-weapon_conspiracist_type_9"
+   ],
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/underground-secret-loot-spot-location-grand-theft-auto-6/",
+    "https://allthings.how/gta-6-building-a-life-clock-in-walkthrough/"
+   ],
+   "reportedOn": "2026-12-31",
+   "en": {
+    "title": "Two weapons under the Balsero camper",
+    "summary": "The camper southwest of Griffin Shooting Range hides a Conspiracist Type 9 and a Hauners H-AT. The guide places access after the coffee table task at Jason’s house in Chapter 1.",
+    "steps": "After Clear Skies, help with the coffee table at home. In Balsero, cross from the range to the fenced vehicle yard. Enter the blue camper with satellite dishes, turn left and look down beside the stove. Take the Type 9 first, then the H-AT and supplies.",
+    "remedy": "If the hatch stays locked, finish the task at home and return. Store the launcher in the car before replacing it with another pickup."
+   },
+   "de": {
+    "title": "Zwei Waffen unter der Bodenluke in Balsero",
+    "summary": "Im Wohnwagen südwestlich des Schießstands Griffin liegen eine Conspiracist Type 9 und eine Hauners H-AT. Laut Guide öffnet sich die Luke nach dem Aufbau des Couchtischs bei Jason in Kapitel 1.",
+    "steps": "Hilf nach der Flugmission zu Hause beim Couchtisch. Geh in Balsero vom Schießstand über die Straße zum eingezäunten Fahrzeughof. Betritt den blauen Wohnwagen mit Satellitenschüsseln. Schau links neben dem Herd auf den Boden. Nimm zuerst die Type 9, dann die H-AT und die Vorräte.",
+    "remedy": "Bleibt die Luke zu, schließe die Aufgabe zu Hause ab und komm zurück. Verstaue den Raketenwerfer im Wagen, bevor du ihn gegen eine andere Waffe tauschst."
+   },
+   "afterMission": "m15-clear-skies",
+   "chapter": 1
+  },
+  {
+   "id": "glitch-druthers-balcony",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "bankjobs",
+    "bankjobs-druthers-state-bank"
+   ],
+   "pins": [
+    "map-native_region_banks-native_catalog_a973392d"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/27/gta-6-trick-stealthily-rob-druthers-state-bank/"
+   ],
+   "reportedOn": "2026-12-27",
+   "en": {
+    "title": "Take the balcony route to the Druthers safe code",
+    "summary": "One player reached the upper floor at night from a parked truck. The office and safe room were both open in the clip.",
+    "steps": "Park a truck below the balcony and climb up from the back. Look for the code on a note in the office on the left. Check the safe room on the right while still upstairs.",
+    "remedy": "Guards, doors and alarms can vary. Check the job objectives before leaving. The safe alone may not complete the robbery."
+   },
+   "de": {
+    "title": "Druthers über den Balkon zum Safecode",
+    "summary": "Ein Spieler erreichte nachts über einen geparkten Wagen die obere Etage. Im Video waren Büro und Tresorraum offen.",
+    "steps": "Parke einen hohen Wagen unter dem Balkon und klettere über das Heck nach oben. Such im Büro links den Zettel mit dem Code. Auf derselben Etage liegt rechts der Raum mit dem Safe.",
+    "remedy": "Wachen, Türen und Alarm können abweichen. Prüfe vor dem Verlassen die Auftragsziele. Der Safe allein reicht womöglich nicht für den Bankjob."
+   },
+   "afterMission": "m48-credit-check",
+   "chapter": 3
+  },
+  {
+   "id": "glitch-quick-buck-heart",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "payday-quick-buck-la-perle"
+   ],
+   "pins": [
+    "map-native_region_payday_loans-native_shop_region_f8872000_937034551"
+   ],
+   "sources": [
+    "https://www.gamepro.de/artikel/gta-6-glitch-beziehung-jason-lucia-hot-together-quick-buck,3464775.html",
+    "https://powerupgaming.co.uk/2026/12/12/gta-6-glitch-max-out-jason-and-lucias-relationship/",
+    "https://powerupgaming.co.uk/2026/12/30/gta-6-rockstar-nerfed-jason-lucias-relationship-system/"
+   ],
+   "reportedOn": "2026-12-12",
+   "en": {
+    "title": "Repeat the heart prompt at Quick Buck",
+    "summary": "Players reported extra relationship points by crossing the back door at Quick Buck in La Perle. A later report suggests that points may now build up more slowly.",
+    "steps": "Go together. Save in another slot, enter from the rear and deal with the alarm and camera. After looting the safe, walk out toward the tree. Watch for a heart. Go back to the safe and walk out again.",
+    "remedy": "If no heart appears, check the relationship meter. Try switching characters once. Stop if the meter stays put or the police arrive."
+   },
+   "de": {
+    "title": "Herzsymbol bei Quick Buck erneut auslösen",
+    "summary": "An der Hintertür von Quick Buck in La Perle sollen Jason und Lucia mehrfach Beziehungspunkte erhalten. Laut einem späteren Bericht steigt die Anzeige womöglich langsamer.",
+    "steps": "Geht zu zweit hin. Speichere separat, nimm die Hintertür und kümmere dich um Kamera und Alarm. Leere den Safe und geh zum Baum hinaus. Achte auf das Herzsymbol. Geh zurück zum Safe und wieder hinaus.",
+    "remedy": "Fehlt das Herz, prüfe die Beziehungsanzeige und wechsle einmal die Figur. Hör auf, wenn sich die Anzeige nicht bewegt oder die Polizei eintrifft."
+   },
+   "afterMission": "m48-credit-check",
+   "chapter": 3,
+   "topics": []
+  },
+  {
+   "id": "glitch-towable-atm-partner",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "fence-bills"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/23/gta-6-partner-hack-rob-atms-without-cops/"
+   ],
+   "reportedOn": "2026-12-23",
+   "en": {
+    "title": "Tow an ATM with your partner driving",
+    "summary": "Some players report fewer police responses when the partner pulls a towable ATM free. The alarm may still sound. The loot is marked bills.",
+    "steps": "Bring a partner and a vehicle with a winch. Reverse to attach the winch, ask your partner to wait and get into another vehicle yourself. Tell your partner to follow and let them pull the machine free.",
+    "remedy": "Check the wanted level before stopping. A fixed ATM cannot be towed. If your partner is stuck, leave and try a different towable machine."
+   },
+   "de": {
+    "title": "Die zweite Figur zieht den Geldautomaten",
+    "summary": "Einige Spieler berichten von weniger Polizeieinsätzen, wenn die Begleitfigur einen abschleppbaren Automaten herauszieht. Der Alarm kann trotzdem losgehen. Die Beute besteht aus markierten Scheinen.",
+    "steps": "Fahrt zu zweit mit einer Seilwinde hin. Setze zum Ankoppeln zurück, lass die Begleitfigur warten und steige selbst in einen zweiten Wagen. Gib ihr den Befehl, dir zu folgen, damit sie den Automaten herauszieht.",
+    "remedy": "Prüfe vor dem Anhalten die Fahndungssterne. Fest verbaute Automaten lassen sich nicht mitnehmen. Hängt der Fahrer fest, versuche es an einem anderen abschleppbaren Automaten."
+   },
+   "afterMission": "m31-coffee-break",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-keep-engine-running",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://www.gamepro.de/artikel/trick-motor-an-gta-6,3463907.html"
+   ],
+   "reportedOn": "2026-12-15",
+   "en": {
+    "title": "Leave the engine running for a quicker getaway",
+    "summary": "A double tap lets you leave the car or bike ready for the return trip. It also saves time when changing drivers.",
+    "steps": "With default controls, tap Triangle on PS5 or Y on Xbox twice in quick succession when getting out. Listen for the engine before moving away."
+   },
+   "de": {
+    "title": "Motor für die Rückfahrt laufen lassen",
+    "summary": "Mit einem Doppeltipp bleibt das Auto oder Motorrad beim Aussteigen startklar. Das spart auch beim Fahrerwechsel Zeit.",
+    "steps": "Drücke beim Aussteigen in der Standardbelegung zweimal schnell Dreieck auf der PS5 oder Y auf der Xbox. Hör kurz hin, ob der Motor weiterläuft."
+   }
+  },
+  {
+   "id": "glitch-reread-conversation",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "story"
+   ],
+   "pins": [],
+   "sources": [
+    "https://www.gamestar.de/artikel/gta-6-schon-wieder-untertitel-verpasst-keine-sorge-mit-einem-trick-koennt-ihr-die-story-auf-deutsch-nachlesen,3465471.html"
+   ],
+   "reportedOn": "2026-12-21",
+   "en": {
+    "title": "Read recent dialogue and tutorials again",
+    "summary": "The Info tab keeps recent lines of dialogue and tutorial messages. This helps if you miss a subtitle during a chase.",
+    "steps": "Open the menu. On PS5 use the touch pad, then choose Info. Check the recent dialogue or tutorial entries before continuing."
+   },
+   "de": {
+    "title": "Verpasste Dialoge und Tutorials nachlesen",
+    "summary": "Unter „Info“ findest du die letzten Dialogzeilen und Tutorialtexte. Das hilft, wenn du bei einer Verfolgung Untertitel verpasst hast.",
+    "steps": "Öffne das Menü, auf der PS5 über das Touchpad. Wähle „Info“ und lies die letzten Dialoge oder Tutorialeinträge nach, bevor du weiterspielst."
+   }
+  },
+  {
+   "id": "glitch-aim-shoulder-roll",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "weapons"
+   ],
+   "pins": [],
+   "sources": [
+    "https://rockstarintel.com/30-hidden-gta-6-controls-and-secret-mechanics-you-probably-missed/"
+   ],
+   "reportedOn": "2026-11-25",
+   "en": {
+    "title": "Switch shoulders or roll without releasing aim",
+    "summary": "The aiming shoulder changes which side of cover you can see around. A roll can get you back behind cover.",
+    "steps": "With default controls, keep L2 or LT held. Tap left or right on the D-pad to switch shoulders. For a roll, tilt the left stick and tap X on PS5 or A on Xbox."
+   },
+   "de": {
+    "title": "Beim Zielen die Schulter wechseln oder abrollen",
+    "summary": "Die gewählte Schulter bestimmt, an welcher Seite der Deckung du vorbeisiehst. Mit einer Rolle kommst du wieder hinter die Deckung.",
+    "steps": "Halte bei Standardbelegung L2 oder LT gedrückt. Tippe auf dem Steuerkreuz nach links oder rechts für den Schulterwechsel. Für eine Rolle bewege den linken Stick und tippe auf X auf der PS5 oder A auf der Xbox."
+   }
+  },
+  {
+   "id": "glitch-scooter-catapult",
+   "kind": "oddity",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://rockstarintel.com/gta-vi-players-discover-a-new-glitch-that-sends-them-flying-across-the-map/"
+   ],
+   "reportedOn": "2026-12-14",
+   "en": {
+    "title": "Two electric scooters can launch Lucia",
+    "summary": "In one clip, trying to mount an electric scooter sends Lucia high into the air. Landing can go badly.",
+    "steps": "Save in another slot first. Tip one scooter onto a second one that is still upright. Try to ride the upright one while they overlap.",
+    "remedy": "Avoid this near an active objective or while carrying unsaved loot. Load your earlier save if you get stuck or lose items."
+   },
+   "de": {
+    "title": "Zwei E-Scooter können Lucia hochkatapultieren",
+    "summary": "In einem Video fliegt Lucia beim Aufsteigen hoch in die Luft. Die Landung kann schiefgehen.",
+    "steps": "Speichere vorher auf einem freien Platz. Kippe einen E-Scooter auf einen zweiten, der stehen bleibt. Versuche aufzusteigen, solange sich beide berühren.",
+    "remedy": "Probiere es nur abseits laufender Aufgaben und ohne ungesicherte Beute. Lade bei Verlust oder wenn du festhängst den vorigen Spielstand."
+   },
+   "afterMission": "m31-coffee-break",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-don-gone-house-marker",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "m19-recalibration"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-no-missions-waiting-for-call/",
+    "https://outputlag.com/guides/gta-6-recalibration-mission/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "No marker after Don Gone",
+    "summary": "You can check for Talk to Lucia at Jason’s house even if the phone is quiet.",
+    "steps": "Head home to Key Lento. If the marker is missing, drive well away, save in a separate slot, reload and return."
+   },
+   "de": {
+    "title": "Nach „Don ist weg“ fehlt der Marker",
+    "summary": "Auch ohne Anruf kannst du bei Jasons Haus nach dem Gespräch mit Lucia suchen.",
+    "steps": "Fahr nach Hause auf Key Lento. Fehlt der Marker, fahr ein gutes Stück weg, speichere separat, lade neu und komm zurück."
+   },
+   "chapter": 1,
+   "afterMission": "m18-don-gone",
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-recalibration-lucia-stops",
+   "kind": "bug",
+   "status": "reported",
+   "risk": "progress",
+   "targets": [
+    "m19-recalibration"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-recalibration-mission/",
+    "https://readdork.com/gaming/gta-6-walkthrough"
+   ],
+   "reportedOn": "2026-11-19",
+   "en": {
+    "title": "Lucia stops following you",
+    "summary": "If Lucia stays outside the liquor store, getting back in the car can bring her into the passenger seat.",
+    "steps": "Get in, wait and check that she is seated before driving off.",
+    "remedy": "If she is stuck at the house instead, retry the checkpoint or fully close the game and reload. Keep a separate save before the mission."
+   },
+   "de": {
+    "title": "Lucia läuft nicht mehr mit",
+    "summary": "Bleibt Lucia vor dem Spirituosenladen stehen, kann sie beim Einsteigen direkt auf dem Beifahrersitz erscheinen.",
+    "steps": "Steig ein und fahr erst los, wenn sie neben dir sitzt.",
+    "remedy": "Hängt sie am Haus fest, versuch es ab dem Kontrollpunkt erneut oder beende das Spiel ganz und lade neu. Behalte einen separaten Spielstand von vor der Mission."
+   },
+   "chapter": 1
+  },
+  {
+   "id": "glitch-dunk-painkillers-call",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "m26-girls-trip",
+    "m29-slam-dunk"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-girls-trip-mission/",
+    "https://readdork.com/gaming/gta-6-walkthrough"
+   ],
+   "reportedOn": "2026-11-19",
+   "en": {
+    "title": "No painkiller objective after the trailer",
+    "summary": "The next job can wait on two other missions. Try calling Dunk yourself.",
+    "steps": "Finish Girls’ Trip, Ambulance Chaser and Moses. Call Dunk. If he mentions the doctor, do another job and call again later.",
+    "remedy": "If he asks you back, head to his trailer in Port Gellhorn."
+   },
+   "de": {
+    "title": "Nach dem Wohnwagen fehlt das Ziel für die Schmerzmittel",
+    "summary": "Dunks nächster Auftrag kann noch von zwei anderen Missionen abhängen. Du kannst ihn selbst anrufen.",
+    "steps": "Schließe „Girls-Trip“, „Kranke Jagd“ und „Moses“ ab. Ruf Dunk an. Erwähnt er den Arzt, erledige etwas anderes und ruf später noch mal an.",
+    "remedy": "Bittet er dich zurück, fahr zu seinem Wohnwagen in Port Gellhorn."
+   },
+   "chapter": 2,
+   "afterMission": "m26-girls-trip"
+  },
+  {
+   "id": "glitch-wyman-payment-request",
+   "kind": "bug",
+   "status": "reported",
+   "risk": "progress",
+   "targets": [
+    "optional-find-cars-for-wyman"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-wyman-cars-locations/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Wyman sends no payment request",
+    "summary": "In the Ultimate Edition, the next set waits until you collect the last car. Reports also describe a missing BuckMe request after a full set of scans.",
+    "steps": "After Thrillbillies, collect Wyman’s buggy, then scan each requested wreck on foot. If a day or two passes with no bill, revisit the wrecks and check BuckMe as both characters.",
+    "remedy": "Sleep, save in a new slot and restart the game fully. Results vary. Keep a save from before each payment."
+   },
+   "de": {
+    "title": "Wymans Zahlungsaufforderung fehlt",
+    "summary": "In der Ultimate Edition geht es erst weiter, wenn du den vorherigen Wagen abholst. Manchmal bleibt die BuckMe-Anfrage trotz vollständiger Scans aus.",
+    "steps": "Hol nach „Thrillbillys“ Wymans Buggy ab. Scanne jedes angeforderte Wrack zu Fuß. Fehlt die Rechnung nach ein bis zwei Spieltagen, prüfe die Wracks und öffne BuckMe mit beiden Figuren.",
+    "remedy": "Schlaf, speichere separat und starte das Spiel ganz neu. Das hilft nicht immer. Behalte vor jeder Zahlung einen Speicherstand."
+   },
+   "chapter": 2,
+   "afterMission": "m31-coffee-break",
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-randy-cloner-garage",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-key-cloner/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Randy called but the key cloner is missing",
+    "summary": "The first call alone may leave the in-game installer hidden. The garage entrance matters.",
+    "steps": "Enter the Hathaway Apartments garage through its normal entrance. As Lucia, approach the Zorrusso on the east side of the ground floor. Answer Randy or call him there.",
+    "remedy": "Check the in-game phone in Settings under Third-Party Plugins. If you climbed over the wall, leave and enter through the driveway."
+   },
+   "de": {
+    "title": "Randy hat angerufen, aber der Schlüsselkloner fehlt",
+    "summary": "Nach dem ersten Anruf ist der Schlüsselkloner oft noch nicht im Handy zu sehen. Der Weg in die Garage zählt.",
+    "steps": "Nimm die normale Einfahrt der Hathaway Apartments. Geh als Lucia im Erdgeschoss auf der Ostseite zum Zorrusso. Nimm Randys Anruf an oder ruf ihn dort selbst an.",
+    "remedy": "Prüfe am Handy im Spiel unter Einstellungen die Drittanbieter-Plug-ins. Bist du über die Mauer geklettert, geh raus und nimm die Einfahrt."
+   },
+   "chapter": 3,
+   "afterMission": "m48-credit-check",
+   "version": "1.003.001",
+   "topics": [
+    "vehicles"
+   ]
+  },
+  {
+   "id": "glitch-halifax-night-window",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "missable",
+   "targets": [
+    "optional-dubious-provenance-parts-2-and-3-halifax"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-no-missions-waiting-for-call/",
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Halifax goes quiet after the appraisal",
+    "summary": "If you turned him down, call him back before Chapter 3 ends. Once you hand over the statue, his silence is part of the story.",
+    "steps": "After First Impressions or Crosstown Traffic, visit Evelyn Andrews Antiques in Capri at night. Climb through the open rear window on the right.",
+    "remedy": "As Lucia, unlock the door from inside to let Jason in."
+   },
+   "de": {
+    "title": "Halifax meldet sich nach der Schätzung nicht",
+    "summary": "Hast du abgelehnt, ruf ihn vor Ende von Kapitel 3 zurück. Nach der Übergabe der Statue gehört seine Funkstille zur Geschichte.",
+    "steps": "Geh nach „Erste Eindrücke“ oder „Quer durch die Stadt“ nachts zu Evelyn Andrews Antiques in Capri. Steig hinten rechts durchs offene Fenster.",
+    "remedy": "Spielst du Lucia, öffne Jason von innen die Tür."
+   },
+   "chapter": 3,
+   "afterMission": "m37-dubious-provenance",
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-karim-message-vault",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "m58-hidden-charges",
+    "m55-safe-word",
+    "m56-cooties"
+   ],
+   "pins": [
+    "map-native_unique_weapons-weapon_gils_kalinga_50"
+   ],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-no-missions-waiting-for-call/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+    "https://outputlag.com/guides/gta-6-cooties-mission/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Still waiting for Karim’s message?",
+    "summary": "Finish the practice safe before The Cartel Heist. It also gives you a chance to collect Gil’s Kalinga .50.",
+    "steps": "After Safe Word, practise in the planning room until Andrea confirms success. Check both story lists for Cooties and other pink jobs.",
+    "remedy": "Once both lists are clear, sleep and spend time as each character. If nothing arrives, save separately, close the game fully and reload."
+   },
+   "de": {
+    "title": "Karims Nachricht bleibt aus",
+    "summary": "Übe vor Beginn von „Der Kartellüberfall“ am Tresor. Dabei kannst du auch Gils Kalinga .50 bekommen.",
+    "steps": "Übe nach „Safeword“ im Planungsraum, bis Andrea den Erfolg bestätigt. Prüfe bei beiden Figuren, ob „Ansteckungsgefahr“ oder andere rosa Aufträge offen sind.",
+    "remedy": "Sind beide Listen leer, schlaf und spiel eine Weile mit jeder Figur. Bleibt die Nachricht aus, speichere separat, beende das Spiel ganz und lade neu."
+   },
+   "chapter": 3,
+   "afterMission": "m55-safe-word",
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-raul-hotel-reload",
+   "kind": "bug",
+   "status": "disputed",
+   "risk": "progress",
+   "targets": [
+    "m67-making-gainz"
+   ],
+   "pins": [],
+   "sources": [
+    "https://outputlag.com/guides/gta-6-no-missions-waiting-for-call/",
+    "https://outputlag.com/guides/gta-6-making-gainz-mission/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Raul does not call after Making Gainz",
+    "summary": "The Y Hotel reload has mixed results. First check the lawyer payment, Party Hard, Photo/Shoot and Yasmani’s three jewellery jobs and sales.",
+    "steps": "In free roam, clear Lucia’s messages and missed calls. Meet Jason, split up and sleep as Lucia at the Y Hotel until noon. Save to a new slot, close the game fully and reload.",
+    "remedy": "Leave alone and drive for a few minutes. If there is no call, try a day as Jason. Keep your save from before Making Gainz."
+   },
+   "de": {
+    "title": "Rauls Anruf nach „Muskelaufbau“ bleibt aus",
+    "summary": "Das Neuladen im Y Hotel hilft nur manchen Spielern. Prüfe zuerst die Anwaltszahlung, „Feiern bis zum Abflug“, „Foto-Shooting“ und Yasmanis drei Juwelieraufträge samt Verkauf.",
+    "steps": "Lies in der freien Welt Lucias Nachrichten und prüfe verpasste Anrufe. Triff Jason und schick ihn wieder weg. Schlaf als Lucia im Y Hotel bis mittags. Speichere separat, beende das Spiel ganz und lade neu.",
+    "remedy": "Fahr allein ein paar Minuten herum. Bleibt der Anruf aus, spiel einen Tag als Jason. Behalte den Spielstand von vor „Muskelaufbau“."
+   },
+   "chapter": 4,
+   "afterMission": "m67-making-gainz",
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-marthas-vamos-empty-garage",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "missable",
+   "targets": [
+    "vehicles-74-vamos",
+    "weapons-hawk-little-38"
+   ],
+   "pins": [
+    "map-native_unique_weapons-weapon_lyles_h_l_38"
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-bonnie-and-clyde-easter-egg-car-and-weapon-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "reportedOn": "2027-01-02",
+   "en": {
+    "title": "Martha’s Vamos missing from the garage?",
+    "summary": "Lyle’s H&L .38 is in the trunk. Take it before selling or registering the car, as you may lose access to the revolver.",
+    "steps": "South of Bonanza, follow the dirt track off Rockledge Road to the house with a wooden garage. Use the side door and open the green Vamos’s trunk.",
+    "remedy": "If the garage is empty, make a separate save outside, reload and check again."
+   },
+   "de": {
+    "title": "Marthas Vamos fehlt in der Garage?",
+    "summary": "Lyles H&L .38 liegt im Kofferraum. Hol ihn vor dem Verkauf oder der Zulassung heraus, sonst kommst du womöglich nicht mehr an den Revolver.",
+    "steps": "Folge südlich von Bonanza dem Feldweg an der Rockledge Road bis zum Haus mit Holzgarage. Nimm die Seitentür und öffne den Kofferraum des grünen Vamos.",
+    "remedy": "Ist die Garage leer, speichere draußen in einem neuen Slot, lade neu und schau noch einmal nach."
+   }
+  },
+  {
+   "id": "glitch-outlaws-cabin-fireplace",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "waink-loc-outlaw-s-cabin",
+    "weapons-duke-1922"
+   ],
+   "pins": [
+    "map-native_waink_landmarks-waink_outlaws_cabin",
+    "map-native_unique_weapons-weapon_marthas_1922"
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-bonnie-and-clyde-easter-egg-car-and-weapon-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "reportedOn": "2027-01-02",
+   "en": {
+    "title": "Outlaw’s Cabin hides more than a scan",
+    "summary": "You can pick up Martha’s 1922 and $500 in one stop north of Moreau.",
+    "steps": "Scan the cabin with WAiNK. Take the cellar stairs on the southeast side, climb the indoor ladder and search the fireplace. Pick the pistol up off the floor."
+   },
+   "de": {
+    "title": "Mehr als ein Scan an der Outlaw-Hütte",
+    "summary": "Nördlich von Moreau findest du Marthas 1922 und 500 $ am selben Ort.",
+    "steps": "Scanne die Hütte mit WAiNK. Nimm im Südosten die Kellertreppe, klettere drinnen die Leiter hoch und untersuche den Kamin. Heb die Pistole vom Boden auf."
+   }
+  },
+  {
+   "id": "glitch-spy-vessel-hatch",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "waink-loc-derelict-spy-vessel",
+    "weapons-scorpio-nipper-38"
+   ],
+   "pins": [
+    "map-native_waink_curiosities-waink_derelict_spy_vessel",
+    "map-native_unique_weapons-weapon_assassin_nipper_38"
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-silenced-weapons-and-locations/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "reportedOn": "2026-12-31",
+   "en": {
+    "title": "Free silenced pistol at the spy vessel",
+    "summary": "The Assassin Nipper .38 is available in Chapter 1 at the same stop as a WAiNK curiosity scan.",
+    "steps": "Head to the southeastern tip of the Permit Keys east of Mile Zero Air Station. Scan the derelict spy vessel, climb aboard and pry open the small wooden deck hatch."
+   },
+   "de": {
+    "title": "Gratispistole mit Schalldämpfer am Spionageschiff",
+    "summary": "Die Assassin Nipper .38 kannst du schon in Kapitel 1 mit einem WAiNK-Scan verbinden.",
+    "steps": "Fahr zur Südostspitze der Permit Keys östlich der Mile Zero Air Station. Scanne das Spionageschiff, klettere an Bord und hebel die kleine Holzluke an Deck auf."
+   },
+   "chapter": 1
+  },
+  {
+   "id": "glitch-fishing-shacks-side-ladder",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "gangops-fishing-shacks",
+    "weapons-wortham-w-22"
+   ],
+   "pins": [
+    "map-native_operation_kingfishers-native_operation_compound_2e7a0f25",
+    "map-native_unique_weapons-weapon_kingfishers_w_22"
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-silenced-weapons-and-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-fishing-shacks-walkthrough-all-valuables/"
+   ],
+   "reportedOn": "2026-12-31",
+   "en": {
+    "title": "Fishing Shacks shortcut to a suppressed rifle",
+    "summary": "Once free roam opens in Chapter 1, the side ladder lets you reach the Kingfishers W-22 early in the raid.",
+    "steps": "On the island in Wetman Bay, keep right and climb the ladder beside the outhouse. In the main house by the west dock, open the case left of the kitchen sink.",
+    "remedy": "Turn towards the window behind the case. Use Focus to spot $500 under the floorboards."
+   },
+   "de": {
+    "title": "Abkürzung zum schallgedämpften Gewehr",
+    "summary": "Ab der freien Erkundung in Kapitel 1 kannst du die Kingfishers W-22 gleich zu Beginn des Überfalls auf die Angelhütten holen.",
+    "steps": "Halte dich auf der Insel in Wetman Bay rechts und nimm die Leiter am Toilettenhäuschen. Öffne im Haupthaus am Weststeg den Koffer links neben der Spüle.",
+    "remedy": "Dreh dich zum Fenster hinter dem Waffenkoffer. Mit Fokus entdeckst du 500 $ unter den Dielen."
+   },
+   "chapter": 1
+  },
+  {
+   "id": "glitch-sunlite-motel-door-3c",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "missable",
+   "targets": [
+    "weapons-wortham-w-10",
+    "vehicles-77-manana"
+   ],
+   "pins": [
+    "map-native_unique_weapons-weapon_little_friend_w_10"
+   ],
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-scarface-easter-egg-little-friend-smg/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Room 3C opens after you leave",
+    "summary": "Come alone between noon and 1 pm in game. After the scene, take the suppressed Little Friend W-10 before leaving the room. You may only get one chance.",
+    "steps": "Leave the curb clear at Bobby Hurricane’s opposite Muscle Sands. Take the left stairs, push against 3C, then use the rear stairs and walk back to the patio. Scan the departing red convertible and return to 3C.",
+    "remedy": "No scene? Move any car blocking the curb, leave the block and come back. If it is past 1 pm, try again next day."
+   },
+   "de": {
+    "title": "Zimmer 3C öffnet sich erst nach dem Weggehen",
+    "summary": "Komm allein zwischen 12 und 13 Uhr im Spiel. Nimm nach der Szene die schallgedämpfte Little Friend W-10 gleich mit. Vielleicht kommst du nur einmal ins Zimmer.",
+    "steps": "Lass den Bordstein bei Bobby Hurricane’s gegenüber von Muscle Sands frei. Nimm links die Treppe, drück gegen Tür 3C und geh über die hintere Treppe zur Terrasse. Scanne das abfahrende rote Cabrio und kehr zu 3C zurück.",
+    "remedy": "Keine Szene? Räume parkende Autos aus dem Weg, fahr ein paar Straßen weiter und komm zurück. Nach 13 Uhr probierst du es am nächsten Tag erneut."
+   }
+  },
+  {
+   "id": "glitch-kingpin-missing-valuables",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "optional-hit-kingpin-bowling",
+    "gangops-kingpin-bowling",
+    "t-let-s-go-bowling"
+   ],
+   "pins": [
+    "map-native_operation_kolt_associates-native_operation_region_f875e000_4077901332",
+    "map-native_keypad_safes-native_safe_d093a73b76545ed0",
+    "map-native_luxury_watches-watch_crowex_octane_orca",
+    "map-native_unique_weapons-weapon_gutterball_moreland_850"
+   ],
+   "sources": [
+    "https://gta6briefing.com/guides/gta-6-lets-go-bowling-trophy",
+    "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+   ],
+   "reportedOn": "2026-11-29",
+   "en": {
+    "title": "Finish the bowling trophy across two visits",
+    "summary": "Already collected a key valuable at Kingpin Bowling? It still counts when the robbery icon returns.",
+    "steps": "In Port Gellhorn, collect the watch in the southeast office, the shotgun on the northeast pool table and the cash in the northeast office safe. Use code 0300.",
+    "remedy": "If you left one behind, wait for the icon to return and collect only the missing loot. Lose the police to finish."
+   },
+   "de": {
+    "title": "Bowling-Trophäe in zwei Anläufen holen",
+    "summary": "Jedes der drei Beutestücke bei Kingpin Bowling zählt auch noch, wenn das Überfallsymbol zurückkehrt.",
+    "steps": "Hol in Port Gellhorn die Uhr im Südostbüro, die Schrotflinte auf dem Billardtisch im Nordosten und das Geld aus dem Tresor im Nordostbüro. Der Code ist 0300.",
+    "remedy": "Fehlt dir noch etwas, warte auf das Überfallsymbol und hol nur die fehlende Beute. Schüttle danach die Polizei ab."
+   },
+   "chapter": 2,
+   "topics": [
+    "loot"
+   ]
+  },
+  {
+   "id": "glitch-eddie-locked-roof",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "missable",
+   "targets": [
+    "optional-attend-eddie-acosta-s-party"
+   ],
+   "pins": [],
+   "sources": [
+    "https://allthings.how/gta-6-eddie-acosta-party-choice/",
+    "https://outputlag.com/guides/gta-6-eddie-acosta-party/",
+    "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
+   ],
+   "reportedOn": "2027-01-01",
+   "en": {
+    "title": "Leave Eddie’s roof without paying",
+    "summary": "After the group invite, go alone. Save separately before arriving. Falling off the roof can end the job and remove it from the story list.",
+    "steps": "Refuse Eddie’s offer. Take the pink BMX by the balloon arch. Ride at full speed up the tilted solar panels to the next roof and take the elevator down.",
+    "remedy": "If you are stuck inside before reaching the roof, try the autosave from the start of the job."
+   },
+   "de": {
+    "title": "Ohne Zahlung von Eddies Dach entkommen",
+    "summary": "Geh nach der Einladung im Gruppenchat allein zur Party. Speichere vorher separat. Ein Sturz vom Dach kann den Auftrag beenden und aus der Storyliste entfernen.",
+    "steps": "Lehne Eddies Angebot ab. Nimm das rosa BMX am Ballonbogen. Fahr mit vollem Tempo über die schrägen Solarmodule aufs Nachbardach und nimm dort den Aufzug nach unten.",
+    "remedy": "Steckst du schon vor dem Dach im Gebäude fest, versuch es mit dem automatischen Spielstand vom Auftragsbeginn."
+   },
+   "chapter": 4,
+   "afterMission": "m61-another-life"
+  },
+  {
+   "id": "glitch-scooter-bros-duplicate",
+   "kind": "bug",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://gtaforums.com/topic/1008848-xbox-series-x-1031-deep-dive-bug-report-scooter-bros-frozen-ui-4-green-icons-impounded-loop-trunk-lockout-ownership-desync-3-saves-tested/#comment-1072899053"
+   ],
+   "reportedOn": "2027-01-01",
+   "en": {
+    "title": "Scooter Bros delivers the wrong vehicle",
+    "summary": "One Xbox Series X player restored deliveries and trunk access after finding a duplicate bike in their Caracara 4x4 slot. Selling the duplicate removed that vehicle entry.",
+    "steps": "Keep your current save untouched. Compare each garage with Scooter Bros. Only try selling a duplicate on a separate save if you have located the original and accept losing the incorrect entry.",
+    "remedy": "Leave one garage space empty, save separately and fully restart the console. If you cannot tell the vehicles apart, sell nothing."
+   },
+   "de": {
+    "title": "Scooter Bros liefert das falsche Fahrzeug",
+    "summary": "Ein Spieler auf Xbox Series X bekam Lieferungen und Kofferraumzugriff zurück. Auf dem Platz des Caracara 4x4 stand ein doppeltes Motorrad. Beim Verkauf verschwand der falsche Eintrag.",
+    "steps": "Behalte deinen Spielstand. Vergleiche die Garagen mit Scooter Bros. Teste den Verkauf des Duplikats nur auf einer Kopie, wenn du das Original gefunden hast und den falschen Eintrag verlieren kannst.",
+    "remedy": "Lass einen Garagenplatz frei, speichere separat und starte die Konsole vollständig neu. Kannst du die Fahrzeuge nicht unterscheiden, verkauf keines."
+   },
+   "version": "1.0.3.1",
+   "afterMission": "m27-moses",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-partner-stuck-stars",
+   "kind": "bug",
+   "status": "reported",
+   "risk": "low",
+   "targets": [],
+   "pins": [],
+   "sources": [
+    "https://gtaforums.com/topic/1008888-wanted-stars-not-going-away/#comment-1072898222",
+    "https://gtaforums.com/topic/1008888-wanted-stars-not-going-away/#comment-1072898168",
+    "https://support.rockstargames.com/en-US/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s",
+    "https://gta6briefing.com/guides/gta-6-wanted-level-police"
+   ],
+   "reportedOn": "2026-12-30",
+   "en": {
+    "title": "Wanted stars stuck outside the search area",
+    "summary": "After an earlier fix, players reported a similar problem on December 30. One still had four stars outside the search area.",
+    "steps": "If you are together, have Jason or Lucia distract the police. One player lost a star this way.",
+    "remedy": "Another player sent their partner home. Neither method is a guaranteed reset."
+   },
+   "de": {
+    "title": "Fahndungssterne bleiben außerhalb des Suchgebiets",
+    "summary": "Nach einer früheren Korrektur meldeten Spieler am 30. Dezember ein ähnliches Problem. Einer hatte außerhalb des Suchgebiets weiter vier Sterne.",
+    "steps": "Seid ihr zu zweit, lass Jason oder Lucia die Polizei ablenken. Bei einem Spieler fiel so ein Stern weg.",
+    "remedy": "Einem anderen Spieler half es, die zweite Figur nach Hause zu schicken. Beide Wege können auch scheitern."
+   }
+  },
+  {
+   "id": "glitch-thrax-front-lights",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-truffade-thrax"
+   ],
+   "pins": [
+    "map-native_mod_shops-native_service_36e000_3"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/29/gta-6-glitch-makes-thrax-indestructible/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Reduce frontal damage on the Thrax",
+    "summary": "Sport Hood Lights reportedly extend the front collision area, helping protect the engine in head-on impacts. The bodywork can still dent.",
+    "steps": "Register a Truffade Thrax and visit Wasteland Off-Road in Port Gellhorn. Open Lights, then Headlights and Front Lights. Fit Sport Hood Lights for $1,050.",
+    "remedy": "The effect only concerns frontal impacts. Bullets and explosions can still damage the car."
+   },
+   "de": {
+    "title": "Frontschäden am Thrax verringern",
+    "summary": "Die Sport Hood Lights sollen die Kollisionsfläche nach vorn verlängern und so bei Frontalstößen den Motor schützen. Beulen bleiben möglich.",
+    "steps": "Melde einen Truffade Thrax an und fahr zu Wasteland Off-Road in Port Gellhorn. Geh unter Beleuchtung zu den Scheinwerfern und dann zu den Frontlichtern. Wähle die Sport Hood Lights für 1.050 $.",
+    "remedy": "Der Effekt betrifft nur Frontalstöße. Schüsse und Explosionen können den Wagen weiterhin beschädigen."
+   },
+   "afterMission": "m27-moses",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-randy-showroom-refresh",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "optional-randy-s-wish-list",
+    "vehicles-windsor-drop",
+    "vehicles-jubilee",
+    "vehicles-dubsta"
+   ],
+   "pins": [
+    "map-ogm-vehicle-request-024",
+    "map-ogm-vehicle-request-025"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/23/gta-6-glitch-find-randys-wish-list-cars-status-auto-imports/",
+    "https://allthings.how/gta-6-randys-wish-list-car-locations/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "reportedOn": "2026-12-23",
+   "en": {
+    "title": "Check three cars on Randy’s list in one stop",
+    "summary": "Stock at Status Auto Imports in Bayside can change between visits. Players found several requested models here, but the whole list is not guaranteed.",
+    "steps": "Check outside left of the entrance for a Dubsta, the northeast showroom corner for a Windsor Drop and behind reception for a Jubilee. Scan with WAiNK.",
+    "remedy": "Return later if the right car is missing. Staff may call the police when you start a car."
+   },
+   "de": {
+    "title": "Drei Autos von Randys Liste an einem Ort prüfen",
+    "summary": "Bei Status Auto Imports in Bayside kann das Angebot von Besuch zu Besuch wechseln. Spieler fanden dort mehrere gesuchte Modelle. Die komplette Liste ist nicht garantiert.",
+    "steps": "Such draußen links vom Eingang nach dem Dubsta, in der Nordostecke des Verkaufsraums nach dem Windsor Drop und hinter der Rezeption nach dem Jubilee. Prüfe sie mit WAiNK.",
+    "remedy": "Fehlt ein Wagen, komm später wieder. Beim Starten kann das Personal die Polizei rufen."
+   },
+   "sourceIDs": [
+    "vehicle-request-024",
+    "vehicle-request-025"
+   ],
+   "afterMission": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "chapter": 3
+  },
+  {
+   "id": "glitch-randy-partner-tracker",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "optional-randy-s-wish-list"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/23/gta-6-glitch-find-randys-wish-list-cars-status-auto-imports/",
+    "https://powerupgaming.co.uk/2026/11/29/gta-6-how-to-steal-randys-wishlist-cars-using-the-advanced-tracker-glitch/",
+    "https://allthings.how/gta-6-randys-wish-list-car-locations/"
+   ],
+   "reportedOn": "2026-12-23",
+   "en": {
+    "title": "Let your partner drive Randy’s tracked car",
+    "summary": "Players report fewer tracker alerts and less damage when their partner follows in the requested car. Bring a second vehicle and the Key Cloner.",
+    "steps": "Unlock the target car and get in together. Leave the engine off. Tell your partner to wait inside, get into your own car and tell them to follow you to Randy’s.",
+    "remedy": "Take over just outside the showroom and drive straight in. Once you take the wheel the tracker can activate, and witnesses can still call the police."
+   },
+   "de": {
+    "title": "Lass die zweite Figur Randys Wagen fahren",
+    "summary": "Spieler melden weniger Tracker-Alarme und Schäden, wenn die zweite Figur im gesuchten Wagen folgt. Du brauchst ein zweites Auto und den Key Cloner.",
+    "steps": "Öffne das Zielauto und steigt zusammen ein. Lass den Motor aus. Gib der zweiten Figur den Befehl, im Auto zu warten. Steig in deinen Wagen und lass sie dir bis zu Randy folgen.",
+    "remedy": "Übernimm den Wagen direkt vor dem Autohaus und fahr gleich hinein. Am Steuer kannst du den Tracker auslösen. Zeugen können weiterhin die Polizei rufen."
+   },
+   "afterMission": "m49-steal-the-zorrusso-for-randy-clonin-keys-makin-g",
+   "chapter": 3,
+   "topics": [
+    "vehicles"
+   ]
+  },
+  {
+   "id": "glitch-gallo-pay-n-spray",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [
+    "map-ogm-safehouse-006"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/23/gta-6-glitch-register-giorgio-gallos-vehicles/"
+   ],
+   "reportedOn": "2026-12-23",
+   "en": {
+    "title": "Register a borrowed Gallo vehicle",
+    "summary": "Some players registered vehicles bearing Giorgio’s name by switching characters as the workshop opened. Timing matters and some attempts fail.",
+    "steps": "Bring the car down from the Sky Garage via TOWERTOP. Have your partner wait in it and follow your own car to Pay ’n’ Spray. Use your car to hold the shutter open.",
+    "remedy": "Switch and drive Gallo’s car far inside. Switch back, drive yours in and immediately switch again. Register only if the correct vehicle appears. Save separately and reload to check."
+   },
+   "de": {
+    "title": "Einen geliehenen Wagen von Gallo anmelden",
+    "summary": "Manche Spieler konnten Fahrzeuge mit Giorgios Namen durch einen Figurenwechsel in der Werkstatt anmelden. Das Timing ist entscheidend.",
+    "steps": "Hol den Wagen über TOWERTOP aus der Sky Garage. Lass die zweite Figur darin warten und deinem eigenen Auto zu Pay ’n’ Spray folgen. Halte mit deinem Wagen das Tor offen.",
+    "remedy": "Wechsle und fahr Gallos Wagen weit hinein. Wechsle zurück, fahr deinen hinein und wechsle sofort erneut. Melde nur das richtige Fahrzeug an. Speichere separat und lade zur Kontrolle neu."
+   },
+   "afterMission": "m89-operation-savage-glory",
+   "chapter": 5
+  },
+  {
+   "id": "glitch-giorgio-zorrusso-roof",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-zorrusso"
+   ],
+   "pins": [
+    "map-challenge_helipads-helipad_18",
+    "map-ogm-safehouse-006"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/23/gta-6-glitch-register-giorgio-gallos-vehicles/",
+    "https://powerupgaming.co.uk/2026/12/17/gta-6-giorgios-zorrusso-sky-garage-parachute-shortcut/"
+   ],
+   "reportedOn": "2026-12-23",
+   "en": {
+    "title": "Enter the Sky Garage by parachute",
+    "summary": "Giorgio’s Granforma Zorrusso can stay locked when you use the lift. Players report that entering from the racetrack lets the Key Cloner work.",
+    "steps": "Save separately. Take the Maverick from the Pegassi Residences roof. Fly above the penthouse, jump and open the parachute immediately. Land on the red and white track.",
+    "remedy": "Enter the upper garage from the track. Clone the key by the driver’s door near the lift. Drive out via the vehicle lift. Registration was reported at $87,400."
+   },
+   "de": {
+    "title": "Mit dem Fallschirm in die Sky Garage",
+    "summary": "Giorgios Granforma Zorrusso kann nach der Ankunft per Aufzug gesperrt bleiben. Über die Rennstrecke soll der Key Cloner funktionieren.",
+    "steps": "Speichere separat. Nimm den Maverick vom Dach der Pegassi Residences. Flieg übers Penthouse, spring ab und öffne sofort den Fallschirm. Lande auf der rot-weißen Strecke.",
+    "remedy": "Geh von dort ins obere Garagengeschoss. Klone den Schlüssel an der Fahrertür beim Aufzug und fahr über den Fahrzeuglift hinaus. Die Anmeldung soll 87.400 $ kosten."
+   },
+   "afterMission": "m89-operation-savage-glory",
+   "chapter": 5
+  },
+  {
+   "id": "glitch-cheetah-ocean-beach",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-95-cheetah"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/21/gta-6-exploit-get-a-95-grotti-cheetah/"
+   ],
+   "reportedOn": "2026-12-21",
+   "en": {
+    "title": "Find a ’95 Cheetah without the mural quest",
+    "summary": "A reload at Ocean Beach can put a regular Grotti Cheetah into traffic. This does not unlock the custom 1010 car or its garage.",
+    "steps": "Find the police cruiser across from the Poolside Bar. Stand directly behind it facing the road. Make a separate manual save, reload it and watch the passing cars.",
+    "remedy": "Try that save again if the car is missing. Players disagree on the tracker. Getting into the car may attract police."
+   },
+   "de": {
+    "title": "Einen Cheetah von 1995 ohne Wandbild-Auftrag finden",
+    "summary": "Nach dem Neuladen kann in Ocean Beach ein normaler Grotti Cheetah vorbeifahren. Die 1010-Sonderversion und die Garage bleiben an den Auftrag gebunden.",
+    "steps": "Such den Streifenwagen gegenüber der Poolside Bar. Stell dich direkt dahinter mit Blick zur Straße. Speichere separat, lade diesen Spielstand und beobachte den Verkehr.",
+    "remedy": "Fehlt der Wagen, lade erneut. Die Angaben zum Tracker widersprechen sich. Beim Einsteigen kann die Polizei auf dich aufmerksam werden."
+   }
+  },
+  {
+   "id": "glitch-pink-pig-impaler",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "vehicles-95-impaler-sz"
+   ],
+   "pins": [
+    "map-garages-native_activity_location_48312f2f"
+   ],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/29/gta-6-glitch-to-register-pink-pig-police-car/",
+    "https://gtaforums.com/topic/1008848-xbox-series-x-1031-deep-dive-bug-report-scooter-bros-frozen-ui-4-green-icons-impounded-loop-trunk-lockout-ownership-desync-3-saves-tested/#comment-1072899053"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Turn an Impaler into Billy’s pink patrol car",
+    "summary": "A reported Scooter Bros swap replaces a ’95 Impaler SZ. A full garage can cause vehicle mix-ups. Try this only on a separate save with an expendable car.",
+    "steps": "Register the Impaler in your last free space. Drive down the Pegassi Residences ramp, turn left and park in one of the first three bays. Get out and walk a few steps up the stairs inside.",
+    "remedy": "Check the garage list on the map, order another vehicle through Scooter Bros and return. Register only if the pink car appears. If vehicles no longer match their entries, reload the untouched save."
+   },
+   "de": {
+    "title": "Aus dem Impaler wird Billys rosa Polizeiwagen",
+    "summary": "Bei diesem gemeldeten Tausch ersetzt du einen Impaler SZ von 1995. Bei vollen Garagen können Fahrzeuge durcheinandergeraten. Teste es nur auf einem separaten Spielstand mit einem entbehrlichen Wagen.",
+    "steps": "Melde den Impaler auf dem letzten freien Platz an. Fahr in den Pegassi Residences die Rampe hinunter, biege links ab und parke auf einem der ersten drei Plätze. Geh ins Gebäude und ein paar Stufen hoch.",
+    "remedy": "Prüfe die Garagenliste auf der Karte, bestell über Scooter Bros ein anderes Fahrzeug und geh zurück. Melde nur den rosa Wagen an. Stimmen die Einträge nicht mehr, lade den unberührten Spielstand."
+   },
+   "afterMission": "m89-operation-savage-glory",
+   "chapter": 5
+  },
+  {
+   "id": "glitch-gas-pump-repair-start",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/18/gta-6-gas-station-repair-glitch/"
+   ],
+   "reportedOn": "2026-12-18",
+   "en": {
+    "title": "Start a locked car before unlocking the Key Cloner",
+    "summary": "On PS5 version 1.003.001, some players got into a running car through the gas station repair service. The car must be damaged.",
+    "steps": "Move the locked car beside a fuel pump with a tow truck, forklift or winch. Move the towing vehicle away. Break a window, get in, then step out again.",
+    "remedy": "Select Repair in the pump’s Services menu. If available, the repair can put you back inside with the engine running. Some models do not work."
+   },
+   "de": {
+    "title": "Ein verschlossenes Auto vor dem Key Cloner starten",
+    "summary": "Auf PS5 mit Version 1.003.001 saßen einige Spieler nach der Tankstellenreparatur im Auto bei laufendem Motor. Der Wagen muss beschädigt sein.",
+    "steps": "Bring das Auto mit Abschleppwagen, Gabelstapler oder Seilwinde an die Zapfsäule. Fahr das Hilfsfahrzeug weg. Schlag ein Fenster ein, steig ein und wieder aus.",
+    "remedy": "Wähle an der Säule die Reparatur im Servicemenü. Sie kann dich bei laufendem Motor in den Wagen setzen. Das klappt nur bei manchen Modellen."
+   },
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-shove-switch",
+   "kind": "oddity",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/29/gta-6-players-discover-super-strength-glitch/"
+   ],
+   "reportedOn": "2026-12-29",
+   "en": {
+    "title": "Move an overturned car farther",
+    "summary": "Opening the character switch menu as you release a shove can send an empty car much farther than usual. The distance varies.",
+    "steps": "Stand by an empty car lying on its side or roof. When Shove appears, hold it. As you release it, immediately hold the character switch control.",
+    "remedy": "Keep the path clear and try again with different timing if needed. The report excludes occupied vehicles."
+   },
+   "de": {
+    "title": "Umgekipptes Auto weiter wegschieben",
+    "summary": "Öffnest du beim Loslassen das Menü für den Figurenwechsel, kann ein leeres Auto viel weiter rutschen als üblich. Die Entfernung schwankt.",
+    "steps": "Stell dich neben einen leeren Wagen, der auf dem Dach oder der Seite liegt. Halte die Taste zum Schieben gedrückt. Halte direkt beim Loslassen die Taste für den Figurenwechsel gedrückt.",
+    "remedy": "Achte auf eine freie Strecke. Klappt es nicht, ändere das Timing. Mit Insassen soll der Trick nicht funktionieren."
+   },
+   "afterMission": "m31-coffee-break",
+   "chapter": 2
+  },
+  {
+   "id": "glitch-helipad-aircraft-swap",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "challenges-helipad-flyovers",
+    "vehicles-mallard",
+    "vehicles-maverick"
+   ],
+   "pins": [
+    "map-challenge_helipads-helipad_18"
+   ],
+   "sources": [
+    "https://gtaforums.com/topic/1008611-helipad-flyovers-challenge/#comment-1072894068",
+    "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+   ],
+   "reportedOn": "2026-12-20",
+   "en": {
+    "title": "Switch aircraft during Helipad Flyovers",
+    "summary": "One player completed the timed challenge by using the Mallard for long gaps in Vice Beach and the Maverick for tightly spaced mainland pads.",
+    "steps": "Check the Pegassi Residences rooftop for a Maverick before starting. Fly the Vice Beach leg in a Mallard, parachute onto the roof and switch to the helicopter.",
+    "remedy": "Keep within 100 ft of the pads and check the challenge counter. If the switch costs too much time, try the whole run with a nimble Sea Sparrow."
+   },
+   "de": {
+    "title": "Beim Landeplatz-Überflug das Fluggerät wechseln",
+    "summary": "Ein Spieler schaffte die Zeitvorgabe mit der Mallard für die weiten Strecken in Vice Beach und dem Maverick für die engen Abstände auf dem Festland.",
+    "steps": "Prüfe vor dem Start, ob ein Maverick auf den Pegassi Residences steht. Flieg mit der Mallard über Vice Beach, lande per Fallschirm auf dem Dach und steig in den Heli um.",
+    "remedy": "Bleib höchstens 30,5 m über den Plätzen und prüfe den Zähler. Kostet der Wechsel zu viel Zeit, versuch die ganze Runde mit dem wendigen Sea Sparrow."
+   },
+   "afterMission": "m89-operation-savage-glory",
+   "chapter": 5
+  },
+  {
+   "id": "glitch-belville-hanging-carbon-rs",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-carbon-rs"
+   ],
+   "pins": [
+    "map-ogm-standout-vehicle-031"
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "reportedOn": "2026-12-13",
+   "en": {
+    "title": "Get the hanging Carbon RS down",
+    "summary": "The Fine Art bike near the biker bar in Belville hangs in a tree, well above the road.",
+    "steps": "Look up, shoot the ropes and scan the bike with WAiNK or ride it once to add it to the Fine Art collection.",
+    "remedy": "If the tree is empty, make a separate manual save and reload it."
+   },
+   "de": {
+    "title": "Die hängende Carbon RS herunterholen",
+    "summary": "Das Motorrad für die Sammlung Fine Art hängt nahe der Bikerbar in Belville im Baum. Vom Boden aus ist es leicht zu übersehen.",
+    "steps": "Schau nach oben, schieß auf die Seile und scanne das Motorrad mit WAiNK oder fahr es einmal für die Sammlung.",
+    "remedy": "Ist der Baum leer, speichere separat und lade diesen Spielstand neu."
+   },
+   "sourceIDs": [
+    "standout-vehicle-031"
+   ]
+  },
+  {
+   "id": "glitch-grayson-third-eye-youga",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-74-youga"
+   ],
+   "pins": [
+    "map-ogm-standout-vehicle-012"
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "reportedOn": "2026-12-13",
+   "en": {
+    "title": "Check both spots for the Third Eye Youga",
+    "summary": "The purple Fine Art van can appear in either of two locations in Grayson. Check both before reloading.",
+    "steps": "Look along the main crossroads in central Grayson, then by the psychic’s house just to the south. Scan the van with WAiNK.",
+    "remedy": "If both spots are empty, use a separate manual save and reload."
+   },
+   "de": {
+    "title": "Beide Standorte des Third Eye Youga prüfen",
+    "summary": "Der violette Van aus der Sammlung Fine Art kann in Grayson an zwei Stellen erscheinen. Prüfe vor dem Neuladen beide.",
+    "steps": "Schau an der großen Kreuzung im Zentrum und danach am Haus der Wahrsagerin gleich südlich davon. Scanne den Van mit WAiNK.",
+    "remedy": "Sind beide Plätze leer, speichere separat und lade diesen Spielstand neu."
+   },
+   "sourceIDs": [
+    "standout-vehicle-012"
+   ]
+  },
+  {
+   "id": "glitch-panos-pop-art-cypher",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-cypher"
+   ],
+   "pins": [
+    "map-native_vehicle_spawns-native_vehicle_c160deb24fc93280"
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/"
+   ],
+   "reportedOn": "2026-12-13",
+   "en": {
+    "title": "Find the Pop Art Cypher under Panos Plaza",
+    "summary": "The colorful Cypher spawns in the underground parking garage in Bayside. The space can be empty on your first visit.",
+    "steps": "Check the center of the garage between the two stairways. Scan with WAiNK or drive it once for the Fine Art collection.",
+    "remedy": "If it is missing, make a separate manual save and reload."
+   },
+   "de": {
+    "title": "Den Pop Art Cypher unter der Panos Plaza finden",
+    "summary": "Der bunte Cypher steht in der Tiefgarage in Bayside. Beim ersten Besuch kann der Platz leer sein.",
+    "steps": "Such in der Mitte der Garage zwischen den beiden Treppen. Für Fine Art genügt ein Scan mit WAiNK oder eine kurze Fahrt.",
+    "remedy": "Fehlt der Wagen, speichere separat und lade diesen Spielstand neu."
+   }
+  },
+  {
+   "id": "glitch-key-lento-tropic-dawn",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-79-youga-xl"
+   ],
+   "pins": [
+    "map-ogm-standout-vehicle-082"
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "reportedOn": "2026-12-13",
+   "en": {
+    "title": "Get inside for the Tropic Dawn Youga",
+    "summary": "This Fine Art van is hidden inside a locked garage at the boat repair shop on the east side of Key Lento.",
+    "steps": "Break through a garage door and look for the van with a ship painted on it. Scan it with WAiNK or drive it once.",
+    "remedy": "If the garage is empty, make a separate save and reload."
+   },
+   "de": {
+    "title": "So kommst du an den Tropic Dawn Youga",
+    "summary": "Der Van für Fine Art steht in einer verschlossenen Garage der Bootswerkstatt im Osten von Key Lento.",
+    "steps": "Brich eine Garagentür auf und such nach dem Van mit dem Segelschiff auf der Seite. Scanne ihn mit WAiNK oder fahr ihn einmal.",
+    "remedy": "Ist die Garage leer, speichere separat und lade diesen Spielstand neu."
+   },
+   "sourceIDs": [
+    "standout-vehicle-082"
+   ]
+  },
+  {
+   "id": "glitch-sludge-wraith-river",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "low",
+   "targets": [
+    "vehicles-73-injection"
+   ],
+   "pins": [
+    "map-ogm-standout-vehicle-019"
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-terrain-standout-vehicle-locations/",
+    "https://gta6.fbritoferreira.com/data/locations.json"
+   ],
+   "reportedOn": "2026-12-13",
+   "en": {
+    "title": "Check the river for the Sludge Wraith",
+    "summary": "The black and red Injection for the All-Terrain set can appear on the riverbank north of Thrillbilly Mud Club.",
+    "steps": "Follow the river north of the club and scan the buggy with WAiNK or drive it once.",
+    "remedy": "If it has not appeared, make a separate manual save and reload."
+   },
+   "de": {
+    "title": "Such den Sludge Wraith am Fluss",
+    "summary": "Der schwarz-rote Injection für All-Terrain kann am Flussufer nördlich des Thrillbilly Mud Club auftauchen.",
+    "steps": "Folge dem Ufer nördlich des Clubs. Scanne den Buggy mit WAiNK oder fahr ihn einmal.",
+    "remedy": "Ist er nicht da, speichere separat und lade diesen Spielstand neu."
+   },
+   "sourceIDs": [
+    "standout-vehicle-019"
+   ]
+  },
+  {
+   "id": "glitch-legendary-customization",
+   "status": "reported",
+   "origin": "guide",
+   "reportedOn": "2027-01-02",
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2027/01/02/gta-6-glitch-customize-legendary-weapons/"
+   ],
+   "kind": "trick",
+   "risk": "low",
+   "targets": [
+    "weapons"
+   ],
+   "en": {
+    "title": "Legendary look with regular weapon attachments",
+    "summary": "Players report that the regular weapon can keep its attachments while taking on the legendary variant’s appearance. You need both versions and an Ammu-Nation with a weapon locker.",
+    "steps": "Install your attachments on the regular weapon. In the locker select that weapon, open Variants and select the legendary version. Go back one menu, unequip the weapon and leave the locker. Equip the regular version again at the counter.",
+    "remedy": "Check the attachments before leaving. The appearance reportedly survives character death but resets when you restart the game. Repeat the locker steps to restore it."
+   },
+   "de": {
+    "title": "Legendärer Look mit eigenen Waffenaufsätzen",
+    "summary": "Die Standardwaffe soll ihre Aufsätze behalten und das Aussehen der legendären Variante übernehmen können. Du brauchst beide Varianten und eine Ammu-Nation-Filiale mit Waffenschrank.",
+    "steps": "Montiere die Aufsätze an der Standardwaffe. Wähle sie im Schrank aus und wechsle unter „Varianten“ zur legendären Ausführung. Geh ein Menü zurück, lege die Waffe ab und verlasse den Schrank. Rüste am Verkaufstresen die Standardwaffe wieder aus.",
+    "remedy": "Prüfe die Aufsätze. Der Look soll nach dem Tod deiner Figur erhalten bleiben, beim Neustart des Spiels aber verschwinden. Wiederhole dann die Schritte am Schrank."
+   }
+  },
+  {
+   "id": "glitch-bag-porta-potty",
+   "status": "reported",
+   "origin": "guide",
+   "reportedOn": "2027-01-01",
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2027/01/01/gta-6-porta-potty-stash-bag-money-glitch/"
+   ],
+   "kind": "trick",
+   "risk": "loss",
+   "targets": [
+    "fence-bills",
+    "fence-jewel",
+    "fence-narc"
+   ],
+   "en": {
+    "title": "Stash bag between the portable toilets",
+    "summary": "At DJB Shipyard, players report increasing the value of a filled bag by dropping it into the gap between two portable toilets.",
+    "steps": "Save separately. Find the pair on the right of the shipyard and climb onto the right one. Face the wall and stand at the edge so the bag lands in the gap. If the bag flips or its strap resets, pick it up without moving or looking down.",
+    "remedy": "Check the value after each try. Adjust your position if the bag misses the gap. Reload if it gets stuck or loses value."
+   },
+   "de": {
+    "title": "Beutetasche zwischen den mobilen Toiletten",
+    "summary": "Bei DJB Shipyard soll der Wert einer gefüllten Beutetasche steigen können, wenn sie zwischen zwei mobile Toiletten fällt.",
+    "steps": "Speichere separat. Such rechts auf dem Werftgelände die beiden Kabinen. Klettere auf die rechte, schau zur Wand und stell dich so an den Rand, dass die Tasche beim Ablegen in den Spalt fällt. Kippt sie um oder springt der Gurt zurück, heb sie auf, ohne dich zu bewegen oder hinzusehen.",
+    "remedy": "Prüfe nach jedem Versuch den Wert. Verfehlst du den Spalt, ändere deine Position. Bleibt die Tasche stecken oder sinkt der Wert, lade neu."
+   }
+  },
+  {
+   "id": "glitch-bag-soda",
+   "status": "reported",
+   "origin": "guide",
+   "reportedOn": "2026-12-30",
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/30/gta-6-stash-bag-money-glitch-soda-cans/"
+   ],
+   "kind": "trick",
+   "risk": "loss",
+   "targets": [
+    "fence-bills",
+    "fence-jewel"
+   ],
+   "chapter": 3,
+   "afterMission": "m44-boobie-time",
+   "en": {
+    "title": "A stash bag and two soda cans in Little Cuba",
+    "summary": "Players report increasing the value of a full bag on the Pulpo Rojo roof across from Yasmani’s shop. The angle matters and the trick can fail.",
+    "steps": "Save separately. Bring jewelry or marked bills and buy two sodas at Yasmani’s. On the roof, squeeze between the large air conditioner and the metal duct, back to the unit. Drop the bag and pick it up without moving.",
+    "remedy": "If you bend down, adjust your angle. Check the value, leave the bag outside Yasmani’s shop and sell only what he offers. Retrieve the bag or reload if loot is missing."
+   },
+   "de": {
+    "title": "Beutetasche und zwei Getränkedosen in Little Cuba",
+    "summary": "Auf dem Dach des Pulpo Rojo gegenüber von Yasmanis Laden soll der Wert einer vollen Tasche steigen können. Der Winkel ist entscheidend und der Trick klappt nicht immer.",
+    "steps": "Speichere separat. Nimm Schmuck oder markierte Scheine mit und kaufe bei Yasmani zwei Dosen Limo. Stell dich auf dem Dach zwischen das große Klimagerät und den Metallkanal, mit dem Rücken zum Gerät. Leg die Tasche ab und heb sie auf, ohne dich zu bewegen.",
+    "remedy": "Bückt sich die Figur, ändere den Winkel. Prüfe den Wert, lass die Tasche vor Yasmanis Laden und verkaufe die angezeigte Beute. Hol die Tasche zurück. Fehlt etwas, lade neu."
+   }
+  },
+  {
+   "id": "glitch-switch-survival",
+   "status": "reported",
+   "origin": "guide",
+   "reportedOn": "2026-12-29",
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/29/gta-6-character-switching-glitch-avoid-death/"
+   ],
+   "kind": "bug",
+   "risk": "progress",
+   "targets": [],
+   "chapter": 2,
+   "afterMission": "m31-coffee-break",
+   "en": {
+    "title": "Character switch can skip the Wasted screen",
+    "summary": "Players report briefly seeing Wasted and then walking away as the surviving partner. Further character switches can stop working.",
+    "steps": "Save separately before trying this. With Jason and Lucia together, switch to the other character just as the one you control takes lethal damage.",
+    "remedy": "If the fallen partner stays down or you cannot switch back, load the earlier save. Keep that save until both characters are playable again."
+   },
+   "de": {
+    "title": "Figurenwechsel kann den Todesbildschirm überspringen",
+    "summary": "Manche Spieler sehen kurz „Wasted“ und können mit der überlebenden Figur weiterlaufen. Danach kann der Figurenwechsel gesperrt bleiben.",
+    "steps": "Speichere vorher separat. Wenn Jason und Lucia zusammen unterwegs sind, wechsle genau dann zur anderen Figur, wenn deine aktuelle Figur tödlich getroffen wird.",
+    "remedy": "Bleibt die andere Figur liegen oder kannst du nicht zurückwechseln, lade den früheren Spielstand. Behalte ihn, bis beide Figuren wieder spielbar sind."
+   }
+  },
+  {
+   "id": "glitch-bag-boat",
+   "status": "reported",
+   "origin": "guide",
+   "reportedOn": "2026-12-29",
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/29/gta-6-boat-stash-bag-money-glitch/"
+   ],
+   "kind": "trick",
+   "risk": "loss",
+   "targets": [
+    "fence-bills",
+    "fence-jewel",
+    "fence-narc"
+   ],
+   "en": {
+    "title": "Stash bag on the boat trailer at DJB Shipyard",
+    "summary": "Players report raising a filled bag’s value aboard the boat on a trailer at DJB Shipyard in Salton. The reported setup uses a pump shotgun on your back.",
+    "steps": "Save separately. Climb aboard and press down on the D-pad until you reach Camera 3. Put your left foot on the ledge, right shoulder toward the wheel. Drop the bag onto the ledge under you and pick it up. Check whether it snaps onto your back without bending down.",
+    "remedy": "Check the value. Leave the bag outside a suitable fence you have already unlocked. Sell what appears, then retrieve the bag. Reload if loot is missing."
+   },
+   "de": {
+    "title": "Beutetasche auf dem Boot bei DJB Shipyard",
+    "summary": "In der Werft in Salton soll sich der Wert der Beute auf einem Boot erhöhen lassen. Such das Boot auf dem Anhänger. Im Bericht trägt die Figur eine Pumpgun auf dem Rücken.",
+    "steps": "Speichere separat. Steig mit gefüllter Tasche ins Boot. Drücke am Steuerkreuz nach unten bis zu Kamera 3. Stell den linken Fuß auf den Vorsprung und dreh die rechte Schulter zum Lenkrad. Leg die Tasche auf dem Vorsprung ab. Sie sollte beim Aufheben ohne Bücken auf dem Rücken landen.",
+    "remedy": "Prüfe den Wert. Lass die Tasche vor dem Laden eines passenden, bereits freigeschalteten Hehlers liegen. Verkaufe die angezeigte Beute und hol die Tasche zurück. Fehlt etwas, lade neu."
+   }
+  },
+  {
+   "id": "glitch-moses-boat-lockout",
+   "kind": "bug",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "m27-moses",
+    "t-on-the-spot",
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/17/gta-6-player-register-boat-using-glitch/"
+   ],
+   "reportedOn": "2026-12-17",
+   "en": {
+    "title": "A boat can get stuck in Moses’ garage",
+    "summary": "One player managed to register a boat during the free registration but could not get it out. Reloading made the boat disappear.",
+    "steps": "Save separately before choosing the free registration. Use a car that can leave the garage normally.",
+    "remedy": "If a boat traps you inside, restore a save from before registration. Check the vehicle list before spending more money."
+   },
+   "de": {
+    "title": "Ein Boot kann in Moses’ Garage feststecken",
+    "summary": "Ein Spieler konnte bei der Gratisanmeldung ein Boot registrieren, kam damit aber nicht mehr aus der Garage. Beim Neuladen verschwand das Boot.",
+    "steps": "Speichere vor der Gratisanmeldung separat. Wähle einen Wagen, den du normal aus der Garage fahren kannst.",
+    "remedy": "Steckst du mit einem Boot fest, lade einen Spielstand von vor der Anmeldung. Prüfe deine Fahrzeugliste, bevor du weiteres Geld ausgibst."
+   },
+   "chapter": 2
+  },
+  {
+   "id": "glitch-scooter-bros-two-garages",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "fence-veh",
+    "vehicles"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-new-money-glitch-that-still-works-after-patch/"
+   ],
+   "reportedOn": "2026-12-09",
+   "en": {
+    "title": "Two garages and a Scooter Bros delivery",
+    "summary": "A guide reports a second copy of a registered car after a delivery. A duplicate listing may also mean the garage has lost track of the original.",
+    "steps": "Use a separate in-game save. Store the valuable car and a cheap car in two separate garages. With both characters, drive the valuable one into its garage, get out together, drive it back out and order the cheaper car via Scooter Bros.",
+    "remedy": "Check both garages, the app and the trunk before any sale. If you cannot verify two independent cars, keep both and reload your original save."
+   },
+   "de": {
+    "title": "Zwei Garagen und eine Lieferung von Scooter Bros",
+    "summary": "Ein Guide meldet ein zweites Exemplar eines angemeldeten Autos nach einer Lieferung. Eine doppelte Anzeige kann auch eine falsche Garagenzuordnung bedeuten.",
+    "steps": "Speichere im Spiel separat. Stelle ein wertvolles und ein billiges Auto in zwei verschiedene Garagen. Fahr zu zweit mit dem wertvollen Wagen in seine Garage. Steigt beide aus, fahrt wieder hinaus und bestellt über Scooter Bros den günstigeren Wagen.",
+    "remedy": "Prüfe vor jedem Verkauf beide Garagen, die App und den Kofferraum. Kannst du zwei unabhängige Autos nicht bestätigen, verkauf keines und lade den ursprünglichen Spielstand."
+   },
+   "afterMission": "m31-coffee-break",
+   "chapter": 3,
+   "topics": [
+    "loot",
+    "vehicles"
+   ],
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-bag-trunk",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "fence-narc",
+    "fence-jewel",
+    "fence-bills"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-new-money-glitch-that-still-works-after-patch/"
+   ],
+   "reportedOn": "2026-12-09",
+   "en": {
+    "title": "An extra stash bag after reloading the trunk",
+    "summary": "A guide describes two bags appearing in the trunk of a personal vehicle after a reload. It may be a display error. The method also requires a second personal vehicle.",
+    "steps": "Keep a save from before the attempt. Put the filled bag in the trunk, save to a new slot and reload that slot. Check for two bags. Request your second vehicle and visit an unlocked fence without carrying a bag.",
+    "remedy": "Check the sale prompt and the actual value before proceeding. Request the first vehicle again to check the contents. If anything is missing, reload the untouched save."
+   },
+   "de": {
+    "title": "Zweite Beutetasche nach dem Neuladen",
+    "summary": "Ein Guide beschreibt zwei Taschen im Kofferraum eines eigenen Wagens nach dem Neuladen. Das kann auch ein Anzeigefehler sein. Du brauchst ein zweites eigenes Fahrzeug.",
+    "steps": "Behalte den ursprünglichen Spielstand. Leg die gefüllte Tasche in den Kofferraum, speichere auf einem neuen Platz und lade diesen. Prüfe, ob zwei Taschen da sind. Bestelle das zweite Fahrzeug und besuche ohne Tasche einen freigeschalteten Hehler.",
+    "remedy": "Prüfe Verkaufsangebot und Wert. Fordere den ersten Wagen erneut an und kontrolliere den Kofferraum. Fehlt etwas, lade den unberührten Spielstand."
+   },
+   "afterMission": "m44-boobie-time",
+   "chapter": 3,
+   "version": "1.003.001"
+  },
+  {
+   "id": "glitch-red-warehouse-reload",
+   "kind": "trick",
+   "status": "reported",
+   "risk": "loss",
+   "targets": [
+    "fence-narc",
+    "fence-jewel",
+    "fence-bills"
+   ],
+   "pins": [],
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/09/gta-6-new-money-glitch-that-still-works-after-patch/"
+   ],
+   "reportedOn": "2026-12-09",
+   "en": {
+    "title": "Check the red warehouse a second time",
+    "summary": "A guide reports that loot can respawn in a red warehouse with vans outside in southern Vice-Dale County. Its exact pin is unconfirmed.",
+    "steps": "Check a bag and stow it in your van. Keep your original save, save in a different slot and reload it. Look inside the warehouse again, then check whether your first bag is still in the van.",
+    "remedy": "If the room stays empty or stored bags disappear, revert to your original save. Check cargo space before collecting more."
+   },
+   "de": {
+    "title": "Die rote Lagerhalle ein zweites Mal prüfen",
+    "summary": "In einer roten Halle mit Lieferwagen davor im Süden von Vice-Dale County soll nach dem Laden neue Beute liegen. Der genaue Kartenpunkt ist unbestätigt.",
+    "steps": "Prüfe eine Tasche und verstaue sie im Lieferwagen. Speichere auf einem anderen Platz und lade diesen. Schau erneut in die Halle und prüfe dann, ob die erste Tasche noch im Wagen liegt.",
+    "remedy": "Bleibt die Halle leer oder verschwindet eingelagerte Beute, lade den ursprünglichen Spielstand. Prüfe vor weiteren Funden den freien Stauraum."
+   },
+   "version": "1.003.001"
   }
  ]
 }
