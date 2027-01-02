@@ -18,6 +18,13 @@ Nach einem schiefgelaufenen Coup geraten Jason Duval und Lucia Caminos in eine V
 
 **Sonderinhalte.** Laut Rockstar können [GTA+-Mitglieder](https://www.rockstargames.com/VI/gta-plus) ab Kapitel 3 den ’90 Annis Venturas BLVD Elegy und eine Garage im Crosstown District beanspruchen. Der angegebene Verkaufsbonus von 10 % gilt für eigene Fahrzeuge. Die Ultimate Edition enthält laut Sony unter anderem den ’95 Grotti Cheetah, ein Shitzu-Squalo-Wasserfahrzeug und exklusive Werkstätten. Wenn dir ein Gegenstand aus einem Video fehlt, prüfe zuerst die Edition. Die unten aufgeführten 35 Spielziele verlangen laut den Guides kein Abo.
 
+## Deinen Spielstand in Leonida nutzen
+
+- Öffne unter **Jetzt** oben links deinen Spielstand. Wähle die Sprache in den Einstellungen. Mit **Story-Stand festlegen** kannst du eine laufende oder abgeschlossene Mission über ihren deutschen oder englischen Titel und ihre Nummer finden. Prüfe vor dem Bestätigen, welche Voraussetzungen die App abhaken würde.
+- Während einer Mission zeigt dir der **Missionsguide** ihre Codes und Fundorte. Verknüpfte Ziele und Abstecher im Umkreis von 300 Metern sind getrennt. Für einen abweichenden Tresorcode öffnest du die Aktionen am Kartenpunkt. Führende Nullen bleiben erhalten.
+- Der **Kapitelplan** schlägt im freien Spiel bis zu 3, 6 oder 12 Stopps vor. Eine frühere Frist geht vor. Für die ausgewählten Stopps berechnet Leonida die kürzeste Reihenfolge nach Luftlinie. Eine Brücke, ein versperrtes Tor oder eine Fähre kann den Fahrweg verändern.
+- Unter **Automatische Backups** siehst du, in welcher Sicherung eine Gelegenheit noch offen war. Wähle **Als Kopie öffnen**, um den aktuellen Stand zu behalten. Leonida liest seine eigenen Sicherungen. Für einen Rücksprung in GTA VI brauchst du zusätzlich den passenden Konsolenspielstand.
+
 ## So holst du aus einer Spielsitzung mehr heraus
 
 1. **Nachrichten prüfen.** Ein Sanduhr-Symbol geht vor. Auf der Spielkarte stehen rosa Symbole mit schwarzen Buchstaben für die Hauptstory, schwarze mit rosa Buchstaben für optionale Missionen. Lila markiert weitere Nebenaufgaben. Das rosa Buch zeigt offene Missionen. Manche Kontakte melden sich erst nach anderen Jobs oder einer Nacht Schlaf.
@@ -36,14 +43,14 @@ Die Nummern beziehen sich auf die [91 Einträge der Leonida-App](https://github.
 
 Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den Keys.
 
-- [ ] **Während *Gone Fishing*** den Wohnwagen beim Camp auf dem Weg zum Flugzeug nach Geld durchsuchen. Nach der Mission kannst du die Drohnen-Zeitfahren unterwegs einplanen.
-- [ ] **Rund um *Pipework*** bei Shirley neben Jasons Haus vorbeischauen. Rum zuerst abliefern, anschließend dem Geräusch hinter dem Laden nachgehen. Laut Kartendaten liegen dort ungefähr 1.300 Dollar. Auch den Rollerauftrag erledigen. In Mandys Hof liegt während *Rohre verlegen* eine Zigarrenkiste.
-- [ ] **Nach *Island Dreams*** Kentons grünes KR in Key Lento aufsuchen. Nimm Tauchausrüstung und Metalldetektor für seine Schatzrunden mit, sobald sie verfügbar sind. Die lila Schatztruhen gehören zu seiner Reihe. Funde zurückbringen, damit weitere Sets aufgehen.
-- [ ] **Nach *Feng Shui* und vor *Heimkehr*** das Haus reparieren, Lebensmittel, Blumen, Kette und Lucias Kleidung besorgen und *Schnipp, schnapp, Haare ab* erledigen. Prüfe, welche der sechs Aufträge schon verfügbar sind. Der spätere Kapitel-Speicherstand wäre für diese Runde zu spät.
-- [ ] **Am Morgen nach *Down to Earth*** mit Lucia in der Küche sprechen. Ihr direkt zum Balkon folgen, mit L2 bzw. LT anvisieren und die Einladung mit X bzw. A annehmen. Auf der Karte fehlt dafür ein Symbol. Außerdem *Finde die verlorenen Drogen* und die Zeitschriften im Haus mitnehmen.
-- [ ] **Nach *Day Release*** auf Lucias Anruf achten. Für *Feierabend* vor 16 Uhr im Spiel abholen. **Vor *Swamped*** Cals Nachricht für *Läute die Glocke!* im Rusty Anchor erledigen. Der genaue letzte Zeitpunkt ist umstritten.
+- [ ] **Während „Angeltour“** den Wohnwagen beim Camp auf dem Weg zum Flugzeug nach Geld durchsuchen. Nach der Mission kannst du die Drohnen-Zeitfahren unterwegs einplanen.
+- [ ] **Rund um „Rohre verlegen“** bei Shirley neben Jasons Haus vorbeischauen. Rum zuerst abliefern, anschließend dem Geräusch hinter dem Laden nachgehen. Laut Kartendaten liegen dort ungefähr 1.300 Dollar. Auch den Rollerauftrag erledigen. In Mandys Hof liegt während *Rohre verlegen* eine Zigarrenkiste.
+- [ ] **Nach „Island Dreams“** Kentons grünes KR in Key Lento aufsuchen. Nimm Tauchausrüstung und Metalldetektor für seine Schatzrunden mit, sobald sie verfügbar sind. Die lila Schatztruhen gehören zu seiner Reihe. Funde zurückbringen, damit weitere Sets aufgehen.
+- [ ] **Nach „Feng Shui“ und vor „Heimkehr“** das Haus reparieren, Lebensmittel, Blumen, Kette und Lucias Kleidung besorgen und *Schnipp, schnapp, Haare ab* erledigen. Prüfe, welche der sechs Aufträge schon verfügbar sind. Der spätere Kapitel-Speicherstand wäre für diese Runde zu spät.
+- [ ] **Am Morgen nach „Boden der Tatsachen“** mit Lucia in der Küche sprechen. Ihr direkt zum Balkon folgen, mit L2 bzw. LT anvisieren und die Einladung mit X bzw. A annehmen. Auf der Karte fehlt dafür ein Symbol. Außerdem *Finde die verlorenen Drogen* und die Zeitschriften im Haus mitnehmen.
+- [ ] **Nach „Freigang“** auf Lucias Anruf achten. Für *Feierabend* vor 16 Uhr im Spiel abholen. **Vor „Unter aller Sau“** Cals Nachricht für *Läute die Glocke!* im Rusty Anchor erledigen. Der genaue letzte Zeitpunkt ist umstritten.
 - [ ] **Bei Donnie** die H&L .38 aus dem Kofferraum nehmen, solange sein Auto noch da ist. In seinem Wohnwagen liegt eine Brille am Waschbecken.
-- [ ] **Vor *Tourist Trap* sichern.** Hausversteck leeren und den im Spiel möglichen Betrag über BuckMe in *Familiensparkonto* einzahlen. Beachte die Warnung vor der endgültigen Einzahlung. Bargeld, Giroguthaben, Haus und Autos gehen beim Umbruch laut Guides verloren. Teures Tuning deshalb verschieben. Danach folgen *Gegen ärztlichen Rat* und direkt im Anschluss *Was ist in der Tasche?* (Nr. 23). Erst danach ist wieder Zeit für Umwege.
+- [ ] **Vor „Touristenfalle“ sichern.** Hausversteck leeren und den im Spiel möglichen Betrag über BuckMe auf das *Familiensparkonto* einzahlen. Beachte die Warnung vor der endgültigen Einzahlung. Bargeld, Giroguthaben, Haus und Autos gehen beim Umbruch laut Guides verloren. Teures Tuning deshalb verschieben. Danach folgen *Trautes Heim*, *Gegen ärztlichen Rat* und direkt im Anschluss *Was ist in der Tasche?* (Nr. 23). Erst danach ist wieder Zeit für Umwege.
 
 **Warum die Balkonrunde sinnvoll ist.** [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) beschreibt 18 Sitzungen an zehn Orten. Acht davon kannst du einmal mit jeder Figur nutzen. [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) berichtet, dass die Trophäe auch ohne den Balkon erreichbar ist. Nimm die Sitzung bei Gelegenheit mit. Falls sie fehlt, lohnt sich für das 100-%-Ziel kein Neustart.
 
@@ -53,8 +60,8 @@ Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den
 - [ ] **Motel-Runde gleich beim Einzug.** Die Sammelkarte von Vicki liegt im Bad beim Empfang auf dem Boden neben der Toilette, Victor Maravilla an der Kühlschranktür der Gemeinschaftsküche, Bryson Powers auf der Waschmaschine. Zeitschriften an Rezeption und Cafeteria prüfen. Zweitfundorte der Karten sind teils umstritten.
 - [ ] **Mit Lucia** Wymans Dominator auf dem Parkplatz prüfen. Für Vickis besondere Szene nach *Girls-Trip* noch am selben Spieltag zwischen 15 und 18 Uhr zu Delights fahren. Ihr Zimmer hat die Nummer 10.
 - [ ] **Moses → Alltagsfahrer → Garagen.** Zuerst Fahrzeuge ohne Tracker zu Moses bringen. Nach *Alltagsfahrer* kannst du Garagen kaufen. Lieferwagen und Lkw in Port Gellhorn scannen, dann nachts die UFO-Runde unten probieren.
-- [ ] **Nach *Coffee Break*** gemeinsam losziehen, Pfandhäuser und die Meditationen beider Figuren einplanen. Bret eröffnet Jason über *Von Veteranen gejagt* seine Jagdsets. Verbinde die Fahrten mit Tierbeobachtungen. Die Heimkonsole ist laut App in Kapitel 2 nicht verfügbar.
-- [ ] **Vor *Checking Out*** den Motelauftrag *Besorge dir eine Waffe* prüfen. In *Nachmittagsvergnügen* nennt Vickis Nachricht den Bürosafe-Code `2008`. Nimm das Geld auf dem Tisch mit. Spare danach 15.000 Dollar an. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Check-out* liegt eine Schrotflinte auf dem Bett.
+- [ ] **Nach „Kaffeepause“** gemeinsam losziehen, Pfandhäuser und die Meditationen beider Figuren einplanen. Bret eröffnet Jason über *Von Veteranen gejagt* seine Jagdsets. Verbinde die Fahrten mit Tierbeobachtungen. Die Heimkonsole ist laut App in Kapitel 2 nicht verfügbar.
+- [ ] **Vor „Check-out“** den Motelauftrag *Besorge dir eine Waffe* prüfen. In *Nachmittagsvergnügen* nennt Vickis Nachricht den Bürosafe-Code `2008`. Nimm das Geld auf dem Tisch mit. Spare danach 15.000 Dollar an. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Check-out* liegt eine Schrotflinte auf dem Bett.
 
 ### Kapitel 3 • Vice City, Nr. 34 bis 59
 
@@ -62,21 +69,21 @@ Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den
 - [ ] **Kontaktketten** bündeln. Für Halifax *Dubiose Herkunft* Teil 2 und 3 rechtzeitig fortsetzen. Für die optionale Uhr die Statue gleich beim ersten Angebot abgeben. Ein Rückruf noch vor Ende von Kapitel 3 kann beide Folgeaufträge retten. Achte sofort auf die Einladung zu einem gemeinsamen Spaziergang in Capri. Falls du *Falsche Adresse* zuerst gespielt hast, findest du die Statue im Lager von Big House Storage. Wenn Yago nach *Stoßstange an Stoßstange* schreibt, noch am selben Spieltag zur Sanduhr fahren. Ob diese Reihe für *Fremde & Freaks* nötig ist, ist umstritten.
 - [ ] ***Kreditwürdigkeit*** öffnet kleine Banken und Kreditläden. *Schmuckraub für Yasmani* öffnet Juweliere. Frage in jeder Filiale nach der Kombination. Für die zweite wurde etwa `1257` gemeldet. Die Codes können wechseln. Nach der Freischaltung der Ausrüstung lohnt sich eine Runde pro Viertel. Siehe Bank- und Verkaufsrunde weiter unten.
 - [ ] **Einmalige Ausrüstung.** In *Das fehlende Puzzleteil* im Fotostudio Montys 1922 aufheben. Am Stuhl steht eine goldene Kozlov KZ-59. In *Safeword* nach Gils Kalinga .50 schauen. Bei der Rückgabe „Jetzt üben“ wählen und den Safe ganz öffnen. In *Ziegelhagel* die rote Tasche beachten.
-- [ ] **Vor *The Cartel Heist*** die Wohnung und Kontakte abschließen, separat speichern. *Zeit miteinander verbringen* erlaubt laut App noch freie Zeit nach dem Einsatz, bis du die Wohnung betrittst. Plane zeitkritische Aufträge davor.
+- [ ] **Vor „Der Kartellüberfall“** die Wohnung und Kontakte abschließen, separat speichern. *Zeit miteinander verbringen* erlaubt laut App noch freie Zeit nach dem Einsatz, bis du die Wohnung betrittst. Plane zeitkritische Aufträge davor.
 
 ### Kapitel 4 • Ocean Beach, Nr. 60 bis 84
 
-- [ ] **Direkt nach *Another Life*** Lucia auf dem Balkon des Y Hotel für *Tag am Pool* ansprechen. Die Einladung kann sowohl mit *Firmenwagen* als auch mit *Anwalt einschalten* verschwinden. Erledige die Verabredung vor der ersten dieser beiden Missionen. Die Frist von Eddies späterer Einladung ist in den App-Daten unbestätigt.
+- [ ] **Direkt nach „Ein anderes Leben“** Lucia auf dem Balkon des Y Hotel für *Tag am Pool* ansprechen. Die Einladung kann sowohl mit *Firmenwagen* als auch mit *Anwalt einschalten* verschwinden. Erledige die Verabredung vor der ersten dieser beiden Missionen. Die Frist von Eddies späterer Einladung ist in den App-Daten unbestätigt.
 - [ ] **Bei Shaynas Anruf** mit Lucia sofort zum Abholen bei Hamlet fahren. Die Berichte über den Auslöser widersprechen sich. Achte schon ab Kapitel 3 darauf und besonders nach *Anwalt einschalten* und *Kinderspiel*.
-- [ ] **Vor *Power Play*** Andreas Hinweis rund um *Feiern bis zum Abflug* verfolgen und in Millport den Auftrag *So ein mieser Fahrer!* mit der Suche nach Felipe erledigen.
-- [ ] **Vor *Making Gainz*** den gemeinsamen Ausflug *Wir haben ein Date!* einplanen. Zwischen Nr. 67 und 82 können gemeinsame Aktivitäten in der Öffentlichkeit vorübergehend ausfallen.
+- [ ] **Vor „Machtspiel“** Andreas Hinweis rund um *Feiern bis zum Abflug* verfolgen und in Millport den Auftrag *So ein mieser Fahrer!* mit der Suche nach Felipe erledigen.
+- [ ] **Vor „Muskelaufbau“** den gemeinsamen Ausflug *Wir haben ein Date!* einplanen. Zwischen Nr. 67 und 82 können gemeinsame Aktivitäten in der Öffentlichkeit vorübergehend ausfallen.
 - [ ] **Bei Pilot Pete** in Hangar 3 am Sundown Private Airfield hinter der roten Tür die KZ-59 und den Safe prüfen. Der dauerhafte Verlust der Waffe ist unbestätigt. Während *VCIA-Showdown* am Ende Franciscos LMG-6 vom Boden aufnehmen.
 - [ ] **Spät im Kapitel** die Café-Mission *Da liegt das Geld …* beachten. Nimm vorher den offenen Auftrag *Stiehl die goldene Wumme* mit. Die Tresore bleiben auch nach einer verpassten Halskette erreichbar. Vor *Sonnenuntergang* offene Termine abschließen, die Dienste im Y Hotel nutzen und sichern. Mit *Sonnenuntergang* beginnt eine längere Strecke ohne freie Erkundung.
 
 ### Kapitel 5 • Downtown, Nr. 85 bis 91
 
-- [ ] **Nach *Operation Savage Glory*** die wieder verfügbare freie Zeit nutzen. Bei Abes Bürotür für *Schutzhaft* hält *Verschieben* das Finale offen. Für die Anwaltszahlung nennt die App 150.000 Dollar. Den Betrag einplanen, bevor du Erspartes fest anlegst.
-- [ ] **Vor *Proceed*** prüfst du beide Charakterprofile, die Beziehung und *Familiensparkonto*. Beende noch offene charaktergebundene Reihen und behalte einen eigenen Speicherstand. Die letzten Entscheidungen stehen im Spoilerabschnitt.
+- [ ] **Nach „Operation: Savage Glory“** die wieder verfügbare freie Zeit nutzen. Bei Abes Bürotür für *Schutzhaft* hält *Verschieben* das Finale offen. Für die Anwaltszahlung nennt die App 150.000 Dollar. Den Betrag einplanen, bevor du Erspartes fest anlegst.
+- [ ] **Vor „Fortfahren“** prüfst du beide Charakterprofile, die Beziehung und das *Familiensparkonto*. Beende noch offene charaktergebundene Reihen und behalte einen eigenen Speicherstand. Die letzten Entscheidungen stehen im Spoilerabschnitt.
 - [ ] **Nach dem Abspann** im Spiel unter *Fortschritt → Statistiken → 100 %* die Zähler abgleichen. Frühere Leistungen zählen mit. Verwende bei Abweichungen die Spielstatistik als Maßstab.
 
 ## Safes • so liest du die 413 Marker
@@ -189,7 +196,7 @@ Diese Schwellen stimmen zwischen [GAMES.GG](https://games.gg/grand-theft-auto-vi
 - **UFO bei Port Gellhorn.** Alleine nach 2 Uhr nachts nordwestlich des Starlet Motel auf ein blinkendes Auto am Straßenrand achten. Falls es fehlt, später wiederkommen. Dem Waldweg zum blauen Licht folgen, der Frau Hilfe anbieten und sie zu ihrem Auto begleiten. So beschreibt es der [Guide zu *Die Wahrheit ist da draußen*](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/).
 - **Ocean Beach.** In der Ocean View Rooftop Bar einen Apple Martini kaufen, mit dem Aufzug nach oben fahren und durch die grüne Tür gehen. Den Drink neben der Bar trinken. Das gehört zu [*Am Anfang …*](https://github.com/LopeKinz/leonida100-data/blob/main/data/trophies.json).
 - **Mount Kalaga.** Für *Aufstieg* am Gipfel den Steinkreis suchen. [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) zufolge erscheint der Ort erst nach den übrigen Meditationen. Überprüfe fehlende Sitzungen für beide Figuren.
-- **Geisterschiff und Cursed Knife.** Alleine zwischen 22 und 5 Uhr zum St. Lucia Lighthouse im Norden von Little Harden Island. Oben die Szene ansehen, unten das Foto neben der Treppe prüfen. Auf der kleinen Insel nordwestlich im Haus das Logbuch am Kamin lesen. Tauchausrüstung beim Boot besorgen. Östlich des Leuchtturms im Nebel unter Wasser mit dem Detektor zum Wrack suchen. Das Messer liegt beim Skelett. Für das Schiff oben auf dem Leuchtturm das Meer mit dem Fernglas absuchen. [Fundstellen und Bilder bei PowerPyx](https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough/).
+- **Geisterschiff und verfluchtes Messer.** Alleine zwischen 22 und 5 Uhr zum St. Lucia Lighthouse im Norden von Little Harden Island. Oben die Szene ansehen, unten das Foto neben der Treppe prüfen. Auf der kleinen Insel nordwestlich im Haus das Logbuch am Kamin lesen. Tauchausrüstung beim Boot besorgen. Östlich des Leuchtturms im Nebel unter Wasser mit dem Detektor zum Wrack suchen. Das Messer liegt beim Skelett. Für das Schiff oben auf dem Leuchtturm das Meer mit dem Fernglas absuchen. [Fundstellen und Bilder bei PowerPyx](https://www.powerpyx.com/gta-6-ghost-ship-easter-egg-walkthrough/).
 
 ---
 
@@ -204,7 +211,7 @@ Die [Entscheidungsübersicht der App](https://github.com/LopeKinz/leonida100-dat
 
 1. **Kriminelles Profil beider Figuren.** Möglichst zurückhaltend spielen und *Professionell* halten. In *Hey, Arnold!* Arnold zu verschonen passt zu diesem Weg. Die mögliche spätere Auszahlung ist keine sichere Einnahme.
 2. **Beziehung.** Gemeinsame Zeit und fürsorgliche Entscheidungen helfen. Im Menü von Jason und Lucia mit Steuerkreuz rechts den Stand prüfen. Ziel ist *Zusammen unschlagbar* mit vier von vier Herzen. Eine Trennung kann die Schlussszenen verändern.
-3. **Familienvermögen.** Vor *Schutzhaft* zwei Millionen Dollar in *Familiensparkonto* anstreben. Ein Giroguthaben ersetzt diesen Betrag nicht. Die Reserve für Abe getrennt einplanen.
+3. **Familienvermögen.** Vor *Schutzhaft* zwei Millionen Dollar auf dem *Familiensparkonto* anstreben. Ein Giroguthaben ersetzt diesen Betrag nicht. Die Reserve für Abe getrennt einplanen.
 4. **Entscheidung über Méndez.** Seinen Deal anzunehmen führt auf die Penthouse-Route. Ihn zu erschießen führt zur Brücke südlich von Key Lento.
 
 ### Die Familienroute
