@@ -41,6 +41,16 @@ In [speedrun.json](data/speedrun.json) stehen Start, Ziel, Messregeln, Quellen u
 
 23 Hinweise sind 61 Messpunkten in acht Vorlagen zugeordnet. Sie erklären zum Beispiel, warum die Missionen 24, 40, 46 und 86 trotz fehlender eigener Zwischenzeit in Any% relevant sein können. Unter **Hinweise unterwegs** stehen die Hinweise in der Reihenfolge des Laufs. Alle Startauflagen beziehen sich auf die jeweils ausgewählte Kategorie.
 
+### LiveSplit · Deutsch und Englisch
+
+[Vorlagen und Strategien herunterladen](https://github.com/LopeKinz/leonida100-data/raw/refs/heads/main/research/Leonida-LiveSplit-DE-EN.zip) · [Nur die Routenansicht](https://github.com/LopeKinz/leonida100-data/raw/refs/heads/main/research/Leonida-Routen-DE-EN.html)
+
+Entpacke das Archiv. Wähle in LiveSplit unter **Open Splits → From File…** eine der elf leeren Vorlagen aus dem Ordner **DE**. Öffne die HTML-Datei im Browser. Wähle dieselbe Laufart und wechsle mit den Pfeiltasten zum nächsten oder vorherigen Hinweis. Du misst die Zeit in LiveSplit. Die Route enthält Missionsnamen und Lösungswege. Die Vorlagen enthalten keine Versuchszeiten. Die Trainingsroute durch alle 91 Hauptmissionen mit 103 Abschnitten ist ein persönliches Ziel.
+
+Extract the archive. Load one of the eleven blank templates in **EN** using **Open Splits → From File…** in LiveSplit. Open the HTML file in a browser and select English and the matching run type. Use the arrow keys to navigate notes while timing in LiveSplit. The guide contains mission names and solutions. All templates start with zero attempts. The 103-segment route through all 91 main missions is for personal practice.
+
+The LiveSplit pack is a dated snapshot from 2 January 2027. Its segment order and labels come from the app's run planner. The reference times and rules can change. Check the linked category before submitting.
+
 **Sources and maintenance.** The offline guide combines routing ideas from individual walkthroughs, community techniques and [leaderboard rules](https://www.speedrun.com/gtavi). Each article carries its sources. A runner's trick may be patch-dependent. For [Street Sweeper](https://www.speedrun.com/challenges/l0yz9np8-gtavi-street-sweeper-speedrun-challenge), check the challenge window and category restrictions first. Timings are dated examples of verified runs. They are never presented as live world records.
 
 Use `python3 tools/sync_speedruns.py` for a read-only comparison. Run `python3 tools/sync_speedruns.py --test` for offline tests. The explicit `--apply` option updates reference times after validating all categories. It leaves rules, routing advice and the challenge unchanged. After a change, refresh checksums, validate the data, and rebuild the offline guide. See [the schema notes](data/README.md#game-guide-and-speedrun).
