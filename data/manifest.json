@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T08:40:04Z",
+ "updated": "2027-01-02T09:36:10Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -9,6 +9,7 @@
   "trophies.json",
   "choices.json",
   "places.json",
+  "glitches.json",
   "items/animals.json",
   "items/bankjobs.json",
   "items/bret.json",
@@ -107,6 +108,7 @@
   "trophies.json": "3aae4f80215b71b187575d72ae3eac6ee4f412588865f684785b973370b02d4d",
   "choices.json": "4e4720d3cb9c51fde0020db4645eae8243f51a6df15e91cc7db92d338ec4786d",
   "places.json": "aff22bbb9d9c331563fe7448511f33050d901982e02f066ee7d05b77a6c706d0",
+  "glitches.json": "5a4f383c28a6c2bd5bf1b3c7f4ca56588f56efe20ea35ef33ba1d80646750979",
   "items/animals.json": "7f62fc39416d8c1470ef51a53f228bcf2017dcbc26867aa1fca930f1ff4ae3ef",
   "items/bankjobs.json": "faa2f014340ff69e617e8c52859996193527dffc9333bc30ab1c3d5be198b63a",
   "items/bret.json": "b2be45f96ef10a6ae99fd13628381d7bbf4f96234cca00fb45ede6006dfa5c9c",
@@ -137,8 +139,8 @@
   "items/videogames.json": "407f12450b6b630b8d2e3f836c844036bebddeec77147f9d8e8fac0effc421e3",
   "items/waink-loc.json": "6e2e472d6e46cba570fe113b2d57b892af522cf8d4ba1c0b1aa3fac19c8b069e",
   "items/weapons.json": "8dbc5cdc153c15c5bf7375e43f22da3dacc010bc897eec345d856de327646129",
-  "i18n/de.json": "0404d246783fe36d7ae24a238458c7235fc405b6b5da191e77dc83d6bea0a8c6",
-  "map/index.json": "ba03d831c431fbd20d3ff93b30ee4f98281f5f5da737c005224587cbca43d191",
+  "i18n/de.json": "eb9242c1f6c6b695c96b98ab01baa0521c70adf58afebc9bd984986cc9d113e5",
+  "map/index.json": "74b34b532cbe4c70c174531dfe1720859a99600bcf4c65fb4598e934730ad7be",
   "map/keypad-doors.json": "a7133375b2a0bcd96451acce5b568110bf5ae9af7f4ba1a0f49832fffae560ad",
   "map/native-1010-murals.json": "314d4484ec1cb3283b1633d3fc3f351c09084955b48aa6325c7f4f623cc50c7b",
   "map/native-additional-vehicle-spawns.json": "65ba76f4b8badc3f93e4e8370dcdc6972a38213905518f01a091ea52535806fb",
@@ -193,7 +195,7 @@
   "map/native-vehicle-variants.json": "d0ceb9c86e03848be2d531f3f5ca3f581dfeb9c0550f6465d2140586f419b971",
   "map/native-world-activities.json": "683bc7b84248c48f4dd26fd503ad4198a6ec13faac0a79606c0d5bb07437082d",
   "map/native-yellow-loot-boxes.json": "9483650d195ecf33186fbdb30d19bd95eee0ccc37a67c6ffddbf0c0c727bad47",
-  "map/open-gta6-map.json": "4920d8f27c9aafc9cabf05f6b89b493077a6100e30fce610aa4aadc2e717f3c1",
+  "map/open-gta6-map.json": "8d273ac2a3ce788bc83099bcf75776d5588939d6eaa891829bd384d77093ca29",
   "map/own-places.json": "f747a3df881e1365d5089fbe5790358bc21c70a0cb063d2c7a980604b618837f",
   "map/wildlife.json": "48f3ce0980163cce5b5180dc608ba9f8124adbf192892d78901ef79c1fabd034"
  }

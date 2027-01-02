@@ -16,6 +16,7 @@ import datetime
 import io
 import json
 import math
+import os
 import pathlib
 import re
 import sys
@@ -262,6 +263,9 @@ def main(path=None):
         manifest["updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         base.write(base.DATA / "manifest.json", manifest)
     print(f"{len(layers)} layers, {total} points, changed={changed}")
+    # The report scanner needs the original IDs even for markers merged into another layer.
+    if cache := os.environ.get("OPEN_GTA_LOCATIONS"):
+        pathlib.Path(cache).write_text(json.dumps(raw, ensure_ascii=False), encoding="utf-8")
 
 
 def test():

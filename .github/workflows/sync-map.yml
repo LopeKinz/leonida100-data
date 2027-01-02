@@ -47,7 +47,9 @@ jobs:
         run: |
           python tools/sync_gtavimap.py --test
           python tools/sync_open_gta6_map.py --test
+          python tools/sync_glitches.py --test
           echo "SYNC_REPORT=$RUNNER_TEMP/report.md" >> "$GITHUB_ENV"
+          echo "OPEN_GTA_LOCATIONS=$RUNNER_TEMP/locations.json" >> "$GITHUB_ENV"
 
       # One source may be down without holding back the other: its markers stay as they were yesterday.
       - name: Pull GTAVIMap data
@@ -61,6 +63,17 @@ jobs:
         run: |
           git add data
           python tools/sync_open_gta6_map.py || { git checkout -- data; git clean -fdq data; exit 1; }
+
+      # Use the same map snapshot as the pins. Independent public sources can
+      # still contribute if one site is unavailable; the last good reports stay.
+      - name: Import glitches, workarounds and official fixes
+        id: glitches
+        continue-on-error: true
+        run: |
+          python tools/sync_glitches.py --locations "$OPEN_GTA_LOCATIONS" && python tools/check_data.py || {
+            git restore -- data/glitches.json
+            exit 1
+          }
 
       - name: Validate
         run: |
@@ -99,7 +112,7 @@ jobs:
 
       # A red run sends a mail, a silent one would leave the data ageing.
       - name: Tell if a source was down
-        if: steps.gtavimap.outcome == 'failure' || steps.opengta6.outcome == 'failure'
+        if: steps.gtavimap.outcome == 'failure' || steps.opengta6.outcome == 'failure' || steps.glitches.outcome == 'failure'
         run: |
-          echo "::error::GTAVIMap: ${{ steps.gtavimap.outcome }}, Open GTA 6 Map: ${{ steps.opengta6.outcome }}. What worked is published, the rest is as of the last good day."
+          echo "::error::GTAVIMap: ${{ steps.gtavimap.outcome }}, Open GTA 6 Map: ${{ steps.opengta6.outcome }}, reports: ${{ steps.glitches.outcome }}. Successful sources were published. The others kept their previous data."
           exit 1

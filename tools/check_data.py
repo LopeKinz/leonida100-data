@@ -1,6 +1,6 @@
 """Validate data/ before it reaches the app. Run: python tools/check_data.py
 Exit code 1 on errors (CI blocks the push); warnings are only printed."""
-import collections, json, math, pathlib, re, sys
+import collections, datetime, json, math, pathlib, re, sys
 from urllib.parse import urlparse
 
 DATA = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "data")
@@ -31,6 +31,10 @@ SCHEMA = {
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? finishReminders:FinishReminder*? "
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "CodeReport": "id:str name:str codes:str* note:str sources:str*",
+    "GlitchText": "title:str summary:str steps:str? remedy:str?",
+    "Glitch": "id:str kind:str status:str risk:str targets:str* pins:str* sources:str* sourceIDs:str*? chapter:int? afterMission:str? "
+              "origin:str? version:str? reportedOn:str? en:GlitchText de:GlitchText",
+    "Glitches": "glitches:Glitch*",
     "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
     "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? missionPickup:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
@@ -119,7 +123,7 @@ for f in sorted(listed):
 if len(manifest["files"]) != len(listed): err("manifest.json: a file is listed twice")
 if len(listed) > 400: err("manifest.json: the app accepts at most 400 files")
 
-KINDS = {"checklist.json": "Checklist", "chapters.json": "Chapters", "missions.json": "Missions", "missables.json": "Missables",
+KINDS = {"checklist.json": "Checklist", "chapters.json": "Chapters", "missions.json": "Missions", "missables.json": "Missables", "glitches.json": "Glitches",
          "trophies.json": "Trophies", "choices.json": "Choices", "places.json": "Places", "map/index.json": "MapIndex"}
 for f in sorted(KINDS.keys() - listed): err(f"manifest.json: {f} is missing")
 files = {}
@@ -226,6 +230,47 @@ def link_ok(url, where, hosts=None):
     u = urlparse(url)
     if u.scheme != "https" or not u.netloc or re.search(r"\s", url): err(f"{where}: not an https link: {url!r}")
     elif hosts and u.netloc not in hosts: err(f"{where}: the app does not load anything from {u.netloc}")
+
+
+# Reports never introduce checklist ids or new progress requirements.
+targets = cat_ids | mission_by_id.keys() | items.keys() | {r["id"] for r in missables + trophies + checklist["fences"]}
+glitches = files["glitches.json"]["glitches"]
+if not glitches: err("glitches.json: refusing to publish an empty feed")
+for note in glitches:
+    w = "glitches.json:" + note["id"]
+    unique(note["id"], w)
+    if not re.fullmatch(r"glitch-[a-z0-9-]+", note["id"]): err(f"{w}: invalid id")
+    known(note["kind"], {"bug", "trick", "oddity"}, w)
+    known(note["risk"], {"low", "progress", "loss", "missable"}, w)
+    known(note["status"], {"reported", "disputed", "documented", "patched"}, w)
+    known(note.get("origin"), {"map", "guide", "support"}, w)
+    known(note.get("afterMission"), mission_by_id, w)
+    chapter_ok(note.get("chapter"), w)
+    for field in ("pins", "targets", "sources", "sourceIDs"):
+        values = note.get(field) or []
+        if len(values) != len(set(values)): err(f"{w}: duplicate {field}")
+    for key in note["targets"]: known(key, targets, w)
+    for key in note["pins"]: known(key, points, w)
+    if not note["sources"]: err(f"{w}: missing source")
+    for source in note["sources"]: link_ok(source, w)
+    if note.get("version") and not re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", note["version"]):
+        err(f"{w}: expected numeric game version")
+    if note.get("reportedOn"):
+        try:
+            if datetime.date.fromisoformat(note["reportedOn"]).isoformat() != note["reportedOn"]: raise ValueError()
+        except ValueError: err(f"{w}: expected YYYY-MM-DD")
+    official = any(urlparse(s).netloc == "support.rockstargames.com" for s in note["sources"])
+    if note["status"] == "patched" and (not official or not note.get("reportedOn") or note["en"].get("steps")):
+        err(f"{w}: patch notes need a date and Rockstar source and cannot advertise steps")
+    if note.get("origin") == "support" and note["status"] != "patched": err(f"{w}: invalid official fix")
+    if note.get("origin") in {"map", "guide"} and note["status"] not in {"reported", "disputed"}:
+        err(f"{w}: automatic community imports are unconfirmed")
+    if note.get("origin") == "map" and not (note["pins"] and note.get("sourceIDs")):
+        err(f"{w}: map reports need an exact point and source id")
+    if note["en"].keys() != note["de"].keys() or note["en"]["summary"] == note["de"]["summary"]:
+        err(f"{w}: incomplete translation")
+    if note["status"] != "patched" and note["risk"] != "low" and not (note["en"].get("remedy") or note["en"].get("steps")):
+        err(f"{w}: add a precaution or a way back")
 
 def inside(x, y, where):
     if not (0 <= x <= 1 and 0 <= y <= 1): err(f"{where}: outside the map")
@@ -458,12 +503,12 @@ GERMAN = re.compile(r"[äöüß]|\b(und|nicht|oder|nach|beim|wird|sind|Kapitel|Q
 def scan(obj, where):
     if isinstance(obj, dict):
         for k, v in obj.items():
-            if k not in ("id", "sources", "video", "anchor", "points", "layers", "quests"): scan(v, f"{where}.{k}")
+            if k not in ("id", "sources", "video", "anchor", "points", "layers", "quests", "sourceIDs", "pins", "targets", "afterMission"): scan(v, f"{where}.{k}")
     elif isinstance(obj, list):
         for v in obj: scan(v, where)
     elif isinstance(obj, str):
         if hit := BANNED.search(obj): err(f"{where}: leftover {hit.group()!r} in {obj[:80]!r}")
-        if GERMAN.search(obj): warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
+        if ".de." not in where and GERMAN.search(obj): warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
         if obj != obj.strip() or "  " in obj: err(f"{where}: stray spaces in {obj[:80]!r}")
 for f, d in files.items():
     if not f.startswith("map/"): scan(d, f)

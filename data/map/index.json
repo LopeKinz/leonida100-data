@@ -11070,7 +11070,7 @@
    "color": null,
    "collectible": true,
    "file": "map/open-gta6-map.json",
-   "count": 25
+   "count": 30
   },
   {
    "key": "ogm_easter_eggs",
@@ -11119,6 +11119,18 @@
    "collectible": false,
    "file": "map/open-gta6-map.json",
    "count": 25
+  },
+  {
+   "key": "ogm_linked",
+   "name": "More places",
+   "group": "points_of_interest",
+   "groupName": "Points of Interest",
+   "category": null,
+   "icon": "landmarks_blip",
+   "color": null,
+   "collectible": false,
+   "file": "map/open-gta6-map.json",
+   "count": 1
   }
  ]
 }

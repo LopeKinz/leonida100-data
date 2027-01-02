@@ -217,6 +217,11 @@ def item_links():
 def guide_links():
     """Guide references keep a marker alive without sharing a checklist tick with it."""
     links = {}
+    reports = DATA / "glitches.json"
+    if reports.exists():
+        for report in json.loads(reports.read_text(encoding="utf-8"))["glitches"]:
+            for pid in report["pins"]:
+                links.setdefault(pid, []).append(report["id"])
     for path in [DATA / "missions.json", *sorted((DATA / "items").glob("*.json"))]:
         file = json.loads(path.read_text(encoding="utf-8"))
         for old in file.get("movedMarkers", []):

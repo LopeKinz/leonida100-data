@@ -12,6 +12,7 @@ here updates every installed app, without a server or an app release. **Keep thi
 | `tools/check_data.py` | Validator: field types the app decodes, links between files, map points, hosts, leftovers in texts. Runs on every push (`validate-data` workflow) |
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
 | `tools/sync_open_gta6_map.py` | Adds what only the Open GTA 6 Map has |
+| `tools/sync_glitches.py` | Adds bilingual reports and checks for explicit Rockstar fixes during the existing map refresh |
 | `tools/safe_notes.json` | Reviewed names, clues and reported combinations for safes shared by both maps |
 | `tools/marker_hints.json` | Reviewed access codes, requirements and nearby finds for map points outside safe layers |
 | `tools/stamp_data.py` | Updates the manifest and SHA-256 checksums. Use `--check` to verify them |
@@ -27,6 +28,14 @@ Im [Namensverzeichnis](research/DE-EN.md) stehen deutsche und englische Namen ne
 The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. All 91 story missions and 93 optional tasks have German display names. Some translations are editorial, including names that the game may show in English. Some descriptions were initially machine translated. Shop names, locations, brands and characters retain their in-game names.
 
 To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/stamp_data.py` followed by `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
+
+## Glitches und Lösungen
+
+[Die Hinweise](data/glitches.json) verknüpfen Tricks, Fehler, verpassbare Funde und behobene Probleme mit den passenden Missionen und Kartenpunkten. Jeder Eintrag enthält beide Sprachen und Quellen. Der tägliche Kartenabgleich kann neue Hinweise übernehmen. Über die Suche bleiben auch umstrittene Methoden mit der passenden Einordnung zugänglich. Die App kennt deine installierte GTA-Version nicht.
+
+The existing daily map job checks public [Rockstar Support updates](https://support.rockstargames.com/), the Open GTA 6 Map snapshot used for the pins, and recent guide indexes from [GAMES.GG](https://games.gg/) and [All Things How](https://allthings.how/). Only recognised single-player situations with matching evidence receive local English and German descriptions. Unrecognised guide links go into the run summary for review. A failed download leaves previously published reports intact. A later official fix which explicitly identifies a supported bag duplication method can move that report into patch history under its existing ID. A generic fix or a patch number alone cannot do so.
+
+Run `python3 tools/sync_glitches.py --test` offline, or `python3 tools/sync_glitches.py --dry-run` to preview live additions and updates. For local publication omit `--dry-run`, then follow the [validation and manifest steps](data/README.md#how-to-edit). The static HTML guide represents the last manual generation. The app reads the current JSON via its normal data refresh.
 
 ## Safe codes
 

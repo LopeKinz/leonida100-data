@@ -6,6 +6,7 @@ root = Path(__file__).resolve().parents[1] / 'data'
 load = lambda name: json.loads((root/(name+'.json')).read_text(encoding='utf-8'))
 manifest=load('manifest')
 missions=load('missions')['missions']
+glitches=load('glitches')['glitches']
 reports=load('missions').get('codeReports',[])
 markerHints=json.loads(Path(__file__).with_name('marker_hints.json').read_text(encoding="utf-8"))
 safeNotes=json.loads(Path(__file__).with_name('safe_notes.json').read_text(encoding="utf-8"))
@@ -69,8 +70,11 @@ def guide(i):
 def ch(n):
     return 'Prolog' if n==0 else f'Kapitel {n}' if n else ''
 rows=[]
-def entry(kind,title,sub,fields,*,chapter=None,group=None,p=None,code=None,state=None,ref=None,spoiler=False,icon=None):
+contexts=collections.defaultdict(list)
+def entry(kind,title,sub,fields,*,chapter=None,group=None,p=None,code=None,state=None,ref=None,spoiler=False,icon=None,link_id=None):
     row={'kind':kind,'name':title,'sub':' · '.join(str(t) for t in sub if t),'a':[[k,v] for k,v in fields if v], 'ch':chapter,'g':group,'p':pos(p) if p else None,'c':code,'s':state,'ref':ref,'hide':spoiler,'icon':icon}
+    if link_id:
+        contexts[link_id].append(len(rows))
     rows.append({k:v for k,v in row.items() if v is not None and v is not False and v!='' and v!=[]})
 def condition(i):
     return {'unverified':'Ungeprüfte Angabe','disputed':'Widersprüchliche Angaben'}.get(i.get('status'))
@@ -83,7 +87,7 @@ for p in safes:
     title=p['title']
     if re.fullmatch('Safe(?: [a-f0-9]{12,})?',title):
         title='Safe · '+anchor(p).split(' · ')[0]
-    entry('safes',title,[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),state=p['codeStatus'],group=status[p['codeStatus']],ref=pin_sources(p)+[notes])
+    entry('safes',title,[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),state=p['codeStatus'],group=status[p['codeStatus']],ref=pin_sources(p)+[notes],link_id=p['id'])
 for report in reports:
     entry('reports',report['name'],['Ort unbestätigt'],[('Fundhinweis',report['note'])],
           code=' / '.join(report['codes']),state='reported',group=status['reported'],ref=report['sources'])
@@ -101,7 +105,7 @@ for key, layer in layers.items():
         state = 'reported' if clues and not primary and not p.get('code') else None
         if not code and key != 'keypad_doors': continue
         entry('doors',p.get('title') or p['layer'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,
-              code=code,state=state,group=status.get(state),ref=pin_sources(p))
+              code=code,state=state,group=status.get(state),ref=pin_sources(p),link_id=p['id'])
 for c in chapters:
     n=c['number']
     warnings=[i for i in misses if i.get('chapter')==n]
@@ -122,7 +126,7 @@ for m in missions:
       ('Voraussetzungen',names_for(m.get('requires'))),('Kontakt',m.get('giver')),('Start',m.get('trigger')),('Wartezeit',m.get('wait')),('Benötigt',m.get('needs')),
       ('Während der Mission',during),('Verpassbar',m.get('missables')),('Geht verloren',m.get('loses')),('Bleibt erhalten',m.get('keeps')),*guide(m),
       ('Ablauf',m.get('description')),('Belohnungen',m.get('rewards')),('Freischaltungen',m.get('unlocks')),
-      ('In der Nähe · bis 250 m Luftlinie',nearby(p,m.get('guidePoints') or []) if p else None)],chapter=m['chapter'],p=p,ref=reference(m),icon=str(m['number']).zfill(2))
+      ('In der Nähe · bis 250 m Luftlinie',nearby(p,m.get('guidePoints') or []) if p else None)],chapter=m['chapter'],p=p,ref=reference(m),icon=str(m['number']).zfill(2),link_id=m['id'])
 for opt in (True,False):
     for category in check['categories']:
         cid=category['id']
@@ -143,26 +147,82 @@ for opt in (True,False):
                 fields.append(('Markierungen',[f"{q.get('title') or q['layer']} · X {pos(q)[0]}, Y {pos(q)[1]}" for q in pins]))
             if i.get('layers') and cid=='cards':
                 fields.append(('Einzelkarten',[f"{q['title']} · X {pos(q)[0]}, Y {pos(q)[1]}" for l in i['layers'] for q in layers[l]]))
-            entry('quests' if opt else 'items',i['title'],[ch(chapter),i.get('character') if opt else category['name'],i.get('group'),i.get('region')],fields,chapter=chapter,p=p,group=i.get('group') if opt else category['name'],ref=reference(i))
+            entry('quests' if opt else 'items',i['title'],[ch(chapter),i.get('character') if opt else category['name'],i.get('group'),i.get('region')],fields,chapter=chapter,p=p,group=i.get('group') if opt else category['name'],ref=reference(i),link_id=i['id'])
 for i in misses:
-    entry('misses',i['title'],[ch(i.get('chapter')),i.get('deadline')],[('Hinweis',condition(i)),('Zeitfenster',i.get('deadline')),('Start',i.get('trigger')),('Betrifft',names_for(i.get('quests'))),('Folge',i.get('consequence')),('Trophäe',i.get('trophyRisk')),('Details',i.get('note'))],chapter=i.get('chapter'),p=i.get('location'),ref=reference(i))
+    entry('misses',i['title'],[ch(i.get('chapter')),i.get('deadline')],[('Hinweis',condition(i)),('Zeitfenster',i.get('deadline')),('Start',i.get('trigger')),('Betrifft',names_for(i.get('quests'))),('Folge',i.get('consequence')),('Trophäe',i.get('trophyRisk')),('Details',i.get('note'))],chapter=i.get('chapter'),p=i.get('location'),ref=reference(i),link_id=i['id'])
 for p in eggs:
-    entry('eggs',p['title'],[p['layer'],anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],group=p['layer'],p=p,ref=pin_sources(p),code=p.get('code'))
+    entry('eggs',p['title'],[p['layer'],anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],group=p['layer'],p=p,ref=pin_sources(p),code=p.get('code'),link_id=p['id'])
 for c in check['categories']:
-    entry('goals',c['name'],[ch(c.get('unlockChapter')),f"{c['weight']} % Gewicht",c['summary']],[('Verfügbarkeit',c.get('unlockNote')),('Vorher',c.get('beforeContinuing')),('Start',c.get('trigger')),('Regeln',c.get('howItWorks')),('Ausrüstung',c.get('tools')),('Fortschritt',c.get('tracking')),('Tipp',c.get('tip')),('Hinweise',c.get('notes'))],chapter=c.get('unlockChapter'),ref=reference(c))
+    entry('goals',c['name'],[ch(c.get('unlockChapter')),f"{c['weight']} % Gewicht",c['summary']],[('Verfügbarkeit',c.get('unlockNote')),('Vorher',c.get('beforeContinuing')),('Start',c.get('trigger')),('Regeln',c.get('howItWorks')),('Ausrüstung',c.get('tools')),('Fortschritt',c.get('tracking')),('Tipp',c.get('tip')),('Hinweise',c.get('notes'))],chapter=c.get('unlockChapter'),ref=reference(c),link_id=c['id'])
 for f in check['fences']:
-    entry('fences',f['title'],[ch(f.get('chapter')),f.get('region')],[('Ort',f.get('location')),('Tipp',f.get('tip'))],chapter=f.get('chapter'),ref=reference(f))
+    entry('fences',f['title'],[ch(f.get('chapter')),f.get('region')],[('Ort',f.get('location')),('Tipp',f.get('tip'))],chapter=f.get('chapter'),ref=reference(f),link_id=f['id'])
 for t in trophies['trophies']:
-    entry('trophies',t['name'],[t['grade'],ch(t.get('chapter')),str(t['gamerscore'])+' GS','Verpassbar' if t.get('missable') else None],[('Trophäe',t['description']),('Zeitpunkt',t.get('chapterNote')),('Bedingung',t.get('howToGet')),('Achtung',t.get('missableReason')),('Tipp',t.get('tips'))],chapter=t.get('chapter'),group=t['grade'],ref=reference(t),spoiler=t.get('hidden'))
+    entry('trophies',t['name'],[t['grade'],ch(t.get('chapter')),str(t['gamerscore'])+' GS','Verpassbar' if t.get('missable') else None],[('Trophäe',t['description']),('Zeitpunkt',t.get('chapterNote')),('Bedingung',t.get('howToGet')),('Achtung',t.get('missableReason')),('Tipp',t.get('tips'))],chapter=t.get('chapter'),group=t['grade'],ref=reference(t),spoiler=t.get('hidden'),link_id=t['id'])
 for i in choices['decisions']:
     entry('choices',i['mission'],[ch(i['chapter']),i.get('title')],[(o['choice']+(' · Empfehlung' if o.get('best') else ''),[q for q in (o.get('immediate'),o.get('longTerm')) if q]) for o in i['options']],chapter=i['chapter'],ref=reference(i),spoiler=True)
 for i in choices['systems']:
     entry('choices',i['name'],['Spielsystem'],[('Einfluss',i.get('howItChanges')),('Auswirkungen',i.get('effects'))],ref=reference(i),spoiler=True)
 for i in choices['endings']:
     entry('endings',i['name'],['Finale'],[('Bedingungen',i.get('requirements')),('Ausgang',i.get('outcome')),('Trophäen',i.get('trophies')),('Einordnung',choices.get('endingsNote'))],ref=reference(i),spoiler=True)
-labels={'safes':'Safes','doors':'Zugänge','reports':'Fundberichte','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
+glitch_status={'documented':'Dokumentiert','reported':'Spielerbericht','patched':'Behoben','disputed':'Umstritten'}
+glitch_kinds={'bug':'Fehler','trick':'Trick','oddity':'Besonderheit'}
+glitch_risks={'progress':'Fortschritt gefährdet','loss':'Verlustrisiko','missable':'Verpassbar'}
+mission_numbers={m['id']:m['number'] for m in missions}
+map_reports='https://gta6.fbritoferreira.com/data/locations.json'
+for note in glitches:
+    # Keep these links explicit. A nearby building may belong to a different mission.
+    gate=note.get('afterMission')
+    targets=([gate] if gate else [])+note['targets']
+    linked_rows=list(dict.fromkeys(i for key in targets for i in contexts[key]))
+    pin_rows=[i for key in note['pins'] for i in contexts[key]]
+    for i in set(linked_rows+pin_rows):
+        rows[i].setdefault('links',[]).append(len(rows))
+    patched=note['status']=='patched'
+    disputed_trick=note['status']=='disputed' and note['kind']=='trick'
+    fields={'Was passiert':'summary','Laut Bericht' if disputed_trick else 'Vorgehen':'steps','Abhilfe':'remedy'}
+    reported=note.get('reportedOn')
+    date_label='Behoben am' if patched else 'Veröffentlicht am'
+    version=note.get('version')
+    if version=='1.003.001':
+        version='PS5 '+version
+    sources=reference(note)
+    if (note.get('sourceIDs') or note.get('origin')=='map') and map_reports not in sources:
+        sources.append(map_reports)
+    if not sources:
+        raise ValueError(f"{note['id']} needs a source")
+    entry('glitches',note['en']['title'],[ch(note.get('chapter')),
+        f"Nach Mission {mission_numbers[gate]}" if gate else None,
+        glitch_kinds[note['kind']],None if patched else glitch_risks.get(note['risk'])],[
+        ('Frühestens nach',names.get(gate)),
+        ('Hinweis','Dieser Trick ist umstritten. Verlass dich beim Weiterspielen nicht darauf.' if disputed_trick else None),
+        *((label,note['en'].get(key)) for label,key in fields.items()),
+        ('Spielversion',version),(date_label,reported),
+        ('Herkunft','Automatisch aus der verlinkten Quelle übernommen.' if note.get('origin') else None)],
+        chapter=note.get('chapter'),group=glitch_status[note['status']],ref=sources,
+        spoiler=any(rows[i].get('hide') for i in linked_rows))
+    row=rows[-1]
+    row.update(issue=note['kind'],risk=note['risk'],status=note['status'])
+    # Keep translations local. Two reports may share an English title or phrase
+    # yet require different German copy, and neither should change a mission name.
+    row['nameDe']=note['de']['title']
+    row['fieldsDe']={label:note['de'][key] for label,key in fields.items() if note['en'].get(key)}
+    if reported:
+        row['fieldsDe'][date_label]=datetime.date.fromisoformat(reported).strftime('%d.%m.%Y')
+    if note.get('sourceIDs'):
+        row['sourceIDs']=note['sourceIDs']
+    if gate:
+        row['after']=contexts[gate][0]
+    if linked_rows:
+        row['links']=linked_rows
+    for key in note['pins']:
+        p=marks[key]
+        title=p.get('title','')
+        if not title or re.search(r' [a-f0-9]{8,}$',title):
+            title='Markierung'
+        row.setdefault('spots',[]).append({'name':title,'sub':anchor(p),'p':pos(p),'ref':pin_sources(p)})
+labels={'safes':'Safes','doors':'Zugänge','reports':'Fundberichte','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','glitches':'Glitches & Tipps','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
 notesde={'fixed':'Die Karte nennt eine feste Kombination. Führende Nullen gehören zum Code.','possible':'Das Spiel wählt eine der angegebenen Kombinationen aus.','reported':'Aus Spielerberichten. Die Kombination kann in deinem Spiel abweichen.','dynamic':'Das Spiel legt den Code fest. Achte auf Hinweise in der Umgebung.','none':'Kein Zahlencode hinterlegt. Für den Zugang können weitere Bedingungen gelten.','unknown':'Die Quellen nennen keine eindeutige Kombination oder Öffnungsmethode.'}
-labels_en=dict(zip(labels,('Safes','Access codes','Reports','Chapter plan','Missions','Side jobs','Missables','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
+labels_en=dict(zip(labels,('Safes','Access codes','Reports','Chapter plan','Missions','Side jobs','Missables','Glitches & tips','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
 labels_en['all']='All sections'
 notes_en={
 'fixed':'The map lists a fixed code. Include any leading zeros.',
@@ -172,6 +232,14 @@ notes_en={
 'none':'No numeric code listed. You may still need to meet other conditions.',
 'unknown':'No confirmed combination or opening method in the sources.'}
 en={
+ 'Dokumentiert':'Documented','Behoben':'Patched','Umstritten':'Disputed','Fehler':'Bug','Besonderheit':'Oddity',
+ 'Fortschritt gefährdet':'Progress at risk','Verlustrisiko':'Risk of loss','Was passiert':'What happens','Vorgehen':'Steps',
+ 'Abhilfe':'Workaround','Spielversion':'Game version','Veröffentlicht am':'Published on','Behoben am':'Fixed on',
+ 'Laut Bericht':'Reported method','Herkunft':'Origin','Alle Hinweise':'All tips',
+ 'Automatisch aus der verlinkten Quelle übernommen.':'Automatically added from the linked source.',
+ 'Dieser Trick ist umstritten. Verlass dich beim Weiterspielen nicht darauf.':'This trick is disputed. Do not rely on it for progress.',
+ **{f'Nach Mission {n}':f'After mission {n}' for n in mission_numbers.values()},
+ 'Fehler und Abhilfe':'Bugs and fixes','Tricks':'Tricks','Besonderheiten':'Oddities','Mit Risiko':'With risks',
  'Fester Code':'Fixed code','Mehrere möglich':'Several possible','Spielerbericht':'Player report','Im Spiel ermittelt':'Set in game','Ohne Zahlencode':'No numeric code','Unbekannt':'Unknown',
  'Ort unbestätigt':'Exact location unconfirmed', 'Markierung':'Marker','Ungeprüfte Angabe':'Unverified','Widersprüchliche Angaben':'Conflicting reports','Separaten Spielstand anlegen.':'Create a separate save.',
  'Missionscodes':'Mission codes','Direkt zugeordnet':'Linked locations','Wissenswertes':'Good to know','Fundhinweis':'Where to look','Überblick':'Overview','Vorher separat speichern':'Create a separate save beforehand',
@@ -217,6 +285,11 @@ page=r'''<!doctype html>
 @media(max-width:820px){body{padding-top:14px}.hero{margin-bottom:10px}.layout{display:block}nav{position:relative;top:auto;flex-direction:row;gap:4px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:thin}.tab{flex:none;padding-inline:12px;background:var(--panel)}.vista{right:-70px}.stats{gap:6px 12px;font-size:14px}.record>summary{padding:15px 14px;gap:10px}.detail{padding-inline:14px}.filters{flex-wrap:wrap}.filters select{flex:1}.filters select:only-of-type{max-width:70%}.switch{margin-left:0}.hero:after{background:linear-gradient(90deg,#102d3a8a 30%,transparent 100%)}}
 @media(max-width:560px){.hero{border-radius:16px}.intro{padding:19px 16px 16px}.kicker{font-size:10px;letter-spacing:1.6px}.vista{height:92%;right:-29px;bottom:12px}.stats{position:relative;z-index:0;font-size:12px;gap:6px 12px}.stats:before{content:"";position:absolute;inset:-14px -17px -18px;z-index:-1;background:linear-gradient(transparent,#0b212df5 38%)}h1{font-size:54px;margin-bottom:18px}.tab{font-size:14px}.search{gap:6px}.search>button{padding-inline:10px;font-size:14px}.record .title{font-size:16px}.sub{font-size:13px}.right{max-width:95px;text-align:right}.record summary code{font-size:18px}.badge{font-size:11px}.heading{margin-top:5px}.filters{gap:6px}.filters select{padding-inline:8px;font-size:14px}.switch{font-size:13px;padding:0}.switch input{margin:0}.filters.hasBoth .switch{flex-basis:100%}.filters.hasBoth select{flex:1}.record>summary{padding:15px 12px;gap:8px}.detail{font-size:15px}}@media(max-width:370px){.stats{font-size:11px;gap:5px 8px}.intro{padding-inline:12px}.title{font-size:15px!important}.right{max-width:74px}.vista{right:-55px}}
 #lang{position:absolute;top:10px;right:12px;padding:5px 13px;border-radius:22px;border-color:#86c5bd;background:#122e39eb;color:#ccfff1;font-weight:650;font-size:14px;letter-spacing:.1px}#lang:hover{background:#1b3d4c}#lang:focus-visible{outline-offset:1px}@media(max-width:370px){#lang{font-size:13px;top:7px;right:7px;padding-inline:10px}.kicker{gap:7px;letter-spacing:1px}}
+.related{border-top:1px solid var(--line);margin-top:5px}
+.related>summary{padding:10px 0;color:var(--cream);font-weight:600;min-height:44px}
+.related>.detail{padding:0 0 12px 12px;border-left:2px solid var(--line)}
+.related .detail>h3:first-child{margin-top:5px}
+.related .badge{margin-left:8px}.disputed{color:var(--gold)}.documented{color:var(--mint)}
 </style>
 </head>
 <body>
@@ -237,8 +310,8 @@ page=r'''<!doctype html>
 </header>
 <noscript>
 <p><a href="#de">Deutsch</a> · <a href="#en" lang="en">English</a></p>
-<p>Diese Vorschau enthält Codes und Missionen. In einem Browser mit JavaScript stehen auch alle Filter und Einträge zur Verfügung.</p>
-<p lang="en">This preview lists codes and missions. Open the file in a browser with JavaScript to see all entries and filters.</p>
+<p>Diese Vorschau enthält Codes, Missionen und Glitches. In einem Browser mit JavaScript stehen auch alle Filter und Einträge zur Verfügung.</p>
+<p lang="en">This preview lists codes, missions and glitches. Open the file in a browser with JavaScript to see all entries and filters.</p>
 __FALLBACK__</noscript>
 <section class="layout" hidden id="reader">
 <nav aria-label="Bereiche" id="tabs"></nav>
@@ -279,8 +352,12 @@ function translated(text,de){
 }
 function localize(r,de){
  const t=s=>translated(s,de);
- const a=(r.a||[]).map(([k,v])=>[t(k),k==='Marker'?v:Array.isArray(v)?v.map(t):t(v)]);
- return {...r,name:t(r.name),sub:t(r.sub),groupName:t(r.g),a};
+ const name=r.nameDe?(de?r.nameDe:r.name):t(r.name);
+ const a=(r.a||[]).map(([k,v])=>{
+   if(r.fieldsDe?.[k])return [t(k),de?r.fieldsDe[k]:v];
+   return [t(k),k==='Marker'?v:Array.isArray(v)?v.map(t):t(v)];
+ });
+ return {...r,name,sub:t(r.sub),groupName:t(r.g),a,spots:r.spots?.map(p=>localize(p,de))};
 }
 const german=entries.map(r=>localize(r,true)),english=entries.map(r=>localize(r,false));
 let isGerman=true,rows=german,labels=labelsDe,notes=notesDe,tips;
@@ -294,6 +371,7 @@ const tipsDe={
  story:'Von den Voraussetzungen bis zur Belohnung. Erst beim Aufklappen siehst du den Ablauf und mögliche Verluste.',
  quests:'Das Kapitel ist eine Orientierung. Anrufe, frühere Aufträge und Tageszeit können den Start verschieben.',
  misses:'Einträge mit eigenem Warnhinweis. Weitere befristete Nebenjobs findest du im Kapitelplan.',
+ glitches:'Prüfe die Spielversion und speichere vor riskanten Versuchen separat. Spielerberichte können je nach Version und Spielstand abweichen.',
  eggs:'Der Abstand bezieht sich auf den nächsten benannten Ort. Die Hinweise im Eintrag helfen dir bei der Suche.',
  goals:'So wird jede der 35 Kategorien gewertet. In der Checkliste findest du die einzelnen Aufgaben und Sammelobjekte.',
  items:'Einzelne Einträge für die 100-%-Liste. Wähle eine Kategorie, um zum Beispiel Flamingos oder Karten zu finden.',
@@ -311,6 +389,7 @@ const tipsEn={
  story:'From prerequisites to rewards. Expand a mission for a walkthrough and to see what you might lose.',
  quests:'The chapter is a rough guide. Calls, earlier jobs and time of day can affect when you can start.',
  misses:'These tasks have their own warnings. Check the chapter plan for other time-sensitive side jobs.',
+ glitches:'Check your game version and use a separate save before trying anything risky. Player reports may vary by version and save.',
  eggs:'Distances are measured from the nearest named location. Open an entry for clues.',
  goals:'See how each of the 35 categories counts towards 100%. The checklist lists individual tasks and collectibles.',
  items:'Tasks for the 100% checklist. Choose a category to find flamingos, cards or other collectibles.',
@@ -322,8 +401,13 @@ const tipsEn={
 };
 const norm=s=>String(s).replace(/[ßẞ]/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c,r.icon];
-const searchable=r=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker'))].join(' ');
-const hay=german.map((r,i)=>norm(searchable(r)+' '+searchable(english[i])));
+const searchable=(r,locale)=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),
+ ...(r.spots||[]).map(p=>p.name+' '+p.sub),
+ ...(r.links||[]).filter(i=>!locale[i].hide).map(i=>{
+   const link=locale[i];
+   return link.kind==='story'?'mission '+Number(link.icon)+' '+link.name:link.name;
+ })].join(' ');
+const hay=german.map((r,i)=>norm(searchable(r,german)+' '+searchable(english[i],english)));
 function rank(r,words){
  const matches=s=>words.every(w=>s.includes(w));
  if(r.c && matches(r.c))return 0;
@@ -360,7 +444,8 @@ function selectKind(next,keep=false,filters=null){
  const extras=[];
  if(kind==='safes')extras.push(['Mit Codeangabe','@codes']);
  else groups.sort((a,b)=>tr(a).localeCompare(tr(b),say('de','en')));
- options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
+ if(kind==='glitches')extras.push(['Fehler und Abhilfe','@bug'],['Tricks','@trick'],['Besonderheiten','@oddity'],['Mit Risiko','@risk']);
+ options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':kind==='glitches'?'Alle Hinweise':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
  const chapters=Array.from(new Set(active.map(r=>r.ch).filter(n=>n!=null))).sort();
  const list=chapters.map(n=>[n===0?'Prolog':'Kapitel '+n,String(n)]);
  if(chapters.length && active.some(r=>r.ch==null))list.push(['Ohne Kapitel','none']);
@@ -370,12 +455,21 @@ function selectKind(next,keep=false,filters=null){
  if(filters){$('group').value=filters.group;$('ch').value=filters.chapter}
  render();
 }
+function acceptsGroup(r,group){
+ if(!group)return true;
+ if(group==='@codes')return !!r.c;
+ if(!group.startsWith('@'))return r.g===group;
+ if(r.status==='patched')return false;
+ if(group==='@risk')return ['progress','loss','missable'].includes(r.risk);
+ if(group==='@trick'&&r.status==='disputed')return false;
+ return group==='@'+r.issue;
+}
 function render(){
  const words=norm($('query').value).split(' '), group=$('group').value, chapter=$('ch').value, allow=$('spoiler').checked;
  const gated=!allow && (kind==='choices'||kind==='endings');
  hits=gated?[]:rows.filter((r,i)=>{
    if(kind!=='all' && r.kind!==kind || !allow && r.hide)return false;
-   if(group && (group==='@codes'?!r.c:r.g!==group))return false;
+   if(!acceptsGroup(r,group))return false;
    if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
    return words.every(w=>/^\d{4,8}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
  });
@@ -407,19 +501,40 @@ function card(r){
    right.append(element('code',parts.length>1?parts.length+'×':r.c));
  }
  if(r.s)right.append(element('span',r.groupName,'badge '+r.s));
+ if(r.status)right.append(element('span',r.groupName,'badge '+r.status));
  if(r.hide)right.append(element('span','Spoiler','badge reported'));
  const arrow=element('span',null,'arrow');arrow.setAttribute('aria-hidden','true');
  head.append(info,right,arrow);root.append(head);
  root.addEventListener('toggle',()=>{if(root.open&&root.children.length===1)root.append(detail(r))});
  return root;
 }
-function detail(r){
+function related(r){
+ const box=element('details',null,'related'), head=element('summary',r.name);
+ if(r.status)head.append(element('span',r.groupName,'badge '+r.status));
+ if(r.sub)head.append(element('span',r.sub,'sub'));
+ box.append(head);
+ box.addEventListener('toggle',()=>{if(box.open&&box.children.length===1)box.append(detail(r,false))});
+ return box;
+}
+function detail(r,allowLinks=true){
  const d=element('div',null,'detail');
  if(r.c){
   const codes=element('div',null,'codes');
   r.c.split(/\s*\/\s*/).forEach(code=>codes.append(element('code',code)));d.append(codes);
  }
  if(r.s)d.append(element('h3',r.groupName),element('p',notes[r.s]));
+ const links=allowLinks&&r.links?r.links.map(i=>rows[i]).filter(item=>!item.hide||$('spoiler').checked):[];
+ const history=[];
+ if(links.length&&r.kind!=='glitches'){
+   const current=[],later=[];
+   for(const note of links){
+     if(note.status==='patched'||(note.status==='disputed'&&note.issue==='trick'))history.push(note);
+     else if(rows[note.after]===r)later.push(note);
+     else current.push(note);
+   }
+   if(current.length)d.append(element('h3',labels.glitches),...current.map(related));
+   if(later.length)d.append(element('h3',say('Nach dieser Mission','After this mission')),...later.map(related));
+ }
  for(const [title,content] of r.a||[]){
    d.append(element('h3',title));
    if(Array.isArray(content)){
@@ -429,8 +544,12 @@ function detail(r){
    }else d.append(element('p',content));
  }
  if(r.p)d.append(element('h3',tr('Spielkoordinaten')),element('div','X '+r.p[0]+'   ·   Y '+r.p[1],'point'));
+ if(r.spots)d.append(element('h3',tr('Markierungen')),...r.spots.map(related));
+ if(links.length&&r.kind==='glitches')d.append(element('h3',say('Passende Einträge','Related entries')),...links.map(related));
+ if(history.length)d.append(element('h3',say('Frühere Korrekturen und umstrittene Tricks','Past fixes and disputed tricks')),...history.map(related));
  if(r.ref){
    d.append(element('h3',tr('Quellen')));
+   if(r.sourceIDs)d.append(element('span','Open GTA 6 Map · fbritoferreira · CC BY 4.0 · '+r.sourceIDs.join(' · '),'sub'));
    const sources=element('div',null,'source');
    r.ref.forEach((url,i)=>{
      const link=element('a',(i+1)+' · '+new URL(url).hostname.replace(/^www\./,'')+' ↗');
@@ -491,20 +610,43 @@ fallback=[]
 for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'English')]:
     def translated(text):
         return html.escape(plain_text(str(text), lang == 'de'))
+    def row_name(record):
+        if 'nameDe' in record:
+            return html.escape(record['nameDe'] if lang=='de' else record['name'])
+        return translated(record['name'])
     fallback.append(f'<section lang="{lang}" id="{lang}"><h2>{language}</h2>')
-    for kind in ['safes','doors','reports','chapters','story','quests']:
+    for kind in ['safes','doors','reports','chapters','story','quests','glitches']:
         fallback.append('<h3>'+headings[kind]+'</h3>')
-        for r in rows:
-            if r['kind']!=kind or (kind=='safes' and not r.get('c')): continue
-            name=translated(r['name'])
+        for index,r in enumerate(rows):
+            if r['kind']!=kind or (kind=='safes' and not r.get('c')) or r.get('hide'): continue
+            name=row_name(r)
             code=html.escape(r.get('c',''))
-            state=translated(r.get('g','')) if r.get('s') else ''
+            state=translated(r.get('g','')) if r.get('s') or r.get('status') else ''
             number=html.escape(str(r.get('icon','')))
-            fallback.append(f'<details><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
+            fallback.append(f'<details id="{lang}-{index}"><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
             for k,v in r.get('a',[]):
                 if k=='Marker': continue
-                text=' · '.join(map(translated,v)) if isinstance(v,list) else translated(v)
+                if k in r.get('fieldsDe',{}):
+                    text=html.escape(r['fieldsDe'][k] if lang=='de' else v)
+                else:
+                    text=' · '.join(map(translated,v)) if isinstance(v,list) else translated(v)
                 fallback.append('<p><b>'+translated(k)+'</b><br>'+text+'</p>')
+            for spot in r.get('spots',[]):
+                x,y=spot['p']
+                fallback.append(f'<p>{translated(spot["name"])} · {translated(spot["sub"])} · X {x}, Y {y}</p>')
+            for i in r.get('links',[]):
+                target=rows[i]
+                if target.get('hide') or target['kind'] not in ('story','quests','glitches'): continue
+                section=headings[target['kind']]
+                if target.get('after')==index:
+                    section='Nach dieser Mission' if lang=='de' else 'After this mission'
+                status_text=' · '+translated(target['g']) if target.get('status') else ''
+                fallback.append(f'<p><a href="#{lang}-{i}">{section} · {row_name(target)}{status_text}</a></p>')
+            if kind=='glitches':
+                if r.get('sourceIDs'):
+                    fallback.append('<p>Open GTA 6 Map · fbritoferreira · CC BY 4.0 · '+html.escape(' · '.join(r['sourceIDs']))+'</p>')
+                for url in r.get('ref',[]):
+                    fallback.append(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">{html.escape(urlparse(url).hostname)} ↗</a> ')
             fallback.append('</details>')
     fallback.append('</section>')
 for name,value in [('SAFES',len(safes)),('CODES',totalcodes),('STORY',len(missions)),('DATE',stamp),('DATE_EN',manifest['updated'][:10]),('DE',encoded(de)),('EN',encoded(en)),('LABELS_EN',encoded(labels_en)),('NOTES_EN',encoded(notes_en)),('LABELS',encoded({**labels,'all':'Alle Bereiche'})),('NOTES',encoded(notesde)),('FALLBACK',''.join(fallback)),('ROWS',encoded(rows))]:

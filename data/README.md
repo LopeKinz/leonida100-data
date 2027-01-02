@@ -36,6 +36,23 @@ The base files contain English. Supply German strings under `i18n/de.json` using
 | `movedMarkers` | Maps retired checklist IDs to their surviving map markers. The player keeps the find. |
 | `hintCodes` | Searchable numbers in the location description. They can apply to a nearby door or a single job. Only the marker’s own combination goes in `code`. |
 
+## Glitches and fixes
+
+Each entry in `glitches.json` has a stable `glitch-…` ID. Personal bookmarks and results in Leonida backups depend on it. Put `title`, `summary` and any `steps` or `remedy` inside both `en` and `de`. The two texts are published together. A correction belongs under the same ID.
+
+| Field | How to use it |
+|---|---|
+| `kind` | `trick`, `bug` or `oddity` |
+| `status` | `reported` for player reports, `documented` for an explained mechanic, `disputed` when sources disagree, `patched` for a dated Rockstar fix. Omit instructions for reproducing patched exploits. |
+| `risk` | `low`, `progress` for a blocker, `missable` for a limited opportunity, `loss` for possible loss of items or money |
+| `chapter`, `afterMission` | Optional earliest chapter and prerequisite. Use a prerequisite when an activity only becomes available after finishing a mission. |
+| `targets`, `pins` | Lists of directly related IDs and exact map points. Leave them empty when the location is uncertain. These links never mark a task complete. |
+| `sources`, `sourceIDs` | Cite the HTTPS source and include the original IDs for Open GTA 6 Map locations. |
+| `reportedOn`, `version` | Optional source date in YYYY-MM-DD format and an explicitly stated release number. PS5 package numbers use a different numbering scheme from Rockstar title updates. |
+| `origin` | The automatic importer sets `support`, `map` or `guide`. Leave it out for manually written reports. |
+
+The [daily refresh](../README.md#glitches-und-lösungen) preserves existing IDs. Test new recognition rules with `python3 tools/sync_glitches.py --test`. New or ambiguous submissions should cite the source and mention the patch level when known.
+
 ## Rules
 
 - **Never change an `id`.** Player progress is stored per id; changing it resets that item for everyone. You may fix a `title`, `tip` or anything else freely.
@@ -65,6 +82,7 @@ The base files contain English. Supply German strings under `i18n/de.json` using
 | `chapters.json` | Prologue + 5 chapters, points of no return, base (`place`) and road to the next chapter (`route`, map coordinates 0 to 1) |
 | `missions.json` | 91 main missions: chapter, character, giver, location, trigger, unlocks |
 | `missables.json` | Time-limited / missable content: `before` is the mission that ends it. With `missionPickup` the linked guide pin can be collected during that mission. Otherwise act beforehand. `quests` identifies the entries that are the same thing (side quests, a meditation spot) |
+| `glitches.json` | Bilingual reports, remedies and dated fixes with source links |
 | `trophies.json` | All 55 trophies/achievements |
 | `places.json` | Names printed on the map: position, kind and the zoom level they appear at |
 | `choices.json` | Story decisions, relationship/criminal profile systems, endings, per-chapter flowcharts |

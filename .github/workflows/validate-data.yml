@@ -26,6 +26,7 @@ jobs:
         run: |
           python tools/sync_gtavimap.py --test
           python tools/sync_open_gta6_map.py --test
+          python tools/sync_glitches.py --test
       # Apps only download when manifest.json "updated" changes, so stamp every content
       # change on main (hand edits on GitHub included). Bot pushes don't retrigger workflows.
       - name: Stamp manifest
