@@ -108,12 +108,13 @@ for c in chapters:
       ('Story',story),('Nebenjobs ab diesem Kapitel',jobs)],chapter=n,p=c['place'])
 for m in missions:
     p=m.get('location')
-    before=[i['title'] for i in misses if m['id'] in [i.get('before'), *(i.get('alsoBefore') or [])]]
+    during=[i['title'] for i in misses if i.get('missionPickup') and m['id']==i.get('before')]
+    before=[i['title'] for i in misses if not i.get('missionPickup') and m['id'] in [i.get('before'), *(i.get('alsoBefore') or [])]]
     before.extend(i['title'] for i in sets['optional'] if i.get('availableUntil')==m['id'] and not any(i['id'] in (d.get('quests') or []) for d in misses))
     entry('story',m['name'],[ch(m['chapter']),m.get('character'),m.get('region')],[
-      ('Vor dem Start erledigen',before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or m.get('loses') else None),
+      ('Vor dem Start erledigen',before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or during or m.get('loses') else None),
       ('Voraussetzungen',names_for(m.get('requires'))),('Kontakt',m.get('giver')),('Start',m.get('trigger')),('Wartezeit',m.get('wait')),('Benötigt',m.get('needs')),
-      ('Verpassbar',m.get('missables')),('Geht verloren',m.get('loses')),('Bleibt erhalten',m.get('keeps')),*guide(m),
+      ('Während der Mission',during),('Verpassbar',m.get('missables')),('Geht verloren',m.get('loses')),('Bleibt erhalten',m.get('keeps')),*guide(m),
       ('Ablauf',m.get('description')),('Belohnungen',m.get('rewards')),('Freischaltungen',m.get('unlocks')),
       ('In der Nähe · bis 250 m Luftlinie',nearby(p,m.get('guidePoints') or []) if p else None)],chapter=m['chapter'],p=p,ref=reference(m),icon=str(m['number']).zfill(2))
 for opt in (True,False):
@@ -168,7 +169,7 @@ en={
  'Fester Code':'Fixed code','Mehrere möglich':'Several possible','Spielerbericht':'Player report','Im Spiel ermittelt':'Set in game','Ohne Zahlencode':'No numeric code','Unbekannt':'Unknown',
  'Ort unbestätigt':'Exact location unconfirmed', 'Markierung':'Marker','Ungeprüfte Angabe':'Unverified','Widersprüchliche Angaben':'Conflicting reports','Separaten Spielstand anlegen.':'Create a separate save.',
  'Missionscodes':'Mission codes','Direkt zugeordnet':'Linked locations','Wissenswertes':'Good to know','Fundhinweis':'Where to look','Überblick':'Overview','Vorher separat speichern':'Create a separate save beforehand',
- 'Verpassbar':'Missable','Nebenjobs ab diesem Kapitel':'Side jobs from this chapter','Vor dem Start erledigen':'Finish before starting','Vorher speichern':'Save beforehand',
+ 'Verpassbar':'Missable','Nebenjobs ab diesem Kapitel':'Side jobs from this chapter','Vor dem Start erledigen':'Finish before starting','Vorher speichern':'Save beforehand','Während der Mission':'During the mission',
  'Voraussetzungen':'Prerequisites','Kontakt':'Contact','Wartezeit':'Wait time','Benötigt':'Required','Geht verloren':'Lost','Bleibt erhalten':'Kept','Ablauf':'Walkthrough',
  'Belohnungen':'Rewards','Freischaltungen':'Unlocks','In der Nähe · bis 250 m Luftlinie':'Nearby · within a 250 m radius','Hinweis':'Note','Vor dem Start von':'Before starting',
  'Frühestens nach':'Available after','Vorher erledigen':'Finish first','Zeitpunkt':'When','Ort':'Location','Ziel':'Objective','Tipp':'Tip','Belohnung':'Reward','Preis':'Price','Typ':'Type',

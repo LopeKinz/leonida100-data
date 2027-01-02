@@ -216,6 +216,7 @@
    "character": "Jason",
    "deadline": "Before Donnie's car is destroyed",
    "before": "m18-don-gone",
+   "missionPickup": "map-native_unique_weapons-weapon_donnies_h_l_38",
    "trigger": "At Donnie's trailer, open the trunk of his car and take the revolver before the car is destroyed.",
    "location": {
     "x": 0.537215,
@@ -236,6 +237,7 @@
    "character": "Jason",
    "deadline": "During “VCIA Takedown”",
    "before": "m82-vcia-takedown",
+   "missionPickup": "map-ogm-unique-weapon-093",
    "trigger": "Near the end of “VCIA Takedown”, pick the machine gun up off the ground.",
    "consequence": "The unique weapon is lost unless you pick it up.",
    "status": "confirmed",

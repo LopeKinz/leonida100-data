@@ -31,7 +31,7 @@ SCHEMA = {
                "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
     "CodeReport": "id:str name:str codes:str* note:str sources:str*",
     "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
-    "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
+    "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? missionPickup:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
     "Missables": "missables:Missable*",
     "Step": "title:str text:str hours:str?",
@@ -354,6 +354,11 @@ for m in missables:
     stops = ([m["before"]] if m.get("before") else []) + (m.get("alsoBefore") or [])
     for stop in stops: known(stop, mission_by_id, f"{w}.before")
     if len(set(stops)) != len(stops) or m.get("unlockedBy") in stops: err(f"{w}: contradictory deadlines")
+    if pin := m.get("missionPickup"):
+        known(pin, points, f"{w}.missionPickup")
+        mission = mission_by_id.get(m.get("before"), {})
+        if pin not in (mission.get("guidePoints") or []) or m.get("quests") or len(stops) != 1:
+            err(f"{w}: a mission pickup must be a guide pin of one mission")
     for q in m.get("quests") or []: known(q, items, f"{w}.quests")
 
 # ---- Trophies
