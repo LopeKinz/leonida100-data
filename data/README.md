@@ -19,7 +19,7 @@ python tools/build_guide.py
 
 ## Languages and progress
 
-The base files contain English. Supply German strings under `i18n/de.json` using exact English text as keys. Keep identity mappings for proper names. A translated title must never replace a mission ID, an item ID, a link, a choice effect or a save key. Check both language versions of any code, including leading zeroes. A word selected from a password menu may differ in German.
+The base files contain English. Supply German strings under `i18n/de.json` using exact English text as keys. Keep identity mappings for proper names. The validator checks all item titles and group names, complete region strings, location labels, rewards, requirements and mission text. A numbered activity or a location including a district needs its own entry. A translated title must never replace a mission ID, an item ID, a link, a choice effect or a save key. Check both language versions of any code, including leading zeroes. A word selected from a password menu may differ in German.
 
 | Field | How the app uses it |
 |---|---|

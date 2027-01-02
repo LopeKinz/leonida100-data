@@ -151,10 +151,14 @@ for rows, field in [(missions, "name"), (chapters, "name"), (trophies, "name"), 
     for row in rows:
         if row[field] not in translations:
             err(f"i18n/de.json: missing title {row[field]!r}")
-for row in missions + item_files["items/optional.json"]["items"]:
-    for field in ("trigger", "timing", "guideCodes", "trivia", "missables"):
+# Cover descriptions as well as titles, including compound locations and numbered activities.
+for row in [*missions, *(item for group in item_files.values() for item in group["items"])]:
+    for field in ("title", "region", "trigger", "timing", "guideCodes", "trivia", "missables", "goal",
+                  "description", "reward", "rewards", "wait", "needs", "unlocks", "loses", "keeps",
+                  "group", "kind", "location", "tip", "chapterNote"):
         value = row.get(field)
         if not value: continue
+        if isinstance(value, dict): value = value["label"]
         for line in value if isinstance(value, list) else [value]:
             if line not in translations:
                 err(f"i18n/de.json: missing {row['id']}.{field}: {line!r}")

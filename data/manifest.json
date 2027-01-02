@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-01T23:44:15Z",
+ "updated": "2027-01-01T23:59:41Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -137,7 +137,7 @@
   "items/videogames.json": "407f12450b6b630b8d2e3f836c844036bebddeec77147f9d8e8fac0effc421e3",
   "items/waink-loc.json": "6e2e472d6e46cba570fe113b2d57b892af522cf8d4ba1c0b1aa3fac19c8b069e",
   "items/weapons.json": "8dbc5cdc153c15c5bf7375e43f22da3dacc010bc897eec345d856de327646129",
-  "i18n/de.json": "8e59cfc062da881b2c3c69192ad6e18f964b8f9a16a22a8e1305b4b80c697269",
+  "i18n/de.json": "9b2a2e73777d147c7a093f6267e00693b8a1ad9bbd9a56a55da78bd29dd05626",
   "map/index.json": "705860bb8cb85e8b99f4ec6dbd0d9f5a4d242e762051e391d6cf1a2888608267",
   "map/keypad-doors.json": "6603429d1a7854c1e6adcb83a0de4e07b847b8d7e93da04f2c335cc9591538db",
   "map/native-1010-murals.json": "314d4484ec1cb3283b1633d3fc3f351c09084955b48aa6325c7f4f623cc50c7b",

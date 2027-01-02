@@ -226,7 +226,11 @@ page=r'''<!doctype html>
 <div class="stats"><span><b>__SAFES__</b> Safes</span><span><b>__CODES__</b> <span id="codesLabel">mit Codeangaben</span></span><span><b>__STORY__</b> <span id="storyLabel">Missionen</span></span></div></div>
 <button hidden id="lang" lang="en" aria-label="Switch to English">English</button>
 </header>
-<noscript><p>Diese Vorschau zeigt die Codeliste und die Missionen. Öffne die Datei in einem Browser mit JavaScript für alle Einträge und Filter.</p>__FALLBACK__</noscript>
+<noscript>
+<p><a href="#de">Deutsch</a> · <a href="#en" lang="en">English</a></p>
+<p>Diese Vorschau enthält Codes und Missionen. In einem Browser mit JavaScript stehen auch alle Filter und Einträge zur Verfügung.</p>
+<p lang="en">This preview lists codes and missions. Open the file in a browser with JavaScript to see all entries and filters.</p>
+__FALLBACK__</noscript>
 <section class="layout" hidden id="reader">
 <nav aria-label="Bereiche" id="tabs"></nav>
 <main>
@@ -242,12 +246,12 @@ page=r'''<!doctype html>
 <div class="end"><button id="reset">Filter zurücksetzen</button><button id="up">Nach oben ↑</button></div>
 </main></section>
 <footer id="footerDe">
-<p><strong>Leonida · Stand __DATE__</strong> · Inoffizieller GTA VI Guide auf Basis von <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Texte sind zum Teil maschinell übersetzt. Namen und einzelne Angaben bleiben auf Englisch. Einträge aus Fanquellen können sich widersprechen oder je nach Spielstand abweichen. Storydetails in geöffneten Einträgen können Handlungsverläufe verraten.</p>
+<p><strong>Leonida · Stand __DATE__</strong> · Inoffizieller GTA VI Guide auf Basis von <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Deutsche Missionsnamen sind teilweise redaktionelle Übersetzungen. Eigennamen von Geschäften und Orten bleiben erhalten. Einzelne Beschreibungen wurden maschinell vorübersetzt. Einträge aus Fanquellen können sich widersprechen oder je nach Spielstand abweichen. Storydetails in geöffneten Einträgen können Handlungsverläufe verraten.</p>
 <p>Kartendaten von <a href="https://jeanropke.github.io/GTAVIMap/" target="_blank" rel="noopener noreferrer">Jean Ropke · GTAVIMap</a> und <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map</a> © 2026 fbritoferreira und Mitwirkende, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Koordinaten umgerechnet, Beschreibungen redigiert, überlappende Angaben verknüpft. Ortsnamen und Abstände sind Näherungen. Alle Rechte an GTA VI liegen bei den jeweiligen Rechteinhabern.</p>
 <p>Die Suche funktioniert offline. Nur beim Öffnen eines Quellenlinks ist eine Verbindung nötig. Dieser Guide liest oder ändert keine Spielstände.</p>
 </footer>
 <footer id="footerEn" hidden lang="en">
-<p><strong>Leonida · Updated __DATE_EN__</strong> · Unofficial GTA VI guide based on <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Fan sources may disagree and details can vary by playthrough. Expanded entries can reveal story events.</p>
+<p><strong>Leonida · Updated __DATE_EN__</strong> · Unofficial GTA VI guide based on <a href="https://github.com/LopeKinz/leonida100-data" target="_blank" rel="noopener noreferrer">Leonida 100% Data</a>. Fan sources may disagree and details can vary by playthrough. Some German names are editorial translations. Expanded entries can reveal story events.</p>
 <p>Map data by <a href="https://jeanropke.github.io/GTAVIMap/" target="_blank" rel="noopener noreferrer">Jean Ropke · GTAVIMap</a> and <a href="https://github.com/fbritoferreira/gta6" target="_blank" rel="noopener noreferrer">Open GTA 6 Map</a> © 2026 fbritoferreira and contributors, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Coordinates converted, descriptions edited and overlapping entries linked. Place names and distances are approximate. All rights to GTA VI belong to their respective owners.</p>
 <p>Search works offline. Only source links need a connection. This guide never reads or modifies game saves.</p>
 </footer>
@@ -458,19 +462,42 @@ $('reader').hidden=false;$('lang').hidden=false;
 language(true,false);
 </script>
 </body></html>'''
+# File viewers may disable scripts. Preserve both languages there, including digits and player reports.
+def plain_text(text, german):
+    dictionary = de if german else en
+    if text in dictionary:
+        return dictionary[text]
+    if ' · ' in text:
+        return ' · '.join(plain_text(s, german) for s in text.split(' · '))
+    if text.startswith('vor '):
+        return ('vor ' if german else 'before ') + plain_text(text[4:], german)
+    if german:
+        return text
+    text = re.sub(r'^Kapitel (\d+)$', r'Chapter \1', text)
+    text = re.sub(r'^(\d+) Missionen$', r'\1 missions', text)
+    text = re.sub(r'^(\d+) Nebenjobs$', r'\1 side jobs', text)
+    return {'1 Mission':'1 mission', '1 Nebenjob':'1 side job'}.get(text, text)
+
 fallback=[]
-for kind in ['safes','doors','chapters','story','quests']:
-    fallback.append('<h2>'+labels[kind]+'</h2>')
-    for r in rows:
-        if r['kind']!=kind or (kind=='safes' and not r.get('c')): continue
-        name=html.escape(r['name'])
-        code=html.escape(r.get('c',''))
-        state=html.escape(r.get('g','')) if kind=='safes' else ''
-        fallback.append(f'<details><summary>{name} <code>{code}</code> {state}</summary><p>{html.escape(r.get("sub",""))}</p>')
-        for k,v in r.get('a',[]):
-            text=html.escape(' · '.join(v) if isinstance(v,list) else str(v))
-            fallback.append('<p><b>'+html.escape(k)+'</b><br>'+text+'</p>')
-        fallback.append('</details>')
+for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'English')]:
+    def translated(text):
+        return html.escape(plain_text(str(text), lang == 'de'))
+    fallback.append(f'<section lang="{lang}" id="{lang}"><h2>{language}</h2>')
+    for kind in ['safes','doors','reports','chapters','story','quests']:
+        fallback.append('<h3>'+headings[kind]+'</h3>')
+        for r in rows:
+            if r['kind']!=kind or (kind=='safes' and not r.get('c')): continue
+            name=translated(r['name'])
+            code=html.escape(r.get('c',''))
+            state=translated(r.get('g','')) if kind in ('safes','reports') else ''
+            number=html.escape(str(r.get('icon','')))
+            fallback.append(f'<details><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
+            for k,v in r.get('a',[]):
+                if k=='Marker': continue
+                text=' · '.join(map(translated,v)) if isinstance(v,list) else translated(v)
+                fallback.append('<p><b>'+translated(k)+'</b><br>'+text+'</p>')
+            fallback.append('</details>')
+    fallback.append('</section>')
 for name,value in [('SAFES',len(safes)),('CODES',totalcodes),('STORY',len(missions)),('DATE',stamp),('DATE_EN',manifest['updated'][:10]),('DE',encoded(de)),('EN',encoded(en)),('LABELS_EN',encoded(labels_en)),('NOTES_EN',encoded(notes_en)),('LABELS',encoded({**labels,'all':'Alle Bereiche'})),('NOTES',encoded(notesde)),('FALLBACK',''.join(fallback)),('ROWS',encoded(rows))]:
     page=page.replace('__'+name+'__',str(value))
 assert '[object Object]' not in page
