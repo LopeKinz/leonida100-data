@@ -13,6 +13,8 @@ here updates every installed app, without a server or an app release. **Keep thi
 | `tools/sync_gtavimap.py` | Pulls map markers from GTAVIMap |
 | `tools/sync_open_gta6_map.py` | Adds what only the Open GTA 6 Map has |
 | `tools/sync_glitches.py` | Adds bilingual reports and checks for explicit Rockstar fixes during the existing map refresh |
+| `tools/sync_speedruns.py` | Manually checks dated runs against the corresponding Speedrun.com boards |
+| `tools/check_guides.py` | Checks translations, sources, story and map links, split lists and timing references |
 | `tools/safe_notes.json` | Reviewed names, clues and reported combinations for safes shared by both maps |
 | `tools/marker_hints.json` | Reviewed access codes, requirements and nearby finds for map points outside safe layers |
 | `tools/stamp_data.py` | Updates the manifest and SHA-256 checksums. Use `--check` to verify them |
@@ -28,6 +30,18 @@ Im [Namensverzeichnis](research/DE-EN.md) stehen deutsche und englische Namen ne
 The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. All 91 story missions and 94 optional entries have German display names. Some translations are editorial, including names that the game may show in English. Some descriptions were initially machine translated. Shop names, locations, brands and characters retain their in-game names.
 
 To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/stamp_data.py` followed by `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
+
+## Speedrun und Spielwissen
+
+Der [zweisprachige Offline-Guide](https://github.com/LopeKinz/leonida100-data/raw/refs/heads/main/research/Leonida-Guide.html) enthält **Spielwissen** und **Speedrun** mit eigenen Filtern. Lade die HTML-Datei herunter und öffne sie im Browser. Die Sprungmarken `#knowledge`, `#speedrun` und `#strategies` öffnen die jeweiligen Bereiche.
+
+Stand 2. Januar 2027 enthält [knowledge.json](data/knowledge.json) 505 Beiträge in beiden Sprachen. Die 264 Speedrun-Beiträge decken alle 91 Hauptmissionen mit mindestens einem eigenen Lösungsweg ab. 32 Etappen verknüpfen alle 130 Stuntsprünge. 16 weitere führen durch die Betriebe von Street Sweeper. Die Etappen sind redaktionelle Vorschläge. Nummern in externen Karten können abweichen. Maßgeblich sind die hinterlegten Marker-IDs.
+
+In [speedrun.json](data/speedrun.json) stehen Start, Ziel, Messregeln, Quellen und ausgewählte Vergleichszeiten für neun Ranglistenkategorien und den separaten Wettbewerb Street Sweeper. Acht Referenzläufe wurden bestätigt. Für Kapitel 4 war keine Zeit gelistet. Die Zeitmarken der Community weichen teils von der normalen Storyreihenfolge ab. So beendet „Willkommen in Vice City“ den gewerteten Lauf von Kapitel 2 und gehört im Storyverzeichnis bereits zu Kapitel 3.
+
+**Sources and maintenance.** The offline guide combines routing ideas from individual walkthroughs, community techniques and [leaderboard rules](https://www.speedrun.com/gtavi). Each article carries its sources. A runner's trick may be patch-dependent. For [Street Sweeper](https://www.speedrun.com/challenges/l0yz9np8-gtavi-street-sweeper-speedrun-challenge), check the challenge window and category restrictions first. Timings are dated examples of verified runs. They are never presented as live world records.
+
+Use `python3 tools/sync_speedruns.py` for a read-only comparison. Run `python3 tools/sync_speedruns.py --test` for offline tests. The explicit `--apply` option updates reference times after validating all categories. It leaves rules, routing advice and the challenge unchanged. After a change, refresh checksums, validate the data, and rebuild the offline guide. See [the schema notes](data/README.md#game-guide-and-speedrun).
 
 ## Missionsteile und Pausen
 

@@ -217,6 +217,15 @@ def item_links():
 def guide_links():
     """Guide references keep a marker alive without sharing a checklist tick with it."""
     links = {}
+    for name, field in [("knowledge", "entries"), ("speedrun", "categories")]:
+        path = DATA / (name + ".json")
+        if not path.exists():
+            continue
+        for entry in json.loads(path.read_text(encoding="utf-8"))[field]:
+            pins = list(entry.get("pins") or [])
+            pins.extend(stop["safe"] for stop in entry.get("stops", []) if stop.get("safe"))
+            for pid in pins:
+                links.setdefault(pid, []).append(entry["id"])
     reports = DATA / "glitches.json"
     if reports.exists():
         for report in json.loads(reports.read_text(encoding="utf-8"))["glitches"]:

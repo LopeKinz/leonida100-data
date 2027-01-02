@@ -2,6 +2,7 @@
 Exit code 1 on errors (CI blocks the push); warnings are only printed."""
 import collections, datetime, json, math, pathlib, re, sys
 from urllib.parse import urlparse
+import check_guides
 
 DATA = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "data")
 errors, warnings, ids = [], [], {}
@@ -39,6 +40,15 @@ SCHEMA = {
     "Glitch": "id:str kind:str status:str risk:str targets:str* pins:str* sources:str* sourceIDs:str*? topics:str*? chapter:int? afterMission:str? "
               "origin:str? version:str? reportedOn:str? en:GlitchText de:GlitchText",
     "Glitches": "glitches:Glitch*",
+    "Handbook": "checked:str entries:Article*",
+    "Article": "id:str group:str de:ArticleText en:ArticleText sources:str* chapter:int? spoiler:bool? keywords:str*? missions:str*? pins:str*? items:str*? categories:str*? strategy:str?",
+    "ArticleText": "title:str summary:str steps:str* note:str?",
+    "RunCatalog": "checked:str categories:RunCategory*",
+    "RunCategory": "id:str category:str source:str de:RunText en:RunText start:str? finish:str? routeSource:str? missions:str*? reference:Reference? "
+                   "startsAt:str? endsAt:str? stops:Operation*? pins:str*? article:str? itinerary:str*?",
+    "Operation": "pin:str item:str safe:str? bonus:bool? doors:str*?",
+    "RunText": "title:str start:str finish:str notes:str",
+    "Reference": "date:str seconds:num source:str checked:str accessible:bool?",
     "Missions": "missions:Mission* countNote:str codeReports:CodeReport*?",
     "Missable": "id:str title:str chapter:int? character:str? deadline:str before:str? missionPickup:str? alsoBefore:str*? unlockedBy:str? resolvedBy:str? trigger:str? consequence:str blocks100:bool? "
                 "trophyRisk:str? status:str note:str? location:Spot? quests:str*? sources:str*",
@@ -128,7 +138,8 @@ if len(manifest["files"]) != len(listed): err("manifest.json: a file is listed t
 if len(listed) > 400: err("manifest.json: the app accepts at most 400 files")
 
 KINDS = {"checklist.json": "Checklist", "chapters.json": "Chapters", "missions.json": "Missions", "missables.json": "Missables", "glitches.json": "Glitches",
-         "trophies.json": "Trophies", "choices.json": "Choices", "places.json": "Places", "map/index.json": "MapIndex"}
+         "trophies.json": "Trophies", "choices.json": "Choices", "places.json": "Places", "map/index.json": "MapIndex",
+         "knowledge.json": "Handbook", "speedrun.json": "RunCatalog"}
 for f in sorted(KINDS.keys() - listed): err(f"manifest.json: {f} is missing")
 files = {}
 translations = {}
@@ -235,6 +246,8 @@ def link_ok(url, where, hosts=None):
     if u.scheme != "https" or not u.netloc or re.search(r"\s", url): err(f"{where}: not an https link: {url!r}")
     elif hosts and u.netloc not in hosts: err(f"{where}: the app does not load anything from {u.netloc}")
 
+
+check_guides.validate(files, mission_by_id, items, cat_ids, points, unique, err)
 
 # Reports never introduce checklist ids or new progress requirements.
 targets = cat_ids | mission_by_id.keys() | items.keys() | {r["id"] for r in missables + trophies + checklist["fences"]}
@@ -589,12 +602,22 @@ GERMAN = re.compile(r"[äöüß]|\b(und|nicht|oder|nach|beim|wird|sind|Kapitel|Q
 def scan(obj, where):
     if isinstance(obj, dict):
         for k, v in obj.items():
+            if where.startswith("speedrun.json.") and k in ("source", "routeSource"):
+                continue  # check_guides validates the URL and host.
             if k not in ("id", "sources", "video", "anchor", "points", "layers", "quests", "sourceIDs", "pins", "targets", "afterMission"): scan(v, f"{where}.{k}")
     elif isinstance(obj, list):
         for v in obj: scan(v, where)
     elif isinstance(obj, str):
-        if hit := BANNED.search(obj): err(f"{where}: leftover {hit.group()!r} in {obj[:80]!r}")
-        if ".de." not in where and GERMAN.search(obj): warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
+        prose = obj
+        if where.startswith(("knowledge.json.", "speedrun.json.")):
+            # German digits and the short location labels on guide cards are intentional.
+            if ".de." in where: prose = re.sub(r"\b(führende[nr]?) Null\b", r"\1 0", prose)
+            if where.endswith(".title"): prose = prose.replace(" · ", " ")
+        if hit := BANNED.search(prose): err(f"{where}: leftover {hit.group()!r} in {obj[:80]!r}")
+        if (".de." not in where and where not in {"knowledge.json.entries.keywords", "knowledge.json.entries.items",
+                                                    "knowledge.json.entries.missions", "knowledge.json.entries.categories",
+                                                    "knowledge.json.entries.pins"} and GERMAN.search(obj)):
+            warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")
         if obj != obj.strip() or "  " in obj: err(f"{where}: stray spaces in {obj[:80]!r}")
 for f, d in files.items():
     if not f.startswith("map/"): scan(d, f)

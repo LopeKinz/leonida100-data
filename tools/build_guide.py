@@ -7,6 +7,8 @@ load = lambda name: json.loads((root/(name+'.json')).read_text(encoding='utf-8')
 manifest=load('manifest')
 missions=load('missions')['missions']
 glitches=load('glitches')['glitches']
+knowledge=load('knowledge')
+speedrun=load('speedrun')
 reports=load('missions').get('codeReports',[])
 markerHints=json.loads(Path(__file__).with_name('marker_hints.json').read_text(encoding="utf-8"))
 safeNotes=json.loads(Path(__file__).with_name('safe_notes.json').read_text(encoding="utf-8"))
@@ -314,9 +316,138 @@ for note in glitches:
         if not title or re.search(r' [a-f0-9]{8,}$',title):
             title='Markierung'
         row.setdefault('spots',[]).append({'name':title,'sub':anchor(p),'p':pos(p),'ref':pin_sources(p)})
-labels={'safes':'Safes','doors':'Zugänge','reports':'Fundberichte','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','glitches':'Glitches & Tipps','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
+
+# Keep handbook text on its own row. Article titles can also occur in the
+# dictionary as mission names and may have a different translation there.
+topics={
+    'basics':'Einstieg','money':'Geld & Betriebe','combat':'Kampf & Polizei','vehicles':'Fahrzeuge',
+    'activities':'Aktivitäten','completion':'100 % & Trophäen','people':'Figuren & Gruppen',
+    'regions':'Regionen & Stadtteile','culture':'Radio & Kultur','technical':'Plattformen & Editionen',
+    'secrets':'Geheimnisse','speed':'Speedrun','controls':'Steuerung',
+}
+def german_date(iso):
+    return datetime.date.fromisoformat(iso).strftime('%d.%m.%Y')
+
+def handbook_entry(kind,data,group,fields,checked,chapter,refs):
+    entry(kind,data['en']['title'],[group,ch(chapter)],
+          [(label,data['en'].get(key)) for label,key in fields]+[('Stand',checked)],
+          chapter=chapter,group=group,ref=list(dict.fromkeys(refs)),
+          spoiler=data.get('spoiler'),link_id=data['id'])
+    row=rows[-1]
+    row['nameDe']=data['de']['title']
+    row['fieldsDe']={label:data['de'][key] for label,key in fields if data['en'].get(key)}
+    row['fieldsDe']['Stand']=german_date(checked)
+    if data.get('keywords'):
+        row['keywords']=data['keywords']
+    return row
+
+def connect_guide(keys,backlink_only=False):
+    # Glitch links have their own risk and version filters. Keep these separate.
+    index=len(rows)-1
+    for i in dict.fromkeys(i for key in keys for i in contexts[key]):
+        if not backlink_only:
+            rows[index].setdefault('related',[]).append(i)
+        rows[i].setdefault('related',[]).append(index)
+
+def guide_spot(key):
+    p=marks[key]
+    name=p.get('title') or p['layer']
+    if re.search(r' [a-f0-9]{8,}$',name):
+        name=p['layer']
+    spot={'name':name,'sub':anchor(p),'p':pos(p),'ref':pin_sources(p)}
+    # Reuse the primary codes and confidence labels in the access directory.
+    for i in contexts[key]:
+        if rows[i]['kind'] in ('safes','doors') and rows[i].get('c'):
+            spot.update({k:rows[i][k] for k in ('c','s','g') if k in rows[i]})
+            break
+    return spot
+
+strategies_at=collections.defaultdict(list)
+for article in knowledge['entries']:
+    row=handbook_entry('knowledge',article,topics[article['group']],
+         [('Kurz erklärt','summary'),('Details','steps'),('Hinweis','note')],
+         knowledge['checked'],article.get('chapter'),article['sources'])
+    connect_guide(key for field in ('missions','items','categories') for key in article.get(field,[]))
+    if pins:=article.get('pins'):
+        row['spots']=[guide_spot(key) for key in pins]
+        connect_guide(pins,backlink_only=True)
+    if article['group']=='speed':
+        row['strategy']=True
+        for key in article.get('pins',[])+article.get('items',[]):
+            strategies_at[key].append(len(rows)-1)
+
+def duration(seconds):
+    minutes,ms=divmod(round(seconds*1000),60000)
+    hours,minutes=divmod(minutes,60)
+    seconds,ms=divmod(ms,1000)
+    return f'{hours}:{minutes:02}:{seconds:02}'+(f'.{ms:03}' if ms else '')
+
+for run in speedrun['categories']:
+    key=run['id']
+    chapter=int(key[2:]) if key.startswith('ch') else None
+    group='Kapitel' if chapter else 'Herausforderungen' if key in ('street-sweeper','jumps') else 'Story'
+    refs={run['source']:'Regeln'}
+    if route:=run.get('routeSource'):
+        refs[route]='Safecodes' if run.get('stops') else 'Community-Splits'
+    ref=run.get('reference')
+    if ref:
+        refs[ref['source']]='Geprüfter Lauf'
+    row=handbook_entry('speedrun',run,group,
+        [('Zeitnahme starten','start'),('Zeitnahme stoppen','finish'),('Vorgaben','notes')],
+        speedrun['checked'],chapter,refs)
+    row['refLabels']=refs
+    if ref:
+        on=ref.get('accessible')
+        row['a'].extend([['Referenzzeit',duration(ref['seconds'])],['Datum des Laufs',ref['date']],
+                         ['Zeit geprüft am',ref['checked']]])
+        row['fieldsDe'].update({'Datum des Laufs':german_date(ref['date']),'Zeit geprüft am':german_date(ref['checked'])})
+        if on is not None:
+            row['a'].append(['Konsole','Barrierefreiheit eingeschaltet' if on else 'Barrierefreiheit ausgeschaltet'])
+    if run.get('startsAt') and run.get('endsAt'):
+        window=[datetime.datetime.fromisoformat(run[k].replace('Z','+00:00')).astimezone(datetime.timezone.utc)
+                for k in ('startsAt','endsAt')]
+        row['a'].append(['Wettbewerbszeitraum (UTC)',' – '.join(t.strftime('%Y-%m-%d %H:%M') for t in window)])
+        row['fieldsDe']['Wettbewerbszeitraum (UTC)']=' – '.join(t.strftime('%d.%m.%Y %H:%M') for t in window)
+    connect_guide(run[k] for k in ('article','start','finish') if run.get(k))
+    if sequence:=run.get('missions'):
+        # Preserve the route order, which can differ from story numbering.
+        row['splits']=[contexts[k][0] for k in sequence]
+    if key=='jumps':
+        jumps=run.get('itinerary') or sorted((k for k in items if k.startswith('stunts-stunt-jump-')),key=lambda k:int(k.rsplit('-',1)[1]))
+        targets=[]
+        for jump in jumps:
+            p=marks[items[jump]['points'][0]]
+            x,y=pos(p)
+            targets.append(' · '.join([names[jump],p.get('title') or anchor(p),f'X {x}, Y {y}']))
+            row['ref'].extend([*reference(items[jump]),*pin_sources(p)])
+        row['a'].append(['Sprungorte',targets])
+        row['ref']=list(dict.fromkeys(row['ref']))
+    if stops:=run.get('stops'):
+        if order:=run.get('itinerary'):
+            stops=sorted(stops,key=lambda s:order.index(s['item']))
+        # Only the safe explicitly attached to a stop is relevant. Never guess
+        # from proximity, and never convert its combination to a number.
+        row['spots']=[]
+        for stop in stops:
+            spot=guide_spot(stop['pin'])
+            if names[stop['item']]!=spot['name']:
+                spot['sub']=names[stop['item']]+' · '+spot['sub']
+            if safe:=stop.get('safe'):
+                spot['safe']=contexts[safe][0]
+                if stop.get('bonus'): spot['bonus']=True
+            if doors:=stop.get('doors'):
+                spot['doors']=[contexts[door][0] for door in doors]
+            targets=[x for x in stop.values() if isinstance(x,str)]+stop.get('doors',[])
+            local_tips=list(dict.fromkeys(i for target in targets for i in strategies_at[target]
+                                          if i not in row.get('related',[])))
+            if local_tips:
+                spot['related']=local_tips
+            row['spots'].append(spot)
+        connect_guide([s['item'] for s in stops]+[s['safe'] for s in stops if s.get('safe')]+[d for s in stops for d in s.get('doors',[])],backlink_only=True)
+
+labels={'safes':'Safes','knowledge':'Spielwissen','speedrun':'Speedrun','doors':'Zugänge','reports':'Fundberichte','chapters':'Kapitelplan','story':'Missionen','quests':'Nebenjobs','misses':'Verpassbares','glitches':'Glitches & Tipps','eggs':'Easter Eggs','goals':'100 %','items':'Checkliste','fences':'Hehler','trophies':'Trophäen','choices':'Entscheidungen','endings':'Enden'}
 notesde={'fixed':'Die Karte nennt eine feste Kombination. Führende Nullen gehören zum Code.','possible':'Das Spiel wählt eine der angegebenen Kombinationen aus.','reported':'Aus Spielerberichten. Die Kombination kann in deinem Spiel abweichen.','dynamic':'Das Spiel legt den Code fest. Achte auf Hinweise in der Umgebung.','none':'Kein Zahlencode hinterlegt. Für den Zugang können weitere Bedingungen gelten.','unknown':'Die Quellen nennen keine eindeutige Kombination oder Öffnungsmethode.'}
-labels_en=dict(zip(labels,('Safes','Access codes','Reports','Chapter plan','Missions','Side jobs','Missables','Glitches & tips','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
+labels_en=dict(zip(labels,('Safes','Game guide','Speedrun','Access codes','Reports','Chapter plan','Missions','Side jobs','Missables','Glitches & tips','Easter eggs','100%','Checklist','Fences','Trophies','Choices','Endings')))
 labels_en['all']='All sections'
 notes_en={
 'fixed':'The map lists a fixed code. Include any leading zeros.',
@@ -328,6 +459,16 @@ notes_en={
 en={
  **date_labels,
  **part_labels,
+ 'Einstieg':'Getting started','Geld & Betriebe':'Money & businesses','Kampf & Polizei':'Combat & police',
+ 'Aktivitäten':'Activities','100 % & Trophäen':'100% & trophies','Figuren & Gruppen':'Characters & groups',
+ 'Regionen & Stadtteile':'Regions & districts','Radio & Kultur':'Radio & culture','Plattformen & Editionen':'Platforms & editions',
+ 'Geheimnisse':'Secrets','Steuerung':'Controls','Kurz erklärt':'Summary','Stand':'As of',
+ 'Herausforderungen':'Challenges','Zeitnahme starten':'Start timing','Zeitnahme stoppen':'Stop timing','Vorgaben':'Requirements',
+ 'Referenzzeit':'Reference time','Datum des Laufs':'Run date','Zeit geprüft am':'Time checked on','Konsole':'Console',
+ 'Barrierefreiheit eingeschaltet':'Accessibility settings on','Barrierefreiheit ausgeschaltet':'Accessibility settings off',
+ 'Wettbewerbszeitraum (UTC)':'Entry window (UTC)','Safecodes':'Safe codes','Geprüfter Lauf':'Verified run',
+ 'Community-Splits':'Community splits','Sprungorte':'Jump locations','Trainingssplits':'Practice splits',
+ 'Strategien':'Strategies','Alle Missionen':'All missions','Mit Kartenpunkt':'With a location','Nur Regeln':'Rules only',
  'Mehrere Teile':'Multiple parts','Mit Fortsetzung':'With follow-up','Freiwillig':'Optional','Freiwillige Fortsetzung':'Optional follow-up',
  'Nach diesem Teil möglich':'Available after this part','Vor dem letzten Teil erledigen':'Finish before the last part',
  'Neueste Tricks':'Latest tricks','Geld & Beute':'Money & loot','Fahrzeuge':'Vehicles','Waffen & Ausrüstung':'Weapons & gear',
@@ -389,6 +530,13 @@ page=r'''<!doctype html>
 .related>.detail{padding:0 0 12px 12px;border-left:2px solid var(--line)}
 .related .detail>h3:first-child{margin-top:5px}
 .related .badge{margin-left:8px}.disputed{color:var(--gold)}.documented{color:var(--mint)}
+.related code,noscript code{font-size:16px;margin-left:8px}.type{overflow-wrap:anywhere}
+#runBar select{flex:1;min-width:0}#strats{font-size:14px;font-weight:650;color:var(--mint);border-color:var(--mint)}
+#strats[aria-pressed=true]{color:var(--bg);background:var(--mint)}
+.detail ol{padding-left:2em}.detail ol li::marker{font-variant-numeric:tabular-nums}
+.detail ol .related{border:0}.detail ol .related>summary{padding-block:6px}
+noscript section{overflow-wrap:anywhere}noscript h3,noscript h4{margin:1em 0 .4em}
+noscript :is(ul,ol){padding-left:1.75em}noscript .source{margin-bottom:1em}
 </style>
 </head>
 <body>
@@ -409,8 +557,10 @@ page=r'''<!doctype html>
 </header>
 <noscript>
 <p><a href="#de">Deutsch</a> · <a href="#en" lang="en">English</a></p>
-<p>Diese Vorschau enthält Codes, Missionen und Glitches. In einem Browser mit JavaScript stehen auch alle Filter und Einträge zur Verfügung.</p>
-<p lang="en">This preview lists codes, missions and glitches. Open the file in a browser with JavaScript to see all entries and filters.</p>
+<p><a href="#knowledge">Spielwissen</a> · <a href="#speedrun">Speedrun</a> · <a href="#de-safes">Safes</a> · <a href="#de-story">Missionen</a> · <a href="#de-glitches">Glitches</a></p>
+<p lang="en"><a href="#en-knowledge">Game guide</a> · <a href="#en-speedrun">Speedrun</a> · <a href="#en-safes">Safes</a> · <a href="#en-story">Missions</a> · <a href="#en-glitches">Glitches</a></p>
+<p>Mit JavaScript stehen auch alle Filter und Einträge zur Verfügung.</p>
+<p lang="en">Open this file with JavaScript enabled for all entries and filters.</p>
 __FALLBACK__</noscript>
 <section class="layout" hidden id="reader">
 <nav aria-label="Bereiche" id="tabs"></nav>
@@ -418,6 +568,7 @@ __FALLBACK__</noscript>
 <div class="toolbar" id="tools">
 <div class="search"><div class="field"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" autocapitalize="off" autocomplete="off" spellcheck="false" aria-label="Diesen Bereich durchsuchen"></div><button id="all">Überall</button></div>
 <div class="filters" id="filters"><select id="group" aria-label="Gruppe oder Codestatus"></select><select id="ch" aria-label="Kapitel"></select><label class="switch"><input type="checkbox" id="spoiler"><span id="spoilerLabel">Spoiler zeigen</span></label></div>
+<div class="filters" hidden id="runBar"><button id="strats"></button><select id="mission" aria-label="Strategien nach Mission"></select></div>
 </div>
 <div class="heading"><h2 id="title"></h2><span id="count" aria-live="polite"></span></div>
 <p id="description"></p><div id="results"></div>
@@ -463,6 +614,8 @@ let isGerman=true,rows=german,labels=labelsDe,notes=notesDe,tips;
 const say=(de,en)=>isGerman?de:en, tr=s=>translated(s,isGerman);
 const countByKind={}, $=id=>document.getElementById(id);
 const tipsDe={
+ knowledge:'Wähle ein Thema oder suche auf Deutsch und Englisch. Öffne einen Artikel für die passenden Missionen, Orte und Quellen. Storydetails mit Spoilerwarnung bleiben zunächst verborgen.',
+ speedrun:'Wähle eine Mission für passende Strategien. Die Zeit läuft auch beim Laden. Splits helfen beim Üben. Referenzzeiten gelten für den angegebenen Stand. Prüfe vor dem Einreichen die verlinkten Regeln.',
  safes:'__CODES__ Safes haben eine oder mehrere Codeangaben. Öffne einen Eintrag für Varianten, Hinweise und Spielkoordinaten. Die Entfernung bezieht sich auf den nächsten benannten Ort.',
  doors:'Türen, Garagen und Rätsel. Lies den Hinweis zum jeweiligen Zugang, bevor du den Code ausprobierst.',
  reports:'Für diese Angaben fehlen eindeutige Kartenpunkte. Die Kombination kann von deinem Spielstand abweichen.',
@@ -481,6 +634,8 @@ const tipsDe={
  all:'Alle freigegebenen Bereiche. Du kannst auf Deutsch und Englisch suchen.'
 };
 const tipsEn={
+ knowledge:'Pick a topic or search in English and German. Open an article for related missions, places and sources. Articles marked as spoilers stay hidden until you enable them.',
+ speedrun:'Choose a mission for matching strategies. Timing includes loads. Use splits to practise. Reference times reflect the date shown. Check the linked rules before submitting a run.',
  safes:'__CODES__ safes have one or more listed codes. Open a record for alternatives, clues and game coordinates. Distances are measured from the nearest named location.',
  doors:'Doors, garages and puzzles. Read the clue for each entrance before trying the code.',
  reports:'These reports have no reliable pin. The combination may vary in your game.',
@@ -500,22 +655,27 @@ const tipsEn={
 };
 const norm=s=>String(s).replace(/[ßẞ]/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c,r.icon];
-const searchable=(r,locale)=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),
+const missionText=m=>'mission '+Number(m.icon)+' '+m.icon+' '+m.name;
+const searchable=(r,locale)=>[...text(r),...(r.keywords||[]),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),
  ...(r.follow==null?[]:[locale[r.follow].name,JSON.stringify(locale[r.follow].a)]),
- ...(r.spots||[]).map(p=>p.name+' '+p.sub),
- ...(r.links||[]).filter(i=>!locale[i].hide).map(i=>{
+ ...(r.spots||[]).flatMap(p=>[p.name,p.sub,p.c,locale[p.safe]?.name,locale[p.safe]?.c,locale[p.doors?.[0]]?.c]),
+ ...(r.splits||[]).map(i=>missionText(locale[i])),
+ ...(r.links||(r.kind==='knowledge'?r.related:null)||[]).filter(i=>!locale[i].hide).map(i=>{
    const link=locale[i];
-   return link.kind==='story'?'mission '+Number(link.icon)+' '+link.name:link.name;
+   return link.kind==='story'?missionText(link):link.name;
  })].join(' ');
 const hay=german.map((r,i)=>norm(searchable(r,german)+' '+searchable(english[i],english)));
 function rank(r,words){
  const matches=s=>words.every(w=>s.includes(w));
  if(r.c && matches(r.c))return 0;
+ if((r.spots||[]).some(p=>[p.c,rows[p.safe]?.c,rows[p.doors?.[0]]?.c].some(c=>c&&matches(c))))return 0;
  if(matches(norm(r.name)))return 1;
  const direct=(r.a||[]).filter(f=>!f[0].startsWith(say('In der Nähe','Nearby'))&&f[0]!=='Marker');
  return matches(norm([...text(r),JSON.stringify(direct)].join(' ')))?2:3;
 }
 rows.forEach(r=>countByKind[r.kind]=(countByKind[r.kind]||0)+1);
+const strategyCount=rows.filter(r=>r.strategy).length;
+countByKind.speedrun+=strategyCount;
 let kind='safes', hits=[], shown=0;
 function element(tag,text,cls){
  const e=document.createElement(tag); if(text!=null)e.textContent=text; if(cls)e.className=cls; return e;
@@ -534,6 +694,8 @@ function options(el,items){
 }
 const trickGroups=new Set(['@latest','@loot','@vehicles','@equipment']);
 const multipart=r=>!!r.partCount||r.follow!=null;
+// Strategies are the same articles in both tabs. Global search lists each once.
+const inSection=r=>r.kind===kind||(kind==='speedrun'&&r.strategy);
 function selectKind(next,keep=false,filters=null){
  kind=next;
  for(const [key,b] of Object.entries(tabs)) b.setAttribute('aria-pressed',String(key===kind));
@@ -541,23 +703,34 @@ function selectKind(next,keep=false,filters=null){
  $('title').textContent=labels[kind];
  $('query').placeholder=kind==='safes'?say('Ort, Name oder Code','Place, name or code'):kind==='all'?say('Alle Bereiche durchsuchen','Search all sections'):say(labels[kind]+' durchsuchen','Search '+labels[kind].toLowerCase());
  $('description').textContent=tips[kind];
- const active=rows.filter(r=>r.kind===kind);
+ const active=rows.filter(inSection);
  const groups=Array.from(new Set(active.map(r=>r.g).filter(Boolean)));
  const extras=[];
  if(kind==='safes')extras.push(['Mit Codeangabe','@codes']);
  else groups.sort((a,b)=>tr(a).localeCompare(tr(b),say('de','en')));
  if(active.some(multipart))extras.push(['Mehrere Teile','@parts']);
  if(active.some(r=>r.follow!=null))extras.push(['Mit Fortsetzung','@follow']);
+ $('runBar').hidden=kind!=='speedrun';
+ $('mission').replaceChildren();
+ if(kind==='speedrun'){
+   extras.push(['Nur Regeln','@rules'],['Mit Kartenpunkt','@mapped']);
+   const ids=new Set(active.filter(r=>r.strategy).flatMap(r=>r.related||[]).filter(i=>rows[i].kind==='story'));
+   const names=Array.from(ids).sort((a,b)=>a-b).map(i=>['#'+rows[i].icon+' · '+rows[i].name,String(i)]);
+   options($('mission'),[['Alle Missionen',''],...names]);
+   $('mission').setAttribute('aria-label',say('Strategien nach Mission','Strategies by mission'));
+   $('strats').textContent=tr('Strategien')+' · '+strategyCount;
+ }
  if(kind==='glitches')extras.push(['Neueste Tricks','@latest'],['Geld & Beute','@loot'],['Fahrzeuge','@vehicles'],['Waffen & Ausrüstung','@equipment'],
   ['Fehler und Abhilfe','@bug'],['Tricks','@trick'],['Besonderheiten','@oddity'],['Mit Risiko','@risk']);
- options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':kind==='glitches'?'Alle Hinweise':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
+ options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':kind==='glitches'?'Alle Hinweise':'Alle Gruppen',''],...extras,
+   ...groups.map(g=>[kind==='speedrun'&&g==='Speedrun'?'Strategien':g,g])]);
  const chapters=Array.from(new Set(active.map(r=>r.ch).filter(n=>n!=null))).sort();
  const list=chapters.map(n=>[n===0?'Prolog':'Kapitel '+n,String(n)]);
  if(chapters.length && active.some(r=>r.ch==null))list.push(['Ohne Kapitel','none']);
  options($('ch'),[['Alle Kapitel',''],...list]);
  $('filters').classList.toggle('hasBoth',!$('ch').hidden&&!$('group').hidden);
  $('all').hidden=kind==='all';
- if(filters){$('group').value=filters.group;$('ch').value=filters.chapter}
+ if(filters){$('group').value=filters.group;$('ch').value=filters.chapter;$('mission').value=filters.mission||''}
  render();
 }
 function acceptsGroup(r,group){
@@ -565,6 +738,8 @@ function acceptsGroup(r,group){
  if(group==='@codes')return !!r.c;
  if(group==='@parts')return multipart(r);
  if(group==='@follow')return r.follow!=null;
+ if(group==='@rules')return r.kind==='speedrun';
+ if(group==='@mapped')return r.strategy&&r.spots?.length;
  if(!group.startsWith('@'))return r.g===group;
  if(group==='@trick')return !!r.trick;
  if(trickGroups.has(group))return !!r.trick&&(group==='@latest'?!!r.reportedOn:r.topics.includes(group.slice(1)));
@@ -574,21 +749,32 @@ function acceptsGroup(r,group){
 }
 function render(){
  const words=norm($('query').value).split(' '), group=$('group').value, chapter=$('ch').value, allow=$('spoiler').checked;
+ const mission=$('mission').value;
+ $('strats').setAttribute('aria-pressed',String(group==='Speedrun'));
  const gated=!allow && (kind==='choices'||kind==='endings');
+ let hiddenArticle=false;
  hits=gated?[]:rows.filter((r,i)=>{
-   if(kind!=='all' && r.kind!==kind || !allow && r.hide)return false;
+   if(kind!=='all' && !inSection(r))return false;
+   if(mission&&(!r.strategy||!r.related?.includes(Number(mission))))return false;
    if(!acceptsGroup(r,group))return false;
    if(chapter && chapter!==String(r.ch==null?'none':r.ch))return false;
-   return words.every(w=>/^\d{4,8}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w));
+   if(!words.every(w=>/^\d{4,8}$/.test(w)?(' '+hay[i]+' ').includes(' '+w+' '):hay[i].includes(w)))return false;
+   if(!allow&&r.hide){
+     if(kind==='knowledge'||kind==='speedrun')hiddenArticle=true;
+     return false;
+   }
+   return true;
  });
  if(trickGroups.has(group))hits.sort((a,b)=>(b.reportedOn||'').localeCompare(a.reportedOn||''));
  else if(words[0]&&hits.length<350)hits.sort((a,b)=>rank(a,words)-rank(b,words));
+ else if(kind==='speedrun')hits.sort((a,b)=>Number(!!a.strategy)-Number(!!b.strategy));
  if(kind==='glitches')$('description').textContent=trickGroups.has(group)?say('Neueste Veröffentlichungen zuerst. Spielerberichte können je nach Version abweichen.','Newest publications first. Player reports may vary by version.'):tips.glitches;
  $('count').textContent=gated?say('Geschützt','Hidden'):hits.length.toLocaleString(say('de-DE','en-US'))+say(' Treffer',hits.length===1?' result':' results');
  $('results').replaceChildren();shown=0;
  $('empty').hidden=hits.length!==0;
  $('empty').textContent=gated?say('Dieser Bereich verrät Folgen von Entscheidungen und mögliche Enden.','This section reveals consequences of choices and possible endings.'):say('Keine passenden Einträge. Versuche einen englischen Ortsnamen oder entferne einen Filter.','No results. Try a place name or remove a filter.');
- $('unlock').hidden=!gated;
+ if(hiddenArticle&&!hits.length)$('empty').textContent=say('Passende Artikel enthalten Spoiler.','Matching articles contain spoilers.');
+ $('unlock').hidden=!gated&&!hiddenArticle;
  more();
 }
 function more(){
@@ -602,6 +788,10 @@ function more(){
 function card(r){
  const root=element('details',null,'record'), head=element('summary'), info=element('div');
  if(kind==='all') info.append(element('span',labels[r.kind],'type'));
+ if(kind==='speedrun'&&r.strategy){
+   const names=(r.related||[]).map(i=>rows[i]).filter(x=>x.kind==='story').map(m=>'#'+m.icon+' · '+m.name);
+   info.append(element('span',names.join(' / ')||tr('Strategien'),'type'));
+ }
  const label=element('span',r.name,'title');
  if(r.icon)label.prepend(element('span',r.icon,'num'));
  info.append(label); if(r.sub)info.append(element('span',r.sub,'sub'));
@@ -620,15 +810,20 @@ function card(r){
  root.addEventListener('toggle',()=>{if(root.open&&root.children.length===1)root.append(detail(r))});
  return root;
 }
-function related(r){
- const box=element('details',null,'related'), head=element('summary',r.name);
+function related(r,showStrategies=false){
+ const box=element('details',null,'related'), head=element('summary',(r.icon?'#'+r.icon+' · ':'')+r.name);
  if(r.status)head.append(element('span',r.groupName,'badge '+r.status));
+ const source=rows[r.safe]||r;
+ if(r.bonus)head.append(element('span',say('Zusatztresor','Optional safe'),'badge'));
+ if(source.c)head.append(element('code',source.c));
+ if(r.doors?.length)head.append(element('span',say('Türcode','Door code'),'badge'),element('code',rows[r.doors[0]].c));
+ if(source.s&&source.s!=='fixed')head.append(element('span',source.groupName,'badge '+source.s));
  if(r.sub)head.append(element('span',r.sub,'sub'));
  box.append(head);
- box.addEventListener('toggle',()=>{if(box.open&&box.children.length===1)box.append(detail(r,false))});
+ box.addEventListener('toggle',()=>{if(box.open&&box.children.length===1)box.append(detail(r,false,showStrategies))});
  return box;
 }
-function detail(r,allowLinks=true){
+function detail(r,allowLinks=true,showStrategies=false){
  const d=element('div',null,'detail');
  if(r.c){
   const codes=element('div',null,'codes');
@@ -644,28 +839,56 @@ function detail(r,allowLinks=true){
      else if(rows[note.after]===r)later.push(note);
      else current.push(note);
    }
-   if(current.length)d.append(element('h3',labels.glitches),...current.map(related));
-   if(later.length)d.append(element('h3',say('Nach dieser Mission','After this mission')),...later.map(related));
+   if(current.length)d.append(element('h3',labels.glitches),...current.map(item=>related(item)));
+   if(later.length)d.append(element('h3',say('Nach dieser Mission','After this mission')),...later.map(item=>related(item)));
  }
  for(const [title,content] of r.a||[]){
    d.append(element('h3',title));
    if(Array.isArray(content)){
      const list=element('ul');
      for(const line of content) list.append(element('li',line));
-     d.append(list);
+     if(content.length>20&&r.kind==='speedrun'){
+       const fold=element('details',null,'related');
+       fold.append(element('summary',content.length+say(' Ziele anzeigen',' locations')),list);d.append(fold);
+     }else d.append(list);
    }else d.append(element('p',content));
  }
  if(r.follow!=null)d.append(element('h3',tr('Freiwillige Fortsetzung')),related(rows[r.follow]));
  if(r.p)d.append(element('h3',tr('Spielkoordinaten')),element('div','X '+r.p[0]+'   ·   Y '+r.p[1],'point'));
- if(r.spots)d.append(element('h3',tr('Markierungen')),...r.spots.map(related));
- if(links.length&&r.kind==='glitches')d.append(element('h3',say('Passende Einträge','Related entries')),...links.map(related));
- if(history.length)d.append(element('h3',say('Frühere Korrekturen und umstrittene Tricks','Past fixes and disputed tricks')),...history.map(related));
+ if(r.safe!=null)d.append(element('h3',(r.bonus?say('Zusatztresor · ','Optional safe · '):'')+rows[r.safe].name),detail(rows[r.safe],false));
+ if(r.doors?.length)d.append(element('h3',say('Türen','Doors')),...r.doors.map(i=>related(rows[i])));
+ if(r.spots){
+   const codes=r.spots.filter(p=>p.safe!=null).length;
+   const heading=r.kind==='speedrun'?r.spots.length+say(' Betriebe · ',' operations · ')+codes+say(' Safecodes',' safe codes'):tr('Markierungen');
+   d.append(element('h3',heading),...r.spots.map(spot=>related(spot,r.kind==='speedrun')));
+ }
+ if(r.splits){
+   const fold=element('details',null,'related'), list=element('ol');
+   for(const i of r.splits){
+     const item=element('li');item.append(related(rows[i],true));list.append(item);
+   }
+   fold.append(element('summary',tr('Trainingssplits')+' · '+r.splits.length),list);d.append(fold);
+ }
+ if((allowLinks||showStrategies)&&r.related){
+   const groups=new Map();
+   for(const i of r.related){
+     const target=rows[i];
+     if((!allowLinks&&!target.strategy)||(target.hide&&!$('spoiler').checked))continue;
+     const title=target.strategy?tr('Strategien'):labels[target.kind];
+     if(!groups.has(title))groups.set(title,[]);
+     groups.get(title).push(related(target));
+   }
+   for(const [title,cards] of groups)d.append(element('h3',title),...cards);
+ }
+ if(links.length&&r.kind==='glitches')d.append(element('h3',say('Passende Einträge','Related entries')),...links.map(item=>related(item)));
+ if(history.length)d.append(element('h3',say('Frühere Korrekturen und umstrittene Tricks','Past fixes and disputed tricks')),...history.map(item=>related(item)));
  if(r.ref){
    d.append(element('h3',tr('Quellen')));
    if(r.sourceIDs)d.append(element('span','Open GTA 6 Map · fbritoferreira · CC BY 4.0 · '+r.sourceIDs.join(' · '),'sub'));
    const sources=element('div',null,'source');
    r.ref.forEach((url,i)=>{
-     const link=element('a',(i+1)+' · '+new URL(url).hostname.replace(/^www\./,'')+' ↗');
+     const label=r.refLabels?.[url]?tr(r.refLabels[url]):i+1;
+     const link=element('a',label+' · '+new URL(url).hostname.replace(/^www\./,'')+' ↗');
      link.href=url;link.target='_blank';link.rel='noopener noreferrer';
      sources.append(link);
    });d.append(sources);
@@ -674,13 +897,26 @@ function detail(r,allowLinks=true){
 }
 $('more').onclick=more;
 $('query').oninput=render;
-['group','ch','spoiler'].forEach(id=>$(id).onchange=render);
+$('group').onchange=()=>{$('mission').value='';render()};
+$('ch').onchange=()=>{$('mission').value='';render()};
+$('spoiler').onchange=render;
+$('strats').onclick=()=>{
+ $('group').value=$('group').value==='Speedrun'?'':'Speedrun';
+ $('mission').value='';render();
+};
+$('mission').onchange=()=>{
+ if($('mission').value){
+   $('group').value='Speedrun';
+   if($('ch').value!==String(rows[Number($('mission').value)].ch))$('ch').value='';
+ }
+ render();
+};
 $('unlock').onclick=()=>{$('spoiler').checked=true;render()};
 $('all').onclick=()=>{selectKind('all',true);$('tabs').scrollLeft=$('tabs').scrollWidth};
 $('reset').onclick=()=>{selectKind(kind);$('tools').scrollIntoView()};
 $('up').onclick=()=>window.scrollTo(0,0);
 function language(de,restore){
- const filters=restore?{group:$('group').value,chapter:$('ch').value}:null;
+ const filters=restore?{group:$('group').value,chapter:$('ch').value,mission:$('mission').value}:null;
  const expanded=restore?Array.from($('results').children,(e,i)=>e.open?i:-1).filter(i=>i>=0):[];
  const previous=shown;
  isGerman=de;rows=say(german,english);labels=say(labelsDe,labelsEn);notes=say(notesDe,notesEn);tips=say(tipsDe,tipsEn);
@@ -701,13 +937,16 @@ function language(de,restore){
 $('lang').onclick=()=>language(!isGerman,true);
 $('reader').hidden=false;$('lang').hidden=false;
 language(true,false);
-if(globalThis.location?.hash==='#tricks'){
- selectKind('glitches',false,{group:'@latest',chapter:''});
- $('tabs').scrollLeft=Math.max(0,tabs.glitches.offsetLeft-12);
-}else if(globalThis.location?.hash==='#parts'){
- selectKind('story',false,{group:'@parts',chapter:''});
- $('tabs').scrollLeft=Math.max(0,tabs.story.offsetLeft-12);
+function openSection(){
+ const route={'#tricks':['glitches','@latest'],'#parts':['story','@parts'],'#knowledge':['knowledge',''],
+              '#speedrun':['speedrun',''],'#strategies':['speedrun','Speedrun']}[globalThis.location?.hash];
+ if(!route)return;
+ const [section,group]=route;
+ selectKind(section,false,{group,chapter:''});
+ $('tabs').scrollLeft=Math.max(0,tabs[section].offsetLeft-12);
 }
+openSection();
+globalThis.addEventListener?.('hashchange',openSection);
 </script>
 </body></html>'''
 # File viewers may disable scripts. Preserve both languages there, including digits and player reports.
@@ -734,14 +973,47 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
         if 'nameDe' in record:
             return html.escape(record['nameDe'] if lang=='de' else record['name'])
         return translated(record['name'])
+    def source_links(record):
+        links=[]
+        for n,url in enumerate(record.get('ref',[]),1):
+            label=translated(record.get('refLabels',{}).get(url,str(n)))
+            links.append(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">{label} · {html.escape(urlparse(url).hostname)} ↗</a>')
+        return '<div class="source">'+''.join(links)+'</div>'
+    def spot_location(spot):
+        x,y=spot['p']
+        return f'{row_name(spot)} · {translated(spot["sub"])} · X {x}, Y {y}'
     fallback.append(f'<section lang="{lang}" id="{lang}"><h2>{language}</h2>')
-    for kind in ['safes','doors','reports','chapters','story','quests','items','glitches']:
-        if kind=='items' and not any(r.get('partCount') and r['kind']==kind for r in rows): continue
-        fallback.append('<h3>'+headings[kind]+'</h3>')
-        for index,r in enumerate(rows):
-            if r['kind']!=kind or (kind=='safes' and not r.get('c')) or r.get('hide'): continue
-            if kind=='items' and not r.get('partCount'): continue
+    sections=['knowledge','speedrun','safes','doors','reports','chapters','story','quests','items','glitches']
+    available={i for i,r in enumerate(rows) if r['kind'] in sections and not r.get('hide')
+               and (r['kind']!='safes' or r.get('c')) and (r['kind']!='items' or r.get('partCount'))}
+    strategy_anchor='strategies' if lang=='de' else 'en-strategies'
+    strategy_count=sum(1 for i in available if rows[i].get('strategy'))
+    for kind in sections:
+        records=[(i,r) for i,r in enumerate(rows) if i in available and r['kind']==kind]
+        if not records: continue
+        anchor_id=kind if lang=='de' and kind in ('knowledge','speedrun') else f'{lang}-{kind}'
+        fallback.append(f'<h3 id="{anchor_id}">{html.escape(headings[kind])}</h3>')
+        if kind=='knowledge':
+            records.sort(key=lambda pair:translated(pair[1]['g']).casefold())
+            fallback.append('<p>'+('Artikel mit Spoilern bleiben in dieser Ansicht verborgen.' if lang=='de' else 'Articles containing spoilers are hidden in this view.')+'</p>')
+        if kind=='speedrun':
+            if strategy_count:
+                fallback.append(f'<p><a href="#{strategy_anchor}">{translated("Strategien")} · {strategy_count}</a></p>')
+            fallback.append('<p>'+('Ladezeiten zählen mit. Die Splits dienen zum Üben. Prüfe vor dem Einreichen das aktuelle Regelwerk.' if lang=='de' else 'Timing includes loads. Use splits to practise. Check the current rules before submitting.')+'</p>')
+        group=None
+        for index,r in records:
+            if kind=='knowledge' and group!=r['g']:
+                group=r['g']
+                if r.get('strategy'):
+                    fallback.append(f'<h4 id="{strategy_anchor}">Speedrun · {translated("Strategien")}</h4>')
+                else:
+                    fallback.append('<h4>'+translated(group)+'</h4>')
             name=row_name(r)
+            if r.get('strategy'):
+                missions_here=['#'+rows[i]['icon'] for i in r.get('related',[]) if rows[i]['kind']=='story']
+                prefix=' · '.join(v for v in [translated(ch(r.get('ch'))),', '.join(missions_here)] if v)
+                if prefix:
+                    name=prefix+' · '+name
             code=html.escape(r.get('c',''))
             state=translated(r.get('g','')) if r.get('s') or r.get('status') else ''
             number=html.escape(str(r.get('icon','')))
@@ -752,18 +1024,58 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
             fallback.append(f'<details id="{lang}-{index}"><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
             for k,v in r.get('a',[]):
                 if k=='Marker': continue
-                if k in r.get('fieldsDe',{}):
-                    text=html.escape(r['fieldsDe'][k] if lang=='de' else v)
+                local=k in r.get('fieldsDe',{})
+                if local and lang=='de':
+                    v=r['fieldsDe'][k]
+                render_value=html.escape if local else translated
+                if isinstance(v,list) and kind in ('knowledge','speedrun'):
+                    text='<ul>'+''.join('<li>'+render_value(line)+'</li>' for line in v)+'</ul>'
+                    if len(v)>20:
+                        fallback.append(f'<details><summary>{translated(k)} · {len(v)}</summary>{text}</details>')
+                    else:
+                        fallback.append('<b>'+translated(k)+'</b>'+text)
                 else:
-                    text=' · '.join(map(translated,v)) if isinstance(v,list) else translated(v)
-                fallback.append('<p><b>'+translated(k)+'</b><br>'+text+'</p>')
+                    text=' · '.join(map(render_value,v)) if isinstance(v,list) else render_value(v)
+                    fallback.append('<p><b>'+translated(k)+'</b><br>'+text+'</p>')
             if 'follow' in r:
                 i=r['follow']
                 section=translated('Freiwillige Fortsetzung')
                 fallback.append(f'<p><a href="#{lang}-{i}">{section} · {row_name(rows[i])}</a></p>')
+            if r.get('splits'):
+                splits=r['splits']
+                fallback.append(f'<details><summary>{translated("Trainingssplits")} · {len(splits)}</summary><ol>')
+                for i in splits:
+                    fallback.append(f'<li><a href="#{lang}-{i}">#{rows[i]["icon"]} · {row_name(rows[i])}</a></li>')
+                fallback.append('</ol></details>')
+            if kind=='speedrun' and r.get('spots'):
+                count=len(r['spots'])
+                codes=sum('safe' in spot for spot in r['spots'])
+                label=f'{count} Betriebe · {codes} Safecodes' if lang=='de' else f'{count} operations · {codes} safe codes'
+                fallback.append(f'<p><b>{label}</b></p>')
             for spot in r.get('spots',[]):
-                x,y=spot['p']
-                fallback.append(f'<p>{translated(spot["name"])} · {translated(spot["sub"])} · X {x}, Y {y}</p>')
+                point=spot_location(spot)
+                if 'safe' in spot:
+                    i=spot['safe']
+                    safe=rows[i]
+                    if spot.get('bonus'): point+='<br><b>'+('Zusatztresor' if lang=='de' else 'Optional safe')+'</b>'
+                    point+=f'<br><a href="#{lang}-{i}">{spot_location(safe)}</a> · {translated(safe["g"])} <code>{html.escape(safe["c"])}</code>'
+                elif spot.get('c'):
+                    point+=f' · {translated(spot.get("g",""))} <code>{html.escape(spot["c"])}</code>'
+                for i in spot.get('doors',[]):
+                    door=rows[i]
+                    label='Türcode' if lang=='de' else 'Door code'
+                    point+=f'<br>{label} · <a href="#{lang}-{i}">{spot_location(door)}</a> <code>{html.escape(door["c"])}</code>'
+                for i in spot.get('related',[]):
+                    if i in available:
+                        point+=f'<br><a href="#{lang}-{i}">{translated("Strategien")} · {row_name(rows[i])}</a>'
+                fallback.append(f'<p>{point}</p>')
+            for i in r.get('related',[]):
+                target=rows[i]
+                if target.get('hide'): continue
+                label=html.escape(headings[target['kind']])+' · '+row_name(target)
+                if i in available:
+                    label=f'<a href="#{lang}-{i}">{label}</a>'
+                fallback.append(f'<p>{label}</p>')
             for i in r.get('links',[]):
                 target=rows[i]
                 if target.get('hide') or target['kind'] not in ('story','quests','glitches'): continue
@@ -772,11 +1084,10 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
                     section='Nach dieser Mission' if lang=='de' else 'After this mission'
                 status_text=' · '+translated(target['g']) if target.get('status') else ''
                 fallback.append(f'<p><a href="#{lang}-{i}">{section} · {row_name(target)}{status_text}</a></p>')
-            if kind=='glitches':
+            if kind in ('glitches','knowledge','speedrun'):
                 if r.get('sourceIDs'):
                     fallback.append('<p>Open GTA 6 Map · fbritoferreira · CC BY 4.0 · '+html.escape(' · '.join(r['sourceIDs']))+'</p>')
-                for url in r.get('ref',[]):
-                    fallback.append(f'<a href="{html.escape(url)}" target="_blank" rel="noopener noreferrer">{html.escape(urlparse(url).hostname)} ↗</a> ')
+                fallback.append(source_links(r))
             fallback.append('</details>')
     fallback.append('</section>')
 for name,value in [('SAFES',len(safes)),('CODES',totalcodes),('STORY',len(missions)),('DATE',stamp),('DATE_EN',manifest['updated'][:10]),('DE',encoded(de)),('EN',encoded(en)),('LABELS_EN',encoded(labels_en)),('NOTES_EN',encoded(notes_en)),('LABELS',encoded({**labels,'all':'Alle Bereiche'})),('NOTES',encoded(notesde)),('FALLBACK',''.join(fallback)),('ROWS',encoded(rows))]:

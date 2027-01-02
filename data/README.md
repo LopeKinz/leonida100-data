@@ -36,6 +36,16 @@ The base files contain English. Supply German strings under `i18n/de.json` using
 | `movedMarkers` | Maps retired checklist IDs to their surviving map markers. The player keeps the find. |
 | `hintCodes` | Searchable numbers in the location description. They can apply to a nearby door or a single job. Only the marker’s own combination goes in `code`. |
 
+## Game guide and speedrun
+
+Both `knowledge.json` and `speedrun.json` carry the two languages together. The stable IDs are used across languages, playthroughs and backups. Never change an ID to correct a translation. Keep source URLs in `sources` on each article.
+
+- Each article has a `group`, a unique `id`, and parallel `de` and `en` blocks with a title, summary, ordered steps and optional note. Keep the two step counts equal. Use `spoiler` for sensitive results and link the appropriate missions or chapter. Include alternate spellings in `keywords`.
+- Link only existing `missions`, `categories`, `items` or `pins`. Do not infer the role of a location from distance. Speedrun entries have a `strategy` value of `mission`, `technique`, `jumps`, `street` or `rules`. Every main mission needs a dedicated single-mission route. Describe uncertain shortcuts as practice options, including the fallback when known.
+- The eight story split lists use the linked community templates. A checkpoint list may omit a mission. A general story walkthrough is not evidence that a timing category permits skipping a mission. The official category, variable filters and proof links are separate from practice advice.
+- The `itinerary` lists item IDs in the same order as the linked guide legs. The jump and street tours cover 130 and 16 distinct stops. Store a safe separately from `doors`. An optional safe has `bonus: true`. Keep codes as strings on the map point so 0300 retains its leading zero.
+- Compare timing references with `python3 tools/sync_speedruns.py`. The top-level rules review date is independent of the last check for each reference run. Do not copy times to another category or fill an empty board.
+
 ## Mission parts
 
 Keep the 91 story IDs and the IDs of existing optional quests stable. A new stage in an existing mission never adds a story tick. Use parts for real breaks, separate starts or new unlock conditions. Consecutive objectives can stay in a single description.
@@ -101,6 +111,8 @@ The [daily refresh](../README.md#glitches-und-lösungen) preserves existing IDs.
 | `chapters.json` | Prologue + 5 chapters, points of no return, base (`place`) and road to the next chapter (`route`, map coordinates 0 to 1) |
 | `missions.json` | 91 main missions: chapter, character, giver, location, trigger, unlocks |
 | `missables.json` | Time-limited / missable content: `before` is the mission that ends it. With `missionPickup` the linked guide pin can be collected during that mission. Otherwise act beforehand. `quests` identifies the entries that are the same thing (side quests, a meditation spot) |
+| `knowledge.json` | Bilingual game articles and strategies linked to missions, objectives and locations |
+| `speedrun.json` | Timing categories, challenge window, checked reference times and routes |
 | `glitches.json` | Bilingual reports, remedies and dated fixes with source links |
 | `trophies.json` | All 55 trophies/achievements |
 | `places.json` | Names printed on the map: position, kind and the zoom level they appear at |
