@@ -36,6 +36,24 @@ The base files contain English. Supply German strings under `i18n/de.json` using
 | `movedMarkers` | Maps retired checklist IDs to their surviving map markers. The player keeps the find. |
 | `hintCodes` | Searchable numbers in the location description. They can apply to a nearby door or a single job. Only the marker’s own combination goes in `code`. |
 
+## Mission parts
+
+Keep the 91 story IDs and the IDs of existing optional quests stable. A new stage in an existing mission never adds a story tick. Use parts for real breaks, separate starts or new unlock conditions. Consecutive objectives can stay in a single description.
+
+| Field | Meaning |
+|---|---|
+| `parts` | Ordered steps with a stable, locally unique `id`, a short `title` and an actionable `trigger`. The app stores the ID and the index per playthrough. |
+| `wait` | The condition before this step can start. When the preceding part ends, this pauses the guide until the player confirms the event. A mission-level hint alone is advisory. |
+| `question`, `paths` | The decision at the end of the preceding step. Each path has an ID, a title and its own wait or immediate trigger. The part's default wait covers an unanswered question. |
+| `waitingActivity` | The ID of a different optional task worth checking during this wait. It must still be available in the active save. It is never required to resume. |
+| `usesMissionStart` | Set to `false` for a phone call, transfer or preparation where the ordinary starting pin would send the player to the wrong place. |
+| `guidePoints`, `trivia`, `character` | A step's own places, tips and playable character. Put later rewards and locations on the appropriate part. |
+| `requires` on a part | The prerequisites for an early preparation. Keep the final requirements on the parent mission for older clients. |
+| `afterPart` | An intermediate `part` of a direct prerequisite `mission` that is enough to start this particular job. The chapter finale must still require the complete mission. |
+| `continuation` | An optional quest unlocked by the required visit. Its parts continue the numbering and retain their own completion and deadline. Set `amount` to 0 for an exercise that earns no separate credit. |
+
+For example, the first visit to Halifax closes the story mission. The decision about the statue sets the instructions for part 2. At the motel, trusting Halifax pauses the guide again. Following him starts part 3 immediately. Both routes lead to the same optional completion. Translate all visible text in both branches and cite sources on the parent records.
+
 ## Glitches and fixes
 
 Each entry in `glitches.json` has a stable `glitch-…` ID. Personal bookmarks and results in Leonida backups depend on it. Put `title`, `summary` and any `steps` or `remedy` inside both `en` and `de`. The two texts are published together. A correction belongs under the same ID.

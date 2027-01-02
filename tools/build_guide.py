@@ -64,9 +64,74 @@ def names_for(ids):
     return [names.get(i,i) for i in (ids or [])]
 def reference(i):
     sources = (i.get('sources') or []) + [p['source'] for p in linked(i)]
+    sources += [p['source'] for part in i.get('parts') or [] for p in linked(part)]
     return list(dict.fromkeys(u for u in sources if u and urlparse(u).scheme=='https' and urlparse(u).netloc))
 def guide(i):
     return [('Missionscodes',i.get('guideCodes')),('Direkt zugeordnet',[hint(p) for p in linked(i)]),('Wissenswertes',i.get('trivia'))]
+part_labels={}
+offsets={m['continuation']:len(m.get('parts') or [m]) for m in missions if m.get('continuation')}
+part_unlocks=collections.defaultdict(list)
+for m in missions:
+    if gate:=m.get('afterPart'):
+        part_unlocks[(gate['mission'],gate['part'])].append(m['name'])
+def first_requirements(i):
+    # Older app versions read the full mission gate. A preparation may open earlier.
+    first=(i.get('parts') or [{}])[0]
+    return first.get('requires',i.get('requires'))
+def prerequisites(m):
+    gate=m.get('afterPart')
+    required=first_requirements(m) or []
+    if not gate:
+        return names_for(required)
+    parent=next(item for item in missions if item['id']==gate['mission'])
+    number,part=next((n,p) for n,p in enumerate(parent['parts'],1) if p['id']==gate['part'])
+    label=f'Nur Teil {number}'
+    part_labels[label]=f'Part {number} only'
+    other=names_for(key for key in required if key!=parent['id'])
+    return [*other,' · '.join([parent['name'],label,part['title']])]
+def steps(i):
+    parts=i.get('parts') or []
+    if not parts:
+        yield 'Start',i.get('trigger')
+        yield 'Wartezeit',i.get('wait')
+        return
+    if len(parts)==1 and i.get('trigger') not in (parts[0]['trigger'],parts[0].get('wait')):
+        yield 'Start',i.get('trigger')
+    offset=offsets.get(i['id'],0)
+    seen=set(first_requirements(i) or []) if i['id'] not in items else set()
+    for n,part in enumerate(parts,1):
+        if offset or i.get('continuation'):
+            # Keep the story step and its optional follow-ups numbered as one series.
+            label=f'Teil {n+offset}'
+            part_labels[label]=f'Part {n+offset}'
+            label=('Freiwillig' if offset else 'Story')+' · '+label
+        elif len(parts)>1:
+            label=f'Teil {n} von {len(parts)}'
+            part_labels[label]=f'Part {n} of {len(parts)}'
+        else:
+            label=None
+        heading=' · '.join(s for s in (label,part['title'],part.get('character')) if s)
+        lines=[]
+        gates=list(part.get('requires') or [])
+        if n==len(parts):
+            gates.extend(i.get('requires') or [])
+        added=[key for key in dict.fromkeys(gates) if key not in seen]
+        if added:
+            lines.append(' · '.join(['Frühestens nach',*names_for(added)]))
+            seen.update(added)
+        if part.get('wait'):
+            lines.append(part['wait'])
+        lines.append(part['trigger'])
+        for pin in linked(part):
+            lines.append(clue(pin))
+            if pin.get('desc'): lines.append(pin['desc'])
+        lines.extend(tip for tip in part.get('trivia') or [] if tip not in (i.get('trivia') or []))
+        if unlocks:=part_unlocks.get((i['id'],part['id'])):
+            lines.append(' · '.join(['Nach diesem Teil möglich',*unlocks]))
+        yield heading,lines if len(lines)>1 else lines[0]
+        if part.get('paths'):
+            yield part['question'], [' · '.join([answer['title'], answer.get('wait') or answer['trigger']])
+                                    for answer in part['paths']]
 def ch(n):
     return 'Prolog' if n==0 else f'Kapitel {n}' if n else ''
 rows=[]
@@ -121,9 +186,10 @@ for m in missions:
     during=[i['title'] for i in misses if i.get('missionPickup') and m['id']==i.get('before')]
     before=[i['title'] for i in misses if not i.get('missionPickup') and m['id'] in [i.get('before'), *(i.get('alsoBefore') or [])]]
     before.extend(i['title'] for i in sets['optional'] if i.get('availableUntil')==m['id'] and not any(i['id'] in (d.get('quests') or []) for d in misses))
+    deadline='Vor dem letzten Teil erledigen' if len(m.get('parts') or [])>1 else 'Vor dem Start erledigen'
     entry('story',m['name'],[ch(m['chapter']),m.get('character'),m.get('region')],[
-      ('Vor dem Start erledigen',before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or during or m.get('loses') else None),
-      ('Voraussetzungen',names_for(m.get('requires'))),('Kontakt',m.get('giver')),('Start',m.get('trigger')),('Wartezeit',m.get('wait')),('Benötigt',m.get('needs')),
+      (deadline,before),('Vorher speichern', 'Separaten Spielstand anlegen.' if before or during or m.get('loses') else None),
+      ('Voraussetzungen',prerequisites(m)),('Kontakt',m.get('giver')),*steps(m),('Benötigt',m.get('needs')),
       ('Während der Mission',during),('Verpassbar',m.get('missables')),('Geht verloren',m.get('loses')),('Bleibt erhalten',m.get('keeps')),*guide(m),
       ('Ablauf',m.get('description')),('Belohnungen',m.get('rewards')),('Freischaltungen',m.get('unlocks')),
       ('In der Nähe · bis 250 m Luftlinie',nearby(p,m.get('guidePoints') or []) if p else None)],chapter=m['chapter'],p=p,ref=reference(m),icon=str(m['number']).zfill(2),link_id=m['id'])
@@ -138,8 +204,11 @@ for opt in (True,False):
             if chapter is None and i.get('unlockedBy') and not i.get('requiresDiscovery'):
                 chapter=next(m['chapter'] for m in missions if m['id']==i['unlockedBy'])
             until=i.get('availableUntil')
+            goal=i.get('goal')
+            if i.get('parts') and goal==i['parts'][-1]['trigger']:
+                goal=None
             fields=[('Hinweis',condition(i)),('Vor dem Start von',names.get(until)),('Frühestens nach',names.get(i.get('unlockedBy'))),('Vorher erledigen',names_for(([i['after']] if i.get('after') else []) + (i.get('alsoAfter') or []))),
-             ('Zeitfenster',i.get('timing')),('Zeitpunkt',i.get('chapterNote')),('Ort',i.get('location')),('Start',i.get('trigger')),('Ziel',i.get('goal')),
+             ('Zeitfenster',i.get('timing')),('Zeitpunkt',i.get('chapterNote')),('Ort',i.get('location')),*steps(i),('Ziel',goal),
              *guide(i),('Tipp',i.get('tip')),('Belohnung',i.get('reward')),('Preis',i.get('price')),('Typ',i.get('kind')),
              ('Zählwert',str(i['amount']) if 'amount' in i else None)]
             if opt and p: fields.append(('In der Nähe · bis 250 m Luftlinie',nearby(p,i.get('guidePoints') or [])))
@@ -148,6 +217,12 @@ for opt in (True,False):
             if i.get('layers') and cid=='cards':
                 fields.append(('Einzelkarten',[f"{q['title']} · X {pos(q)[0]}, Y {pos(q)[1]}" for l in i['layers'] for q in layers[l]]))
             entry('quests' if opt else 'items',i['title'],[ch(chapter),i.get('character') if opt else category['name'],i.get('group'),i.get('region')],fields,chapter=chapter,p=p,group=i.get('group') if opt else category['name'],ref=reference(i),link_id=i['id'])
+# Optional follow-ups stay separate from the numbered parts and their completion count.
+for job in [*missions,*items.values()]:
+    if job.get('parts'):
+        rows[contexts[job['id']][0]]['partCount']=len(job['parts'])
+    if job.get('continuation'):
+        rows[contexts[job['id']][0]]['follow']=contexts[job['continuation']][0]
 for i in misses:
     entry('misses',i['title'],[ch(i.get('chapter')),i.get('deadline')],[('Hinweis',condition(i)),('Zeitfenster',i.get('deadline')),('Start',i.get('trigger')),('Betrifft',names_for(i.get('quests'))),('Folge',i.get('consequence')),('Trophäe',i.get('trophyRisk')),('Details',i.get('note'))],chapter=i.get('chapter'),p=i.get('location'),ref=reference(i),link_id=i['id'])
 for p in eggs:
@@ -252,6 +327,9 @@ notes_en={
 'unknown':'No confirmed combination or opening method in the sources.'}
 en={
  **date_labels,
+ **part_labels,
+ 'Mehrere Teile':'Multiple parts','Mit Fortsetzung':'With follow-up','Freiwillig':'Optional','Freiwillige Fortsetzung':'Optional follow-up',
+ 'Nach diesem Teil möglich':'Available after this part','Vor dem letzten Teil erledigen':'Finish before the last part',
  'Neueste Tricks':'Latest tricks','Geld & Beute':'Money & loot','Fahrzeuge':'Vehicles','Waffen & Ausrüstung':'Weapons & gear',
  'Dokumentiert':'Documented','Behoben':'Patched','Umstritten':'Disputed','Fehler':'Bug','Besonderheit':'Oddity',
  'Fortschritt gefährdet':'Progress at risk','Verlustrisiko':'Risk of loss','Was passiert':'What happens','Vorgehen':'Steps',
@@ -389,7 +467,7 @@ const tipsDe={
  doors:'Türen, Garagen und Rätsel. Lies den Hinweis zum jeweiligen Zugang, bevor du den Code ausprobierst.',
  reports:'Für diese Angaben fehlen eindeutige Kartenpunkte. Die Kombination kann von deinem Spielstand abweichen.',
  chapters:'Öffne dein Kapitel für Fristen und Aufgaben. Die Reihenfolge der Story ist eine Orientierung, manche Missionen lassen sich parallel starten.',
- story:'Von den Voraussetzungen bis zur Belohnung. Erst beim Aufklappen siehst du den Ablauf und mögliche Verluste.',
+ story:'Wähle „Mehrere Teile“ für Aufgaben mit Pausen. Öffne eine Mission, um den nächsten Schritt und mögliche Verluste zu sehen.',
  quests:'Das Kapitel ist eine Orientierung. Anrufe, frühere Aufträge und Tageszeit können den Start verschieben.',
  misses:'Einträge mit eigenem Warnhinweis. Weitere befristete Nebenjobs findest du im Kapitelplan.',
  glitches:'Prüfe die Spielversion und speichere vor riskanten Versuchen separat. Spielerberichte können je nach Version und Spielstand abweichen.',
@@ -407,7 +485,7 @@ const tipsEn={
  doors:'Doors, garages and puzzles. Read the clue for each entrance before trying the code.',
  reports:'These reports have no reliable pin. The combination may vary in your game.',
  chapters:'Open your chapter for deadlines and tasks. Story order is a guide. Some missions can run in parallel.',
- story:'From prerequisites to rewards. Expand a mission for a walkthrough and to see what you might lose.',
+ story:'Choose “Multiple parts” for missions with breaks. Open a mission to see the next step and what you might lose.',
  quests:'The chapter is a rough guide. Calls, earlier jobs and time of day can affect when you can start.',
  misses:'These tasks have their own warnings. Check the chapter plan for other time-sensitive side jobs.',
  glitches:'Check your game version and use a separate save before trying anything risky. Player reports may vary by version and save.',
@@ -423,6 +501,7 @@ const tipsEn={
 const norm=s=>String(s).replace(/[ßẞ]/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’'“”]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const text=r=>[labelsDe[r.kind],labelsEn[r.kind],r.name,r.sub,r.groupName,r.c,r.icon];
 const searchable=(r,locale)=>[...text(r),JSON.stringify(r.a.filter(f=>f[0]!=='Marker')),
+ ...(r.follow==null?[]:[locale[r.follow].name,JSON.stringify(locale[r.follow].a)]),
  ...(r.spots||[]).map(p=>p.name+' '+p.sub),
  ...(r.links||[]).filter(i=>!locale[i].hide).map(i=>{
    const link=locale[i];
@@ -454,6 +533,7 @@ function options(el,items){
  el.hidden=items.length<2;
 }
 const trickGroups=new Set(['@latest','@loot','@vehicles','@equipment']);
+const multipart=r=>!!r.partCount||r.follow!=null;
 function selectKind(next,keep=false,filters=null){
  kind=next;
  for(const [key,b] of Object.entries(tabs)) b.setAttribute('aria-pressed',String(key===kind));
@@ -466,6 +546,8 @@ function selectKind(next,keep=false,filters=null){
  const extras=[];
  if(kind==='safes')extras.push(['Mit Codeangabe','@codes']);
  else groups.sort((a,b)=>tr(a).localeCompare(tr(b),say('de','en')));
+ if(active.some(multipart))extras.push(['Mehrere Teile','@parts']);
+ if(active.some(r=>r.follow!=null))extras.push(['Mit Fortsetzung','@follow']);
  if(kind==='glitches')extras.push(['Neueste Tricks','@latest'],['Geld & Beute','@loot'],['Fahrzeuge','@vehicles'],['Waffen & Ausrüstung','@equipment'],
   ['Fehler und Abhilfe','@bug'],['Tricks','@trick'],['Besonderheiten','@oddity'],['Mit Risiko','@risk']);
  options($('group'),[[kind==='safes'?'Alle Safes':kind==='items'?'Alle Kategorien':kind==='glitches'?'Alle Hinweise':'Alle Gruppen',''],...extras,...groups.map(g=>[g,g])]);
@@ -481,6 +563,8 @@ function selectKind(next,keep=false,filters=null){
 function acceptsGroup(r,group){
  if(!group)return true;
  if(group==='@codes')return !!r.c;
+ if(group==='@parts')return multipart(r);
+ if(group==='@follow')return r.follow!=null;
  if(!group.startsWith('@'))return r.g===group;
  if(group==='@trick')return !!r.trick;
  if(trickGroups.has(group))return !!r.trick&&(group==='@latest'?!!r.reportedOn:r.topics.includes(group.slice(1)));
@@ -528,6 +612,8 @@ function card(r){
  }
  if(r.s)right.append(element('span',r.groupName,'badge '+r.s));
  if(r.status)right.append(element('span',r.groupName,'badge '+r.status));
+ if(r.partCount>1)right.append(element('span',r.partCount+say(' Teile',' parts'),'badge fixed'));
+ if(r.follow!=null)right.append(element('span','+ '+(rows[r.follow].partCount||1)+' optional','badge possible'));
  if(r.hide)right.append(element('span','Spoiler','badge reported'));
  const arrow=element('span',null,'arrow');arrow.setAttribute('aria-hidden','true');
  head.append(info,right,arrow);root.append(head);
@@ -569,6 +655,7 @@ function detail(r,allowLinks=true){
      d.append(list);
    }else d.append(element('p',content));
  }
+ if(r.follow!=null)d.append(element('h3',tr('Freiwillige Fortsetzung')),related(rows[r.follow]));
  if(r.p)d.append(element('h3',tr('Spielkoordinaten')),element('div','X '+r.p[0]+'   ·   Y '+r.p[1],'point'));
  if(r.spots)d.append(element('h3',tr('Markierungen')),...r.spots.map(related));
  if(links.length&&r.kind==='glitches')d.append(element('h3',say('Passende Einträge','Related entries')),...links.map(related));
@@ -617,6 +704,9 @@ language(true,false);
 if(globalThis.location?.hash==='#tricks'){
  selectKind('glitches',false,{group:'@latest',chapter:''});
  $('tabs').scrollLeft=Math.max(0,tabs.glitches.offsetLeft-12);
+}else if(globalThis.location?.hash==='#parts'){
+ selectKind('story',false,{group:'@parts',chapter:''});
+ $('tabs').scrollLeft=Math.max(0,tabs.story.offsetLeft-12);
 }
 </script>
 </body></html>'''
@@ -645,14 +735,20 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
             return html.escape(record['nameDe'] if lang=='de' else record['name'])
         return translated(record['name'])
     fallback.append(f'<section lang="{lang}" id="{lang}"><h2>{language}</h2>')
-    for kind in ['safes','doors','reports','chapters','story','quests','glitches']:
+    for kind in ['safes','doors','reports','chapters','story','quests','items','glitches']:
+        if kind=='items' and not any(r.get('partCount') and r['kind']==kind for r in rows): continue
         fallback.append('<h3>'+headings[kind]+'</h3>')
         for index,r in enumerate(rows):
             if r['kind']!=kind or (kind=='safes' and not r.get('c')) or r.get('hide'): continue
+            if kind=='items' and not r.get('partCount'): continue
             name=row_name(r)
             code=html.escape(r.get('c',''))
             state=translated(r.get('g','')) if r.get('s') or r.get('status') else ''
             number=html.escape(str(r.get('icon','')))
+            if r.get('partCount',0)>1:
+                name+=f" · {r['partCount']} "+('Teile' if lang=='de' else 'parts')
+            if 'follow' in r:
+                name+=f" · + {rows[r['follow']].get('partCount',1)} optional"
             fallback.append(f'<details id="{lang}-{index}"><summary>{number} {name} <code>{code}</code> {state}</summary><p>{translated(r.get("sub",""))}</p>')
             for k,v in r.get('a',[]):
                 if k=='Marker': continue
@@ -661,6 +757,10 @@ for lang, headings, language in [('de', labels, 'Deutsch'), ('en', labels_en, 'E
                 else:
                     text=' · '.join(map(translated,v)) if isinstance(v,list) else translated(v)
                 fallback.append('<p><b>'+translated(k)+'</b><br>'+text+'</p>')
+            if 'follow' in r:
+                i=r['follow']
+                section=translated('Freiwillige Fortsetzung')
+                fallback.append(f'<p><a href="#{lang}-{i}">{section} · {row_name(rows[i])}</a></p>')
             for spot in r.get('spots',[]):
                 x,y=spot['p']
                 fallback.append(f'<p>{translated(spot["name"])} · {translated(spot["sub"])} · X {x}, Y {y}</p>')

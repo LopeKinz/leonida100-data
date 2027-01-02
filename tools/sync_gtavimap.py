@@ -227,8 +227,11 @@ def guide_links():
         for old in file.get("movedMarkers", []):
             links.setdefault(old["marker"], []).append(old["id"])
         for entry in file.get("missions", []) + file.get("items", []):
-            for pid in entry.get("guidePoints") or []:
-                links.setdefault(pid, []).append(entry["id"])
+            for section in [entry, *(entry.get("parts") or [])]:
+                for pid in section.get("guidePoints") or []:
+                    owners = links.setdefault(pid, [])
+                    if entry["id"] not in owners:
+                        owners.append(entry["id"])
     return links
 
 
@@ -487,6 +490,10 @@ def test():
         write(DATA / "glitches.json", {"glitches": [{"id": "glitch-test", "pins": [gone["id"]]}]})
         owners = guide_links()
         assert owners[gone["id"]] == ["glitch-test"] and gone["id"] not in item_links()
+        # A pin only shown in a later part survives sync without ticking the whole side quest.
+        write(DATA / "items/optional.json", {"items": [{"id": "quest", "parts": [
+            {"id": "start"}, {"id": "chase", "guidePoints": [near["id"]]}]}]})
+        assert guide_links()[near["id"]] == ["quest"] and near["id"] not in item_links()
         # Dropped by the source: the last known state stays, with the day it vanished; that day does not change later.
         found = kept(owners, owners)
         assert found[gone["id"]][1] == {**gone, "kept": datetime.date.today().isoformat()}

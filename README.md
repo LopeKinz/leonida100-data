@@ -25,9 +25,15 @@ Der [Spielguide](research/GTA-VI-Spielguide.md) führt auf Deutsch durch die Kap
 
 Im [Namensverzeichnis](research/DE-EN.md) stehen deutsche und englische Namen nebeneinander. Der [Quellenabgleich](research/Quellenabgleich.md) dokumentiert unterschiedliche Angaben, Lösungen und redaktionelle Übersetzungen. Er enthält Spoiler.
 
-The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. All 91 story missions and 93 optional tasks have German display names. Some translations are editorial, including names that the game may show in English. Some descriptions were initially machine translated. Shop names, locations, brands and characters retain their in-game names.
+The English JSON files under [data](data/) are the source. [German translations](data/i18n/de.json) use exact English strings as keys. The app looks up player-facing fields only and displays the English original when the source changes. The language setting leaves IDs, map coordinates, combinations, rules and save keys intact. All 91 story missions and 94 optional entries have German display names. Some translations are editorial, including names that the game may show in English. Some descriptions were initially machine translated. Shop names, locations, brands and characters retain their in-game names.
 
 To update a translation, edit its entry in `data/i18n/de.json` and run `python3 tools/stamp_data.py` followed by `python3 tools/check_data.py`. For the standalone guide, run `python3 tools/build_guide.py` and open `research/Leonida-Guide.html` in a browser. This file is a snapshot. The iPhone app uses the manifest for live updates.
+
+## Missionsteile und Pausen
+
+Im [Offline-Guide](research/Leonida-Guide.html) zeigt **Story → Mehrere Teile** alle zwölf mehrteiligen Missionen. Mit `#parts` am Ende der lokalen Adresse öffnet sich der Filter direkt. Die 27 Abschnitte enthalten drei freiwillige Teile. Der erste Besuch bei Halifax zählt für die Story. Die Suche nach der Statue und die Entscheidung im Motel bleiben separat offen. Bei **Safeword** kannst du dir die Übung am Tresor für später merken.
+
+In the offline guide, choose **Story → Multiple parts**. Each step explains what opens it and which decisions change the next objective. The 27 steps belong to 12 of the 91 story missions. Three steps are optional. The practice safe is a reminder, so 93 of the 94 optional entries contribute to the counter. See the [data format](data/README.md#mission-parts) for the fields and save rules.
 
 ## Glitches und Lösungen
 

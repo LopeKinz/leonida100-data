@@ -118,20 +118,31 @@
   },
   {
    "id": "miss-dubious-provenance",
-   "title": "Call Halifax back about the statue",
+   "title": "Finish the Halifax case in Capri",
    "chapter": 3,
    "deadline": "Before Chapter 3 ends",
    "before": "m59-the-cartel-heist",
-   "trigger": "If you turned the statue offer down, phone Halifax back to pick up his errand again.",
-   "consequence": "A callback can still save parts 2 and 3. For the Crowex watch you need to hand over the statue at the first opportunity.",
+   "trigger": "Still have the statue? Call Halifax when prompted and deliver it. During “Statue Appraisal” do other jobs with Jason and Lucia together until they discuss his silence. Check the Story list for “Find Halifax”.",
+   "consequence": "The return call only restores the follow-up if you refused the first offer. Complete both optional parts before the heist to avoid losing the rewards.",
    "status": "confirmed",
    "quests": [
     "optional-dubious-provenance-parts-2-and-3-halifax"
    ],
    "sources": [
-    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/dubious-provenance",
+    "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance",
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/",
     "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
-    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/"
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
+    "https://www.gamestar.de/artikel/gta-6-halifax-vertrauen-oder-nicht-statue,3463633.html",
+    "https://allthings.how/gta-6-find-halifax-walkthrough/",
+    "https://gta.wiki/w/Benedict_Halifax",
+    "https://gta.wiki/w/Dubious_Provenance",
+    "https://www.gamepro.de/artikel/gta-6-halifax-vertrauen-oder-nicht-guide,3463612,seite2.html"
    ],
    "unlockedBy": "m37-dubious-provenance"
   },

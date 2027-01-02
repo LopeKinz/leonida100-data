@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T10:05:44Z",
+ "updated": "2027-01-02T10:44:53Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -101,14 +101,14 @@
   "map/wildlife.json"
  ],
  "sha256": {
-  "checklist.json": "9c155e14555975b7636ec6060aaec5746ac938ec8985a26f8892ed83bd61cf55",
+  "checklist.json": "64d5d5f78c7614255fadc899f014e69b3d3155e80859767a8331a201959604d5",
   "chapters.json": "10c64e3882f8065cdeae413e83d528861fdd64c0a5023503ee02199ddef6c32a",
-  "missions.json": "9815a00c4117f2f331b04c7be45196725aec4f8e066970701814796d86a9fa1f",
-  "missables.json": "98ca6550bbc6badf55d1dc0ad13af77bec16bc3592b153ffeaa6db7cf2485051",
+  "missions.json": "385ac6f4104c6fc5e47fd0f725bc006b0952cd74c3f0a7d89b5dfa6e8bb4f376",
+  "missables.json": "6637cdef05b338fb667649da96403d702162291d6ce747f0509070cac584fe6c",
   "trophies.json": "3aae4f80215b71b187575d72ae3eac6ee4f412588865f684785b973370b02d4d",
-  "choices.json": "4e4720d3cb9c51fde0020db4645eae8243f51a6df15e91cc7db92d338ec4786d",
+  "choices.json": "0985972036358e9ccf2233112923697b7e7c4c339a9f367bc7cee1f85116fc57",
   "places.json": "aff22bbb9d9c331563fe7448511f33050d901982e02f066ee7d05b77a6c706d0",
-  "glitches.json": "3ae3656940646ee5329af0a21ea7f5332a8876e583b12033b4ecb31e1b379faa",
+  "glitches.json": "461ae78c1a2238636c1c7d167fb52a160c1441cd33ccc5a6acc0237a638e361a",
   "items/animals.json": "7f62fc39416d8c1470ef51a53f228bcf2017dcbc26867aa1fca930f1ff4ae3ef",
   "items/bankjobs.json": "faa2f014340ff69e617e8c52859996193527dffc9333bc30ab1c3d5be198b63a",
   "items/bret.json": "b2be45f96ef10a6ae99fd13628381d7bbf4f96234cca00fb45ede6006dfa5c9c",
@@ -122,7 +122,7 @@
   "items/mags.json": "ac9ddf2eb321466daad08c7657c367c5d4c74272ff40c7087721ad64ed929bbc",
   "items/meditation.json": "d1a070bf09d4173479eb6a776fdaf0cf7d145d3ebbb4cbdea9be43e6458f543b",
   "items/minigolf.json": "2eae8f021240ba0c69b0ef5b08df7e8a4c55f10a26f0814e9637321dca7ea952",
-  "items/optional.json": "c4e3b080a85e5b9834fb9e228762e98a6888aeb4f5bc5484738fc8a87d9aaddc",
+  "items/optional.json": "4fea81008fa8c531474e1c519537c80d5e20092b3e005013190e477d62433ab7",
   "items/payday.json": "326c42d9c12b53ef0212d6f755809de8ed0c96c48d4f8744191563cd852ca734",
   "items/playlists.json": "8303fc85644e7adb002e7f55ae65cac266021fbd07c175941b4c719823d1ad9f",
   "items/pool.json": "1a8dae879542812ed58452996b94f45691640227679569be68f917b5780da5c3",
@@ -139,8 +139,8 @@
   "items/videogames.json": "407f12450b6b630b8d2e3f836c844036bebddeec77147f9d8e8fac0effc421e3",
   "items/waink-loc.json": "6e2e472d6e46cba570fe113b2d57b892af522cf8d4ba1c0b1aa3fac19c8b069e",
   "items/weapons.json": "8dbc5cdc153c15c5bf7375e43f22da3dacc010bc897eec345d856de327646129",
-  "i18n/de.json": "eb9242c1f6c6b695c96b98ab01baa0521c70adf58afebc9bd984986cc9d113e5",
-  "map/index.json": "74b34b532cbe4c70c174531dfe1720859a99600bcf4c65fb4598e934730ad7be",
+  "i18n/de.json": "f85a9d43f03c021584fd8926491f5aeb7a245d97eafe21c78acae5545cc45c97",
+  "map/index.json": "a6f83fcff6e611789a907520e79ad77ee055750a5e92d1120bf6f425a71595ac",
   "map/keypad-doors.json": "a7133375b2a0bcd96451acce5b568110bf5ae9af7f4ba1a0f49832fffae560ad",
   "map/native-1010-murals.json": "314d4484ec1cb3283b1633d3fc3f351c09084955b48aa6325c7f4f623cc50c7b",
   "map/native-additional-vehicle-spawns.json": "65ba76f4b8badc3f93e4e8370dcdc6972a38213905518f01a091ea52535806fb",
@@ -195,7 +195,7 @@
   "map/native-vehicle-variants.json": "d0ceb9c86e03848be2d531f3f5ca3f581dfeb9c0550f6465d2140586f419b971",
   "map/native-world-activities.json": "683bc7b84248c48f4dd26fd503ad4198a6ec13faac0a79606c0d5bb07437082d",
   "map/native-yellow-loot-boxes.json": "9483650d195ecf33186fbdb30d19bd95eee0ccc37a67c6ffddbf0c0c727bad47",
-  "map/open-gta6-map.json": "8d273ac2a3ce788bc83099bcf75776d5588939d6eaa891829bd384d77093ca29",
+  "map/open-gta6-map.json": "f3a84e474e13836753669cdbf75abff3715d695120feeddd4c408fca7866ece9",
   "map/own-places.json": "f747a3df881e1365d5089fbe5790358bc21c70a0cb063d2c7a980604b618837f",
   "map/wildlife.json": "48f3ce0980163cce5b5180dc608ba9f8124adbf192892d78901ef79c1fabd034"
  }

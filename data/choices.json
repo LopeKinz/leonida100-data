@@ -532,16 +532,33 @@
      ]
     },
     {
+     "choice": "Trust Halifax at the motel",
+     "immediate": "The pursuit is delayed until Evelyn calls.",
+     "longTerm": "Return to the shop when “Speak with Evelyn” appears.",
+     "effects": [
+      "story"
+     ]
+    },
+    {
+     "choice": "Do not trust Halifax at the motel",
+     "immediate": "Go straight back to the antique shop.",
+     "longTerm": "The chase continues without waiting for a call.",
+     "effects": [
+      "story"
+     ]
+    },
+    {
      "choice": "Shoot Halifax",
-     "immediate": "",
+     "immediate": "You can loot the lockup and take the 1932 Hustler either way.",
      "longTerm": "Your profile suffers.",
      "effects": [
+      "item",
       "profileRuthless"
      ]
     },
     {
      "choice": "Spare Halifax",
-     "immediate": "You get loot and a 32 Hustler.",
+     "immediate": "You can loot the lockup and take the 1932 Hustler either way.",
      "longTerm": "Your profile improves.",
      "effects": [
       "item",
@@ -556,7 +573,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/",
     "https://www.vicecityhustle.com/guides/gta-6-choices-and-consequences",
     "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
-    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/"
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/",
+    "https://www.gamepro.de/artikel/gta-6-halifax-vertrauen-oder-nicht-guide,3463612,seite2.html",
+    "https://www.gamestar.de/artikel/gta-6-halifax-vertrauen-oder-nicht-statue,3463633.html"
    ],
    "missionId": "m37-dubious-provenance",
    "title": "Statue and Halifax"
@@ -2032,12 +2051,12 @@
     },
     {
      "id": "R37C",
-     "label": "Confrontation later, part 3 open",
+     "label": "Wait for Evelyn’s call",
      "kind": "step"
     },
     {
      "id": "R37D",
-     "label": "Another route to the statue",
+     "label": "Return to the shop now",
      "kind": "step"
     },
     {
@@ -2047,7 +2066,7 @@
     },
     {
      "id": "P37A",
-     "label": "Profile drops",
+     "label": "Profile drops, same loot and Hustler",
      "kind": "step"
     },
     {
@@ -2288,6 +2307,11 @@
     {
      "from": "R37A",
      "to": "D37b"
+    },
+    {
+     "from": "R37B",
+     "to": "D37b",
+     "label": "Call back"
     },
     {
      "from": "D37b",

@@ -3699,8 +3699,8 @@
   },
   {
    "id": "glitch-halifax-night-window",
-   "kind": "trick",
-   "status": "reported",
+   "kind": "oddity",
+   "status": "documented",
    "risk": "missable",
    "targets": [
     "optional-dubious-provenance-parts-2-and-3-halifax"
@@ -3708,24 +3708,36 @@
    "pins": [],
    "sources": [
     "https://outputlag.com/guides/gta-6-no-missions-waiting-for-call/",
-    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/"
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/",
+    "https://gta6briefing.com/guides/gta-6-missables",
+    "https://gtabase.com/gta-6/missions/dubious-provenance",
+    "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance",
+    "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
+    "https://www.gamestar.de/artikel/gta-6-halifax-vertrauen-oder-nicht-statue,3463633.html",
+    "https://allthings.how/gta-6-find-halifax-walkthrough/",
+    "https://gta.wiki/w/Benedict_Halifax",
+    "https://gta.wiki/w/Dubious_Provenance",
+    "https://www.gamepro.de/artikel/gta-6-halifax-vertrauen-oder-nicht-guide,3463612,seite2.html"
    ],
    "reportedOn": "2026-12-29",
    "en": {
-    "title": "Halifax goes quiet after the appraisal",
-    "summary": "If you turned him down, call him back before Chapter 3 ends. Once you hand over the statue, his silence is part of the story.",
-    "steps": "After First Impressions or Crosstown Traffic, visit Evelyn Andrews Antiques in Capri at night. Climb through the open rear window on the right.",
-    "remedy": "As Lucia, unlock the door from inside to let Jason in."
+    "title": "The statue appraisal appears stuck",
+    "summary": "Halifax’s silence is part of the story. If you kept the statue, call him when prompted and hand it over.",
+    "steps": "Stay together as Jason and Lucia while doing other jobs. After their conversation about Halifax, open the book icon on the map and check Story for “Find Halifax”.",
+    "remedy": "Save separately before going back to the antique shop. The game can advance time when you arrive. There is no confirmed hour for the marker."
    },
    "de": {
-    "title": "Halifax meldet sich nach der Schätzung nicht",
-    "summary": "Hast du abgelehnt, ruf ihn vor Ende von Kapitel 3 zurück. Nach der Übergabe der Statue gehört seine Funkstille zur Geschichte.",
-    "steps": "Geh nach „Erste Eindrücke“ oder „Quer durch die Stadt“ nachts zu Evelyn Andrews Antiques in Capri. Steig hinten rechts durchs offene Fenster.",
-    "remedy": "Spielst du Lucia, öffne Jason von innen die Tür."
+    "title": "Die Statuenschätzung scheint festzuhängen",
+    "summary": "Dass Halifax schweigt, gehört zur Geschichte. Hast du die Statue behalten, ruf ihn nach der Aufforderung an und gib sie ab.",
+    "steps": "Bleib mit Jason und Lucia zusammen und erledige andere Aufgaben. Nach ihrem Gespräch über Halifax öffne auf der Karte das Buchsymbol und schau unter Story nach „Finde Halifax“.",
+    "remedy": "Speichere vor der Rückkehr zum Antiquitätenladen separat. Das Spiel kann dort die Zeit vorspulen. Für die Markierung ist keine feste Uhrzeit belegt."
    },
    "chapter": 3,
-   "afterMission": "m37-dubious-provenance",
-   "version": "1.003.001"
+   "afterMission": "m37-dubious-provenance"
   },
   {
    "id": "glitch-karim-message-vault",

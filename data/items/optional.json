@@ -1,6 +1,6 @@
 {
  "category": "optional",
- "found": 93,
+ "found": 94,
  "items": [
   {
    "id": "optional-get-shirley-s-rum",
@@ -2336,25 +2336,95 @@
    "region": "Capri",
    "location": "Evelyn Andrews Antiques, Capri",
    "chapter": 3,
-   "chapterNote": "Open in Chapter 3 and lost if you skip the call before the chapter ends.",
+   "chapterNote": "Finish both parts before “The Cartel Heist”. Only the first visit to Capri is needed for the story.",
    "unlockedBy": "m37-dubious-provenance",
-   "trigger": "Make the optional call to Halifax after the first part of “Dubious Provenance”.",
-   "goal": "Call Halifax back, track him down and see his statue deal through.",
+   "trigger": "If you kept the statue, call Halifax back and hand it over before Chapter 3 ends. If he already has it, keep playing together until “Find Halifax” appears.",
+   "goal": "Find Halifax in Capri and recover the statue. These two parts are optional.",
    "reward": "Cash, jewelry and a '32 Hustler.",
-   "tip": "Call him back before Chapter 3 ends, or parts 2 and 3 are lost. Trust him at the motel when asked.",
-   "status": "unverified",
+   "tip": "Save before entering the shop. At the motel, trusting Halifax delays the chase until Evelyn calls. If you refuse, follow him back to the shop straight away.",
+   "status": "confirmed",
    "video": "https://www.youtube.com/results?search_query=GTA+6+Dubious+Provenance%3A+Parts+2+and+3+%28Halifax%29",
    "sources": [
     "https://gta6briefing.com/guides/gta-6-missables",
     "https://gtabase.com/gta-6/missions/dubious-provenance",
-    "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dubious-provenance",
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/",
+    "https://www.theclick.gg/gta-6-dubious-provenance-walkthrough/",
+    "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
+    "https://www.gamestar.de/artikel/gta-6-halifax-vertrauen-oder-nicht-statue,3463633.html",
+    "https://allthings.how/gta-6-find-halifax-walkthrough/",
+    "https://gta.wiki/w/Benedict_Halifax",
+    "https://gta.wiki/w/Dubious_Provenance",
+    "https://www.gamepro.de/artikel/gta-6-halifax-vertrauen-oder-nicht-guide,3463612,seite2.html"
    ],
    "availableUntil": "m59-the-cartel-heist",
    "points": [
     "map-quest-dubious-provenance-parts-2-and-3-halifax"
    ],
    "trivia": [
-    "For a quiet way into the antique shop, use the rear stairs and lower roof to reach the window above the air conditioner. Check the desk drawer in the north corner. The motel room is upstairs on the west side."
+    "Make a separate save before entering the shop. If you lose the target in the chase, you may not get an immediate retry."
+   ],
+   "parts": [
+    {
+     "id": "find-halifax",
+     "waitingActivity": "optional-explore-capri-together",
+     "title": "Find Halifax",
+     "trigger": "Visit Evelyn Andrews Antiques in Capri once “Find Halifax” appears. Wait for Evelyn to leave. Take the rear stairs and lower roof to the window above the AC. Let Jason in and check the north desk drawer. Next door at the Sweet Bay Inn, follow the classical music upstairs on the west side.",
+     "wait": "Still have the statue? Call Halifax when prompted and deliver it. During “Statue Appraisal” do other jobs with Jason and Lucia together until they discuss his silence. Check the Story list for “Find Halifax”.",
+     "question": "What did you do with the statue?",
+     "paths": [
+      {
+       "id": "first-offer",
+       "title": "Handed it over right away",
+       "wait": "Open the book icon on the map and look for the pink BH clock under Story, Statue Appraisal. Although it says “Wait for a call”, Halifax will not call. Do other jobs with Jason and Lucia together. When they discuss his silence, look for the pink statue next to “Find Halifax”. This can take several in-game days."
+      },
+      {
+       "id": "kept",
+       "title": "Kept it",
+       "wait": "Look for a text after about one in-game day. Choose “Call Halifax about the Statue” in the Story list, call him yourself and deliver the statue. Then mark it as handed over later."
+      },
+      {
+       "id": "later",
+       "title": "Handed it over later",
+       "wait": "Open the book icon on the map and look for the pink BH clock under Story, Statue Appraisal. Although it says “Wait for a call”, Halifax will not call. Do other jobs with Jason and Lucia together. When they discuss his silence, look for the pink statue next to “Find Halifax”. This can take several in-game days."
+      }
+     ],
+     "trivia": [
+      "Knock on room 115 first for an extra scene. GIGA places Halifax in 111. If you see a different number, ask a resident and listen for classical music upstairs.",
+      "Check Andrew Donaldson’s credit card at the shop. Compare the name with the newspaper clippings in Halifax’s lockup later.",
+      "Make a separate save before entering the shop. If you lose the target in the chase, you may not get an immediate retry."
+     ]
+    },
+    {
+     "id": "speak-evelyn",
+     "title": "Speak with Evelyn",
+     "trigger": "Meet Evelyn at the shop, then follow her lead to Maryam’s house in northwest Capri. Catch Halifax and check the lockup for cash, jewelry and the ’32 Hustler.",
+     "wait": "If you trusted Halifax at the motel, wait for Evelyn to call. If you refused, follow him to the shop now and continue the chase.",
+     "question": "Did you trust Halifax at the motel?",
+     "paths": [
+      {
+       "id": "trusted",
+       "title": "I trusted him",
+       "wait": "Wait for Evelyn to call, then look for “Speak with Evelyn” at the antique shop in Capri. Use the break for other Chapter 3 jobs."
+      },
+      {
+       "id": "followed",
+       "title": "I followed him right away",
+       "trigger": "Follow Halifax straight back to the antique shop. Continue the chase without waiting for Evelyn to call. Check his lockup for the loot and the Hustler."
+      }
+     ],
+     "guidePoints": [
+      "map-ogm-vehicle-spawn-180"
+     ],
+     "trivia": [
+      "In the Ambrosia lockup, check the shelves for jewelry, the table for cash and the newspaper clippings for names. The 1932 Hustler can be kept or sold.",
+      "If you want to spare Halifax, wait for that option to appear. Both choices let you loot the lockup. Sparing him counts as restraint.",
+      "Several guides put the registration fee for keeping the Hustler at $21,900. Check the amount shown in your game before you pay."
+     ]
+    }
    ]
   },
   {
@@ -3019,6 +3089,55 @@
     "map-native_unique_weapons-weapon_furry_dw_9_03"
    ],
    "timing": "As soon as the conversation starts, offer him a ride. Hesitating can end the encounter."
+  },
+  {
+   "parts": [
+    {
+     "id": "practice-safe",
+     "title": "Open the practice safe",
+     "trigger": "As Lucia, drill the safe and guide the camera to the gold ring. Hold the door open, then take Gil’s Kalinga .50 and $1,500.",
+     "wait": "Choose “Practice Now” or return to Raul’s planning room in Stockyard before “The Cartel Heist”.",
+     "character": "Lucia",
+     "question": "When do you want to open the safe?",
+     "paths": [
+      {
+       "id": "now",
+       "title": "Practice now",
+       "trigger": "As Lucia, drill the safe and guide the camera to the gold ring. Hold the door open, then take Gil’s Kalinga .50 and $1,500."
+      },
+      {
+       "id": "later",
+       "title": "Practice later",
+       "wait": "Choose “Practice Now” or return to Raul’s planning room in Stockyard before “The Cartel Heist”."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
+   ],
+   "id": "optional-practice-safe",
+   "title": "Safe Word: Practice with the safe",
+   "group": "Chapter 3 optional jobs",
+   "chapter": 3,
+   "character": "Lucia",
+   "region": "Stockyard",
+   "location": "Raul's planning room",
+   "amount": 0,
+   "unlockedBy": "m55-safe-word",
+   "availableUntil": "m59-the-cartel-heist",
+   "trigger": "Choose “Practice Now” or return to Raul’s planning room in Stockyard before “The Cartel Heist”.",
+   "goal": "As Lucia, drill the safe and guide the camera to the gold ring. Hold the door open, then take Gil’s Kalinga .50 and $1,500.",
+   "tip": "Open the door all the way before you leave the drill. This reminder adds no extra point to the 100% counter.",
+   "status": "confirmed",
+   "guidePoints": [
+    "map-native_unique_weapons-weapon_gils_kalinga_50"
+   ],
+   "trivia": [
+    "You can repeat the drill. Look inside the safe for the weapon and cash before leaving."
+   ]
   }
  ]
 }

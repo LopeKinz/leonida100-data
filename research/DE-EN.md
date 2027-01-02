@@ -226,6 +226,7 @@ The German column lists the names used in this guide. Some are editorial transla
 | 91 | Pilztrip | Mushroom Trip |
 | 92 | Nur auf Einladung | By Invitation Only |
 | 93 | Pfoten verboten | No Paws Clause |
+| 94 | Safeword – Übe am Tresor | Safe Word: Practice with the safe |
 
 ## Herausforderungen · Challenges
 

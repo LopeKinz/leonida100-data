@@ -21,15 +21,19 @@ SCHEMA = {
     "Checklist": "groups:Group* quickTips:str* categories:Category* fences:Fence* fencingHowItWorks:str",
     "Item": "id:str title:str group:str? kind:str? region:str? location:str? chapter:int? chapterNote:str? trigger:str? goal:str? reward:str? "
             "price:str? tip:str? character:str? status:str? video:str? sources:str* amount:int? unlockedBy:str? availableUntil:str? after:str? alsoAfter:str*? afterEvent:str? timing:str? requiresDiscovery:bool? "
-            "points:str*? layers:str*? guidePoints:str*? guideCodes:str*? trivia:str*?",
+            "points:str*? layers:str*? guidePoints:str*? guideCodes:str*? trivia:str*? parts:MissionPart*?",
     "MovedMarker": "id:str marker:str",
     "Items": "category:str items:Item* movedMarkers:MovedMarker*?",
     "Spot": "x:num y:num label:str anchor:str?",
     "Chapter": "number:int name:str pointOfNoReturn:str? freeRoamReturnsAfter:str? note:str? place:Spot? route:xy*?",
     "Chapters": "chapters:Chapter* regionNote:str characterNotes:str",
     "FinishReminder": "hint:str pin:str?",
+    "MissionPath": "id:str title:str wait:str? trigger:str?",
+    "MissionPart": "id:str title:str trigger:str wait:str? character:str? requires:str*? question:str? paths:MissionPath*? guidePoints:str*? trivia:str*? usesMissionStart:bool? waitingActivity:str?",
+    "AfterPart": "mission:str part:str",
     "Mission": "number:int id:str name:str chapter:int character:str region:str area:str? giver:str? trigger:str triggerType:str? wait:str? finishReminders:FinishReminder*? "
-               "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str*",
+               "needs:str? description:str? rewards:str*? unlocks:str*? missables:str*? loses:str*? keeps:str*? guidePoints:str*? guideCodes:str*? trivia:str*? location:Spot? requires:str*? sources:str* "
+               "parts:MissionPart*? continuation:str? afterPart:AfterPart?",
     "CodeReport": "id:str name:str codes:str* note:str sources:str*",
     "GlitchText": "title:str summary:str steps:str? remedy:str?",
     "Glitch": "id:str kind:str status:str risk:str targets:str* pins:str* sources:str* sourceIDs:str*? topics:str*? chapter:int? afterMission:str? "
@@ -384,6 +388,7 @@ for c in chapters:
 if sorted(m["number"] for m in missions) != list(range(1, 92)): err("missions.json: expected missions 1 to 91")
 missions.sort(key=lambda m: m["number"])
 if [m["chapter"] for m in missions] != sorted(m["chapter"] for m in missions): err("missions.json: chapters must go up with the mission number")
+CHARACTERS = {"Jason", "Lucia", "Jason & Lucia"}
 for m in missions:
     w = f"missions.json:{m['id']}"
     common(m, w)
@@ -404,14 +409,94 @@ for m in missions:
             known(pin, m.get("guidePoints") or [], f"{w}.finishReminders.pin")
             if pin in reserved_pins: err(f"{w}: {pin} already tracks a different task")
             reserved_pins.add(pin)
-    known(m["character"], {"Jason", "Lucia", "Jason & Lucia"}, f"{w}.character")
+    known(m["character"], CHARACTERS, f"{w}.character")
     known(m.get("triggerType"), {"call", "text", "marker", "auto", "time"}, f"{w}.triggerType")
     for r in m.get("requires") or []: known(r, mission_by_id.keys() - {m["id"]}, f"{w}.requires")
 # Play the story: without "requires" a mission needs the one before it.
 needs = {m["id"]: m["requires"] if m.get("requires") is not None else [b["id"]] if b else [] for b, m in zip([None, *missions], missions)}
-done = set()
-while ready := [m for m, r in needs.items() if m not in done and done.issuperset(r)]: done.update(ready)
-for m in needs.keys() - done: err(f"missions.json:{m}: can never be started, its requirements wait for each other")
+prerequisites = {}
+while ready := [m for m, r in needs.items() if m not in prerequisites and all(dep in prerequisites for dep in r)]:
+    for m in ready:
+        prerequisites[m] = set(needs[m]).union(*(prerequisites[dep] for dep in needs[m]))
+for m in needs.keys() - prerequisites.keys(): err(f"missions.json:{m}: can never be started, its requirements wait for each other")
+
+# A part can start earlier, but the full story gate remains authoritative for older clients.
+# Its save key includes the parent, so part ids must be stable and unique within that parent.
+optional = {item["id"]: item for item in item_files["items/optional.json"]["items"]}
+for row in [*missions, *items.values()]:
+    parent, parts, continuation = row["id"], row.get("parts"), row.get("continuation")
+    story = parent in mission_by_id
+    if continuation is not None:
+        if not story or not parts:
+            err(f"{parent}: only a story mission with parts can have a continuation")
+        else:
+            follow = optional.get(continuation)
+            if not follow or not follow.get("parts") or follow.get("unlockedBy") != parent:
+                err(f"{parent}: continuation must be an optional quest with parts unlocked by this mission")
+    gate = row.get("afterPart")
+    if gate is not None:
+        required = gate["mission"]
+        earlier = mission_by_id.get(required, {}).get("parts") or []
+        if not story or required not in needs.get(parent, []) or not any(p["id"] == gate["part"] for p in earlier[:-1]):
+            err(f"{parent}: afterPart must be an intermediate part of a direct prerequisite")
+        # An alternative start must not remove the remaining parts from the main path.
+        end = next((m for m in reversed(missions) if m["chapter"] == row.get("chapter")), None)
+        if not end or required not in needs.get(end["id"], []):
+            err(f"{parent}: the chapter finale must still require the complete mission")
+    if parts is None: continue
+    if not story and parent not in optional: err(f"{parent}: only story missions and optional quests can have parts")
+    follows = not story and mission_by_id.get(row.get("unlockedBy"), {}).get("continuation") == parent
+    if not parts or (len(parts) < 2 and not continuation and not follows): err(f"{parent}: expected at least two parts unless the mission continues")
+    # MissionStageSave accepts zero-based indices through 98 and ids up to 120 bytes.
+    if len(parts) > 99: err(f"{parent}: too many parts for a save")
+    if not row["sources"]: err(f"{parent}: mission parts need a source")
+    part_ids = set()
+    for part in parts:
+        w = f"{parent}.parts[{part['id']}]"
+        if len(part["id"]) > 120 or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", part["id"]):
+            err(f"{w}: invalid part id")
+        if part["id"] in part_ids: err(f"{w}: duplicate part id")
+        part_ids.add(part["id"])
+        known(part.get("character"), CHARACTERS, f"{w}.character")
+        activity = part.get("waitingActivity")
+        if activity is not None and (activity == parent or activity not in optional or not part.get("wait")):
+            err(f"{w}: waitingActivity needs a wait and a different optional task")
+        for pin in part.get("guidePoints") or []: known(pin, points, f"{w}.guidePoints")
+        pins = (row.get("guidePoints") or []) + (part.get("guidePoints") or [])
+        if len(pins) != len(set(pins)): err(f"{w}: repeated guide point")
+        for tip in part.get("trivia") or []:
+            if tip not in translations: err(f"i18n/de.json: missing {w}.trivia: {tip!r}")
+        for field in ("title", "trigger", "wait", "question"):
+            if part.get(field) and part[field] not in translations:
+                err(f"i18n/de.json: missing {w}.{field}: {part[field]!r}")
+        paths = part.get("paths")
+        if (part.get("question") is not None) != (paths is not None):
+            err(f"{w}: a choice needs both a question and its answers")
+        if paths is not None:
+            if len(paths) < 2 or not part.get("wait") or (part is parts[0] and not follows):
+                err(f"{w}: choices need two or more paths after a previous part and a fallback wait")
+            seen = set()
+            for answer in paths:
+                aid = answer["id"]
+                if aid in seen or len(aid)>120 or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", aid):
+                    err(f"{w}: bad or duplicate path id")
+                seen.add(aid)
+                if not answer.get("wait") and not answer.get("trigger"):
+                    err(f"{w}: expected a wait condition or an immediate next step")
+                for key in ("title", "trigger", "wait"):
+                    if answer.get(key) and answer[key] not in translations:
+                        err(f"i18n/de.json: missing {w}.paths[{aid}].{key}")
+        reqs = part.get("requires")
+        if reqs is None: continue
+        if not reqs or len(set(reqs)) != len(reqs): err(f"{w}: empty or repeated prerequisites")
+        for req in reqs:
+            if story:
+                known(req, prerequisites.get(parent, set()), f"{w}.requires (expected an existing mission prerequisite)")
+            else:
+                known(req, mission_by_id, f"{w}.requires")
+                stop = row.get("availableUntil")
+                if stop == req or stop in prerequisites.get(req, set()):
+                    err(f"{w}: {req} cannot be completed before the quest expires at {stop}")
 
 for m in missables:
     w = f"missables.json:{m['id']}"

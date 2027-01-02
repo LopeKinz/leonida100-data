@@ -306,14 +306,16 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-hey-arnold",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/"
    ],
    "guidePoints": [
     "map-ogm-easter-egg-025"
    ],
    "trivia": [
     "Look for the blimp near the Maroon Key radar station to get your bearings."
-   ]
+   ],
+   "wait": "Brian calls a few minutes after “Pipework”. His call marks the hotel pool bar."
   },
   {
    "number": 9,
@@ -409,7 +411,7 @@
     "anchor": "map-ogm-random-event-849"
    },
    "giver": "Lucia",
-   "trigger": "Pass time until Lucia calls from Hamlet Correctional Institution asking for a pickup, then drive there.",
+   "trigger": "Prepare for Lucia after the first call. Go to Hamlet Correctional when she calls again to ask for a ride.",
    "triggerType": "call",
    "wait": "Pass time until Lucia calls to ask for her pickup.",
    "requires": [
@@ -425,7 +427,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coming-home",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-feng-shui"
    ],
    "guidePoints": [
     "map-native_world_pool_tables-native_catalog_fbd419b5",
@@ -433,6 +437,25 @@
    ],
    "trivia": [
     "Offer Mattia a drink to start the pool match. The Rusty Anchor also has an arcade machine."
+   ],
+   "parts": [
+    {
+     "id": "release-news",
+     "title": "Get ready for Lucia",
+     "character": "Jason",
+     "trigger": "Lucia’s first call announces her release. Before picking her up, you can get her clothes from Andy, bring groceries home, buy flowers and a necklace, or visit the barber.",
+     "usesMissionStart": false,
+     "trivia": [
+      "Lucia’s clothes are optional. If you collect them, leave them in the trunk of the car you plan to use for the pickup."
+     ]
+    },
+    {
+     "id": "prison-pickup",
+     "title": "Pick Lucia up in Hamlet",
+     "character": "Jason",
+     "wait": "Wait for Lucia’s second call, even if the prison marker is visible. If needed, sleep until morning at Jason’s house and drive around.",
+     "trigger": "When Lucia asks for a ride, take her clothes in the trunk if you have them. Talk to the guard at Hamlet Correctional, then drive Lucia to The Rusty Anchor."
+    }
    ]
   },
   {
@@ -467,11 +490,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.ofzenandcomputing.com/gta-6-phone-apps-every-app-and-what-they-do/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-buck-me"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-buck-me",
+    "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
    ],
    "trivia": [
     "Use Buck Yourself for the first transfer. The Chapter 1 goal is $5,000, so moving $100 leaves $4,900 to go."
-   ]
+   ],
+   "wait": "Lucia calls about the bank roughly half an in-game day after “Coming Home”."
   },
   {
    "number": 13,
@@ -494,14 +519,17 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://finalboss.io/gta-6-chapter-1-walkthrough"
+    "https://finalboss.io/gta-6-chapter-1-walkthrough",
+    "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coming-home"
    ],
    "guidePoints": [
     "map-donnie_dropoff-native_activity_location_f6c7bf3c"
    ],
    "trivia": [
     "Look under the shelter at the first dock. The delivery marker is by the trailer, and the payment goes to Jason's mailbox."
-   ]
+   ],
+   "wait": "Donnie calls the morning after Lucia comes home. His call marks the dock near Hamlet."
   },
   {
    "number": 14,
@@ -574,7 +602,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-clear-skies",
-    "https://finalboss.io/gta-6-chapter-1-walkthrough"
+    "https://finalboss.io/gta-6-chapter-1-walkthrough",
+    "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+    "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/"
    ],
    "location": {
     "x": 0.385972,
@@ -583,8 +613,10 @@
     "anchor": "map-ogm-hidden-package-138"
    },
    "trivia": [
-    "Fly directly above Pete so the radar sees one plane. Stay airborne when he lands."
-   ]
+    "Fly directly above Pete so the radar sees one plane. Stay airborne when he lands.",
+    "“Building a Life” follows immediately at home. Help Lucia assemble the coffee table and fit the glass top."
+   ],
+   "wait": "After Brian’s call, meet Donnie at the Southwind seaplane in the afternoon. At other times, use the wait prompt there."
   },
   {
    "number": 16,
@@ -625,7 +657,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-day-release",
     "https://gta6.fbritoferreira.com/data/locations.json",
-    "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
+    "https://www.powerpyx.com/gta-6-clock-out-walkthrough/",
+    "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/"
    ],
    "guidePoints": [
     "map-ogm-clothing-pickups-067",
@@ -640,7 +673,8 @@
      "hint": "Talk to the couple at the middle deck railing before going below, for Lucia's sunglasses.",
      "pin": "map-ogm-clothing-pickups-067"
     }
-   ]
+   ],
+   "wait": "After “Down to Earth”, wait for the call inviting you to meet Mattia and Kat at The Rusty Anchor."
   },
   {
    "number": 17,
@@ -755,7 +789,9 @@
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-1-missables-point-of-no-return/",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-recalibration",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-don-gone"
    ],
    "location": {
     "x": 0.550293,
@@ -768,7 +804,8 @@
    ],
    "trivia": [
     "Before you drive home, check that you have finished the work on the house and picked up the patio magazine."
-   ]
+   ],
+   "wait": "Look for Lucia’s call about Cal as you finish Donnie’s errands. Going home once the marker appears starts the mission."
   },
   {
    "number": 20,
@@ -923,7 +960,9 @@
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-whats-in-the-bag",
     "https://jeanropke.github.io/GTAVIMap/",
     "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in",
+    "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+    "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/"
    ],
    "guidePoints": [
     "map-easter_eggs_misc-easter_egg_vercetti_gnome",
@@ -932,7 +971,8 @@
    ],
    "trivia": [
     "Check the motel's office bathroom and shared kitchen for cards while you still have access. There is also a familiar shirt pattern on the rooftop gnome.",
-    "Visit Linda at reception before starting “Just Moved In”. Going there first can bring the price down from $1,080 to $900."
+    "Visit Linda at reception before starting “Just Moved In”. Going there first can bring the price down from $1,080 to $900.",
+    "Check on Jason at the Starlet Motel at the end of each day. “Take Care of Jason” runs alongside other jobs and closes automatically after “Breakfast Run”."
    ]
   },
   {
@@ -1029,7 +1069,9 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-girls-trip",
     "https://jeanropke.github.io/GTAVIMap/",
-    "https://www.theclick.gg/gta-6-chapter-2-missables/"
+    "https://www.theclick.gg/gta-6-chapter-2-missables/",
+    "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+    "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/"
    ],
    "location": {
     "x": 0.427818,
@@ -1041,7 +1083,8 @@
     "map-native_region_clubs-native_catalog_263e0d6a"
    ],
    "trivia": [
-    "Vicki is in room 10. For her special scene try Delights as Lucia between 3 and 6 PM on the day of the trip."
+    "Vicki is in room 10. For her special scene try Delights as Lucia between 3 and 6 PM on the day of the trip.",
+    "If the search for painkillers is missing, speak to Linda at reception and finish the shopping. Ask Zach at the motel, then take $50 to room 10."
    ]
   },
   {
@@ -1151,7 +1194,9 @@
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-slam-dunk",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser",
     "https://www.theclick.gg/gta-6-chapter-2-missables/",
-    "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"
+    "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+    "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+    "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/"
    ],
    "location": {
     "x": 0.384103,
@@ -1165,6 +1210,25 @@
    "trivia": [
     "If Dunk has yet to call, continue another job. Once he opens for business he buys marked bills, jewelry and narcotics here.",
     "At the airfield search Dr. Bill before leaving. You can pick up about $1,000."
+   ],
+   "parts": [
+    {
+     "id": "painkiller-supplier",
+     "title": "Painkiller Supplier",
+     "character": "Lucia",
+     "trigger": "Check on Jason at the Starlet Motel and do other jobs until Lucia speaks to Dunk about the pills. Look for “Dunk Will Be in Touch” in the story list.",
+     "usesMissionStart": false,
+     "trivia": [
+      "The trailer can remain unmarked after the first call. Look for the changed objective in the Story list."
+     ]
+    },
+    {
+     "id": "dunk-callback",
+     "title": "Meet Dunk at his trailer",
+     "character": "Lucia",
+     "wait": "Wait for Dunk’s follow-up call. This can take several in-game days. Use the time to see Moses, change your outfit or hairstyle, or deal with the ambulance.",
+     "trigger": "Once the trailer is marked in Port Gellhorn, meet Dunk there and follow him to the store to find Dr. Bill."
+    }
    ]
   },
   {
@@ -1199,10 +1263,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-breakfast-run"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-breakfast-run",
+    "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+    "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/"
    ],
    "trivia": [
-    "You have a minute at Hank's Waffles. Keeping everyone unharmed helps keep the wanted level at two stars."
+    "You have a minute at Hank's Waffles. Keeping everyone unharmed helps keep the wanted level at two stars.",
+    "When Jason calls and the motel icon turns pink, return to your room. Finishing the robbery spree also completes the ongoing visits to Jason."
    ]
   },
   {
@@ -1282,14 +1349,16 @@
     "https://jeanropke.github.io/GTAVIMap/",
     "https://outputlag.com/guides/gta-6-choices-and-consequences/",
     "https://www.giga.de/games/gta-6-afternoon-delight-32-loesung-helfen-und-tanzen-oder-nicht--01M8VNY26RSC85GXH9BBVNWA9T",
-    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC"
+    "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
+    "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
    ],
    "guidePoints": [
     "map-native_keypad_safes-native_safe_a50d950524776ca6"
    ],
    "trivia": [
     "Vicki texts you the combination. Both routes lead to the same office safe. Take the cash from the desk first. Once the safe is empty, the entire security team is on alert."
-   ]
+   ],
+   "wait": "After “Coffee Break”, work toward $15,000 and finish open story jobs. Vicki’s group call reaches either character."
   },
   {
    "number": 33,
@@ -1335,7 +1404,11 @@
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out",
     "https://finalboss.io/gta-6-walkthrough",
     "https://jeanropke.github.io/GTAVIMap/",
-    "https://www.theclick.gg/gta-6-chapter-2-missables/"
+    "https://www.theclick.gg/gta-6-chapter-2-missables/",
+    "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+    "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+    "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coffee-break"
    ],
    "guidePoints": [
     "map-easter_eggs_misc-easter_egg_vercetti_gnome"
@@ -1343,6 +1416,26 @@
    "trivia": [
     "The shotgun is on the bed. Before touching the bathroom door, check the roof for the gnome and the kitchen fridge for a card.",
     "Before leaving, help Wyman with the Dominator in the motel lot. Check the reading material at reception and in the cafeteria."
+   ],
+   "parts": [
+    {
+     "id": "prepare-for-vice-city",
+     "requires": [
+      "m31-coffee-break"
+     ],
+     "title": "Prepare for Vice City",
+     "trigger": "Get to $15,000 while Dre’Quan looks for a place. If you did the Delights robbery, check BuckMe the next day for Vicki’s $10,000 payment.",
+     "usesMissionStart": false,
+     "trivia": [
+      "You can work on the $15,000 goal while you finish other jobs in Port Gellhorn. The departure stays locked until they are done."
+     ]
+    },
+    {
+     "id": "motel-checkout",
+     "title": "Leave the Starlet Motel",
+     "wait": "Finish the remaining story jobs. Once you have $15,000, wait for your partner’s call about Cal’s article.",
+     "trigger": "Save in a separate slot and collect anything left at the motel. Open the bathroom door in your room when you are ready to leave for good."
+    }
    ]
   },
   {
@@ -1470,7 +1563,9 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-meet-the-heders"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-meet-the-heders",
+    "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
+    "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
    ],
    "location": {
     "x": 0.626386,
@@ -1480,6 +1575,20 @@
    },
    "trivia": [
     "Open the rear doors of the white Port Vice City van at the docks to change into a disguise."
+   ],
+   "parts": [
+    {
+     "id": "cal-hard-drive",
+     "title": "Encrypted hard drive",
+     "trigger": "Return to the Bayside apartment as Jason. If Cal is away, do another job and come back the next in-game day. Watch the scene with the hard drive.",
+     "character": "Jason"
+    },
+    {
+     "id": "brian-dinner",
+     "title": "Dinner with Brian and Lori",
+     "trigger": "Use the bag of clothes in the Bayside bedroom. After dinner, finish the job at the docks as Lucia.",
+     "wait": "Wait for Brian to invite you to dinner. He may call one or two in-game days after Cal’s visit. Do another job in the meantime."
+    }
    ]
   },
   {
@@ -1495,7 +1604,7 @@
    "requires": [
     "m35-dealer-s-choice"
    ],
-   "description": "Jason takes a statue to an antique store, Lucia breaks in, and then you chase a suspect by jet ski and on foot with some combat. The mission contains several choices.",
+   "description": "The first visit to the antique shop clears the story requirement. You can pick up the trail again in two optional parts before the bank heist.",
    "rewards": [
     "About $2,500 in jewelry and cash from a storage container",
     "Vapid Hustler '32, to keep or sell",
@@ -1513,7 +1622,8 @@
     "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
     "https://allthings.how/gta-6-optional-missions/",
     "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC",
-    "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-35-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA"
+    "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-35-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA",
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/"
    ],
    "location": {
     "x": 0.366841,
@@ -1530,6 +1640,20 @@
     "Look for “Explore Capri Together” immediately after the conversation, before entering another store or leaving town.",
     "Search Halifax’s storage room for cash and jewelry. You can also take the 1932 Vapid Hustler.",
     "Halifax’s watch is optional. It does not count towards the 34 watches in Discovered Styles."
+   ],
+   "continuation": "optional-dubious-provenance-parts-2-and-3-halifax",
+   "parts": [
+    {
+     "id": "antique-store",
+     "title": "Visit the antique store",
+     "trigger": "Take the statue from the Bayside closet or, after “Caught Slipping”, Big House Storage to the antique store in Capri. Hand it over at the first offer for the Crowex watch. Either answer clears the story requirement.",
+     "trivia": [
+      "The watch offered as collateral is the Crowex Octane Bobby Ambrose. Save in a separate slot before answering Halifax.",
+      "For the watch, hand over the statue the first time Halifax asks. A later call can save the follow-up jobs, but guides say the watch is gone.",
+      "Look for “Explore Capri Together” immediately after the conversation, before entering another store or leaving town.",
+      "Halifax’s watch is optional. It does not count towards the 34 watches in Discovered Styles."
+     ]
+    }
    ]
   },
   {
@@ -1540,7 +1664,7 @@
    "character": "Lucia",
    "region": "Los Bollos, Peacock Bay",
    "giver": "Mia",
-   "trigger": "Switch to Lucia and meet Mia for coffee at Los Bollos in Peacock Bay.",
+   "trigger": "Meet Mia at Los Bollos in Peacock Bay as Lucia. After the job, check BuckMe for Lorena’s first $5,000 request. Send more only when Tommy’s photo and the second task arrive.",
    "triggerType": "marker",
    "requires": [
     "m35-dealer-s-choice"
@@ -1556,7 +1680,11 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-mami-knows-best"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-mami-knows-best",
+    "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+    "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+    "https://finalboss.io/gta-6-chapter-3-walkthrough",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
    ],
    "location": {
     "x": 0.596287,
@@ -1565,7 +1693,31 @@
     "anchor": "map-native_region_cafes_takeout-native_shop_region_f8821000_4276996129"
    },
    "trivia": [
-    "Get ready before you clear the mattress from the pool. Aim for the red spots as soon as they appear."
+    "Get ready before you clear the mattress from the pool. Aim for the red spots as soon as they appear.",
+    "After the first visit, Mia can text about another job while you wait for Lorena. The two transfers have separate story objectives."
+   ],
+   "parts": [
+    {
+     "id": "meet-mia",
+     "title": "Catch up with Mia",
+     "trigger": "Meet Mia at Los Bollos in Peacock Bay as Lucia. Help her at the house in Hamlet and drive her back to her office.",
+     "character": "Lucia"
+    },
+    {
+     "id": "send-money",
+     "title": "Send money to Lorena",
+     "trigger": "As Lucia, use BuckMe to send $5,000 to Lorena Caminos from Checking. Confirm the transfer in the Story list.",
+     "wait": "Check Lucia’s phone after driving Mia back to her office. Wait for Lorena’s first request.",
+     "character": "Lucia",
+     "usesMissionStart": false
+    },
+    {
+     "id": "send-more",
+     "title": "Send more money to Lorena",
+     "trigger": "Open BuckMe and pay the amount shown in the second story objective, usually another $5,000.",
+     "wait": "Wait for Lorena’s message with Tommy’s photo. It may take several in-game days for the second task to appear.",
+     "usesMissionStart": false
+    }
    ]
   },
   {
@@ -1577,9 +1729,9 @@
    "region": "Mia's office",
    "area": "Hamlet",
    "giver": "Mia",
-   "trigger": "Wait for Mia's text after “Mami Knows Best”, then inspect the note on the door of her office. A tail starts right away.",
+   "trigger": "After your first job with Mia, wait for her text and check the note on the office door. The pursuit starts immediately.",
    "triggerType": "text",
-   "wait": "Mia's text can take several in-game days, so do other jobs or sleep.",
+   "wait": "Mia may take several in-game days to text Lucia. Work on other Chapter 3 leads, then check Lucia’s phone again.",
    "requires": [
     "m38-mami-knows-best"
    ],
@@ -1597,12 +1749,17 @@
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
     "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
-    "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/"
+    "https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/",
+    "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/"
    ],
    "trivia": [
     "The tail begins as soon as you check Mia's note. Watch the arrow and keep it white. Payment can take several in-game days.",
     "Near Hamlet watch Lucia’s phone for Shayna. Some players only see the timed pickup after “Lawyer Up”."
-   ]
+   ],
+   "afterPart": {
+    "mission": "m38-mami-knows-best",
+    "part": "meet-mia"
+   }
   },
   {
    "number": 40,
@@ -1686,7 +1843,7 @@
    "giver": "Raul",
    "trigger": "About a day after “Meet the Heders”, Raul texts Lucia from a withheld number. Follow the waypoint to the gang's chop shop in Salton.",
    "triggerType": "text",
-   "wait": "Wait about one in-game day after “Meet the Heders” for Raul's text.",
+   "wait": "Check Lucia’s phone for a text from a withheld number. Raul usually writes about one in-game day after “Meet the Heders”.",
    "requires": [
     "m36-meet-the-heders"
    ],
@@ -1705,7 +1862,8 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-car-service"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-car-service",
+    "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/"
    ],
    "trivia": [
     "Look under the covered section in the middle of the lot, beside a small room. You can stay above the guards on the roofs."
@@ -1740,11 +1898,13 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-top-billing"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-top-billing",
+    "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
    ],
    "trivia": [
     "Open the door where Jacki's dog is scratching. The green power box is on the sidewalk corner."
-   ]
+   ],
+   "wait": "Wait for Dre’Quan to invite you to the Real Dimez show at the Jack of Hearts."
   },
   {
    "number": 44,
@@ -1900,7 +2060,8 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-crosstown-traffic",
-    "https://finalboss.io/gta-6-walkthrough"
+    "https://finalboss.io/gta-6-walkthrough",
+    "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
    ],
    "location": {
     "x": 0.63109,
@@ -1910,7 +2071,8 @@
    },
    "trivia": [
     "On the motorcycle, turn right at the bridge for the jump. On the train, look for the emergency stop at the back of the car."
-   ]
+   ],
+   "wait": "Wait for Raul’s call. Then check the marker for your current character. Jason and Lucia have different starting points."
   },
   {
    "number": 48,
@@ -1974,7 +2136,7 @@
    "region": "Hathaway Apartments garage",
    "area": "Ocean Beach",
    "giver": "Randy",
-   "trigger": "Randy texts you the Key Cloner installer. Install it from your phone, then find the Zorrusso on the east side of the garage's ground floor.",
+   "trigger": "Go to the Hathaway Apartments garage in Ocean Beach when Randy asks for the Zorrusso. Install the Key Cloner on your phone during the call at the garage. Search the east side of the ground floor.",
    "triggerType": "text",
    "requires": [
     "m48-credit-check"
@@ -1998,7 +2160,9 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-clonin-keys-makin-gs"
    ],
    "location": {
     "x": 0.727651,
@@ -2016,7 +2180,8 @@
     {
      "hint": "Deliver the Zorrusso without a scratch, or you lose the $10,000 bonus."
     }
-   ]
+   ],
+   "wait": "Watch for Randy’s request for the Zorrusso. The Key Cloner installer arrives at the parking garage."
   },
   {
    "number": 50,
@@ -2044,11 +2209,13 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
+    "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
+    "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/"
    ],
    "trivia": [
     "Lean on the table with Jason, then use Focus to highlight the four security features."
-   ]
+   ],
+   "wait": "“Raul’s Next Job” has no map marker. Do another job or sleep. Raul usually calls within one in-game day to arrange the bank visit."
   },
   {
    "number": 51,
@@ -2100,11 +2267,14 @@
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ride-or-die"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ride-or-die",
+    "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+    "https://outputlag.com/guides/gta-6-ride-or-die-mission/"
    ],
    "trivia": [
     "The sneakers get you in free. Without them the cover is $250 and the autograph goes on a coaster."
-   ]
+   ],
+   "wait": "Wait for Dre’Quan to contact Jason. If he stays quiet after “Credit Check”, continue Raul’s jobs through “The Missing Link”."
   },
   {
    "number": 53,
@@ -2208,7 +2378,7 @@
    "requires": [
     "m53-company-property"
    ],
-   "description": "Drive to a mansion and sneak inside, follow cues during a film-set scene, then winch a safe out of a wall while escaping a police chase. Afterwards you practice safe-cracking with drilling and cable-camera minigames.",
+   "description": "Steal the safe with a winch and escape the police. Deliver it to Felipe to finish the required job. Practising with it can wait until you return to the planning room.",
    "rewards": [
     "Kalinga .50 from the practice safe",
     "$1,500 from the practice safe"
@@ -2219,7 +2389,9 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word",
     "https://jeanropke.github.io/GTAVIMap/",
-    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/"
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/",
+    "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+    "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/"
    ],
    "location": {
     "x": 0.632147,
@@ -2233,7 +2405,15 @@
    "trivia": [
     "The remote in the left desk drawer reveals the safe. Open the office window for the winch. You can repeat the practice drill.",
     "When you return the safe, choose “Practice Now” and open it all the way before you leave the drill."
-   ]
+   ],
+   "parts": [
+    {
+     "id": "steal-safe",
+     "title": "Steal the practice safe",
+     "trigger": "Talk to Nicole in Stockyard. Take the safe from Gil’s mansion and deliver it to Felipe. Choose “Practice Now” or return to Raul’s planning room before “The Cartel Heist”."
+    }
+   ],
+   "continuation": "optional-practice-safe"
   },
   {
    "number": 56,
@@ -2257,14 +2437,17 @@
     "https://www.gtaboss.gg/gta-6/story-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-cooties",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/",
+    "https://outputlag.com/guides/gta-6-ride-or-die-mission/"
    ],
    "guidePoints": [
     "map-ogm-unique-weapon-100"
    ],
    "trivia": [
     "The unique bat is awarded automatically. You do not need to search the crowd for it."
-   ]
+   ],
+   "wait": "Dre’Quan usually calls a couple of in-game days after “Ride or Die”. Continue Raul’s jobs until the video shoot appears in Crosstown."
   },
   {
    "number": 57,
@@ -2272,14 +2455,15 @@
    "name": "Bricked Up",
    "chapter": 3,
    "character": "Jason & Lucia",
-   "region": "Venture Apartments",
-   "area": "Rockridge",
+   "region": "Bayside apartment",
+   "area": "Bayside",
    "giver": "Boobie",
-   "trigger": "Boobie texts you to come to Venture Apartments in Rockridge. Park outside the red area on the minimap, then ask for Raymond in the lobby.",
+   "trigger": "Go home to Bayside and meet Boobie in the bedroom. Then drive to Venture Apartments in Rockridge, park outside the red zone and ask for Raymond in the lobby.",
    "triggerType": "text",
    "requires": [
     "m44-boobie-time",
-    "m48-credit-check"
+    "m48-credit-check",
+    "m58-hidden-charges"
    ],
    "description": "Enter an apartment building to pick up a bag for Boobie, then fight your way out when police raid it. Finish by meeting Boobie at the Jack of Hearts.",
    "rewards": [
@@ -2289,16 +2473,18 @@
     "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
    ],
    "location": {
-    "x": 0.592598,
-    "y": 0.514532,
-    "label": "Venture Apartments",
-    "anchor": "map-native_ahol_street_art-trash_armchairs_06"
+    "x": 0.626386,
+    "y": 0.492059,
+    "label": "Bayside Apartments 201",
+    "anchor": "map-ogm-safehouse-002"
    },
    "sources": [
     "https://gamerblurb.com/articles/gta-6-missions-list-in-order-all-91-missions",
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+    "https://outputlag.com/guides/gta-6-bricked-up-mission/"
    ],
    "trivia": [
     "Park outside the red minimap area before asking for Raymond. Keep the red bag with you for the $3,500 payout."
@@ -2307,7 +2493,8 @@
     {
      "hint": "Carry Boobie's red bag out of the building, or you lose the $3,500 payout."
     }
-   ]
+   ],
+   "wait": "Look for Boobie’s request to return home. If it is missing, finish “Hidden Charges” and check both characters for open Chapter 3 jobs."
   },
   {
    "number": 58,
@@ -2321,7 +2508,8 @@
    "trigger": "Karim contacts you to meet at the planning room in Stockyard, then you drive the van to the marked garage Downtown.",
    "requires": [
     "m54-the-missing-link",
-    "m55-safe-word"
+    "m55-safe-word",
+    "m56-cooties"
    ],
    "description": "Drive a van downtown and plant explosives on cell towers across Vice City, reaching them over rooftops and switching characters as needed. Then leave the police search area.",
    "unlocks": [
@@ -2335,7 +2523,10 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-3-walkthrough",
-    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough"
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
+    "https://outputlag.com/guides/gta-6-hidden-charges-mission/",
+    "https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/"
    ],
    "location": {
     "x": 0.632147,
@@ -2345,7 +2536,8 @@
    },
    "trivia": [
     "The number of charges available depends on how much cargo you saved. Each tower you cover buys extra time."
-   ]
+   ],
+   "wait": "“Prepping the Explosives” can appear early. Finish “Cooties” and wait for Karim to invite you to the planning room in Stockyard."
   },
   {
    "number": 59,
@@ -2366,6 +2558,7 @@
    "needs": "Finish the required Chapter 3 missions. Make a manual save in a separate slot first, as there is no mission replay.",
    "requires": [
     "m37-dubious-provenance",
+    "m38-mami-knows-best",
     "m39-south-leonida-real-estate",
     "m41-here-kitty-kitty",
     "m43-top-billing",
@@ -2410,7 +2603,10 @@
     "https://allthings.how/gta-6-caught-slipping-walkthrough/",
     "https://www.giga.de/games/gta-6-auntie-s-place-in-la-perle-finden-und-growler-bekommen--01M83V8FNQ5DNBX5BEX0WRVQ5Q",
     "https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC",
-    "https://www.theclick.gg/gta-6-vanessa-laptop-password/"
+    "https://www.theclick.gg/gta-6-vanessa-laptop-password/",
+    "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+    "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+    "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/"
    ],
    "guideCodes": [
     "Bayside laptop: Muffins, Queen, 15"
@@ -2423,7 +2619,8 @@
     "Before leaving Bayside, read Vanessa's laptop chat. The garage can hold a registered vehicle as well as giving you the pink Growler.",
     "If “Caught Slipping” is still missing, try going inside the Bayside apartment before the heist.",
     "Find all three password clues in the apartment first. The second word depends on your game language."
-   ]
+   ],
+   "wait": "Wait for Raul’s call. If “Heist Planning” is still open, check both story lists for unfinished jobs, including Mia’s follow-up and Lorena’s second transfer."
   },
   {
    "number": 60,
@@ -2509,7 +2706,7 @@
    "region": "Y Hotel lobby",
    "area": "Ocean Beach",
    "giver": "Santino",
-   "trigger": "If you want to play “Pool Day”, do it first. Talk to Santino, the concierge in the Y Hotel lobby, and pick the dealership trip. If the marker is locked, talk to him directly.",
+   "trigger": "Play “Pool Day” first if you want it. Speak to Santino in the Y Hotel lobby even if the marker looks locked. Choose the dealership trip now or come back to him later.",
    "triggerType": "marker",
    "requires": [
     "m61-another-life"
@@ -2525,7 +2722,8 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
-    "https://gta6.fbritoferreira.com/data/locations.json"
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/"
    ],
    "location": {
     "x": 0.726807,
@@ -2566,11 +2764,14 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
-    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+    "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
    ],
    "trivia": [
     "Keep an eye on Lucia's phone after the meeting. The pickup request for Shayna has a time limit."
-   ]
+   ],
+   "wait": "Wait for Valentina’s call about Abe. Keep $75,000 for his bill after “Party Hard”."
   },
   {
    "number": 64,
@@ -2596,11 +2797,26 @@
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
-    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/"
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
    ],
    "trivia": [
     "As Lucia, keep left to reach the stairwell. The silenced pistol starts with no spare ammunition.",
     "If Felipe bailed during the heist, look out for Andrea’s call about Millport. Finish her job before “Power Play”."
+   ],
+   "parts": [
+    {
+     "id": "personal-security",
+     "title": "Work personal security",
+     "trigger": "Meet Valentina at the airport after she contacts you. Pick up Andrés, escort him through Megamundo and escape by helicopter."
+    },
+    {
+     "id": "pay-abe",
+     "title": "Pay Abe’s fee",
+     "trigger": "Send $75,000 to Abe’s law firm via BuckMe. Check the Story list to confirm the payment cleared. There is no map marker.",
+     "wait": "Check your phone after the helicopter escape. Pay when the message from Abe’s law firm arrives.",
+     "usesMissionStart": false
+    }
    ]
   },
   {
@@ -2704,11 +2920,13 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/"
    ],
    "trivia": [
     "Accepting Nate's offer can put Lucia at fitness level 5. The Trauma Floor opens at Ajax Gym."
-   ]
+   ],
+   "wait": "Raul may take a couple of in-game days to contact Lucia. Finish any outings together before you go to the planning room alone."
   },
   {
    "number": 68,
@@ -2762,7 +2980,8 @@
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
-    "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/"
+    "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+    "https://www.powerpyx.com/gta-6-call-nate-walkthrough/"
    ],
    "location": {
     "x": 0.727906,
@@ -2772,6 +2991,21 @@
    },
    "trivia": [
     "Call Nate yourself after his text if you want to start sooner. Otherwise he can call back after about a day."
+   ],
+   "parts": [
+    {
+     "id": "call-nate",
+     "title": "Call Nate",
+     "trigger": "Once Nate texts Lucia, call him from her phone or select the call in the Story list. If you wait, he can call her himself after about one in-game day.",
+     "character": "Lucia",
+     "usesMissionStart": false
+    },
+    {
+     "id": "muscle-beach",
+     "title": "Hang out with Nate",
+     "trigger": "Meet Nate at the Muscle Beach gym in Ocean Beach. Help with the deal, recover his car and take him for ice cream.",
+     "character": "Lucia"
+    }
    ]
   },
   {
@@ -2783,7 +3017,7 @@
    "region": "Ajax Gym",
    "giver": "Francisco",
    "trigger": "Play as Lucia and go to the Trauma Floor at Ajax Gym, then talk to Francisco on the deadlift stage.",
-   "needs": "Play as Lucia, after her earlier workout at Ajax Gym. Park in the marked spots at the pickup and at Francisco's space.",
+   "needs": "Lucia needs to finish the first workout at Ajax Gym before she can help Francisco.",
    "requires": [
     "m67-making-gainz"
    ],
@@ -2797,7 +3031,10 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-amateur-hour-mission-walkthrough-and-payout/"
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-amateur-hour-mission-walkthrough-and-payout/",
+    "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/",
+    "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
    ],
    "location": {
     "x": 0.703139,
@@ -2807,6 +3044,21 @@
    },
    "trivia": [
     "Park precisely in both marked spaces, including Francisco's own spot when you return to Ajax Gym."
+   ],
+   "parts": [
+    {
+     "id": "blood-sweat-and-gear",
+     "title": "Blood Sweat and Gear",
+     "trigger": "Change on the Trauma Floor at Ajax Gym and talk to Nate. Train near Raina, then near Nate and Francisco. Deadlift on stage, speak to Kordell and leave the gym.",
+     "character": "Lucia"
+    },
+    {
+     "id": "help-francisco",
+     "title": "Return to help Francisco",
+     "trigger": "Talk to Francisco on the deadlift stage. Help him get his money back and park his car in his space behind the gym.",
+     "character": "Lucia",
+     "wait": "Return to the Trauma Floor for the next workout once the training marker reappears."
+    }
    ]
   },
   {
@@ -2951,8 +3203,9 @@
    "giver": "Kordell",
    "trigger": "After “Child's Play”, Lucia is contacted about helping Kordell's crew. Go to the “Help Kordell's Crew” marker at their base in Salton.",
    "triggerType": "marker",
-   "needs": "Finish “Child's Play” first.",
+   "needs": "Finish “Dirty Work” and “Child’s Play” first.",
    "requires": [
+    "m71-dirty-work",
     "m76-child-s-play"
    ],
    "description": "Photograph the heist plans in a planning room, flipping the whiteboard to find them, then help Kordell's crew with an armored-truck job.",
@@ -2969,11 +3222,15 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
-    "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/"
+    "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+    "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
+    "https://outputlag.com/guides/gta-6-childs-play-mission/",
+    "https://outputlag.com/guides/gta-6-power-play-mission/"
    ],
    "trivia": [
     "Flip the whiteboard before taking the picture. For roof access, look for a ladder on the right of the building."
-   ]
+   ],
+   "wait": "If “Nate Will Be in Touch” is still listed after “Dirty Work”, finish Jason’s story jobs through “Child’s Play”. Switch to Lucia for Nate’s call."
   },
   {
    "number": 76,
@@ -2984,7 +3241,7 @@
    "region": "Megamundo HQ",
    "area": "Downtown",
    "giver": "Andrés",
-   "trigger": "After “Fresh Evidence”, Andrés reaches out. Go to the story marker at Megamundo HQ in Downtown as Jason or Lucia.",
+   "trigger": "After “Fresh Evidence”, wait for the call about Rafa. Go to the Megamundo HQ marker in Downtown as Jason or Lucia.",
    "triggerType": "marker",
    "needs": "Finish “Fresh Evidence” first.",
    "requires": [
@@ -3000,7 +3257,9 @@
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-4-walkthrough",
     "https://finalboss.io/gta-6-chapter-4-walkthrough",
-    "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/"
+    "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+    "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+    "https://outputlag.com/guides/gta-6-childs-play-mission/"
    ],
    "location": {
     "x": 0.626516,
@@ -3010,7 +3269,8 @@
    },
    "trivia": [
     "With the binoculars, look upstairs in the building straight ahead. A row of red lights marks the walkway."
-   ]
+   ],
+   "wait": "If “Rafa’s Kidnapping” is still listed, finish Dre’Quan’s jobs through “Fresh Evidence”. Play as Jason until you get the call about Rafa."
   },
   {
    "number": 77,
@@ -3187,7 +3447,8 @@
    ],
    "trivia": [
     "Either character can take the truck. Climb the low section on the right of the building and cross the roof to the parking area."
-   ]
+   ],
+   "wait": "Raul’s truck request can arrive later than the other prep jobs. If his marker is missing, work on “Close Surveillance” or “Delivery Method” as Jason."
   },
   {
    "number": 82,
@@ -3228,7 +3489,8 @@
     "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
     "https://gta6.fbritoferreira.com/data/locations.json",
     "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
-    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
+    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+    "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/"
    ],
    "guidePoints": [
     "map-ogm-unique-weapon-093"
@@ -3236,7 +3498,8 @@
    "trivia": [
     "Look on the ground by the crashed truck before Jason's section ends. The LMG is a pickup you can leave behind.",
     "Before sitting down at the café for Yasmani, finish “Steal the Gold Blammer” if it is still open. Starting the vault jobs can skip the necklace."
-   ]
+   ],
+   "wait": "If “Heist Plans in Place” is listed, play as Lucia. Nate usually calls the morning after “Headliners”. The airport heist marker appears after the call."
   },
   {
    "number": 83,
@@ -3279,7 +3542,10 @@
     "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
     "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
     "https://gta6.fbritoferreira.com/data/locations.json",
-    "https://jeanropke.github.io/GTAVIMap/"
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+    "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/"
    ],
    "guidePoints": [
     "map-native_unique_weapons-weapon_rauls_cqb_556",
@@ -3288,6 +3554,23 @@
    ],
    "trivia": [
     "Check the gun locker on the houseboat for both rifles. After the mission, look in the warehouse office desk for sunglasses."
+   ],
+   "parts": [
+    {
+     "id": "loose-ends",
+     "title": "Tie up loose ends",
+     "trigger": "Use the time after the heist to finish Chapter 4 jobs. Once Valentina calls, you can call her back to speed up the deal or keep playing until the hotel message arrives.",
+     "usesMissionStart": false,
+     "trivia": [
+      "Calling Valentina back can speed things up. The hotel follow-up still needs a separate message."
+     ]
+    },
+    {
+     "id": "front-desk",
+     "title": "Stop by the front desk",
+     "trigger": "Save in a separate slot. Collect the note at the main reception desk of the Y Hotel. Santino handles concierge services. The next story missions follow automatically.",
+     "wait": "Wait for the front desk message even if you called Valentina back."
+    }
    ]
   },
   {
@@ -3497,7 +3780,7 @@
    "region": "Abe's office",
    "area": "Downtown",
    "giver": "Abe",
-   "trigger": "After you pay Abe's fee, go to his office door in Downtown and choose Proceed on the prompt. Choose Postpone to stay in free roam.",
+   "trigger": "First visit Abe in Downtown and pay his fee through BuckMe. On your return, choose Postpone to keep exploring or Proceed to begin the finale.",
    "triggerType": "marker",
    "needs": "Send $150,000 to Abe's law firm through BuckMe first, and make a manual save before you press Proceed.",
    "requires": [
@@ -3521,7 +3804,11 @@
     "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
     "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-5-walkthrough",
     "https://finalboss.io/gta-6-chapter-5-walkthrough",
-    "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/"
+    "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+    "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+    "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+    "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+    "https://outputlag.com/guides/gta-6-honest-abe-mission/"
    ],
    "trivia": [
     "Check car trunks between waves for armor, weapons and healing items."
@@ -3529,6 +3816,31 @@
    "finishReminders": [
     {
      "hint": "Move any cash you want to keep into Family Savings before you press Proceed."
+    }
+   ],
+   "parts": [
+    {
+     "id": "honest-abe",
+     "title": "Honest Abe",
+     "trigger": "Leave the penthouse by elevator and visit Abe’s office in Downtown. After the meeting you can explore the city again.",
+     "trivia": [
+      "Meeting Abe at his office still leaves time to explore. The final commitment comes on a later visit."
+     ]
+    },
+    {
+     "id": "pay-abes-fee",
+     "title": "Pay Abe’s second fee",
+     "trigger": "Send $150,000 to Lucretia Law Group through BuckMe. This payment is separate from the $75,000 fee in Chapter 4.",
+     "usesMissionStart": false,
+     "trivia": [
+      "Use the Checking account for the transfer. Wait for the confirmation before returning to Abe."
+     ]
+    },
+    {
+     "id": "meet-abe",
+     "title": "Return to Abe’s office",
+     "trigger": "Move money you want to keep into Family Savings and make a separate save. Choose Proceed at Abe’s door to start the last two missions or Postpone to keep exploring.",
+     "wait": "Wait for Abe’s confirmation or the office marker after the transfer."
     }
    ]
   },

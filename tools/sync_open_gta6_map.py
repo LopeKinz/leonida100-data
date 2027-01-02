@@ -107,6 +107,7 @@ TEXTS = {
     "map-ogm-easter-egg-068": "Look inside after “The Final Flush”.",
     "map-ogm-easter-egg-227": "A small memorial that only appears later in the game.",
     "map-ogm-safehouse-001": "Jason's stilt house in Key Lento, lent to him by Brian. The first safehouse, for Chapter 1.",
+    "map-ogm-vehicle-spawn-180": "After the chase in “Dubious Provenance”, check Halifax’s storage unit. You can keep or sell the 1932 Hustler.",
     "map-ogm-unique-weapon-093": "Unique machine gun, missable: pick it up from the ground next to the crashed truck during the Chapter 4 mission VCIA Takedown, before you finish Jason's part of it.",
     "map-ogm-unique-weapon-098": "Unique rifle from the main mission Sunset (Chapter 4): Jason takes it from the gun locker on the houseboat, together with Raul's Heist 556.",
     "map-ogm-unique-weapon-099": "Unique rifle from the main mission Sunset (Chapter 4): Jason takes it from the gun locker on the houseboat, together with Raul's CQB 556.",
@@ -304,6 +305,14 @@ def test():
         car, plain = ("Standout vehicle", at("Rare car", 5, "map-ogm-vehicle-spawn-1")), ("Standout vehicle", at("Car", 7, "map-ogm-vehicle-spawn-2"))
         built = build([near, other, car, plain], {"robberies/native_keypad_safes": [at("S", 0)]}, {near[1]["id"], other[1]["id"], car[1]["id"]})
     assert [(r["key"], len(ps)) for r, ps in built] == [("safes", 1), ("vehicle_spots", 1), ("linked", 1)]
+    # Halifax's car has a vehicle-spawn id but is a Standout vehicle without a set.
+    # Only the guide-linked car belongs in vehicle_spots, not every Hustler.
+    hustler = {**raw, "type": "Standout vehicle", "name": "Vapid Hustler", "x": 421, "y": 380.3125}
+    pair = convert([{**hustler, "id": "vehicle-spawn-180"}, {**hustler, "id": "vehicle-spawn-999"}])
+    with contextlib.redirect_stdout(io.StringIO()):
+        (rule, [car]), = build(pair, {}, {"map-ogm-vehicle-spawn-180"})
+    assert rule["key"] == "vehicle_spots" and car["id"] == "map-ogm-vehicle-spawn-180"
+    assert (car["x"], car["y"], car["desc"]) == (0.527167, 0.370201, TEXTS[car["id"]])
     print("ok")
 
 
