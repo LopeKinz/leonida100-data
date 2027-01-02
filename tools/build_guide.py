@@ -412,6 +412,13 @@ for run in speedrun['categories']:
     if sequence:=run.get('missions'):
         # Preserve the route order, which can differ from story numbering.
         row['splits']=[contexts[k][0] for k in sequence]
+        cues={cue['mission']:cue for cue in speedrun.get('cues',[]) if key in cue['modes']}
+        if cues:
+            def reminders(lang):
+                return [f"#{int(k[1:3])} · {cues[k][lang]}" for k in sequence if k in cues]
+            row['a'].append(['Hinweise unterwegs',reminders('en')])
+            row['fieldsDe']['Hinweise unterwegs']=reminders('de')
+            row['ref']=list(dict.fromkeys(row['ref']+[u for cue in cues.values() for u in cue['sources']]))
     if key=='jumps':
         jumps=run.get('itinerary') or sorted((k for k in items if k.startswith('stunts-stunt-jump-')),key=lambda k:int(k.rsplit('-',1)[1]))
         targets=[]
@@ -464,6 +471,7 @@ en={
  'Regionen & Stadtteile':'Regions & districts','Radio & Kultur':'Radio & culture','Plattformen & Editionen':'Platforms & editions',
  'Geheimnisse':'Secrets','Steuerung':'Controls','Kurz erklärt':'Summary','Stand':'As of',
  'Herausforderungen':'Challenges','Zeitnahme starten':'Start timing','Zeitnahme stoppen':'Stop timing','Vorgaben':'Requirements',
+ 'Hinweise unterwegs':'Route reminders',
  'Referenzzeit':'Reference time','Datum des Laufs':'Run date','Zeit geprüft am':'Time checked on','Konsole':'Console',
  'Barrierefreiheit eingeschaltet':'Accessibility settings on','Barrierefreiheit ausgeschaltet':'Accessibility settings off',
  'Wettbewerbszeitraum (UTC)':'Entry window (UTC)','Safecodes':'Safe codes','Geprüfter Lauf':'Verified run',
@@ -847,9 +855,10 @@ function detail(r,allowLinks=true,showStrategies=false){
    if(Array.isArray(content)){
      const list=element('ul');
      for(const line of content) list.append(element('li',line));
-     if(content.length>20&&r.kind==='speedrun'){
+     const cues=title===tr('Hinweise unterwegs');
+     if((content.length>20||cues)&&r.kind==='speedrun'){
        const fold=element('details',null,'related');
-       fold.append(element('summary',content.length+say(' Ziele anzeigen',' locations')),list);d.append(fold);
+       fold.append(element('summary',content.length+(cues?say(' Hinweise anzeigen',' reminders'):say(' Ziele anzeigen',' locations'))),list);d.append(fold);
      }else d.append(list);
    }else d.append(element('p',content));
  }

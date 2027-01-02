@@ -835,5 +835,359 @@
    "routeSource": "https://www.speedrun.com/gtavi/resources/8xs6q",
    "article": "speed-sweeper"
   }
+ ],
+ "cues": [
+  {
+   "modes": [
+    "any-no-skips",
+    "ch1",
+    "lucia"
+   ],
+   "mission": "m01-prologue",
+   "de": "Nimm die Auswahl des neuen Spiels und den ganzen Ladebildschirm auf. Keine Mission überspringen.",
+   "en": "Record New Game selection and the entire load. Do not use the mission skip option.",
+   "sources": [
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d",
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/h47p2",
+    "https://www.speedrun.com/gtavi/resources/vxz8c",
+    "https://www.speedrun.com/gtavi/resources/dj7le"
+   ]
+  },
+  {
+   "modes": [
+    "any-skips"
+   ],
+   "mission": "m01-prologue",
+   "de": "Missionssprünge sind in dieser Variante erlaubt. Nimm die Auswahl des neuen Spiels und das Laden vollständig auf.",
+   "en": "This category permits mission skips. Include New Game selection and the entire load in your recording.",
+   "sources": [
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d",
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/h47p2",
+    "https://www.speedrun.com/gtavi/runs/m7k55kez",
+    "https://www.speedrun.com/gtavi/forums/n5kp8"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch1",
+    "lucia"
+   ],
+   "mission": "m07-pipework",
+   "de": "Fehlt das Ziel, prüfe Mission 4 und 5. Die Community setzt deren Zwischenzeiten erst später. Richte dich im Spiel nach den offenen Aufträgen.",
+   "en": "If the objective is missing, check missions 4 and 5. The community list times them later. Follow the open objectives in the game.",
+   "sources": [
+    "https://gta6.fbritoferreira.com/data/locations.json",
+    "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+    "https://www.speedrun.com/gtavi/resources/vxz8c"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch1",
+    "lucia"
+   ],
+   "mission": "m10-feng-shui",
+   "de": "Fehlt der Startpunkt, prüfe zuerst Mission 9. Bei Lucia% hat sie keinen eigenen Split.",
+   "en": "If the start marker is missing, check mission 9 first. Lucia% has no separate split for it.",
+   "sources": [
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-feng-shui",
+    "https://jeanropke.github.io/GTAVIMap/",
+    "https://www.speedrun.com/gtavi/resources/dj7le"
+   ]
+  },
+  {
+   "modes": [
+    "ch2"
+   ],
+   "mission": "m25-just-moved-in",
+   "de": "Beim Einzelstart muss Lucia außen an der Motelwand lehnen. Starte ohne registriertes Fahrzeug. Für einen Ausschnitt aus Any% gelten eigene Startregeln.",
+   "en": "For a standalone start, check that Lucia is leaning against the motel wall outside with no registered vehicle. A chapter extracted from Any% uses its own start cue.",
+   "sources": [
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d",
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/qeqng",
+    "https://www.speedrun.com/gtavi/news/o374l0n3"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch2"
+   ],
+   "mission": "m26-girls-trip",
+   "de": "Für spätere Einzelstarts in Kapitel 3 bis 5 nach der Mission als Lucia bei Moses eine Enduro, Manchez, Sanchez oder 72er Cliffhanger registrieren.",
+   "en": "To prepare separate Chapter 3–5 starts, register an Enduro, Manchez, Sanchez or ’72 Cliffhanger with Moses as Lucia after this mission.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-moses",
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch2"
+   ],
+   "mission": "m28-daily-driver",
+   "de": "Wenn du Mission 24 mitnehmen willst, geh vor Mission 29 zur Scheune östlich des Starlet Motels. Die Krankenwagenfahrt hat keinen eigenen Split.",
+   "en": "To include mission 24, visit the barn east of the Starlet Motel before mission 29. The ambulance trip has no separate split.",
+   "sources": [
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser",
+    "https://www.speedrun.com/gtavi/resources/qeqng"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch2"
+   ],
+   "mission": "m31-coffee-break",
+   "de": "Für Vice City brauchst du 15.000 $ und den Abschluss im Delights. Prüfe beides, bevor du zum Motel fährst.",
+   "en": "Vice City requires $15,000 and the Delights job. Check both before heading to the motel.",
+   "sources": [
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-coffee-break",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-checking-out",
+    "https://www.speedrun.com/gtavi/resources/qeqng"
+   ]
+  },
+  {
+   "modes": [
+    "ch3"
+   ],
+   "mission": "m35-dealer-s-choice",
+   "de": "Nur Einzelstart. Jason muss nach dem Laden in der Wohnung sein. Prüfe Lucias Motorrad und rund 25.000 $ auf BuckMe.",
+   "en": "Standalone start only. Jason must load inside the apartment. Check Lucia’s bike and around $25,000 in BuckMe.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/news/o374l0n3",
+    "https://www.speedrun.com/gtavi/resources/t0o0l"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m37-dubious-provenance",
+   "de": "Für den Storyweg reicht der erste Besuch in Capri. Entscheide vor dem Gespräch, ob du die Uhr möchtest.",
+   "en": "The first visit to Capri is enough for the story route. Decide before the conversation whether you want the watch.",
+   "sources": [
+    "https://www.giga.de/games/gta-6-alle-uhren-fundorte-aller-35-luxusuhren--01MA4Y8NSPQ313ZX93M8P7VZXA",
+    "https://outputlag.com/guides/gta-6-dubious-provenance-mission/"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m41-here-kitty-kitty",
+   "de": "Zuerst Mission 40 als Jason bei Tyrone in La Perle beginnen. Sie hat keinen eigenen Split. Der Beleg in Zimmer 209 erspart dir die Fahrt zum Laden.",
+   "en": "Start mission 40 with Tyrone in La Perle as Jason first. It has no separate split. The receipt in room 209 saves the trip to the store.",
+   "sources": [
+    "https://finalboss.io/gta-6-chapter-3-walkthrough",
+    "https://gamertagmythras.com/blog/gta-6/gta-6-chapter-3-walkthrough",
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-here-kitty-kitty",
+    "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+    "https://www.speedrun.com/gtavi/guides/ma1f5"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m38-mami-knows-best",
+   "de": "Bei Lorena die zweite Zahlung erst nach Tommys Foto und der neuen Anfrage senden. Die beiden Überweisungen haben keine eigenen Splits.",
+   "en": "Only send Lorena the second payment after Tommy’s photo and the new request. Neither transfer has its own split.",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+    "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+    "https://allthings.how/gta-6-chapter-3-missions-list/",
+    "https://www.speedrun.com/gtavi/resources/t0o0l"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m45-first-impressions",
+   "de": "Nach Mission 44 und 45 die Wohnung in Bayside betreten, um Mission 46 auszulösen. Dafür gibt es in der Vorlage keinen eigenen Split.",
+   "en": "After missions 44 and 45, enter the Bayside apartment to trigger mission 46. The template gives it no separate split.",
+   "sources": [
+    "https://www.giga.de/games/gta-6-falsche-adresse-48-loesung-so-fangt-ihr-die-diebe--01M9ZEXPEPKDAHSG73KNZMKF2K",
+    "https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC",
+    "https://www.speedrun.com/gtavi/resources/t0o0l"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m48-credit-check",
+   "de": "Für den separaten Start in Kapitel 4 müssen Randys Zorrusso, Mia Teil 2 und die drei Yasmani-Raubzüge offen bleiben.",
+   "en": "For a standalone Chapter 4 start, leave Randy’s Zorrusso, Mia’s second job and all three Yasmani robberies open.",
+   "sources": [
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d",
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/news/o374l0n3",
+    "https://www.speedrun.com/gtavi/resources/t0o0l",
+    "https://www.speedrun.com/gtavi/resources/q0yh8",
+    "https://www.speedrun.com/gtavi/resources/h47p2"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch3"
+   ],
+   "mission": "m59-the-cartel-heist",
+   "de": "Für den Startstand zu Kapitel 4 die Aufträge 39 und 49 offen lassen. Die Any%-Vorlage holt beide nach Mission 66 nach.",
+   "en": "When preparing a Chapter 4 save, leave missions 39 and 49 open. The Any% template times them after mission 66.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/t0o0l",
+    "https://www.speedrun.com/gtavi/resources/q0yh8",
+    "https://www.speedrun.com/gtavi/resources/h47p2"
+   ]
+  },
+  {
+   "modes": [
+    "ch4"
+   ],
+   "mission": "m60-ocean-beach",
+   "de": "Beim Einzelstart am Parkplatz nahe Boobies Wohnung müssen Mia Teil 2, Randys Zorrusso und alle drei Yasmani-Aufträge noch offen sein.",
+   "en": "For the standalone start by the parking lot near Boobie’s apartment, check that Mia’s second job, Randy’s Zorrusso and the three Yasmani jobs are still open.",
+   "sources": [
+    "https://www.speedrun.com/api/v2/GetGameRules?gameId=pdvgrm4d",
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/news/o374l0n3"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch4"
+   ],
+   "mission": "m65-heavy-lifting",
+   "de": "Fehlt Rauls Auftrag, prüfe Mission 63 und 64. Ihre Zwischenzeiten stehen in der Community-Vorlage später.",
+   "en": "If Raul’s objective is missing, check missions 63 and 64. Their splits appear later in the community template.",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/",
+    "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
+    "https://www.speedrun.com/gtavi/resources/q0yh8"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch4"
+   ],
+   "mission": "m66-photo-shoot",
+   "de": "Wenn du die Aufträge zurückgestellt hast, kommen als Nächstes erst Randys Zorrusso und dann Mia Teil 2.",
+   "en": "If you deferred them, time Randy’s Zorrusso next and then Mia’s second job.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/t0o0l",
+    "https://www.speedrun.com/gtavi/resources/q0yh8",
+    "https://www.speedrun.com/gtavi/resources/h47p2"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch4"
+   ],
+   "mission": "m69-cash-injections",
+   "de": "Fehlt Nates Nachricht, prüfe Mission 70 im Ajax Gym. Die Vorlage führt sie später. Ruf Nate nach dem Training als Lucia an.",
+   "en": "If Nate’s text is missing, check mission 70 at Ajax Gym. The template times it later. Call Nate as Lucia after training.",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+    "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
+    "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/",
+    "https://www.speedrun.com/gtavi/resources/q0yh8"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch4"
+   ],
+   "mission": "m82-vcia-takedown",
+   "de": "Für einen separaten Kapitel-5-Start die Anrufe von Valentina und Santino abwarten. Sichere beim Y Hotel vor Mission 83.",
+   "en": "For a separate Chapter 5 start, wait for the calls from Valentina and Santino. Save by the Y Hotel before mission 83.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/q4yhu",
+    "https://www.speedrun.com/gtavi/news/o374l0n3"
+   ]
+  },
+  {
+   "modes": [
+    "ch5"
+   ],
+   "mission": "m83-sunset",
+   "de": "Diese Kategorie beginnt bereits mit Mission 83. Prüfe vor dem Start, dass die Figur nach dem Laden am Balkon des Y Hotels lehnt.",
+   "en": "This category starts with mission 83. Before starting, make sure your character loads in leaning on the balcony at the Y Hotel.",
+   "sources": [
+    "https://www.speedrun.com/api/v1/games/pdvgrm4d/variables",
+    "https://www.speedrun.com/gtavi/resources/q4yhu",
+    "https://www.speedrun.com/gtavi/news/o374l0n3"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch5"
+   ],
+   "mission": "m85-bird-in-the-hand",
+   "de": "Nach der Rückkehr ins Penthouse startet Mission 86 automatisch. Ohne eigenen Split zum Spa neben dem Fitnessraum und danach mit Giorgio ins Büro gehen.",
+   "en": "Mission 86 starts automatically on returning to the penthouse. It has no separate split. Go to the spa beside the gym, then follow Giorgio to the office.",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+    "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+    "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+    "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+    "https://www.speedrun.com/gtavi/resources/q4yhu"
+   ]
+  },
+  {
+   "modes": [
+    "any-no-skips",
+    "any-skips",
+    "ch5"
+   ],
+   "mission": "m90-protective-custody",
+   "de": "Ab der Bestätigung in Abes Büro laufen die letzten beiden Missionen direkt hintereinander. Lege die Stoppuhr bereit.",
+   "en": "After confirmation in Abe’s office, the final two missions run back to back. Get ready to stop the timer.",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+    "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/"
+   ]
+  }
  ]
 }

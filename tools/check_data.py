@@ -43,7 +43,8 @@ SCHEMA = {
     "Handbook": "checked:str entries:Article*",
     "Article": "id:str group:str de:ArticleText en:ArticleText sources:str* chapter:int? spoiler:bool? keywords:str*? missions:str*? pins:str*? items:str*? categories:str*? strategy:str?",
     "ArticleText": "title:str summary:str steps:str* note:str?",
-    "RunCatalog": "checked:str categories:RunCategory*",
+    "RunCatalog": "checked:str categories:RunCategory* cues:RunCue*?",
+    "RunCue": "modes:str* mission:str de:str en:str sources:str*",
     "RunCategory": "id:str category:str source:str de:RunText en:RunText start:str? finish:str? routeSource:str? missions:str*? reference:Reference? "
                    "startsAt:str? endsAt:str? stops:Operation*? pins:str*? article:str? itinerary:str*?",
     "Operation": "pin:str item:str safe:str? bonus:bool? doors:str*?",
@@ -614,7 +615,7 @@ def scan(obj, where):
             if ".de." in where: prose = re.sub(r"\b(führende[nr]?) Null\b", r"\1 0", prose)
             if where.endswith(".title"): prose = prose.replace(" · ", " ")
         if hit := BANNED.search(prose): err(f"{where}: leftover {hit.group()!r} in {obj[:80]!r}")
-        if (".de." not in where and where not in {"knowledge.json.entries.keywords", "knowledge.json.entries.items",
+        if (".de." not in where and where not in {"speedrun.json.cues.de", "knowledge.json.entries.keywords", "knowledge.json.entries.items",
                                                     "knowledge.json.entries.missions", "knowledge.json.entries.categories",
                                                     "knowledge.json.entries.pins"} and GERMAN.search(obj)):
             warnings.append(f"{where}: possibly untranslated: {obj[:80]!r}")

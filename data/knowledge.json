@@ -10009,7 +10009,7 @@
    "group": "speed",
    "de": {
     "title": "Trainingsstände getrennt halten",
-    "summary": "Kapitel 2 bis 5 benötigen eigens vorbereitete Startstände. Im laufenden Versuch kann ein falscher Speicherplatz die Wertung kosten.",
+    "summary": "Für Einzelläufe in Kapitel 2 bis 5 brauchst du vorbereitete Startstände. Kapitel 2 lässt sich auch aus Any% ohne Missionssprünge werten.",
     "steps": [
      "Lege jeden Kapitelstart in einem eigenen Platz ab. Prüfe Ort, Figur und Ausrüstung vor dem Aufzeichnen.",
      "Lade nach dem Start ausschließlich Speicherstände aus diesem Versuch. Ein fremder Spielstand macht den Lauf auch dann ungültig, wenn du sofort zurückwechselst."
@@ -10017,7 +10017,7 @@
    },
    "en": {
     "title": "Keep practice saves separate",
-    "summary": "Chapters 2 to 5 use specific starting saves. Loading the wrong slot during a run can invalidate it.",
+    "summary": "Standalone runs for Chapters 2–5 need prepared saves. Chapter 2 can also be extracted from Any% No Mission Skips.",
     "steps": [
      "Keep each chapter start in its own slot. Check the location, character and equipment before recording.",
      "Once the attempt begins, load only saves from that run. Loading an outside save invalidates the run even if you immediately switch back."
@@ -10662,7 +10662,7 @@
     "summary": "Kapitel 1 beginnt schon im Prolog. Die Kapitel- und Lucia%-Vorlagen teilen frühe Messpunkte.",
     "note": "Die Reihenfolge aus der Community ist ein Trainingsvorschlag.",
     "steps": [
-     "Filme das Menü und die Auswahl „Neues Spiel“. Starte beim ersten Bild nach dem Laden. Keine Missionssprünge.",
+     "Filme das Menü und die Auswahl „Neues Spiel“. Starte beim ersten Bild nach dem Laden. In Kapitel 1 und bei Lucia% sind Missionssprünge verboten.",
      "Übe die ersten Abschnitte bis „Angeltour“ und zum Waffenkauf gemeinsam. Die Vorlagen führen danach erst zu Cal, dann zu Mandy und ins Labor."
     ]
    },
@@ -10671,7 +10671,7 @@
     "summary": "Chapter 1 includes the prologue. The chapter and Lucia% templates share early timing points.",
     "note": "The community order is a practice suggestion.",
     "steps": [
-     "Show the menu and New Game selection. Start on the first frame after loading. No mission skips.",
+     "Show the menu and New Game selection. Start on the first frame after loading. Chapter 1 and Lucia% both prohibit mission skips.",
      "Practice through “Gone Fishing” and the weapon purchase together. The templates next visit Cal, then Mandy and the lab."
     ]
    },
@@ -11868,7 +11868,7 @@
    "group": "speed",
    "de": {
     "title": "Den Rückweg zum Lieferwagen sparen",
-    "summary": "Zu zweit kannst du nach jeder Platzierung direkt zur Figur am Wagen wechseln.",
+    "summary": "Wechsle vom Ostmast zur Figur am Südmast. Für die dritte Tasche wechselst du danach zurück zur Figur am Lieferwagen.",
     "steps": [
      "Nimm beide mit. Beginne beim östlichen Turm über dem Lieferwagen. Aufzug, Hubschrauberlandeplatz und Steg führen nach oben.",
      "Wechsle nach der zweiten Platzierung zurück zur anderen Figur am Wagen. Drei vorbereitete Türme verschaffen dir später mehr Zeit in der Bank."
@@ -11876,7 +11876,7 @@
    },
    "en": {
     "title": "Save the return trip to the van",
-    "summary": "With both characters present, you can switch to the one waiting at the van.",
+    "summary": "Switch from the east tower to your partner near the south tower. For the third bag, switch back to the character at the van.",
     "steps": [
      "Take both along. Start with the eastern tower above the van. Use the elevator, helipad and walkway to reach it.",
      "After placing the second charge, switch to the other character at the van. Preparing all three towers gives you more time at the bank."
@@ -14069,7 +14069,7 @@
     "note": "Ein gewerteter Any%-Lauf ohne Missionssprünge dokumentiert Wiederholungen nach Fehlern. Daraus folgt keine Freigabe für jeden Trick.",
     "steps": [
      "Wähle die Wiederholung am Kontrollpunkt. Lass die Uhr während Menü und Laden weiterlaufen. Prüfe danach, ob das gewünschte Ziel aktiv ist.",
-     "Für Lucia%, die fünf Kapitel und Any% ohne Missionssprünge ist die Funktion zum Überspringen der Mission gesperrt. Wähle dafür die eigene Any%-Variante mit Missionssprüngen."
+     "Bei Lucia%, allen fünf Kapiteln und Any% ohne Missionssprünge darfst du die Funktion zum Überspringen von Missionen nicht nutzen. Dafür gibt es die eigene Any%-Variante mit Missionssprüngen."
     ]
    },
    "en": {
@@ -16285,7 +16285,7 @@
     "note": "Die Szene danach wechselt zurück zu Lucia. Fehlt der Wechsel, prüfe zuerst das Terminalziel.",
     "steps": [
      "Lass Lex als Lucia die Alarmabschaltung beenden. Erst bei der Bestätigung weitermachen und zu Raul zurückkehren.",
-     "Nimm als Jason oben die linke Türseite. Klettere über das Klimagerät und das Geländer zur Leiter, dann direkt zum markierten Ersatzterminal."
+     "Geh als Jason auf dem Dach durch die Tür und biege links ab. Klettere über das Klimagerät und das Geländer zur Leiter. Benutze das markierte Ersatzterminal, damit die Szene zu Lucia wechselt."
     ]
    },
    "en": {
@@ -16294,7 +16294,7 @@
     "note": "The scene afterwards switches back to Lucia. If the switch is missing, check the terminal objective first.",
     "steps": [
      "As Lucia let Lex finish disabling the alarm. Wait for confirmation before moving on and returning to Raul.",
-     "As Jason go left out of the rooftop door. Climb over the air conditioner and railing to the ladder, then head directly to the marked backup terminal."
+     "As Jason, turn left after stepping through the rooftop door. Climb over the air conditioner and railing to the ladder. Interact with the marked backup terminal to trigger the switch to Lucia."
     ]
    },
    "sources": [
@@ -16373,7 +16373,7 @@
     "note": "Fehlt der Ton trotz sauberer Führung, prüfe die Vorbereitungen. Die Uhr für die Anfahrt und das Zeitfenster im Tresor sind getrennt.",
     "steps": [
      "Hör nach dem Einhaken auf einen kurzen metallischen Ton. Der verlinkte Guide verbindet ihn mit 55 Sekunden im Tresor. Ohne Ton werden 31 bis 38 Sekunden berichtet.",
-     "Prüfe die tatsächliche Anzeige. Für die kurze Variante kannst du vor der ersten Aufnahme den Kontrollpunkt wiederholen. Zeigt die Kamera Störungen, vermeide beim nächsten Versuch Wand- und Kabelkontakt."
+     "Prüfe die tatsächliche Anzeige. Für die kurze Variante kannst du den Kontrollpunkt neu starten, bevor du den ersten Geldstapel aufnimmst. Zeigt die Kamera Störungen, vermeide beim nächsten Versuch Wand- und Kabelkontakt."
     ]
    },
    "en": {

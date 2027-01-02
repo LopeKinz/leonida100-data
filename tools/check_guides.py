@@ -73,6 +73,19 @@ def validate(files, missions, items, categories, pins, unique, err):
     modes = {r["id"] for r in runs["categories"]}
     if modes != expected or len(modes) != len(runs["categories"]):
         err("speedrun.json: expected a unique entry for each supported category")
+    checkpoints = {row["id"]: set(row.get("missions", [])) for row in runs["categories"]}
+    shown = set()
+    for cue in runs.get("cues", []):
+        mission = cue["mission"]
+        if not cue.get("modes") or not all(cue.get(lang, "").strip() for lang in ("de", "en")):
+            err(f"{mission}: a route reminder needs categories and both languages")
+        for mode in cue.get("modes", []):
+            if mission not in checkpoints.get(mode, set()):
+                err(f"{mode}: no checkpoint for reminder {mission}")
+            if (mode, mission) in shown:
+                err(f"{mode}: multiple reminders for the same checkpoint {mission}")
+            shown.add((mode, mission))
+        links(cue["sources"], mission)
     for row in runs["categories"]:
         key = row["id"]
         links([row["source"]], key, speed=True)

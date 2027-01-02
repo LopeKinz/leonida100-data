@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-02T11:44:02Z",
+ "updated": "2027-01-02T11:59:30Z",
  "files": [
   "checklist.json",
   "chapters.json",
@@ -111,8 +111,8 @@
   "choices.json": "0985972036358e9ccf2233112923697b7e7c4c339a9f367bc7cee1f85116fc57",
   "places.json": "aff22bbb9d9c331563fe7448511f33050d901982e02f066ee7d05b77a6c706d0",
   "glitches.json": "461ae78c1a2238636c1c7d167fb52a160c1441cd33ccc5a6acc0237a638e361a",
-  "knowledge.json": "f40d211f406fffdf92cba3cc276faca62464e329e9cd1f9d51eadc433043a0a8",
-  "speedrun.json": "9c4dbaca3bf3bc336480a6149fa4da4432f72d301ed9e1167aea4afba8efe182",
+  "knowledge.json": "f25e5d09443d668b7cf28115aa42b861ef81a969b3ed543af15d9fabfb23098a",
+  "speedrun.json": "d7b373ff0ee0c4baaa63b330ab01d4642d6d6b770740555948459b4b53d1c481",
   "items/animals.json": "7f62fc39416d8c1470ef51a53f228bcf2017dcbc26867aa1fca930f1ff4ae3ef",
   "items/bankjobs.json": "faa2f014340ff69e617e8c52859996193527dffc9333bc30ab1c3d5be198b63a",
   "items/bret.json": "b2be45f96ef10a6ae99fd13628381d7bbf4f96234cca00fb45ede6006dfa5c9c",
