@@ -151,21 +151,21 @@
    "name": "Lab Fees",
    "chapter": 1,
    "character": "Jason",
-   "region": "The Boutique gift shop, Key Lento",
+   "region": "Moonstone Boutique, Key Lento",
    "area": "Key Lento",
    "location": {
-    "x": 0.548681,
-    "y": 0.780049,
-    "label": "Billie's Key Lento Gift Shop",
-    "anchor": "map-native_classified_souvenir_swimwear-native_script_rpf_3cc000_3"
+    "x": 0.52571,
+    "y": 0.800719,
+    "label": "Moonstone Boutique",
+    "anchor": "map-keypad_doors-door_ac27a12965155bd9"
    },
    "giver": "Brian",
-   "trigger": "Follow the waypoint to The Boutique gift shop to collect Brian's rent. Call Brian on your phone before you go inside.",
+   "trigger": "Go to the pink marker outside Moonstone Boutique in Key Lento. Call Brian before going inside.",
    "triggerType": "call",
    "requires": [
     "m02-gone-fishing"
    ],
-   "description": "Collect Brian's rent at a gift shop, using dialogue to calm the clerk or lean on her. Then take the chemicals from the hidden lab behind the counter and deliver them to Brian's lockup.",
+   "description": "Collect Brian’s rent. Calm the shopkeeper down or put pressure on him. Take all four packages from the lab behind the counter, then call Brian outside and deliver the bag to his lockup.",
    "unlocks": [
     "Brian's lockup as a fence"
    ],
@@ -174,14 +174,21 @@
     "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
     "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
     "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-lab-fees",
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes"
+    "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+    "https://www.giga.de/games/gta-6-laborgebuehren-4-loesung-besorge-brians-miete--01M7T85C13NQ7Q2FK0B7KKDHEQ",
+    "https://readdork.com/gaming/gta-6-walkthrough",
+    "https://jeanropke.github.io/GTAVIMap/"
    ],
    "guidePoints": [
     "map-keypad_doors-door_ac27a12965155bd9",
     "map-brian_dropoff-native_activity_location_afb47cad"
    ],
    "trivia": [
-    "The first keypad is behind the counter. Take the cash from the lockbox before leaving with the bag. Brian calls with the second code."
+    "Take $12 from the register before opening the lab door. The small box inside the lab holds another $27.",
+    "Press both sticks to highlight the packages. Brian gives you the lockup code over the phone."
+   ],
+   "rewards": [
+    "Check the mailbox outside Jason’s house later for the $600 payment."
    ]
   },
   {
@@ -1256,7 +1263,7 @@
     "map-native_keypad_safes-native_safe_a50d950524776ca6"
    ],
    "trivia": [
-    "Vicki texts the office combination. Both backstage choices lead to the same safe. Check the desk for loose cash as well."
+    "Vicki texts you the combination. Both routes lead to the same office safe. Take the cash from the desk first. Once the safe is empty, the entire security team is on alert."
    ]
   },
   {
@@ -2309,8 +2316,8 @@
     "anchor": "map-native_unique_weapons-weapon_rauls_1922"
    },
    "giver": "Raul",
-   "trigger": "Finish every other Chapter 3 story mission, then meet Raul at the planning room in Stockyard when he gets in touch.",
-   "needs": "All other Chapter 3 story missions finished. There is no mission replay, so make a manual save in a spare slot first.",
+   "trigger": "Finish the required Chapter 3 missions, then meet Raul in the planning room in Stockyard when he gets in touch.",
+   "needs": "Finish the required Chapter 3 missions. Make a manual save in a separate slot first, as there is no mission replay.",
    "requires": [
     "m37-dubious-provenance",
     "m39-south-leonida-real-estate",
@@ -2456,7 +2463,7 @@
    "region": "Y Hotel lobby",
    "area": "Ocean Beach",
    "giver": "Santino",
-   "trigger": "After “Pool Day”, talk to Santino, the concierge in the Y Hotel lobby, and pick the dealership trip. If the marker is locked, talk to him directly.",
+   "trigger": "If you want to play “Pool Day”, do it first. Talk to Santino, the concierge in the Y Hotel lobby, and pick the dealership trip. If the marker is locked, talk to him directly.",
    "triggerType": "marker",
    "requires": [
     "m61-another-life"

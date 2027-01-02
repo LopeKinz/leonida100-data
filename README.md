@@ -20,7 +20,7 @@ here updates every installed app, without a server or an app release. **Keep thi
 
 ## Deutsch und Englisch
 
-Der [Spielguide](research/GTA-VI-Spielguide.md) führt auf Deutsch durch die Kapitel. Das [zweisprachige Nachschlagewerk](research/Leonida-Guide.html) lässt sich herunterladen und offline im Browser öffnen. Über **English** bzw. **Deutsch** wechselst du die Sprache. In der iPhone-App findest du die Auswahl unter **Einstellungen → Sprache**.
+Der [Spielguide](research/GTA-VI-Spielguide.md) führt auf Deutsch durch die Kapitel. Das [zweisprachige Nachschlagewerk](research/Leonida-Guide.html) lässt sich herunterladen und offline im Browser öffnen. Über **English** bzw. **Deutsch** wechselst du die Sprache. In der iPhone-App findest du die Auswahl unter **Start → Spielstand & Einstellungen → Sprache**.
 
 Im [Namensverzeichnis](research/DE-EN.md) stehen deutsche und englische Namen nebeneinander. Der [Quellenabgleich](research/Quellenabgleich.md) dokumentiert unterschiedliche Angaben, Lösungen und redaktionelle Übersetzungen. Er enthält Spoiler.
 

@@ -1,6 +1,6 @@
 # Quellenabgleich für Leonida 100 %
 
-**Spoiler zu Missionen, Codes und Enden.** Stand der redaktionellen Prüfung für Version 2.2. Die Zahlen vor den Missionen folgen [dem Verzeichnis in der App](DE-EN.md). Verschiedene Handlungsstränge verlaufen parallel. Ein anderer Guide kann deshalb dieselbe Mission anders nummerieren.
+**Spoiler zu Missionen, Codes und Enden.** Stand der redaktionellen Prüfung für Version 2.3. Die Zahlen vor den Missionen folgen [dem Verzeichnis in der App](DE-EN.md). Verschiedene Handlungsstränge verlaufen parallel. Ein anderer Guide kann deshalb dieselbe Mission anders nummerieren.
 
 [Kapitelplan und Fundtipps](GTA-VI-Spielguide.md) · [Deutsch und Englisch im Vergleich](DE-EN.md) · [Datenfelder und Kartenquellen](../README.md)
 
@@ -17,6 +17,7 @@ Die Bezeichnungen sind teilweise redaktionelle Übersetzungen. Die Namen auf Sch
 
 ## Hinweise zum Missionsablauf
 
+- Bei #18 und #82 liegt das Zeitfenster innerhalb der Mission. Der [Guide zu verpassbaren Inhalten](https://gta6briefing.com/guides/gta-6-missables) und die [Kartendaten](../data/missables.json) verknüpfen Donnies Revolver mit dem Kofferraum und Franciscos LMG-6 mit dem verunglückten Truck. Die App zählt den Kartenfund und den zugehörigen Missionshinweis gemeinsam.
 - [GIGA zu „Dubiose Herkunft“](https://www.giga.de/games/gta-6-dubiose-herkunft-39-loesung-halifax-vertrauen-statue-geben-oder-nicht--01M8Y7A0EK96P0DFAPV97V8YDC) und [GIGA zu „Falsche Adresse“](https://www.giga.de/games/gta-6-falsche-adresse-48-loesung-so-fangt-ihr-die-diebe--01M9ZEXPEPKDAHSG73KNZMKF2K) erläutern die alternative Reihenfolge. Die Statue für #37 kann nach #46 auch bei Big House Storage abgeholt werden. #46 lässt sich im Anschluss an „Zeit für Boobie“ und „Erste Eindrücke“ auslösen. Die unterschiedlichen Nummern der Artikel allein begründen keine Abhängigkeit.
 - Für #37 nennt GIGA rund 3.000 $ Bargeld und Schmuck. Eine andere Angabe im Datensatz liegt bei 2.500 $. Der dort gefundene Wagen ist eine zusätzliche Belohnung.
 - Eine frühe Meditation auf Jasons Balkon ist eine Vorsichtsmaßnahme. GIGA hält sie inzwischen für entbehrlich. Der [PowerPyx-Trophäenleitfaden](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) differenziert zwischen acht kaufbaren Garagen und weiteren Garagen aus dem Storyverlauf. Für „Kleine Kästen“ werden die acht kaufbaren Garagen gezählt.
@@ -126,7 +127,8 @@ Bei zwei Rätseln unterscheiden sich auswählbare Wörter in den deutsch- und en
 
 - [GIGA-Gesamtliste](https://www.giga.de/games/gta-6-alle-safe-codes-passwoerter-fuer-tresore-computer-mehr--01M82CGDC3839M14SKY84RTJHC) führt beide oben genannten deutschen Varianten auf. Sie bezeichnet manche Codes selbst als veränderlich.
 - [Pelican Valley](https://www.giga.de/games/gta-6-aussenposten-pelican-valley-bootshaus-oeffnen-loesung--01M820CE9EFX9Z4HW1DKNRHDD4) bei `map-native_keypad_safes-native_safe_6c80ba90cfadebd0` bleibt CLEAVES. Verdopple 0036 für den Tresor 0072. Die Notiz nennt 0212 für das Bootshaus.
-- [#05 Laborgebühren](https://www.giga.de/games/gta-6-laborgebuehren-4-loesung-besorge-brians-miete--01M7T85C13NQ7Q2FK0B7KKDHEQ) bestätigt 0420 für die Hinterzimmertür und 7700 für Brians Lager. Beide sind auf der Karte vorhanden.
+- Beim Lager am Steg des **Sunrise RV Park** mit dem Schild „Live Bait & Tackle“ steht der Code **6769** auf dem Notizblock im Büro des Wohnmobilparks. Die Bezeichnung ist mit [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes) und dem Eintrag zum Gangversteck abgeglichen.
+- [#05 Laborgebühren](https://www.giga.de/games/gta-6-laborgebuehren-4-loesung-besorge-brians-miete--01M7T85C13NQ7Q2FK0B7KKDHEQ) bestätigt 0420 für die Hinterzimmertür und 7700 für Brians Lager. Beide Türen sind auf der Karte eingetragen. Der Start liegt an der rosa Markierung vor der Moonstone Boutique. Die Karte nutzt die belegte Position der Labortür als Gebäudeanker. Der Notizblock hinten links trägt den ersten Code auf der Rückseite. Brian nennt den zweiten am Telefon.
 - [#48 Kreditwürdigkeit](https://www.giga.de/games/gta-6-kreditwuerdigkeit-50-loesung-codes-welche-maske-ihr-nehmen-solltet--01MA1TMDK4CK75409MPGH69EVX) nennt für die erste Filiale 8794, die Gesamtliste 1641. Beide sind für Washington Beach als mögliche Kombinationen hinterlegt. Die dritte Filiale nennt GIGA mit 1747, das für Ocean Beach ebenfalls im Kandidatenpool steht. Zweite Filiale 1257 laut GIGA und [GTA Boss](https://www.gtaboss.gg/gta-6/guides/gta-6-mission-credit-check). Bei Abweichungen das Personal fragen. Unterschiedliche Fundberichte belegen keinen Sprachwechsel.
 
 ### Weitere Fundmeldungen

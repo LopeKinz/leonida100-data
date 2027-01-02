@@ -20,10 +20,12 @@ Nach einem schiefgelaufenen Coup geraten Jason Duval und Lucia Caminos in eine V
 
 ## Deinen Spielstand in Leonida nutzen
 
-- Öffne unter **Jetzt** oben links deinen Spielstand. Wähle die Sprache in den Einstellungen. Mit **Story-Stand festlegen** kannst du eine laufende oder abgeschlossene Mission über ihren deutschen oder englischen Titel und ihre Nummer finden. Prüfe vor dem Bestätigen, welche Voraussetzungen die App abhaken würde.
-- Während einer Mission zeigt dir der **Missionsguide** ihre Codes und Fundorte. Verknüpfte Ziele und Abstecher im Umkreis von 300 Metern sind getrennt. Für einen abweichenden Tresorcode öffnest du die Aktionen am Kartenpunkt. Führende Nullen bleiben erhalten.
-- Der **Kapitelplan** schlägt im freien Spiel bis zu 3, 6 oder 12 Stopps vor. Eine frühere Frist geht vor. Für die ausgewählten Stopps berechnet Leonida die kürzeste Reihenfolge nach Luftlinie. Eine Brücke, ein versperrtes Tor oder eine Fähre kann den Fahrweg verändern.
-- Unter **Automatische Backups** siehst du, in welcher Sicherung eine Gelegenheit noch offen war. Wähle **Als Kopie öffnen**, um den aktuellen Stand zu behalten. Leonida liest seine eigenen Sicherungen. Für einen Rücksprung in GTA VI brauchst du zusätzlich den passenden Konsolenspielstand.
+1. **Start → Mission auswählen** öffnet die Suche nach Name oder Nummer. Wähle **Spiele ich gerade** oder **Zuletzt beendet**. Die Vorschau zeigt dir, welche Missionen die App abhakt. Ein paralleler Storystrang kann offen bleiben. Später erreichst du die Auswahl über **Mission wählen**.
+2. **Start** zeigt eine Handlung für deinen Spielstand. Eine aktive Mission hat Vorrang, dann folgt eine begonnene Tour. Würde die nächste empfohlene Storymission eine noch mögliche Aufgabe schließen, steht diese Aufgabe ganz oben. Deine Optionen bleiben unter **Missionen und Entscheidungen** erreichbar.
+3. **Missionsguide starten** hält die Mission auf der Startseite. Der Guide hilft dir mit Codes, Funden und Tipps. Unter **Rund um den Startpunkt** stehen optionale Abstecher im Umkreis von 300 Metern. **Guide beenden** lässt die Mission offen. **Mission abschließen** setzt das Häkchen.
+4. **Start → Kapitelplan** bündelt im freien Spiel 3, 6 oder 12 Stopps. Öffne die Vorschau oder starte die Tour direkt. Eine frühere Frist geht vor. Die Reihenfolge für die gewählten Stopps ist nach Luftlinie optimiert. Brücken, Tore und Fähren können den Fahrweg verändern.
+5. **Suche → Safe-Codes** findet auch Hinweise, Türen und Missionscodes. Weicht dein Code ab, speichere ihn am Kartenpunkt. Führende Nullen bleiben erhalten.
+6. **Start → Spielstand & Einstellungen** öffnet die Sprachwahl und deine Backups. Im **Backup-Verlauf** siehst du, in welcher Sicherung eine Gelegenheit noch offen war. **Als Kopie öffnen** erhält den aktuellen Stand. Für einen Rücksprung in GTA VI brauchst du zusätzlich den passenden Konsolenspielstand.
 
 ## So holst du aus einer Spielsitzung mehr heraus
 
@@ -49,7 +51,7 @@ Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den
 - [ ] **Nach „Feng Shui“ und vor „Heimkehr“** das Haus reparieren, Lebensmittel, Blumen, Kette und Lucias Kleidung besorgen und *Schnipp, schnapp, Haare ab* erledigen. Prüfe, welche der sechs Aufträge schon verfügbar sind. Der spätere Kapitel-Speicherstand wäre für diese Runde zu spät.
 - [ ] **Am Morgen nach „Boden der Tatsachen“** mit Lucia in der Küche sprechen. Ihr direkt zum Balkon folgen, mit L2 bzw. LT anvisieren und die Einladung mit X bzw. A annehmen. Auf der Karte fehlt dafür ein Symbol. Außerdem *Finde die verlorenen Drogen* und die Zeitschriften im Haus mitnehmen.
 - [ ] **Nach „Freigang“** auf Lucias Anruf achten. Für *Feierabend* vor 16 Uhr im Spiel abholen. **Vor „Unter aller Sau“** Cals Nachricht für *Läute die Glocke!* im Rusty Anchor erledigen. Der genaue letzte Zeitpunkt ist umstritten.
-- [ ] **Bei Donnie** die H&L .38 aus dem Kofferraum nehmen, solange sein Auto noch da ist. In seinem Wohnwagen liegt eine Brille am Waschbecken.
+- [ ] **In „Don ist weg“** Donnies H&L .38 aus dem Kofferraum nehmen, bevor du die Tasche hineinlegst. In seinem Wohnwagen liegt eine Brille am Waschbecken.
 - [ ] **Vor „Touristenfalle“ sichern.** Hausversteck leeren und den im Spiel möglichen Betrag über BuckMe auf das *Familiensparkonto* einzahlen. Beachte die Warnung vor der endgültigen Einzahlung. Bargeld, Giroguthaben, Haus und Autos gehen beim Umbruch laut Guides verloren. Teures Tuning deshalb verschieben. Danach folgen *Trautes Heim*, *Gegen ärztlichen Rat* und direkt im Anschluss *Was ist in der Tasche?* (Nr. 23). Erst danach ist wieder Zeit für Umwege.
 
 **Warum die Balkonrunde sinnvoll ist.** [KeenGamer](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/) beschreibt 18 Sitzungen an zehn Orten. Acht davon kannst du einmal mit jeder Figur nutzen. [PowerPyx](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/) berichtet, dass die Trophäe auch ohne den Balkon erreichbar ist. Nimm die Sitzung bei Gelegenheit mit. Falls sie fehlt, lohnt sich für das 100-%-Ziel kein Neustart.
@@ -61,7 +63,7 @@ Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den
 - [ ] **Mit Lucia** Wymans Dominator auf dem Parkplatz prüfen. Für Vickis besondere Szene nach *Girls-Trip* noch am selben Spieltag zwischen 15 und 18 Uhr zu Delights fahren. Ihr Zimmer hat die Nummer 10.
 - [ ] **Moses → Alltagsfahrer → Garagen.** Zuerst Fahrzeuge ohne Tracker zu Moses bringen. Nach *Alltagsfahrer* kannst du Garagen kaufen. Lieferwagen und Lkw in Port Gellhorn scannen, dann nachts die UFO-Runde unten probieren.
 - [ ] **Nach „Kaffeepause“** gemeinsam losziehen, Pfandhäuser und die Meditationen beider Figuren einplanen. Bret eröffnet Jason über *Von Veteranen gejagt* seine Jagdsets. Verbinde die Fahrten mit Tierbeobachtungen. Die Heimkonsole ist laut App in Kapitel 2 nicht verfügbar.
-- [ ] **Vor „Check-out“** den Motelauftrag *Besorge dir eine Waffe* prüfen. In *Nachmittagsvergnügen* nennt Vickis Nachricht den Bürosafe-Code `2008`. Nimm das Geld auf dem Tisch mit. Spare danach 15.000 Dollar an. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Check-out* liegt eine Schrotflinte auf dem Bett.
+- [ ] **Vor „Check-out“** den Motelauftrag *Besorge dir eine Waffe* prüfen. In *Nachmittagsvergnügen* nennt Vickis Nachricht den Bürosafe-Code `2008`. Nimm zuerst das Bargeld vom Schreibtisch. Sobald der Safe leer ist, reagiert der Sicherheitsdienst. Spare danach 15.000 Dollar an. Speichere separat, bevor du mit der Badezimmertür interagierst. Im Verlauf von *Check-out* liegt eine Schrotflinte auf dem Bett.
 
 ### Kapitel 3 • Vice City, Nr. 34 bis 59
 
@@ -77,7 +79,7 @@ Der Prolog mit Lucia ist linear. Die erste große Runde beginnt als Jason in den
 - [ ] **Bei Shaynas Anruf** mit Lucia sofort zum Abholen bei Hamlet fahren. Die Berichte über den Auslöser widersprechen sich. Achte schon ab Kapitel 3 darauf und besonders nach *Anwalt einschalten* und *Kinderspiel*.
 - [ ] **Vor „Machtspiel“** Andreas Hinweis rund um *Feiern bis zum Abflug* verfolgen und in Millport den Auftrag *So ein mieser Fahrer!* mit der Suche nach Felipe erledigen.
 - [ ] **Vor „Muskelaufbau“** den gemeinsamen Ausflug *Wir haben ein Date!* einplanen. Zwischen Nr. 67 und 82 können gemeinsame Aktivitäten in der Öffentlichkeit vorübergehend ausfallen.
-- [ ] **Bei Pilot Pete** in Hangar 3 am Sundown Private Airfield hinter der roten Tür die KZ-59 und den Safe prüfen. Der dauerhafte Verlust der Waffe ist unbestätigt. Während *VCIA-Showdown* am Ende Franciscos LMG-6 vom Boden aufnehmen.
+- [ ] **Bei Pilot Pete** in Hangar 3 am Sundown Private Airfield hinter der roten Tür die KZ-59 und den Safe prüfen. Der dauerhafte Verlust der Waffe ist unbestätigt. Während *VCIA-Showdown* Franciscos LMG-6 beim verunglückten Truck vom Boden aufnehmen, bevor Jasons Abschnitt endet.
 - [ ] **Spät im Kapitel** die Café-Mission *Da liegt das Geld …* beachten. Nimm vorher den offenen Auftrag *Stiehl die goldene Wumme* mit. Die Tresore bleiben auch nach einer verpassten Halskette erreichbar. Vor *Sonnenuntergang* offene Termine abschließen, die Dienste im Y Hotel nutzen und sichern. Mit *Sonnenuntergang* beginnt eine längere Strecke ohne freie Erkundung.
 
 ### Kapitel 5 • Downtown, Nr. 85 bis 91
@@ -112,7 +114,7 @@ Der hier ausgewertete [Kartendatensatz](https://github.com/LopeKinz/leonida100-d
 | Spielort | Code | Spielort | Code |
 |---|---|---|---|
 | Chatfield Storage & Logistics | `5800` | Casa Guardia | `1965` |
-| Sunset RV Park, Lager am Dock | `6769` | La Cascara Motel | `6969` |
+| Sunrise RV Park, Lager am Steg | `6769` | La Cascara Motel | `6969` |
 | Watson Bay Safehouse | `1819` | Rockridge | `5454` |
 | Payline Loans | `1046` | Beim Pro Shop Pill Front | `1818` |
 | Bikerversteck bei The Thirsty Wolf | `1982` | Illegal Sneaker Trade | `4124` |

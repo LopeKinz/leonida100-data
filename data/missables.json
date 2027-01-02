@@ -30,12 +30,12 @@
   },
   {
    "id": "miss-shirley-errands",
-   "title": "Do Shirley's rum and scooter jobs",
+   "title": "Get Shirley’s rum and steal the mobility scooter",
    "chapter": 1,
    "character": "Jason",
    "deadline": "Before you start “Tourist Trap”",
    "before": "m20-tourist-trap",
-   "trigger": "Take Shirley's two jobs in Key Lento: get her rum and steal the scooter.",
+   "trigger": "Help Shirley in Key Lento. Get her rum and steal Peggy’s mobility scooter.",
    "consequence": "Both jobs vanish.",
    "blocks100": false,
    "status": "confirmed",
@@ -287,7 +287,7 @@
   },
   {
    "id": "miss-ambulance-chaser",
-   "title": "Recover the ambulance",
+   "title": "Destroy the ambulance in “Ambulance Chaser”",
    "chapter": 2,
    "unlockedBy": "m23-what-s-in-the-bag",
    "deadline": "Before starting “Slam Dunk”",
