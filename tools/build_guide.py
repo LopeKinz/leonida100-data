@@ -87,13 +87,15 @@ for p in safes:
 for report in reports:
     entry('reports',report['name'],['Ort unbestätigt'],[('Fundhinweis',report['note'])],
           code=' / '.join(report['codes']),state='reported',group=status['reported'],ref=report['sources'])
-for key in markerHints:
-    if key in marks:
-        p = marks[key]
-        entry('doors',p['title'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,
-              code=' / '.join(p['hintCodes']),ref=pin_sources(p))
-for p in layers['keypad_doors']:
-    entry('doors',p['title'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,code=p.get('code'),ref=[p['source']])
+# Mirror the app's code directory. Garages, bunkers and mission drop-offs have
+# their own layers and can be missed if only keypad_doors is read.
+for key, layer in layers.items():
+    if key == 'native_keypad_safes': continue
+    for p in layer:
+        code = p.get('code') or ' / '.join(p.get('hintCodes',[]))
+        if not code and key != 'keypad_doors': continue
+        entry('doors',p.get('title') or p['layer'],[anchor(p)],[('Fundhinweis',p.get('desc')),('Marker',p['id'])],p=p,
+              code=code,ref=pin_sources(p))
 for c in chapters:
     n=c['number']
     warnings=[i for i in misses if i.get('chapter')==n]
